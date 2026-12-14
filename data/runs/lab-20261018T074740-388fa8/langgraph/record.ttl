@@ -1,0 +1,1364 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <https://w3id.org/prov-voc-collab#> .
+@prefix ns2: <https://w3id.org/dpv#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix provvoc: <https://w3id.org/prov-voc#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/approver> a prov:Person,
+        <https://w3id.org/dpv/legal/eu/aiact#HumanOverseer> ;
+    rdfs:label "approver" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F12> a prov:Entity ;
+    rdfs:label "Operating income change from a year earlier, calendar Q2 2026" ;
+    dcterms:date "2026-10-18T07:47:53+00:00" ;
+    dcterms:issued "2026-08-04" ;
+    dcterms:source "computed by lab from the items it names" ;
+    dcterms:temporal "CY2026Q2" ;
+    dcterms:type "computed" ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F12/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F12/derivation/evidence-F10>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F12/derivation/evidence-F11> ;
+    prov:value "Operating income changed +85.3% from calendar Q2 2025 ($-970.0M) to calendar Q2 2026 ($-143.0M)." ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F10>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F11> ;
+    provvoc:digest "sha256:bc147de0ab455f5a80c002ad218382bf75735a31460df1a02089ea399618968d" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F15> a prov:Entity ;
+    rdfs:label "Net income change from a year earlier, calendar Q2 2026" ;
+    dcterms:date "2026-10-18T07:47:53+00:00" ;
+    dcterms:issued "2026-08-04" ;
+    dcterms:source "computed by lab from the items it names" ;
+    dcterms:temporal "CY2026Q2" ;
+    dcterms:type "computed" ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F15/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F15/derivation/evidence-F13>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F15/derivation/evidence-F14> ;
+    prov:value "Net income changed +46.3% from calendar Q2 2025 ($-1.01B) to calendar Q2 2026 ($-541.0M)." ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F13>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F14> ;
+    provvoc:digest "sha256:0ef3a9edb7460456a77d56af8419847dcfb9f952685d959f8639a92adc327532" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F18> a prov:Entity ;
+    rdfs:label "Diluted EPS change from a year earlier, calendar Q2 2026" ;
+    dcterms:date "2026-10-18T07:47:53+00:00" ;
+    dcterms:issued "2026-08-04" ;
+    dcterms:source "computed by lab from the items it names" ;
+    dcterms:temporal "CY2026Q2" ;
+    dcterms:type "computed" ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F18/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F18/derivation/evidence-F16>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F18/derivation/evidence-F17> ;
+    prov:value "Diluted EPS changed +73.5% from calendar Q2 2025 ($-0.34) to calendar Q2 2026 ($-0.09)." ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F16>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F17> ;
+    provvoc:digest "sha256:81b3debe9f51f580624066370dd66a7bd98abf5306fbdaddefe7bd231d31738d" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F19> a prov:Entity ;
+    rdfs:label "Cash and equivalents, calendar Q2 2026 (end)" ;
+    dcterms:date "2026-10-18T07:47:53+00:00" ;
+    dcterms:identifier "0001628280-26-052535" ;
+    dcterms:issued "2026-08-04" ;
+    dcterms:source "SEC EDGAR, XBRL company facts" ;
+    dcterms:subject "us-gaap:CashAndCashEquivalentsAtCarryingValue" ;
+    dcterms:temporal "CY2026Q2I" ;
+    dcterms:type "filing" ;
+    rdfs:seeAlso <https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json>,
+        <https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm> ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F19/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    prov:value "SPACE EXPLORATION TECHNOLOGIES CORP cash and equivalents for calendar Q2 2026 (end) (period ending 2026-06-30) was $93.52B, as reported in its 10-Q filed 2026-08-04." ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:digest "sha256:f388a864da6fdf15ae82812ee4cac1983f3d736cc61c9a3332acd6f0509decd1" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F20> a prov:Entity ;
+    rdfs:label "Total assets, calendar Q2 2026 (end)" ;
+    dcterms:date "2026-10-18T07:47:53+00:00" ;
+    dcterms:identifier "0001628280-26-052535" ;
+    dcterms:issued "2026-08-04" ;
+    dcterms:source "SEC EDGAR, XBRL company facts" ;
+    dcterms:subject "us-gaap:Assets" ;
+    dcterms:temporal "CY2026Q2I" ;
+    dcterms:type "filing" ;
+    rdfs:seeAlso <https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json>,
+        <https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm> ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F20/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    prov:value "SPACE EXPLORATION TECHNOLOGIES CORP total assets for calendar Q2 2026 (end) (period ending 2026-06-30) was $192.77B, as reported in its 10-Q filed 2026-08-04." ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:digest "sha256:63e341dea4c02c15342f064f3c3ffaaf3278ebe0bdd518fc7f4525d072095cc7" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F21> a prov:Entity ;
+    rdfs:label "Total liabilities, calendar Q2 2026 (end)" ;
+    dcterms:date "2026-10-18T07:47:53+00:00" ;
+    dcterms:identifier "0001628280-26-052535" ;
+    dcterms:issued "2026-08-04" ;
+    dcterms:source "SEC EDGAR, XBRL company facts" ;
+    dcterms:subject "us-gaap:Liabilities" ;
+    dcterms:temporal "CY2026Q2I" ;
+    dcterms:type "filing" ;
+    rdfs:seeAlso <https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json>,
+        <https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm> ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F21/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    prov:value "SPACE EXPLORATION TECHNOLOGIES CORP total liabilities for calendar Q2 2026 (end) (period ending 2026-06-30) was $65.55B, as reported in its 10-Q filed 2026-08-04." ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:digest "sha256:84ba76c42ca522092e006d58d02d82ac84ceeec412a093e58310866584346268" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F22> a prov:Entity ;
+    rdfs:label "Current assets, calendar Q2 2026 (end)" ;
+    dcterms:date "2026-10-18T07:47:53+00:00" ;
+    dcterms:identifier "0001628280-26-052535" ;
+    dcterms:issued "2026-08-04" ;
+    dcterms:source "SEC EDGAR, XBRL company facts" ;
+    dcterms:subject "us-gaap:AssetsCurrent" ;
+    dcterms:temporal "CY2026Q2I" ;
+    dcterms:type "filing" ;
+    rdfs:seeAlso <https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json>,
+        <https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm> ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F22/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    prov:value "SPACE EXPLORATION TECHNOLOGIES CORP current assets for calendar Q2 2026 (end) (period ending 2026-06-30) was $108.05B, as reported in its 10-Q filed 2026-08-04." ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:digest "sha256:ba633306bbf89e20bcd63c5aac6bb2df9308e2b9f68411bda64b6cfcd46adc2a" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F23> a prov:Entity ;
+    rdfs:label "Current liabilities, calendar Q2 2026 (end)" ;
+    dcterms:date "2026-10-18T07:47:53+00:00" ;
+    dcterms:identifier "0001628280-26-052535" ;
+    dcterms:issued "2026-08-04" ;
+    dcterms:source "SEC EDGAR, XBRL company facts" ;
+    dcterms:subject "us-gaap:LiabilitiesCurrent" ;
+    dcterms:temporal "CY2026Q2I" ;
+    dcterms:type "filing" ;
+    rdfs:seeAlso <https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json>,
+        <https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm> ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F23/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    prov:value "SPACE EXPLORATION TECHNOLOGIES CORP current liabilities for calendar Q2 2026 (end) (period ending 2026-06-30) was $21.12B, as reported in its 10-Q filed 2026-08-04." ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:digest "sha256:fe3ad952ecae7e46d2ed40f1027905ba735b94fb4b979bb4881fe2a70bdd1886" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F24> a prov:Entity ;
+    rdfs:label "Retained earnings, calendar Q2 2026 (end)" ;
+    dcterms:date "2026-10-18T07:47:53+00:00" ;
+    dcterms:identifier "0001628280-26-052535" ;
+    dcterms:issued "2026-08-04" ;
+    dcterms:source "SEC EDGAR, XBRL company facts" ;
+    dcterms:subject "us-gaap:RetainedEarningsAccumulatedDeficit" ;
+    dcterms:temporal "CY2026Q2I" ;
+    dcterms:type "filing" ;
+    rdfs:seeAlso <https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json>,
+        <https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm> ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F24/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    prov:value "SPACE EXPLORATION TECHNOLOGIES CORP retained earnings for calendar Q2 2026 (end) (period ending 2026-06-30) was $-41.85B, as reported in its 10-Q filed 2026-08-04." ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:digest "sha256:bd216904e8eee468aa0fce1101e76c6531ffcab68dfae5947e5c9df4cf338353" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F27> a prov:Entity ;
+    rdfs:label "Stockholders' equity change from a year earlier, calendar Q2 2026 (end)" ;
+    dcterms:date "2026-10-18T07:47:53+00:00" ;
+    dcterms:issued "2026-08-04" ;
+    dcterms:source "computed by lab from the items it names" ;
+    dcterms:temporal "CY2026Q2I" ;
+    dcterms:type "computed" ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F27/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F27/derivation/evidence-F25>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F27/derivation/evidence-F26> ;
+    prov:value "Stockholders' equity changed +2338.6% from calendar Q2 2025 (end) ($5.22B) to calendar Q2 2026 (end) ($127.22B)." ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F25>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F26> ;
+    provvoc:digest "sha256:a2a72a8a0af081c61b7b2d38811f30ded22afb00b92ef70290db63ae614f419d" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F28> a prov:Entity ;
+    rdfs:label "Long-term debt, calendar Q2 2026 (end)" ;
+    dcterms:date "2026-10-18T07:47:53+00:00" ;
+    dcterms:identifier "0001628280-26-052535" ;
+    dcterms:issued "2026-08-04" ;
+    dcterms:source "SEC EDGAR, XBRL company facts" ;
+    dcterms:subject "us-gaap:LongTermDebt" ;
+    dcterms:temporal "CY2026Q2I" ;
+    dcterms:type "filing" ;
+    rdfs:seeAlso <https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json>,
+        <https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm> ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F28/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    prov:value "SPACE EXPLORATION TECHNOLOGIES CORP long-term debt for calendar Q2 2026 (end) (period ending 2026-06-30) was $38.28B, as reported in its 10-Q filed 2026-08-04." ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:digest "sha256:249f1cfc4595eacdb903eb64e1aa96b6994c2e11cc5583feec101866d78bcc22" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F29> a prov:Entity ;
+    rdfs:label "Operating margin, calendar Q2 2026" ;
+    dcterms:date "2026-10-18T07:47:53+00:00" ;
+    dcterms:issued "2026-08-04" ;
+    dcterms:source "computed by lab from the items it names" ;
+    dcterms:temporal "CY2026Q2" ;
+    dcterms:type "computed" ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F29/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F29/derivation/evidence-F1>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F29/derivation/evidence-F10> ;
+    prov:value "Operating margin for calendar Q2 2026 was -1.8% ($-143.0M of $7.81B revenue)." ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F1>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F10> ;
+    provvoc:digest "sha256:00d3f6e06ef84eb817121715e8a118b2a8b88f699dfaae3c06ed4e0dddbc055f" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F3> a prov:Entity ;
+    rdfs:label "Revenue change from a year earlier, calendar Q2 2026" ;
+    dcterms:date "2026-10-18T07:47:53+00:00" ;
+    dcterms:issued "2026-08-04" ;
+    dcterms:source "computed by lab from the items it names" ;
+    dcterms:temporal "CY2026Q2" ;
+    dcterms:type "computed" ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F3/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F3/derivation/evidence-F1>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F3/derivation/evidence-F2> ;
+    prov:value "Revenue changed +91.9% from calendar Q2 2025 ($4.07B) to calendar Q2 2026 ($7.81B)." ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F1>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F2> ;
+    provvoc:digest "sha256:1c0bfe3132466d6a2b8af729f8047f29eb3e8313a378278c3e2e65db185223fc" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F30> a prov:Entity ;
+    rdfs:label "Net margin, calendar Q2 2026" ;
+    dcterms:date "2026-10-18T07:47:53+00:00" ;
+    dcterms:issued "2026-08-04" ;
+    dcterms:source "computed by lab from the items it names" ;
+    dcterms:temporal "CY2026Q2" ;
+    dcterms:type "computed" ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F30/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F30/derivation/evidence-F1>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F30/derivation/evidence-F13> ;
+    prov:value "Net margin for calendar Q2 2026 was -6.9% ($-541.0M of $7.81B revenue)." ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F1>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F13> ;
+    provvoc:digest "sha256:30bd8e881f9aad29508607a62628b747a4da4be631a5a52463920382e532b829" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F31> a prov:Entity ;
+    rdfs:label "8-K filed 2026-08-14 (items 2.01,3.02,9.01)" ;
+    dcterms:date "2026-10-18T07:47:53+00:00" ;
+    dcterms:identifier "0001628280-26-056945" ;
+    dcterms:issued "2026-08-14" ;
+    dcterms:source "SEC EDGAR, filing index" ;
+    dcterms:temporal "2026-08-14" ;
+    dcterms:type "filing" ;
+    rdfs:seeAlso <https://data.sec.gov/submissions/CIK0001181412.json>,
+        <https://www.sec.gov/Archives/edgar/data/1181412/000162828026056945/spcx-20260814.htm> ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F31/derivation/01a14dfb-3c19-7620-a115-a373ff216c33-result> ;
+    prov:value "SPACE EXPLORATION TECHNOLOGIES CORP filed a 8-K on 2026-08-14 covering items 2.01,3.02,9.01." ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c19-7620-a115-a373ff216c33-result> ;
+    provvoc:digest "sha256:43f4ef0a5485b39060cb870b498516a4f110f1362bb569f1a8b71447719dc201" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F32> a prov:Entity ;
+    rdfs:label "10-Q filed 2026-08-04" ;
+    dcterms:date "2026-10-18T07:47:53+00:00" ;
+    dcterms:identifier "0001628280-26-052535" ;
+    dcterms:issued "2026-08-04" ;
+    dcterms:source "SEC EDGAR, filing index" ;
+    dcterms:temporal "2026-06-30" ;
+    dcterms:type "filing" ;
+    rdfs:seeAlso <https://data.sec.gov/submissions/CIK0001181412.json>,
+        <https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm> ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F32/derivation/01a14dfb-3c19-7620-a115-a373ff216c33-result> ;
+    prov:value "SPACE EXPLORATION TECHNOLOGIES CORP filed a 10-Q on 2026-08-04." ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c19-7620-a115-a373ff216c33-result> ;
+    provvoc:digest "sha256:395b375bd7404f984bdbe7fe16862a2df259f8ee334c816ed569c19bc0acfc54" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F33> a prov:Entity ;
+    rdfs:label "8-K filed 2026-08-04 (items 2.02,9.01)" ;
+    dcterms:date "2026-10-18T07:47:53+00:00" ;
+    dcterms:identifier "0001628280-26-052515" ;
+    dcterms:issued "2026-08-04" ;
+    dcterms:source "SEC EDGAR, filing index" ;
+    dcterms:temporal "2026-08-04" ;
+    dcterms:type "filing" ;
+    rdfs:seeAlso <https://data.sec.gov/submissions/CIK0001181412.json>,
+        <https://www.sec.gov/Archives/edgar/data/1181412/000162828026052515/spcx-20260804.htm> ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F33/derivation/01a14dfb-3c19-7620-a115-a373ff216c33-result> ;
+    prov:value "SPACE EXPLORATION TECHNOLOGIES CORP filed a 8-K on 2026-08-04 covering items 2.02,9.01." ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c19-7620-a115-a373ff216c33-result> ;
+    provvoc:digest "sha256:4867162628d70b84d9482e414b0a6cc2eae4e552e1c44671dd418435ad17c3a4" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F34> a prov:Entity ;
+    rdfs:label "8-K filed 2026-06-26 (items 8.01,9.01)" ;
+    dcterms:date "2026-10-18T07:47:53+00:00" ;
+    dcterms:identifier "0001628280-26-045763" ;
+    dcterms:issued "2026-06-26" ;
+    dcterms:source "SEC EDGAR, filing index" ;
+    dcterms:temporal "2026-06-26" ;
+    dcterms:type "filing" ;
+    rdfs:seeAlso <https://data.sec.gov/submissions/CIK0001181412.json>,
+        <https://www.sec.gov/Archives/edgar/data/1181412/000162828026045763/spcx-closing8xkjune2026.htm> ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F34/derivation/01a14dfb-3c19-7620-a115-a373ff216c33-result> ;
+    prov:value "SPACE EXPLORATION TECHNOLOGIES CORP filed a 8-K on 2026-06-26 covering items 8.01,9.01." ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c19-7620-a115-a373ff216c33-result> ;
+    provvoc:digest "sha256:e15637b34863f00417201228e8a151d499633cb728d5633216c30b1d93b4037a" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F35> a prov:Entity ;
+    rdfs:label "8-K filed 2026-06-23 (items 8.01,9.01)" ;
+    dcterms:date "2026-10-18T07:47:53+00:00" ;
+    dcterms:identifier "0001628280-26-044955" ;
+    dcterms:issued "2026-06-23" ;
+    dcterms:source "SEC EDGAR, filing index" ;
+    dcterms:temporal "2026-06-23" ;
+    dcterms:type "filing" ;
+    rdfs:seeAlso <https://data.sec.gov/submissions/CIK0001181412.json>,
+        <https://www.sec.gov/Archives/edgar/data/1181412/000162828026044955/spcx-pricing8xk.htm> ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F35/derivation/01a14dfb-3c19-7620-a115-a373ff216c33-result> ;
+    prov:value "SPACE EXPLORATION TECHNOLOGIES CORP filed a 8-K on 2026-06-23 covering items 8.01,9.01." ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c19-7620-a115-a373ff216c33-result> ;
+    provvoc:digest "sha256:24a1edbe3888c217958c0f9c3c04a9da4f2f94a97351210c600351fdc33a960d" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F36> a prov:Entity ;
+    rdfs:label "8-K filed 2026-06-22 (items 7.01,8.01,9.01)" ;
+    dcterms:date "2026-10-18T07:47:53+00:00" ;
+    dcterms:identifier "0001628280-26-044489" ;
+    dcterms:issued "2026-06-22" ;
+    dcterms:source "SEC EDGAR, filing index" ;
+    dcterms:temporal "2026-06-22" ;
+    dcterms:type "filing" ;
+    rdfs:seeAlso <https://data.sec.gov/submissions/CIK0001181412.json>,
+        <https://www.sec.gov/Archives/edgar/data/1181412/000162828026044489/spcx8-kxlaunchseniornotes.htm> ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F36/derivation/01a14dfb-3c19-7620-a115-a373ff216c33-result> ;
+    prov:value "SPACE EXPLORATION TECHNOLOGIES CORP filed a 8-K on 2026-06-22 covering items 7.01,8.01,9.01." ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c19-7620-a115-a373ff216c33-result> ;
+    provvoc:digest "sha256:ab0e9d774c9f57252064cda14499117546789efe3031c445c6c06c77de6f981a" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F37> a prov:Entity ;
+    rdfs:label "8-K filed 2026-06-17 (items 5.02)" ;
+    dcterms:date "2026-10-18T07:47:53+00:00" ;
+    dcterms:identifier "0001628280-26-043865" ;
+    dcterms:issued "2026-06-17" ;
+    dcterms:source "SEC EDGAR, filing index" ;
+    dcterms:temporal "2026-06-16" ;
+    dcterms:type "filing" ;
+    rdfs:seeAlso <https://data.sec.gov/submissions/CIK0001181412.json>,
+        <https://www.sec.gov/Archives/edgar/data/1181412/000162828026043865/spaceexplorationtechnologi.htm> ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F37/derivation/01a14dfb-3c19-7620-a115-a373ff216c33-result> ;
+    prov:value "SPACE EXPLORATION TECHNOLOGIES CORP filed a 8-K on 2026-06-17 covering items 5.02." ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c19-7620-a115-a373ff216c33-result> ;
+    provvoc:digest "sha256:d9bc14d056f7b0e5788521a50ef286dd777c87b1fe45ca8b98589faec09d71c7" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F38> a prov:Entity ;
+    rdfs:label "8-K filed 2026-06-16 (items 1.01,3.02,9.01)" ;
+    dcterms:date "2026-10-18T07:47:53+00:00" ;
+    dcterms:identifier "0001628280-26-043411" ;
+    dcterms:issued "2026-06-16" ;
+    dcterms:source "SEC EDGAR, filing index" ;
+    dcterms:temporal "2026-06-16" ;
+    dcterms:type "filing" ;
+    rdfs:seeAlso <https://data.sec.gov/submissions/CIK0001181412.json>,
+        <https://www.sec.gov/Archives/edgar/data/1181412/000162828026043411/spaceexplorationtechnologi.htm> ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F38/derivation/01a14dfb-3c19-7620-a115-a373ff216c33-result> ;
+    prov:value "SPACE EXPLORATION TECHNOLOGIES CORP filed a 8-K on 2026-06-16 covering items 1.01,3.02,9.01." ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c19-7620-a115-a373ff216c33-result> ;
+    provvoc:digest "sha256:9d451b93cb0fb988e5fb6e3d13d17186e282ef1bd00d5c9adc015d7c754e59fd" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F6> a prov:Entity ;
+    rdfs:label "Cost of revenue change from a year earlier, calendar Q2 2026" ;
+    dcterms:date "2026-10-18T07:47:53+00:00" ;
+    dcterms:issued "2026-08-04" ;
+    dcterms:source "computed by lab from the items it names" ;
+    dcterms:temporal "CY2026Q2" ;
+    dcterms:type "computed" ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F6/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F6/derivation/evidence-F4>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F6/derivation/evidence-F5> ;
+    prov:value "Cost of revenue changed +53.2% from calendar Q2 2025 ($2.28B) to calendar Q2 2026 ($3.50B)." ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F4>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F5> ;
+    provvoc:digest "sha256:28b9b9d277976aedbe221dd10736d554f7d15fd15ea2433acb69b44a0c947cc8" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F9> a prov:Entity ;
+    rdfs:label "Research and development change from a year earlier, calendar Q2 2026" ;
+    dcterms:date "2026-10-18T07:47:53+00:00" ;
+    dcterms:issued "2026-08-04" ;
+    dcterms:source "computed by lab from the items it names" ;
+    dcterms:temporal "CY2026Q2" ;
+    dcterms:type "computed" ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F9/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F9/derivation/evidence-F7>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F9/derivation/evidence-F8> ;
+    prov:value "Research and development changed +81.2% from calendar Q2 2025 ($1.96B) to calendar Q2 2026 ($3.55B)." ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F7>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F8> ;
+    provvoc:digest "sha256:d6b1734493212b2249be708f8b82c6cc6a18fb148ce00f9d0eba5260877993c8" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/state-evidence-2> a prov:Entity ;
+    rdfs:label "evidence v2" ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/state-evidence-2/derivation/01a14dfb-3f3b-7d20-aac7-37a8b79515d1-output> ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3f3b-7d20-aac7-37a8b79515d1-output> ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-1de6-7610-b3f4-5dd6fd333879> .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/state-notes-2> a prov:Entity ;
+    rdfs:label "notes v2" ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/state-notes-2/derivation/01a14dfb-3f3b-7d20-aac7-37a8b79515d1-output> ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3f3b-7d20-aac7-37a8b79515d1-output> ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-1de6-7610-b3f4-5dd6fd333879> .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/state-notes-4> a prov:Entity ;
+    rdfs:label "notes v4" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-8720-7110-98b2-6063545bf42c> .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/memory/notes> a provvoc:Memory ;
+    rdfs:label "notes" ;
+    prov:hadMember <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/notes%2FSPCX%2Ffilings%2F1> .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-1e50-7f50-926d-0e878ddace2a-authorization> a provvoc:Check,
+        ns1:Authorization ;
+    rdfs:label "authorization" ;
+    prov:endedAtTime "2026-10-18T07:47:52.980432+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-18T07:47:52.980432+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/bridge-policy> ;
+    provvoc:checked <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-1e50-7f50-926d-0e878ddace2a-input> ;
+    provvoc:outcome "approve" ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-1e50-7f50-926d-0e878ddace2a> ;
+    provvoc:status "completed" ;
+    ns1:authorized <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-1e50-7f50-926d-0e878ddace2a> ;
+    ns1:decisionSource "profile none: no tools" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-1e51-7420-8f87-f12b8c79ff35-authorization> a provvoc:Check,
+        ns1:Authorization ;
+    rdfs:label "authorization" ;
+    prov:endedAtTime "2026-10-18T07:47:56.505536+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-18T07:47:56.505536+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/bridge-policy> ;
+    provvoc:checked <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-1e51-7420-8f87-f12b8c79ff35-input> ;
+    provvoc:outcome "approve" ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-1e51-7420-8f87-f12b8c79ff35> ;
+    provvoc:status "completed" ;
+    ns1:authorized <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-1e51-7420-8f87-f12b8c79ff35> ;
+    ns1:decisionSource "profile none: no tools" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-3f3b-7d20-aac7-37a8b79515d1-authorization> a provvoc:Check,
+        ns1:Authorization ;
+    rdfs:label "authorization" ;
+    prov:endedAtTime "2026-10-18T07:48:01.388211+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-18T07:48:01.388211+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/bridge-policy> ;
+    provvoc:checked <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3f3b-7d20-aac7-37a8b79515d1-input> ;
+    provvoc:outcome "approve" ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-3f3b-7d20-aac7-37a8b79515d1> ;
+    provvoc:status "completed" ;
+    ns1:authorized <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-3f3b-7d20-aac7-37a8b79515d1> ;
+    ns1:decisionSource "profile none: no tools" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-49f5-7821-8692-49008c81bed7-authorization> a provvoc:Check,
+        ns1:Authorization ;
+    rdfs:label "authorization" ;
+    prov:endedAtTime "2026-10-18T07:48:12.177531+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-18T07:48:12.177531+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/bridge-policy> ;
+    provvoc:checked <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-49f5-7821-8692-49008c81bed7-input> ;
+    provvoc:outcome "approve" ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-49f5-7821-8692-49008c81bed7> ;
+    provvoc:status "completed" ;
+    ns1:authorized <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-49f5-7821-8692-49008c81bed7> ;
+    ns1:decisionSource "profile none: no tools" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-8720-7110-98b2-6063545bf42c-memory_read-2026-10-18T07%3A48%3A12.195789%2B00%3A00> a provvoc:MemoryAccess ;
+    rdfs:label "memory read" ;
+    prov:endedAtTime "2026-10-18T07:48:12.195789+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-18T07:48:12.195789+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/notes%2FSPCX%2Ffilings%2F1> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_desk> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-8720-7110-98b2-6063545bf42c> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/provider> a prov:Organization,
+        <https://w3id.org/dpv/legal/eu/aiact#AIProvider> ;
+    rdfs:label "report-lab" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/requester-user-1> a prov:Person ;
+    rdfs:label "user-1" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-1e51-7420-8f87-f12b8c79ff35-output> a provvoc:Message ;
+    rdfs:label "model output" ;
+    prov:value "[{\"role\": \"assistant\", \"parts\": [{\"arguments\": {\"ticker\": \"SPCX\"}, \"name\": \"compute_altman_z\", \"id\": \"call_55c2071f1643\", \"type\": \"tool_call\"}], \"finish_reason\": \"tool_calls\", \"name\": null}]" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-1e51-7420-8f87-f12b8c79ff35> ;
+    provvoc:digest "sha256:8c507abf183ea8eb13350811b7adf323710e6eff8a1615646cbf2da7d17ac84f" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c19-7620-a115-a373ff216c33-arguments> a prov:Entity ;
+    rdfs:label "get_recent_filings arguments" ;
+    prov:value "{\"ticker\":\"SPCX\"}" ;
+    provvoc:digest "sha256:ab8079e5326fd1948d7cd2c0865b30c59d6ffc0572e4eac4e04b82c2644f0d3f" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-arguments> a prov:Entity ;
+    rdfs:label "get_financial_facts arguments" ;
+    prov:value "{\"ticker\":\"SPCX\"}" ;
+    provvoc:digest "sha256:ab8079e5326fd1948d7cd2c0865b30c59d6ffc0572e4eac4e04b82c2644f0d3f" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-49dd-7341-b453-09541c8d3efe-arguments> a prov:Entity ;
+    rdfs:label "compute_altman_z arguments" ;
+    prov:value "{\"ticker\":\"SPCX\"}" ;
+    provvoc:digest "sha256:ab8079e5326fd1948d7cd2c0865b30c59d6ffc0572e4eac4e04b82c2644f0d3f" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-49dd-7341-b453-09541c8d3efe-result> a prov:Entity ;
+    rdfs:label "compute_altman_z result" ;
+    prov:value "{\"ticker\": \"SPCX\", \"error\": \"missing XBRL inputs: ['operating_income_ttm']\", \"evidence\": []}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-49dd-7341-b453-09541c8d3efe> ;
+    provvoc:digest "sha256:c8a413cbd37757a649a64aa82d5c6d8294ce9e2925444c726f079dfc9f55f0ad" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F1/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F10/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F11/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F12/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F12/derivation/evidence-F10> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F10> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F12/derivation/evidence-F11> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F11> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F13/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F14/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F15/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F15/derivation/evidence-F13> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F13> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F15/derivation/evidence-F14> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F14> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F16/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F17/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F18/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F18/derivation/evidence-F16> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F16> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F18/derivation/evidence-F17> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F17> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F19/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F2/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F20/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F21/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F22/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F23/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F24/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F25/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F26/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F27/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F27/derivation/evidence-F25> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F25> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F27/derivation/evidence-F26> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F26> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F28/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F29/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F29/derivation/evidence-F1> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F1> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F29/derivation/evidence-F10> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F10> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F3/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F3/derivation/evidence-F1> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F1> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F3/derivation/evidence-F2> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F2> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F30/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F30/derivation/evidence-F1> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F1> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F30/derivation/evidence-F13> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F13> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F31/derivation/01a14dfb-3c19-7620-a115-a373ff216c33-result> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c19-7620-a115-a373ff216c33-result> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F32/derivation/01a14dfb-3c19-7620-a115-a373ff216c33-result> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c19-7620-a115-a373ff216c33-result> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F33/derivation/01a14dfb-3c19-7620-a115-a373ff216c33-result> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c19-7620-a115-a373ff216c33-result> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F34/derivation/01a14dfb-3c19-7620-a115-a373ff216c33-result> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c19-7620-a115-a373ff216c33-result> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F35/derivation/01a14dfb-3c19-7620-a115-a373ff216c33-result> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c19-7620-a115-a373ff216c33-result> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F36/derivation/01a14dfb-3c19-7620-a115-a373ff216c33-result> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c19-7620-a115-a373ff216c33-result> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F37/derivation/01a14dfb-3c19-7620-a115-a373ff216c33-result> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c19-7620-a115-a373ff216c33-result> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F38/derivation/01a14dfb-3c19-7620-a115-a373ff216c33-result> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c19-7620-a115-a373ff216c33-result> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F4/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F5/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F6/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F6/derivation/evidence-F4> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F4> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F6/derivation/evidence-F5> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F5> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F7/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F8/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F9/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F9/derivation/evidence-F7> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F7> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F9/derivation/evidence-F8> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F8> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/notes%2FSPCX%2Ffilings%2F1/derivation/01a14dfb-3f3b-7d20-aac7-37a8b79515d1-output> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3f3b-7d20-aac7-37a8b79515d1-output> ;
+    provvoc:knownBy "inferred" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/state-evidence-2/derivation/01a14dfb-3f3b-7d20-aac7-37a8b79515d1-output> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3f3b-7d20-aac7-37a8b79515d1-output> ;
+    provvoc:knownBy "inferred" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/state-evidence-3/derivation/01a14dfb-49f5-7821-8692-49008c81bed7-output> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-49f5-7821-8692-49008c81bed7-output> ;
+    provvoc:knownBy "inferred" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/state-notes-2/derivation/01a14dfb-3f3b-7d20-aac7-37a8b79515d1-output> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3f3b-7d20-aac7-37a8b79515d1-output> ;
+    provvoc:knownBy "inferred" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/state-notes-3/derivation/01a14dfb-49f5-7821-8692-49008c81bed7-output> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-49f5-7821-8692-49008c81bed7-output> ;
+    provvoc:knownBy "inferred" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/personal-data> a ns2:PersonalData ;
+    rdfs:label "the ticker the requester asked about and the report written for them" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/purpose> a ns2:RequestedServiceProvision ;
+    rdfs:label "write the equity report the requester asked for" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/retention> a ns2:StorageDuration,
+        ns2:TemporalDuration ;
+    rdf:value "P6M"^^xsd:duration .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/run> a provvoc:Run ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/deployer>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/provider>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/user> ;
+    ns2:hasDataSubject <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/user> ;
+    ns2:hasPersonalData <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/personal-data> ;
+    ns2:hasPurpose <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/purpose> ;
+    ns2:hasStorageCondition <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/retention> ;
+    provvoc:contentCaptured true ;
+    provvoc:digest "sha256:925210fa2db68ea99a6b586bb54214c249654c83fb234866c75d68ff0b4cc371" ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/session/lab-20261018T074740-388fa8> ;
+    provvoc:previousDigest "sha256:f1defa43b3ae898682841b62b6258227174f3eb8cad797db0102d69cf777130c" ;
+    provvoc:source "langgraph 1.2.16 with opentelemetry-instrumentation-genai-langchain 1.2b0" ;
+    ns1:requestedBy <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/requester-user-1> .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/session/lab-20261018T074740-388fa8> a provvoc:Session ;
+    rdfs:label "lab-20261018T074740-388fa8" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-3c19-7620-a115-a373ff216c33> a provvoc:ToolCall ;
+    rdfs:label "get_recent_filings" ;
+    prov:endedAtTime "2026-10-18T07:47:53.774226+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-18T07:47:52.985471+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-1e50-7f50-926d-0e878ddace2a-output>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c19-7620-a115-a373ff216c33-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-1e12-7e01-b847-e85069ef3a9a> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/tool/get_recent_filings> .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-3c1a-7110-a21f-70b114746336> a provvoc:ToolCall ;
+    rdfs:label "get_financial_facts" ;
+    prov:endedAtTime "2026-10-18T07:47:53.784292+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-18T07:47:52.986968+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-1e50-7f50-926d-0e878ddace2a-output>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-1e12-7e01-b847-e85069ef3a9a> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/tool/get_financial_facts> .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-49dd-7341-b453-09541c8d3efe> a provvoc:ToolCall ;
+    rdfs:label "compute_altman_z" ;
+    prov:endedAtTime "2026-10-18T07:47:56.528771+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-18T07:47:56.509572+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-1e51-7420-8f87-f12b8c79ff35-output>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-49dd-7341-b453-09541c8d3efe-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/solvency_analyst> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-1e29-7783-ab71-6180c34a8aa1> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/tool/compute_altman_z> .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-8716-74a1-88c9-ca57ec723353> a provvoc:Step ;
+    rdfs:label "note" ;
+    prov:endedAtTime "2026-10-18T07:48:12.191282+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-18T07:48:12.183005+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/state-evidence-3>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/state-fault-1>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/state-notes-3>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/state-requester-1>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/state-run_id-1>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/state-ticker-1> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-1de2-7492-a5e4-db9370500920> ;
+    provvoc:sequence 2 ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-8716-74a1-88c9-ca57ec723353-memory_write-2026-10-18T07%3A48%3A12.190698%2B00%3A00> a provvoc:MemoryAccess ;
+    rdfs:label "memory write" ;
+    prov:endedAtTime "2026-10-18T07:48:12.190698+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-18T07:48:12.190698+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-8716-74a1-88c9-ca57ec723353> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/tool/compute_altman_z> a provvoc:Tool ;
+    rdfs:label "compute_altman_z" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/tool/get_financial_facts> a provvoc:Tool ;
+    rdfs:label "get_financial_facts" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/tool/get_recent_filings> a provvoc:Tool ;
+    rdfs:label "get_recent_filings" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_desk> a provvoc:Agent ;
+    rdfs:label "filings_desk" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/deployer> .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-1e50-7f50-926d-0e878ddace2a-input> a provvoc:Message ;
+    rdfs:label "model input" ;
+    prov:value "[{\"role\": \"system\", \"parts\": [{\"content\": \"You are a filings analyst. Call get_financial_facts and get_recent_filings for the ticker (both at once), then give four sentences on growth, margins, cash flow and balance sheet, and any notable recent filing. Use only numbers the tools returned.\", \"type\": \"text\"}], \"name\": null}, {\"role\": \"user\", \"parts\": [{\"content\": \"Ticker: SPCX.\", \"type\": \"text\"}], \"name\": null}]" ;
+    provvoc:digest "sha256:d563eca37244f0de71b6cff4512ad1a3790917ad36c9ed009866cb2bf4b1bc4e" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-1e50-7f50-926d-0e878ddace2a-output> a provvoc:Message ;
+    rdfs:label "model output" ;
+    prov:value "[{\"role\": \"assistant\", \"parts\": [{\"arguments\": {\"ticker\": \"SPCX\"}, \"name\": \"get_financial_facts\", \"id\": \"call_cb3f01004931\", \"type\": \"tool_call\"}, {\"arguments\": {\"ticker\": \"SPCX\"}, \"name\": \"get_recent_filings\", \"id\": \"call_214becbe398f\", \"type\": \"tool_call\"}], \"finish_reason\": \"tool_calls\", \"name\": null}]" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-1e50-7f50-926d-0e878ddace2a> ;
+    provvoc:digest "sha256:28f8f756f8c3301e523828b86c4f46924f058dfd05370a47a8e3b8c655356e4a" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-1e51-7420-8f87-f12b8c79ff35-input> a provvoc:Message ;
+    rdfs:label "model input" ;
+    prov:value "[{\"role\": \"system\", \"parts\": [{\"content\": \"You are a credit analyst. Call compute_altman_z for the ticker, then give two sentences on the score, its zone, and which component drives it. If the tool reports missing inputs, say the score does not apply to this company and why. Use only numbers the tool returned.\", \"type\": \"text\"}], \"name\": null}, {\"role\": \"user\", \"parts\": [{\"content\": \"Ticker: SPCX.\", \"type\": \"text\"}], \"name\": null}]" ;
+    provvoc:digest "sha256:1b47dd70614b85d296eec88c97574a505233ac559d856cd1092abc9d2c44cca0" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3f3b-7d20-aac7-37a8b79515d1-input> a provvoc:Message ;
+    rdfs:label "model input" ;
+    prov:value "[{\"role\": \"system\", \"parts\": [{\"content\": \"You are a filings analyst. Call get_financial_facts and get_recent_filings for the ticker (both at once), then give four sentences on growth, margins, cash flow and balance sheet, and any notable recent filing. Use only numbers the tools returned.\", \"type\": \"text\"}], \"name\": null}, {\"role\": \"user\", \"parts\": [{\"content\": \"Ticker: SPCX.\", \"type\": \"text\"}], \"name\": null}, {\"role\": \"assistant\", \"parts\": [{\"arguments\": {\"ticker\": \"SPCX\"}, \"name\": \"get_financial_facts\", \"id\": \"call_cb3f01004931\", \"type\": \"tool_call\"}, {\"arguments\": {\"ticker\": \"SPCX\"}, \"name\": \"get_recent_filings\", \"id\": \"call_214becbe398f\", \"type\": \"tool_call\"}], \"name\": \"filings_analyst\"}, {\"role\": \"tool\", \"parts\": [{\"response\": \"{\\\"ticker\\\": \\\"SPCX\\\", \\\"company\\\": \\\"SPACE EXPLORATION TECHNOLOGIES CORP\\\", \\\"cik\\\": \\\"0001181412\\\", \\\"evidence\\\": [{\\\"key\\\": \\\"revenue@CY2026Q2\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"revenue\\\", \\\"label\\\": \\\"Revenue\\\", \\\"title\\\": \\\"Revenue, calendar Q2 2026\\\", \\\"value\\\": 7814000000, \\\"unit\\\": \\\"USD\\\", \\\"display\\\": \\\"$7.81B\\\", \\\"period\\\": \\\"CY2026Q2\\\", \\\"period_end\\\": \\\"2026-06-30\\\", \\\"form\\\": \\\"10-Q\\\", \\\"filed\\\": \\\"2026-08-04\\\", \\\"accession\\\": \\\"0001628280-26-052535\\\", \\\"concept\\\": \\\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\\\", \\\"source\\\": \\\"SEC EDGAR, XBRL company facts\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T07:47:53+00:00\\\", \\\"as_of\\\": \\\"2026-08-04\\\", \\\"statement\\\": \\\"SPACE EXPLORATION TECHNOLOGIES CORP revenue for calendar Q2 2026 (period ending 2026-06-30) was $7.81B, as reported in its 10-Q filed 2026-08-04.\\\"}, {\\\"key\\\": \\\"revenue@CY2025Q2\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"revenue\\\", \\\"label\\\": \\\"Revenue\\\", \\\"title\\\": \\\"Revenue, calendar Q2 2025\\\", \\\"value\\\": 4071000000, \\\"unit\\\": \\\"USD\\\", \\\"display\\\": \\\"$4.07B\\\", \\\"period\\\": \\\"CY2025Q2\\\", \\\"period_end\\\": \\\"2025-06-30\\\", \\\"form\\\": \\\"10-Q\\\", \\\"filed\\\": \\\"2026-08-04\\\", \\\"accession\\\": \\\"0001628280-26-052535\\\", \\\"concept\\\": \\\"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\\\", \\\"source\\\": \\\"SEC EDGAR, XBRL company facts\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T07:47:53+00:00\\\", \\\"as_of\\\": \\\"2026-08-04\\\", \\\"statement\\\": \\\"SPACE EXPLORATION TECHNOLOGIES CORP revenue for calendar Q2 2025 (period ending 2025-06-30) was $4.07B, as reported in its 10-Q filed 2026-08-04.\\\"}, {\\\"key\\\": \\\"revenue_yoy@CY2026Q2\\\", \\\"kind\\\": \\\"computed\\\", \\\"metric\\\": \\\"revenue_yoy\\\", \\\"label\\\": \\\"Revenue change from a year earlier\\\", \\\"title\\\": \\\"Revenue change from a year earlier, calendar Q2 2026\\\", \\\"value\\\": 91.94, \\\"unit\\\": \\\"%\\\", \\\"display\\\": \\\"91.9%\\\", \\\"period\\\": \\\"CY2026Q2\\\", \\\"derived_from\\\": [\\\"revenue@CY2026Q2\\\", \\\"revenue@CY2025Q2\\\"], \\\"source\\\": \\\"computed by lab from the items it names\\\", \\\"as_of\\\": \\\"2026-08-04\\\", \\\"fetched_at\\\": \\\"2026-10-18T07:47:53+00:00\\\", \\\"statement\\\": \\\"Revenue changed +91.9% from calendar Q2 2025 ($4.07B) to calendar Q2 2026 ($7.81B).\\\"}, {\\\"key\\\": \\\"cost_of_revenue@CY2026Q2\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"cost_of_revenue\\\", \\\"label\\\": \\\"Cost of revenue\\\", \\\"title\\\": \\\"Cost of revenue, calendar Q2 2026\\\", \\\"value\\\": 3495000000, \\\"unit\\\": \\\"USD\\\", \\\"display\\\": \\\"$3.50B\\\", \\\"period\\\": \\\"CY2026Q2\\\", \\\"period_end\\\": \\\"2026-06-30\\\", \\\"form\\\": \\\"10-Q\\\", \\\"filed\\\": \\\"2026-08-04\\\", \\\"accession\\\": \\\"0001628280-26-052535\\\", \\\"concept\\\": \\\"us-gaap:CostOfRevenue\\\", \\\"source\\\": \\\"SEC EDGAR, XBRL company facts\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T07:47:53+00:00\\\", \\\"as_of\\\": \\\"2026-08-04\\\", \\\"statement\\\": \\\"SPACE EXPLORATION TECHNOLOGIES CORP cost of revenue for calendar Q2 2026 (period ending 2026-06-30) was $3.50B, as reported in its 10-Q filed 2026-08-04.\\\"}, {\\\"key\\\": \\\"cost_of_revenue@CY2025Q2\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"cost_of_revenue\\\", \\\"label\\\": \\\"Cost of revenue\\\", \\\"title\\\": \\\"Cost of revenue, calendar Q2 2025\\\", \\\"value\\\": 2282000000, \\\"unit\\\": \\\"USD\\\", \\\"display\\\": \\\"$2.28B\\\", \\\"period\\\": \\\"CY2025Q2\\\", \\\"period_end\\\": \\\"2025-06-30\\\", \\\"form\\\": \\\"10-Q\\\", \\\"filed\\\": \\\"2026-08-04\\\", \\\"accession\\\": \\\"0001628280-26-052535\\\", \\\"concept\\\": \\\"us-gaap:CostOfRevenue\\\", \\\"source\\\": \\\"SEC EDGAR, XBRL company facts\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T07:47:53+00:00\\\", \\\"as_of\\\": \\\"2026-08-04\\\", \\\"statement\\\": \\\"SPACE EXPLORATION TECHNOLOGIES CORP cost of revenue for calendar Q2 2025 (period ending 2025-06-30) was $2.28B, as reported in its 10-Q filed 2026-08-04.\\\"}, {\\\"key\\\": \\\"cost_of_revenue_yoy@CY2026Q2\\\", \\\"kind\\\": \\\"computed\\\", \\\"metric\\\": \\\"cost_of_revenue_yoy\\\", \\\"label\\\": \\\"Cost of revenue change from a year earlier\\\", \\\"title\\\": \\\"Cost of revenue change from a year earlier, calendar Q2 2026\\\", \\\"value\\\": 53.16, \\\"unit\\\": \\\"%\\\", \\\"display\\\": \\\"53.2%\\\", \\\"period\\\": \\\"CY2026Q2\\\", \\\"derived_from\\\": [\\\"cost_of_revenue@CY2026Q2\\\", \\\"cost_of_revenue@CY2025Q2\\\"], \\\"source\\\": \\\"computed by lab from the items it names\\\", \\\"as_of\\\": \\\"2026-08-04\\\", \\\"fetched_at\\\": \\\"2026-10-18T07:47:53+00:00\\\", \\\"statement\\\": \\\"Cost of revenue changed +53.2% from calendar Q2 2025 ($2.28B) to calendar Q2 2026 ($3.50B).\\\"}, {\\\"key\\\": \\\"rd@CY2026Q2\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"rd\\\", \\\"label\\\": \\\"Research and development\\\", \\\"title\\\": \\\"Research and development, calendar Q2 2026\\\", \\\"value\\\": 3548000000, \\\"unit\\\": \\\"USD\\\", \\\"display\\\": \\\"$3.55B\\\", \\\"period\\\": \\\"CY2026Q2\\\", \\\"period_end\\\": \\\"2026-06-30\\\", \\\"form\\\": \\\"10-Q\\\", \\\"filed\\\": \\\"2026-08-04\\\", \\\"accession\\\": \\\"0001628280-26-052535\\\", \\\"concept\\\": \\\"us-gaap:ResearchAndDevelopmentExpense\\\", \\\"source\\\": \\\"SEC EDGAR, XBRL company facts\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T07:47:53+00:00\\\", \\\"as_of\\\": \\\"2026-08-04\\\", \\\"statement\\\": \\\"SPACE EXPLORATION TECHNOLOGIES CORP research and development for calendar Q2 2026 (period ending 2026-06-30) was $3.55B, as reported in its 10-Q filed 2026-08-04.\\\"}, {\\\"key\\\": \\\"rd@CY2025Q2\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"rd\\\", \\\"label\\\": \\\"Research and development\\\", \\\"title\\\": \\\"Research and development, calendar Q2 2025\\\", \\\"value\\\": 1958000000, \\\"unit\\\": \\\"USD\\\", \\\"display\\\": \\\"$1.96B\\\", \\\"period\\\": \\\"CY2025Q2\\\", \\\"period_end\\\": \\\"2025-06-30\\\", \\\"form\\\": \\\"10-Q\\\", \\\"filed\\\": \\\"2026-08-04\\\", \\\"accession\\\": \\\"0001628280-26-052535\\\", \\\"concept\\\": \\\"us-gaap:ResearchAndDevelopmentExpense\\\", \\\"source\\\": \\\"SEC EDGAR, XBRL company facts\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T07:47:53+00:00\\\", \\\"as_of\\\": \\\"2026-08-04\\\", \\\"statement\\\": \\\"SPACE EXPLORATION TECHNOLOGIES CORP research and development for calendar Q2 2025 (period ending 2025-06-30) was $1.96B, as reported in its 10-Q filed 2026-08-04.\\\"}, {\\\"key\\\": \\\"rd_yoy@CY2026Q2\\\", \\\"kind\\\": \\\"computed\\\", \\\"metric\\\": \\\"rd_yoy\\\", \\\"label\\\": \\\"Research and development change from a year earlier\\\", \\\"title\\\": \\\"Research and development change from a year earlier, calendar Q2 2026\\\", \\\"value\\\": 81.21, \\\"unit\\\": \\\"%\\\", \\\"display\\\": \\\"81.2%\\\", \\\"period\\\": \\\"CY2026Q2\\\", \\\"derived_from\\\": [\\\"rd@CY2026Q2\\\", \\\"rd@CY2025Q2\\\"], \\\"source\\\": \\\"computed by lab from the items it names\\\", \\\"as_of\\\": \\\"2026-08-04\\\", \\\"fetched_at\\\": \\\"2026-10-18T07:47:53+00:00\\\", \\\"statement\\\": \\\"Research and development changed +81.2% from calendar Q2 2025 ($1.96B) to calendar Q2 2026 ($3.55B).\\\"}, {\\\"key\\\": \\\"operating_income@CY2026Q2\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"operating_income\\\", \\\"label\\\": \\\"Operating income\\\", \\\"title\\\": \\\"Operating income, calendar Q2 2026\\\", \\\"value\\\": -143000000, \\\"unit\\\": \\\"USD\\\", \\\"display\\\": \\\"$-143.0M\\\", \\\"period\\\": \\\"CY2026Q2\\\", \\\"period_end\\\": \\\"2026-06-30\\\", \\\"form\\\": \\\"10-Q\\\", \\\"filed\\\": \\\"2026-08-04\\\", \\\"accession\\\": \\\"0001628280-26-052535\\\", \\\"concept\\\": \\\"us-gaap:OperatingIncomeLoss\\\", \\\"source\\\": \\\"SEC EDGAR, XBRL company facts\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T07:47:53+00:00\\\", \\\"as_of\\\": \\\"2026-08-04\\\", \\\"statement\\\": \\\"SPACE EXPLORATION TECHNOLOGIES CORP operating income for calendar Q2 2026 (period ending 2026-06-30) was $-143.0M, as reported in its 10-Q filed 2026-08-04.\\\"}, {\\\"key\\\": \\\"operating_income@CY2025Q2\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"operating_income\\\", \\\"label\\\": \\\"Operating income\\\", \\\"title\\\": \\\"Operating income, calendar Q2 2025\\\", \\\"value\\\": -970000000, \\\"unit\\\": \\\"USD\\\", \\\"display\\\": \\\"$-970.0M\\\", \\\"period\\\": \\\"CY2025Q2\\\", \\\"period_end\\\": \\\"2025-06-30\\\", \\\"form\\\": \\\"10-Q\\\", \\\"filed\\\": \\\"2026-08-04\\\", \\\"accession\\\": \\\"0001628280-26-052535\\\", \\\"concept\\\": \\\"us-gaap:OperatingIncomeLoss\\\", \\\"source\\\": \\\"SEC EDGAR, XBRL company facts\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T07:47:53+00:00\\\", \\\"as_of\\\": \\\"2026-08-04\\\", \\\"statement\\\": \\\"SPACE EXPLORATION TECHNOLOGIES CORP operating income for calendar Q2 2025 (period ending 2025-06-30) was $-970.0M, as reported in its 10-Q filed 2026-08-04.\\\"}, {\\\"key\\\": \\\"operating_income_yoy@CY2026Q2\\\", \\\"kind\\\": \\\"computed\\\", \\\"metric\\\": \\\"operating_income_yoy\\\", \\\"label\\\": \\\"Operating income change from a year earlier\\\", \\\"title\\\": \\\"Operating income change from a year earlier, calendar Q2 2026\\\", \\\"value\\\": 85.26, \\\"unit\\\": \\\"%\\\", \\\"display\\\": \\\"85.3%\\\", \\\"period\\\": \\\"CY2026Q2\\\", \\\"derived_from\\\": [\\\"operating_income@CY2026Q2\\\", \\\"operating_income@CY2025Q2\\\"], \\\"source\\\": \\\"computed by lab from the items it names\\\", \\\"as_of\\\": \\\"2026-08-04\\\", \\\"fetched_at\\\": \\\"2026-10-18T07:47:53+00:00\\\", \\\"statement\\\": \\\"Operating income changed +85.3% from calendar Q2 2025 ($-970.0M) to calendar Q2 2026 ($-143.0M).\\\"}, {\\\"key\\\": \\\"net_income@CY2026Q2\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"net_income\\\", \\\"label\\\": \\\"Net income\\\", \\\"title\\\": \\\"Net income, calendar Q2 2026\\\", \\\"value\\\": -541000000, \\\"unit\\\": \\\"USD\\\", \\\"display\\\": \\\"$-541.0M\\\", \\\"period\\\": \\\"CY2026Q2\\\", \\\"period_end\\\": \\\"2026-06-30\\\", \\\"form\\\": \\\"10-Q\\\", \\\"filed\\\": \\\"2026-08-04\\\", \\\"accession\\\": \\\"0001628280-26-052535\\\", \\\"concept\\\": \\\"us-gaap:NetIncomeLoss\\\", \\\"source\\\": \\\"SEC EDGAR, XBRL company facts\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T07:47:53+00:00\\\", \\\"as_of\\\": \\\"2026-08-04\\\", \\\"statement\\\": \\\"SPACE EXPLORATION TECHNOLOGIES CORP net income for calendar Q2 2026 (period ending 2026-06-30) was $-541.0M, as reported in its 10-Q filed 2026-08-04.\\\"}, {\\\"key\\\": \\\"net_income@CY2025Q2\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"net_income\\\", \\\"label\\\": \\\"Net income\\\", \\\"title\\\": \\\"Net income, calendar Q2 2025\\\", \\\"value\\\": -1008000000, \\\"unit\\\": \\\"USD\\\", \\\"display\\\": \\\"$-1.01B\\\", \\\"period\\\": \\\"CY2025Q2\\\", \\\"period_end\\\": \\\"2025-06-30\\\", \\\"form\\\": \\\"10-Q\\\", \\\"filed\\\": \\\"2026-08-04\\\", \\\"accession\\\": \\\"0001628280-26-052535\\\", \\\"concept\\\": \\\"us-gaap:NetIncomeLoss\\\", \\\"source\\\": \\\"SEC EDGAR, XBRL company facts\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T07:47:53+00:00\\\", \\\"as_of\\\": \\\"2026-08-04\\\", \\\"statement\\\": \\\"SPACE EXPLORATION TECHNOLOGIES CORP net income for calendar Q2 2025 (period ending 2025-06-30) was $-1.01B, as reported in its 10-Q filed 2026-08-04.\\\"}, {\\\"key\\\": \\\"net_income_yoy@CY2026Q2\\\", \\\"kind\\\": \\\"computed\\\", \\\"metric\\\": \\\"net_income_yoy\\\", \\\"label\\\": \\\"Net income change from a year earlier\\\", \\\"title\\\": \\\"Net income change from a year earlier, calendar Q2 2026\\\", \\\"value\\\": 46.33, \\\"unit\\\": \\\"%\\\", \\\"display\\\": \\\"46.3%\\\", \\\"period\\\": \\\"CY2026Q2\\\", \\\"derived_from\\\": [\\\"net_income@CY2026Q2\\\", \\\"net_income@CY2025Q2\\\"], \\\"source\\\": \\\"computed by lab from the items it names\\\", \\\"as_of\\\": \\\"2026-08-04\\\", \\\"fetched_at\\\": \\\"2026-10-18T07:47:53+00:00\\\", \\\"statement\\\": \\\"Net income changed +46.3% from calendar Q2 2025 ($-1.01B) to calendar Q2 2026 ($-541.0M).\\\"}, {\\\"key\\\": \\\"eps_diluted@CY2026Q2\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"eps_diluted\\\", \\\"label\\\": \\\"Diluted EPS\\\", \\\"title\\\": \\\"Diluted EPS, calendar Q2 2026\\\", \\\"value\\\": -0.09, \\\"unit\\\": \\\"USD/shares\\\", \\\"display\\\": \\\"$-0.09\\\", \\\"period\\\": \\\"CY2026Q2\\\", \\\"period_end\\\": \\\"2026-06-30\\\", \\\"form\\\": \\\"10-Q\\\", \\\"filed\\\": \\\"2026-08-04\\\", \\\"accession\\\": \\\"0001628280-26-052535\\\", \\\"concept\\\": \\\"us-gaap:EarningsPerShareDiluted\\\", \\\"source\\\": \\\"SEC EDGAR, XBRL company facts\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T07:47:53+00:00\\\", \\\"as_of\\\": \\\"2026-08-04\\\", \\\"statement\\\": \\\"SPACE EXPLORATION TECHNOLOGIES CORP diluted eps for calendar Q2 2026 (period ending 2026-06-30) was $-0.09, as reported in its 10-Q filed 2026-08-04.\\\"}, {\\\"key\\\": \\\"eps_diluted@CY2025Q2\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"eps_diluted\\\", \\\"label\\\": \\\"Diluted EPS\\\", \\\"title\\\": \\\"Diluted EPS, calendar Q2 2025\\\", \\\"value\\\": -0.34, \\\"unit\\\": \\\"USD/shares\\\", \\\"display\\\": \\\"$-0.34\\\", \\\"period\\\": \\\"CY2025Q2\\\", \\\"period_end\\\": \\\"2025-06-30\\\", \\\"form\\\": \\\"10-Q\\\", \\\"filed\\\": \\\"2026-08-04\\\", \\\"accession\\\": \\\"0001628280-26-052535\\\", \\\"concept\\\": \\\"us-gaap:EarningsPerShareDiluted\\\", \\\"source\\\": \\\"SEC EDGAR, XBRL company facts\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T07:47:53+00:00\\\", \\\"as_of\\\": \\\"2026-08-04\\\", \\\"statement\\\": \\\"SPACE EXPLORATION TECHNOLOGIES CORP diluted eps for calendar Q2 2025 (period ending 2025-06-30) was $-0.34, as reported in its 10-Q filed 2026-08-04.\\\"}, {\\\"key\\\": \\\"eps_diluted_yoy@CY2026Q2\\\", \\\"kind\\\": \\\"computed\\\", \\\"metric\\\": \\\"eps_diluted_yoy\\\", \\\"label\\\": \\\"Diluted EPS change from a year earlier\\\", \\\"title\\\": \\\"Diluted EPS change from a year earlier, calendar Q2 2026\\\", \\\"value\\\": 73.53, \\\"unit\\\": \\\"%\\\", \\\"display\\\": \\\"73.5%\\\", \\\"period\\\": \\\"CY2026Q2\\\", \\\"derived_from\\\": [\\\"eps_diluted@CY2026Q2\\\", \\\"eps_diluted@CY2025Q2\\\"], \\\"source\\\": \\\"computed by lab from the items it names\\\", \\\"as_of\\\": \\\"2026-08-04\\\", \\\"fetched_at\\\": \\\"2026-10-18T07:47:53+00:00\\\", \\\"statement\\\": \\\"Diluted EPS changed +73.5% from calendar Q2 2025 ($-0.34) to calendar Q2 2026 ($-0.09).\\\"}, {\\\"key\\\": \\\"cash@CY2026Q2I\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"cash\\\", \\\"label\\\": \\\"Cash and equivalents\\\", \\\"title\\\": \\\"Cash and equivalents, calendar Q2 2026 (end)\\\", \\\"value\\\": 93522000000, \\\"unit\\\": \\\"USD\\\", \\\"display\\\": \\\"$93.52B\\\", \\\"period\\\": \\\"CY2026Q2I\\\", \\\"period_end\\\": \\\"2026-06-30\\\", \\\"form\\\": \\\"10-Q\\\", \\\"filed\\\": \\\"2026-08-04\\\", \\\"accession\\\": \\\"0001628280-26-052535\\\", \\\"concept\\\": \\\"us-gaap:CashAndCashEquivalentsAtCarryingValue\\\", \\\"source\\\": \\\"SEC EDGAR, XBRL company facts\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T07:47:53+00:00\\\", \\\"as_of\\\": \\\"2026-08-04\\\", \\\"statement\\\": \\\"SPACE EXPLORATION TECHNOLOGIES CORP cash and equivalents for calendar Q2 2026 (end) (period ending 2026-06-30) was $93.52B, as reported in its 10-Q filed 2026-08-04.\\\"}, {\\\"key\\\": \\\"assets@CY2026Q2I\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"assets\\\", \\\"label\\\": \\\"Total assets\\\", \\\"title\\\": \\\"Total assets, calendar Q2 2026 (end)\\\", \\\"value\\\": 192770000000, \\\"unit\\\": \\\"USD\\\", \\\"display\\\": \\\"$192.77B\\\", \\\"period\\\": \\\"CY2026Q2I\\\", \\\"period_end\\\": \\\"2026-06-30\\\", \\\"form\\\": \\\"10-Q\\\", \\\"filed\\\": \\\"2026-08-04\\\", \\\"accession\\\": \\\"0001628280-26-052535\\\", \\\"concept\\\": \\\"us-gaap:Assets\\\", \\\"source\\\": \\\"SEC EDGAR, XBRL company facts\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T07:47:53+00:00\\\", \\\"as_of\\\": \\\"2026-08-04\\\", \\\"statement\\\": \\\"SPACE EXPLORATION TECHNOLOGIES CORP total assets for calendar Q2 2026 (end) (period ending 2026-06-30) was $192.77B, as reported in its 10-Q filed 2026-08-04.\\\"}, {\\\"key\\\": \\\"liabilities@CY2026Q2I\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"liabilities\\\", \\\"label\\\": \\\"Total liabilities\\\", \\\"title\\\": \\\"Total liabilities, calendar Q2 2026 (end)\\\", \\\"value\\\": 65546000000, \\\"unit\\\": \\\"USD\\\", \\\"display\\\": \\\"$65.55B\\\", \\\"period\\\": \\\"CY2026Q2I\\\", \\\"period_end\\\": \\\"2026-06-30\\\", \\\"form\\\": \\\"10-Q\\\", \\\"filed\\\": \\\"2026-08-04\\\", \\\"accession\\\": \\\"0001628280-26-052535\\\", \\\"concept\\\": \\\"us-gaap:Liabilities\\\", \\\"source\\\": \\\"SEC EDGAR, XBRL company facts\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T07:47:53+00:00\\\", \\\"as_of\\\": \\\"2026-08-04\\\", \\\"statement\\\": \\\"SPACE EXPLORATION TECHNOLOGIES CORP total liabilities for calendar Q2 2026 (end) (period ending 2026-06-30) was $65.55B, as reported in its 10-Q filed 2026-08-04.\\\"}, {\\\"key\\\": \\\"current_assets@CY2026Q2I\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"current_assets\\\", \\\"label\\\": \\\"Current assets\\\", \\\"title\\\": \\\"Current assets, calendar Q2 2026 (end)\\\", \\\"value\\\": 108047000000, \\\"unit\\\": \\\"USD\\\", \\\"display\\\": \\\"$108.05B\\\", \\\"period\\\": \\\"CY2026Q2I\\\", \\\"period_end\\\": \\\"2026-06-30\\\", \\\"form\\\": \\\"10-Q\\\", \\\"filed\\\": \\\"2026-08-04\\\", \\\"accession\\\": \\\"0001628280-26-052535\\\", \\\"concept\\\": \\\"us-gaap:AssetsCurrent\\\", \\\"source\\\": \\\"SEC EDGAR, XBRL company facts\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T07:47:53+00:00\\\", \\\"as_of\\\": \\\"2026-08-04\\\", \\\"statement\\\": \\\"SPACE EXPLORATION TECHNOLOGIES CORP current assets for calendar Q2 2026 (end) (period ending 2026-06-30) was $108.05B, as reported in its 10-Q filed 2026-08-04.\\\"}, {\\\"key\\\": \\\"current_liabilities@CY2026Q2I\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"current_liabilities\\\", \\\"label\\\": \\\"Current liabilities\\\", \\\"title\\\": \\\"Current liabilities, calendar Q2 2026 (end)\\\", \\\"value\\\": 21122000000, \\\"unit\\\": \\\"USD\\\", \\\"display\\\": \\\"$21.12B\\\", \\\"period\\\": \\\"CY2026Q2I\\\", \\\"period_end\\\": \\\"2026-06-30\\\", \\\"form\\\": \\\"10-Q\\\", \\\"filed\\\": \\\"2026-08-04\\\", \\\"accession\\\": \\\"0001628280-26-052535\\\", \\\"concept\\\": \\\"us-gaap:LiabilitiesCurrent\\\", \\\"source\\\": \\\"SEC EDGAR, XBRL company facts\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T07:47:53+00:00\\\", \\\"as_of\\\": \\\"2026-08-04\\\", \\\"statement\\\": \\\"SPACE EXPLORATION TECHNOLOGIES CORP current liabilities for calendar Q2 2026 (end) (period ending 2026-06-30) was $21.12B, as reported in its 10-Q filed 2026-08-04.\\\"}, {\\\"key\\\": \\\"retained_earnings@CY2026Q2I\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"retained_earnings\\\", \\\"label\\\": \\\"Retained earnings\\\", \\\"title\\\": \\\"Retained earnings, calendar Q2 2026 (end)\\\", \\\"value\\\": -41852000000, \\\"unit\\\": \\\"USD\\\", \\\"display\\\": \\\"$-41.85B\\\", \\\"period\\\": \\\"CY2026Q2I\\\", \\\"period_end\\\": \\\"2026-06-30\\\", \\\"form\\\": \\\"10-Q\\\", \\\"filed\\\": \\\"2026-08-04\\\", \\\"accession\\\": \\\"0001628280-26-052535\\\", \\\"concept\\\": \\\"us-gaap:RetainedEarningsAccumulatedDeficit\\\", \\\"source\\\": \\\"SEC EDGAR, XBRL company facts\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T07:47:53+00:00\\\", \\\"as_of\\\": \\\"2026-08-04\\\", \\\"statement\\\": \\\"SPACE EXPLORATION TECHNOLOGIES CORP retained earnings for calendar Q2 2026 (end) (period ending 2026-06-30) was $-41.85B, as reported in its 10-Q filed 2026-08-04.\\\"}, {\\\"key\\\": \\\"equity@CY2026Q2I\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"equity\\\", \\\"label\\\": \\\"Stockholders' equity\\\", \\\"title\\\": \\\"Stockholders' equity, calendar Q2 2026 (end)\\\", \\\"value\\\": 127224000000, \\\"unit\\\": \\\"USD\\\", \\\"display\\\": \\\"$127.22B\\\", \\\"period\\\": \\\"CY2026Q2I\\\", \\\"period_end\\\": \\\"2026-06-30\\\", \\\"form\\\": \\\"10-Q\\\", \\\"filed\\\": \\\"2026-08-04\\\", \\\"accession\\\": \\\"0001628280-26-052535\\\", \\\"concept\\\": \\\"us-gaap:StockholdersEquity\\\", \\\"source\\\": \\\"SEC EDGAR, XBRL company facts\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T07:47:53+00:00\\\", \\\"as_of\\\": \\\"2026-08-04\\\", \\\"statement\\\": \\\"SPACE EXPLORATION TECHNOLOGIES CORP stockholders' equity for calendar Q2 2026 (end) (period ending 2026-06-30) was $127.22B, as reported in its 10-Q filed 2026-08-04.\\\"}, {\\\"key\\\": \\\"equity@CY2025Q2I\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"equity\\\", \\\"label\\\": \\\"Stockholders' equity\\\", \\\"title\\\": \\\"Stockholders' equity, calendar Q2 2025 (end)\\\", \\\"value\\\": 5217000000, \\\"unit\\\": \\\"USD\\\", \\\"display\\\": \\\"$5.22B\\\", \\\"period\\\": \\\"CY2025Q2I\\\", \\\"period_end\\\": \\\"2025-06-30\\\", \\\"form\\\": \\\"10-Q\\\", \\\"filed\\\": \\\"2026-08-04\\\", \\\"accession\\\": \\\"0001628280-26-052535\\\", \\\"concept\\\": \\\"us-gaap:StockholdersEquity\\\", \\\"source\\\": \\\"SEC EDGAR, XBRL company facts\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T07:47:53+00:00\\\", \\\"as_of\\\": \\\"2026-08-04\\\", \\\"statement\\\": \\\"SPACE EXPLORATION TECHNOLOGIES CORP stockholders' equity for calendar Q2 2025 (end) (period ending 2025-06-30) was $5.22B, as reported in its 10-Q filed 2026-08-04.\\\"}, {\\\"key\\\": \\\"equity_yoy@CY2026Q2I\\\", \\\"kind\\\": \\\"computed\\\", \\\"metric\\\": \\\"equity_yoy\\\", \\\"label\\\": \\\"Stockholders' equity change from a year earlier\\\", \\\"title\\\": \\\"Stockholders' equity change from a year earlier, calendar Q2 2026 (end)\\\", \\\"value\\\": 2338.64, \\\"unit\\\": \\\"%\\\", \\\"display\\\": \\\"2338.6%\\\", \\\"period\\\": \\\"CY2026Q2I\\\", \\\"derived_from\\\": [\\\"equity@CY2026Q2I\\\", \\\"equity@CY2025Q2I\\\"], \\\"source\\\": \\\"computed by lab from the items it names\\\", \\\"as_of\\\": \\\"2026-08-04\\\", \\\"fetched_at\\\": \\\"2026-10-18T07:47:53+00:00\\\", \\\"statement\\\": \\\"Stockholders' equity changed +2338.6% from calendar Q2 2025 (end) ($5.22B) to calendar Q2 2026 (end) ($127.22B).\\\"}, {\\\"key\\\": \\\"long_term_debt@CY2026Q2I\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"long_term_debt\\\", \\\"label\\\": \\\"Long-term debt\\\", \\\"title\\\": \\\"Long-term debt, calendar Q2 2026 (end)\\\", \\\"value\\\": 38285000000, \\\"unit\\\": \\\"USD\\\", \\\"display\\\": \\\"$38.28B\\\", \\\"period\\\": \\\"CY2026Q2I\\\", \\\"period_end\\\": \\\"2026-06-30\\\", \\\"form\\\": \\\"10-Q\\\", \\\"filed\\\": \\\"2026-08-04\\\", \\\"accession\\\": \\\"0001628280-26-052535\\\", \\\"concept\\\": \\\"us-gaap:LongTermDebt\\\", \\\"source\\\": \\\"SEC EDGAR, XBRL company facts\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T07:47:53+00:00\\\", \\\"as_of\\\": \\\"2026-08-04\\\", \\\"statement\\\": \\\"SPACE EXPLORATION TECHNOLOGIES CORP long-term debt for calendar Q2 2026 (end) (period ending 2026-06-30) was $38.28B, as reported in its 10-Q filed 2026-08-04.\\\"}, {\\\"key\\\": \\\"operating_margin@CY2026Q2\\\", \\\"kind\\\": \\\"computed\\\", \\\"metric\\\": \\\"operating_margin\\\", \\\"label\\\": \\\"Operating margin\\\", \\\"title\\\": \\\"Operating margin, calendar Q2 2026\\\", \\\"value\\\": -1.83, \\\"unit\\\": \\\"%\\\", \\\"display\\\": \\\"-1.8%\\\", \\\"period\\\": \\\"CY2026Q2\\\", \\\"derived_from\\\": [\\\"operating_income@CY2026Q2\\\", \\\"revenue@CY2026Q2\\\"], \\\"source\\\": \\\"computed by lab from the items it names\\\", \\\"as_of\\\": \\\"2026-08-04\\\", \\\"fetched_at\\\": \\\"2026-10-18T07:47:53+00:00\\\", \\\"statement\\\": \\\"Operating margin for calendar Q2 2026 was -1.8% ($-143.0M of $7.81B revenue).\\\"}, {\\\"key\\\": \\\"net_margin@CY2026Q2\\\", \\\"kind\\\": \\\"computed\\\", \\\"metric\\\": \\\"net_margin\\\", \\\"label\\\": \\\"Net margin\\\", \\\"title\\\": \\\"Net margin, calendar Q2 2026\\\", \\\"value\\\": -6.92, \\\"unit\\\": \\\"%\\\", \\\"display\\\": \\\"-6.9%\\\", \\\"period\\\": \\\"CY2026Q2\\\", \\\"derived_from\\\": [\\\"net_income@CY2026Q2\\\", \\\"revenue@CY2026Q2\\\"], \\\"source\\\": \\\"computed by lab from the items it names\\\", \\\"as_of\\\": \\\"2026-08-04\\\", \\\"fetched_at\\\": \\\"2026-10-18T07:47:53+00:00\\\", \\\"statement\\\": \\\"Net margin for calendar Q2 2026 was -6.9% ($-541.0M of $7.81B revenue).\\\"}]}\", \"id\": \"call_cb3f01004931\", \"type\": \"tool_call_response\"}], \"name\": \"get_financial_facts\"}, {\"role\": \"tool\", \"parts\": [{\"response\": \"{\\\"ticker\\\": \\\"SPCX\\\", \\\"company\\\": \\\"SPACE EXPLORATION TECHNOLOGIES CORP\\\", \\\"filings\\\": [{\\\"key\\\": \\\"filing@0001628280-26-056945\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"filing\\\", \\\"label\\\": \\\"8-K filing\\\", \\\"title\\\": \\\"8-K filed 2026-08-14 (items 2.01,3.02,9.01)\\\", \\\"form\\\": \\\"8-K\\\", \\\"filed\\\": \\\"2026-08-14\\\", \\\"accession\\\": \\\"0001628280-26-056945\\\", \\\"period\\\": \\\"2026-08-14\\\", \\\"source\\\": \\\"SEC EDGAR, filing index\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/1181412/000162828026056945/spcx-20260814.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/submissions/CIK0001181412.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T07:47:53+00:00\\\", \\\"as_of\\\": \\\"2026-08-14\\\", \\\"items\\\": \\\"2.01,3.02,9.01\\\", \\\"statement\\\": \\\"SPACE EXPLORATION TECHNOLOGIES CORP filed a 8-K on 2026-08-14 covering items 2.01,3.02,9.01.\\\"}, {\\\"key\\\": \\\"filing@0001628280-26-052535\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"filing\\\", \\\"label\\\": \\\"10-Q filing\\\", \\\"title\\\": \\\"10-Q filed 2026-08-04\\\", \\\"form\\\": \\\"10-Q\\\", \\\"filed\\\": \\\"2026-08-04\\\", \\\"accession\\\": \\\"0001628280-26-052535\\\", \\\"period\\\": \\\"2026-06-30\\\", \\\"source\\\": \\\"SEC EDGAR, filing index\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/submissions/CIK0001181412.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T07:47:53+00:00\\\", \\\"as_of\\\": \\\"2026-08-04\\\", \\\"items\\\": \\\"\\\", \\\"statement\\\": \\\"SPACE EXPLORATION TECHNOLOGIES CORP filed a 10-Q on 2026-08-04.\\\"}, {\\\"key\\\": \\\"filing@0001628280-26-052515\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"filing\\\", \\\"label\\\": \\\"8-K filing\\\", \\\"title\\\": \\\"8-K filed 2026-08-04 (items 2.02,9.01)\\\", \\\"form\\\": \\\"8-K\\\", \\\"filed\\\": \\\"2026-08-04\\\", \\\"accession\\\": \\\"0001628280-26-052515\\\", \\\"period\\\": \\\"2026-08-04\\\", \\\"source\\\": \\\"SEC EDGAR, filing index\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052515/spcx-20260804.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/submissions/CIK0001181412.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T07:47:53+00:00\\\", \\\"as_of\\\": \\\"2026-08-04\\\", \\\"items\\\": \\\"2.02,9.01\\\", \\\"statement\\\": \\\"SPACE EXPLORATION TECHNOLOGIES CORP filed a 8-K on 2026-08-04 covering items 2.02,9.01.\\\"}, {\\\"key\\\": \\\"filing@0001628280-26-045763\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"filing\\\", \\\"label\\\": \\\"8-K filing\\\", \\\"title\\\": \\\"8-K filed 2026-06-26 (items 8.01,9.01)\\\", \\\"form\\\": \\\"8-K\\\", \\\"filed\\\": \\\"2026-06-26\\\", \\\"accession\\\": \\\"0001628280-26-045763\\\", \\\"period\\\": \\\"2026-06-26\\\", \\\"source\\\": \\\"SEC EDGAR, filing index\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/1181412/000162828026045763/spcx-closing8xkjune2026.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/submissions/CIK0001181412.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T07:47:53+00:00\\\", \\\"as_of\\\": \\\"2026-06-26\\\", \\\"items\\\": \\\"8.01,9.01\\\", \\\"statement\\\": \\\"SPACE EXPLORATION TECHNOLOGIES CORP filed a 8-K on 2026-06-26 covering items 8.01,9.01.\\\"}, {\\\"key\\\": \\\"filing@0001628280-26-044955\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"filing\\\", \\\"label\\\": \\\"8-K filing\\\", \\\"title\\\": \\\"8-K filed 2026-06-23 (items 8.01,9.01)\\\", \\\"form\\\": \\\"8-K\\\", \\\"filed\\\": \\\"2026-06-23\\\", \\\"accession\\\": \\\"0001628280-26-044955\\\", \\\"period\\\": \\\"2026-06-23\\\", \\\"source\\\": \\\"SEC EDGAR, filing index\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/1181412/000162828026044955/spcx-pricing8xk.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/submissions/CIK0001181412.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T07:47:53+00:00\\\", \\\"as_of\\\": \\\"2026-06-23\\\", \\\"items\\\": \\\"8.01,9.01\\\", \\\"statement\\\": \\\"SPACE EXPLORATION TECHNOLOGIES CORP filed a 8-K on 2026-06-23 covering items 8.01,9.01.\\\"}, {\\\"key\\\": \\\"filing@0001628280-26-044489\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"filing\\\", \\\"label\\\": \\\"8-K filing\\\", \\\"title\\\": \\\"8-K filed 2026-06-22 (items 7.01,8.01,9.01)\\\", \\\"form\\\": \\\"8-K\\\", \\\"filed\\\": \\\"2026-06-22\\\", \\\"accession\\\": \\\"0001628280-26-044489\\\", \\\"period\\\": \\\"2026-06-22\\\", \\\"source\\\": \\\"SEC EDGAR, filing index\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/1181412/000162828026044489/spcx8-kxlaunchseniornotes.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/submissions/CIK0001181412.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T07:47:53+00:00\\\", \\\"as_of\\\": \\\"2026-06-22\\\", \\\"items\\\": \\\"7.01,8.01,9.01\\\", \\\"statement\\\": \\\"SPACE EXPLORATION TECHNOLOGIES CORP filed a 8-K on 2026-06-22 covering items 7.01,8.01,9.01.\\\"}, {\\\"key\\\": \\\"filing@0001628280-26-043865\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"filing\\\", \\\"label\\\": \\\"8-K filing\\\", \\\"title\\\": \\\"8-K filed 2026-06-17 (items 5.02)\\\", \\\"form\\\": \\\"8-K\\\", \\\"filed\\\": \\\"2026-06-17\\\", \\\"accession\\\": \\\"0001628280-26-043865\\\", \\\"period\\\": \\\"2026-06-16\\\", \\\"source\\\": \\\"SEC EDGAR, filing index\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/1181412/000162828026043865/spaceexplorationtechnologi.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/submissions/CIK0001181412.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T07:47:53+00:00\\\", \\\"as_of\\\": \\\"2026-06-17\\\", \\\"items\\\": \\\"5.02\\\", \\\"statement\\\": \\\"SPACE EXPLORATION TECHNOLOGIES CORP filed a 8-K on 2026-06-17 covering items 5.02.\\\"}, {\\\"key\\\": \\\"filing@0001628280-26-043411\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"filing\\\", \\\"label\\\": \\\"8-K filing\\\", \\\"title\\\": \\\"8-K filed 2026-06-16 (items 1.01,3.02,9.01)\\\", \\\"form\\\": \\\"8-K\\\", \\\"filed\\\": \\\"2026-06-16\\\", \\\"accession\\\": \\\"0001628280-26-043411\\\", \\\"period\\\": \\\"2026-06-16\\\", \\\"source\\\": \\\"SEC EDGAR, filing index\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/1181412/000162828026043411/spaceexplorationtechnologi.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/submissions/CIK0001181412.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T07:47:53+00:00\\\", \\\"as_of\\\": \\\"2026-06-16\\\", \\\"items\\\": \\\"1.01,3.02,9.01\\\", \\\"statement\\\": \\\"SPACE EXPLORATION TECHNOLOGIES CORP filed a 8-K on 2026-06-16 covering items 1.01,3.02,9.01.\\\"}]}\", \"id\": \"call_214becbe398f\", \"type\": \"tool_call_response\"}], \"name\": \"get_recent_filings\"}]" ;
+    provvoc:digest "sha256:99474831f1414e0d85e4f9fe0ed7e24c6acc57b65bcfb99c3f10b1f5f809812a" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-49f5-7821-8692-49008c81bed7-input> a provvoc:Message ;
+    rdfs:label "model input" ;
+    prov:value "[{\"role\": \"system\", \"parts\": [{\"content\": \"You are a credit analyst. Call compute_altman_z for the ticker, then give two sentences on the score, its zone, and which component drives it. If the tool reports missing inputs, say the score does not apply to this company and why. Use only numbers the tool returned.\", \"type\": \"text\"}], \"name\": null}, {\"role\": \"user\", \"parts\": [{\"content\": \"Ticker: SPCX.\", \"type\": \"text\"}], \"name\": null}, {\"role\": \"assistant\", \"parts\": [{\"arguments\": {\"ticker\": \"SPCX\"}, \"name\": \"compute_altman_z\", \"id\": \"call_55c2071f1643\", \"type\": \"tool_call\"}], \"name\": \"solvency_analyst\"}, {\"role\": \"tool\", \"parts\": [{\"response\": \"{\\\"ticker\\\": \\\"SPCX\\\", \\\"error\\\": \\\"missing XBRL inputs: ['operating_income_ttm']\\\", \\\"evidence\\\": []}\", \"id\": \"call_55c2071f1643\", \"type\": \"tool_call_response\"}], \"name\": \"compute_altman_z\"}]" ;
+    provvoc:digest "sha256:10cdc604c33d8c4a9ef7652c816428cde47351f26ea544ccf7ca3c1492abbce3" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F11> a prov:Entity ;
+    rdfs:label "Operating income, calendar Q2 2025" ;
+    dcterms:date "2026-10-18T07:47:53+00:00" ;
+    dcterms:identifier "0001628280-26-052535" ;
+    dcterms:issued "2026-08-04" ;
+    dcterms:source "SEC EDGAR, XBRL company facts" ;
+    dcterms:subject "us-gaap:OperatingIncomeLoss" ;
+    dcterms:temporal "CY2025Q2" ;
+    dcterms:type "filing" ;
+    rdfs:seeAlso <https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json>,
+        <https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm> ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F11/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    prov:value "SPACE EXPLORATION TECHNOLOGIES CORP operating income for calendar Q2 2025 (period ending 2025-06-30) was $-970.0M, as reported in its 10-Q filed 2026-08-04." ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:digest "sha256:55c0b82b7c6266b29629c3a3d096b53c7f08152cac50034b54affc8e94bb2fbe" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F14> a prov:Entity ;
+    rdfs:label "Net income, calendar Q2 2025" ;
+    dcterms:date "2026-10-18T07:47:53+00:00" ;
+    dcterms:identifier "0001628280-26-052535" ;
+    dcterms:issued "2026-08-04" ;
+    dcterms:source "SEC EDGAR, XBRL company facts" ;
+    dcterms:subject "us-gaap:NetIncomeLoss" ;
+    dcterms:temporal "CY2025Q2" ;
+    dcterms:type "filing" ;
+    rdfs:seeAlso <https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json>,
+        <https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm> ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F14/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    prov:value "SPACE EXPLORATION TECHNOLOGIES CORP net income for calendar Q2 2025 (period ending 2025-06-30) was $-1.01B, as reported in its 10-Q filed 2026-08-04." ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:digest "sha256:fe0b02c439d7b063467c32422c8fe1209c5ba3c4c838c657bffa1a7515901568" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F16> a prov:Entity ;
+    rdfs:label "Diluted EPS, calendar Q2 2026" ;
+    dcterms:date "2026-10-18T07:47:53+00:00" ;
+    dcterms:identifier "0001628280-26-052535" ;
+    dcterms:issued "2026-08-04" ;
+    dcterms:source "SEC EDGAR, XBRL company facts" ;
+    dcterms:subject "us-gaap:EarningsPerShareDiluted" ;
+    dcterms:temporal "CY2026Q2" ;
+    dcterms:type "filing" ;
+    rdfs:seeAlso <https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json>,
+        <https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm> ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F16/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    prov:value "SPACE EXPLORATION TECHNOLOGIES CORP diluted eps for calendar Q2 2026 (period ending 2026-06-30) was $-0.09, as reported in its 10-Q filed 2026-08-04." ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:digest "sha256:fdffe0776f4f4ebd564ef641cd72d25fdd889642571a549ac214e2c421af1363" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F17> a prov:Entity ;
+    rdfs:label "Diluted EPS, calendar Q2 2025" ;
+    dcterms:date "2026-10-18T07:47:53+00:00" ;
+    dcterms:identifier "0001628280-26-052535" ;
+    dcterms:issued "2026-08-04" ;
+    dcterms:source "SEC EDGAR, XBRL company facts" ;
+    dcterms:subject "us-gaap:EarningsPerShareDiluted" ;
+    dcterms:temporal "CY2025Q2" ;
+    dcterms:type "filing" ;
+    rdfs:seeAlso <https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json>,
+        <https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm> ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F17/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    prov:value "SPACE EXPLORATION TECHNOLOGIES CORP diluted eps for calendar Q2 2025 (period ending 2025-06-30) was $-0.34, as reported in its 10-Q filed 2026-08-04." ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:digest "sha256:b296f38a2275da894843aebb4d587d35bb02db4241ea2b71b6c35919613c36ec" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F2> a prov:Entity ;
+    rdfs:label "Revenue, calendar Q2 2025" ;
+    dcterms:date "2026-10-18T07:47:53+00:00" ;
+    dcterms:identifier "0001628280-26-052535" ;
+    dcterms:issued "2026-08-04" ;
+    dcterms:source "SEC EDGAR, XBRL company facts" ;
+    dcterms:subject "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax" ;
+    dcterms:temporal "CY2025Q2" ;
+    dcterms:type "filing" ;
+    rdfs:seeAlso <https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json>,
+        <https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm> ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F2/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    prov:value "SPACE EXPLORATION TECHNOLOGIES CORP revenue for calendar Q2 2025 (period ending 2025-06-30) was $4.07B, as reported in its 10-Q filed 2026-08-04." ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:digest "sha256:f452edf805175f67a54aa586c92a38a5361842a5d0f75d09888202e88cef8e32" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F25> a prov:Entity ;
+    rdfs:label "Stockholders' equity, calendar Q2 2026 (end)" ;
+    dcterms:date "2026-10-18T07:47:53+00:00" ;
+    dcterms:identifier "0001628280-26-052535" ;
+    dcterms:issued "2026-08-04" ;
+    dcterms:source "SEC EDGAR, XBRL company facts" ;
+    dcterms:subject "us-gaap:StockholdersEquity" ;
+    dcterms:temporal "CY2026Q2I" ;
+    dcterms:type "filing" ;
+    rdfs:seeAlso <https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json>,
+        <https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm> ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F25/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    prov:value "SPACE EXPLORATION TECHNOLOGIES CORP stockholders' equity for calendar Q2 2026 (end) (period ending 2026-06-30) was $127.22B, as reported in its 10-Q filed 2026-08-04." ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:digest "sha256:f11c9d4e4e513efcf2f2b2c63ba5ed040b303bb7546cb11f25db0480b669d07e" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F26> a prov:Entity ;
+    rdfs:label "Stockholders' equity, calendar Q2 2025 (end)" ;
+    dcterms:date "2026-10-18T07:47:53+00:00" ;
+    dcterms:identifier "0001628280-26-052535" ;
+    dcterms:issued "2026-08-04" ;
+    dcterms:source "SEC EDGAR, XBRL company facts" ;
+    dcterms:subject "us-gaap:StockholdersEquity" ;
+    dcterms:temporal "CY2025Q2I" ;
+    dcterms:type "filing" ;
+    rdfs:seeAlso <https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json>,
+        <https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm> ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F26/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    prov:value "SPACE EXPLORATION TECHNOLOGIES CORP stockholders' equity for calendar Q2 2025 (end) (period ending 2025-06-30) was $5.22B, as reported in its 10-Q filed 2026-08-04." ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:digest "sha256:b92ebb94b4941533deed9c6c0ea44e490a5d0d452866135a3d8fd75a0a34def8" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F4> a prov:Entity ;
+    rdfs:label "Cost of revenue, calendar Q2 2026" ;
+    dcterms:date "2026-10-18T07:47:53+00:00" ;
+    dcterms:identifier "0001628280-26-052535" ;
+    dcterms:issued "2026-08-04" ;
+    dcterms:source "SEC EDGAR, XBRL company facts" ;
+    dcterms:subject "us-gaap:CostOfRevenue" ;
+    dcterms:temporal "CY2026Q2" ;
+    dcterms:type "filing" ;
+    rdfs:seeAlso <https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json>,
+        <https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm> ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F4/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    prov:value "SPACE EXPLORATION TECHNOLOGIES CORP cost of revenue for calendar Q2 2026 (period ending 2026-06-30) was $3.50B, as reported in its 10-Q filed 2026-08-04." ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:digest "sha256:30927efa688ac2235a4a206b84dedb3b1eba33bcbf212fe663127d4f9fda647a" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F5> a prov:Entity ;
+    rdfs:label "Cost of revenue, calendar Q2 2025" ;
+    dcterms:date "2026-10-18T07:47:53+00:00" ;
+    dcterms:identifier "0001628280-26-052535" ;
+    dcterms:issued "2026-08-04" ;
+    dcterms:source "SEC EDGAR, XBRL company facts" ;
+    dcterms:subject "us-gaap:CostOfRevenue" ;
+    dcterms:temporal "CY2025Q2" ;
+    dcterms:type "filing" ;
+    rdfs:seeAlso <https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json>,
+        <https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm> ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F5/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    prov:value "SPACE EXPLORATION TECHNOLOGIES CORP cost of revenue for calendar Q2 2025 (period ending 2025-06-30) was $2.28B, as reported in its 10-Q filed 2026-08-04." ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:digest "sha256:4984e3a400e33c67289cdbf1027ea13064f92f765635180add1e7a147dec9aef" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F7> a prov:Entity ;
+    rdfs:label "Research and development, calendar Q2 2026" ;
+    dcterms:date "2026-10-18T07:47:53+00:00" ;
+    dcterms:identifier "0001628280-26-052535" ;
+    dcterms:issued "2026-08-04" ;
+    dcterms:source "SEC EDGAR, XBRL company facts" ;
+    dcterms:subject "us-gaap:ResearchAndDevelopmentExpense" ;
+    dcterms:temporal "CY2026Q2" ;
+    dcterms:type "filing" ;
+    rdfs:seeAlso <https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json>,
+        <https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm> ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F7/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    prov:value "SPACE EXPLORATION TECHNOLOGIES CORP research and development for calendar Q2 2026 (period ending 2026-06-30) was $3.55B, as reported in its 10-Q filed 2026-08-04." ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:digest "sha256:06c0e18a2250c0cd19b962cc6526ce14c79dc7ec038225ae878d8c120c3ba808" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F8> a prov:Entity ;
+    rdfs:label "Research and development, calendar Q2 2025" ;
+    dcterms:date "2026-10-18T07:47:53+00:00" ;
+    dcterms:identifier "0001628280-26-052535" ;
+    dcterms:issued "2026-08-04" ;
+    dcterms:source "SEC EDGAR, XBRL company facts" ;
+    dcterms:subject "us-gaap:ResearchAndDevelopmentExpense" ;
+    dcterms:temporal "CY2025Q2" ;
+    dcterms:type "filing" ;
+    rdfs:seeAlso <https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json>,
+        <https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm> ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F8/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    prov:value "SPACE EXPLORATION TECHNOLOGIES CORP research and development for calendar Q2 2025 (period ending 2025-06-30) was $1.96B, as reported in its 10-Q filed 2026-08-04." ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:digest "sha256:eaad816ce76c4f1b77dde240edab5aa9e107d42ad4defaf2b5763465ce2943c9" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/notes%2FSPCX%2Ffilings%2F1> a provvoc:MemoryRecord ;
+    rdfs:label "SPCX/filings" ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/notes%2FSPCX%2Ffilings%2F1/derivation/01a14dfb-3f3b-7d20-aac7-37a8b79515d1-output> ;
+    prov:value "Growth: Q2 2026 revenue was $7.81B, up 91.9% from $4.07B a year earlier, while cost of revenue rose a slower 53.2% to $3.50B. Margins: Operating income was -$143.0M, compared with -$970.0M a year ago, and net income was -$541.0M (diluted EPS -$0.09), compared with -$1.01B (-$0.34). R&D grew 81.2% to $3.55B, so the company is still loss-making, but the losses are narrowing quickly. Cash flow: The tool output was cut off and showed no operating cash flow or free cash flow figures, so I can't comment on cash generation. Balance sheet: At June 30, 2026, cash was $93.52B, total assets were $192.77B, total liabilities were $65.55B and stockholders' equity was $127.22B (vs. $5.22B a year earlier). Current assets of $108.05B against current liabilities of $21.12B give a current ratio of about 5.1, and retained earnings are -$41.85B. Recent filings: The most notable is the 8-K filed 2026-08-14 (items 2.01, 3.02, 9.01), which covers completion of an acquisition or disposition and an unregistered equity sale. It follows the Q2 10-Q and earnings 8-K, both filed 2026-08-04, and a cluster of June 2026 8-Ks. Those June filings include a senior notes launch (2026-06-22), a pricing 8-K (2026-06-23), a closing 8-K (2026-06-26) and a material agreement 8-K (2026-06-16)." ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3f3b-7d20-aac7-37a8b79515d1-output> ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-8716-74a1-88c9-ca57ec723353-memory_write-2026-10-18T07%3A48%3A12.190698%2B00%3A00> ;
+    provvoc:digest "sha256:64497940465af1559a92e96b1f46eb8cb59de903f37fc0a0bfc3c8952dacb6d1" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/state-evidence-1> a prov:Entity ;
+    rdfs:label "evidence v1" ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/user> .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/state-evidence-3> a prov:Entity ;
+    rdfs:label "evidence v3" ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/state-evidence-3/derivation/01a14dfb-49f5-7821-8692-49008c81bed7-output> ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-49f5-7821-8692-49008c81bed7-output> ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-1de6-7610-b3f4-5de116d45aec> .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/state-notes-1> a prov:Entity ;
+    rdfs:label "notes v1" ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/user> .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/state-notes-3> a prov:Entity ;
+    rdfs:label "notes v3" ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/state-notes-3/derivation/01a14dfb-49f5-7821-8692-49008c81bed7-output> ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-49f5-7821-8692-49008c81bed7-output> ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-1de6-7610-b3f4-5de116d45aec> .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-8720-7110-98b2-6063545bf42c> a provvoc:Step ;
+    rdfs:label "brief" ;
+    prov:endedAtTime "2026-10-18T07:48:12.196227+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-18T07:48:12.193019+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/state-evidence-3>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/state-fault-1>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/state-notes-3>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/state-requester-1>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/state-run_id-1>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/state-ticker-1> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_desk> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-1de2-7492-a5e4-db9370500920> ;
+    provvoc:sequence 3 ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-1de6-7610-b3f4-5dd6fd333879> a provvoc:Step ;
+    rdfs:label "filings" ;
+    prov:endedAtTime "2026-10-18T07:48:01.397108+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-18T07:47:45.270924+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/state-evidence-1>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/state-fault-1>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/state-notes-1>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/state-requester-1>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/state-run_id-1>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/state-ticker-1> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-1de2-7492-a5e4-db9370500920> ;
+    provvoc:sequence 1 ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-1de6-7610-b3f4-5de116d45aec> a provvoc:Step ;
+    rdfs:label "solvency" ;
+    prov:endedAtTime "2026-10-18T07:48:12.182084+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-18T07:47:45.271217+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/state-evidence-1>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/state-fault-1>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/state-notes-1>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/state-requester-1>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/state-run_id-1>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/state-ticker-1> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-1de2-7492-a5e4-db9370500920> ;
+    provvoc:sequence 1 ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-1e29-7783-ab71-6180c34a8aa1> a provvoc:AgentInvocation ;
+    rdfs:label "solvency_analyst" ;
+    prov:endedAtTime "2026-10-18T07:48:12.179847+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-18T07:47:45.326531+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/solvency_analyst> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-1de6-7610-b3f4-5de116d45aec> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-1e50-7f50-926d-0e878ddace2a> a provvoc:ModelCall ;
+    rdfs:label "chat sonnet" ;
+    prov:endedAtTime "2026-10-18T07:47:52.980432+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-18T07:47:45.361530+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-1e50-7f50-926d-0e878ddace2a-input> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    provvoc:cost 0.0051961 ;
+    provvoc:finishReason "tool_calls" ;
+    provvoc:inputTokens 1658 ;
+    provvoc:outputTokens 138 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-1e12-7e01-b847-e85069ef3a9a> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/model/anthropic%2Fclaude-sonnet-5-5> ;
+    ns1:account <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/account-claude-cli%20host%20login> .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-1e51-7420-8f87-f12b8c79ff35> a provvoc:ModelCall ;
+    rdfs:label "chat sonnet" ;
+    prov:endedAtTime "2026-10-18T07:47:56.505536+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-18T07:47:45.362458+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-1e51-7420-8f87-f12b8c79ff35-input> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/solvency_analyst> ;
+    provvoc:cost 0.0044413000000000005 ;
+    provvoc:finishReason "tool_calls" ;
+    provvoc:inputTokens 1539 ;
+    provvoc:outputTokens 107 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-1e29-7783-ab71-6180c34a8aa1> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/model/anthropic%2Fclaude-sonnet-5-5> ;
+    ns1:account <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/account-claude-cli%20host%20login> .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-3f3b-7d20-aac7-37a8b79515d1> a provvoc:ModelCall ;
+    rdfs:label "chat sonnet" ;
+    prov:endedAtTime "2026-10-18T07:48:01.388211+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-18T07:47:53.787908+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c19-7620-a115-a373ff216c33-result>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3f3b-7d20-aac7-37a8b79515d1-input> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    provvoc:cost 0.060114100000000004 ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 14220 ;
+    provvoc:outputTokens 605 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-1e12-7e01-b847-e85069ef3a9a> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/model/anthropic%2Fclaude-sonnet-5-5> ;
+    ns1:account <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/account-claude-cli%20host%20login> .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-49f5-7821-8692-49008c81bed7> a provvoc:ModelCall ;
+    rdfs:label "chat sonnet" ;
+    prov:endedAtTime "2026-10-18T07:48:12.177531+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-18T07:47:56.533358+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-49dd-7341-b453-09541c8d3efe-result>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-49f5-7821-8692-49008c81bed7-input> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/solvency_analyst> ;
+    provvoc:cost 0.0055493 ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 1651 ;
+    provvoc:outputTokens 173 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-1e29-7783-ab71-6180c34a8aa1> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/model/anthropic%2Fclaude-sonnet-5-5> ;
+    ns1:account <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/account-claude-cli%20host%20login> .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/account-claude-cli%20host%20login> a prov:Agent ;
+    rdfs:label "claude-cli host login" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/bridge-policy> a prov:SoftwareAgent ;
+    rdfs:label "Claude CLI bridge policy" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/deployer> a prov:Organization,
+        <https://w3id.org/dpv/legal/eu/aiact#AIDeployer> ;
+    rdfs:label "report-lab" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/solvency_analyst> a provvoc:Agent ;
+    rdfs:label "solvency_analyst" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/deployer> ;
+    provvoc:digest "sha256:a3e7884149eddec09126a80790bcf7cbf73c819314c85466d3780d0355950310" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-49f5-7821-8692-49008c81bed7-output> a provvoc:Message ;
+    rdfs:label "model output" ;
+    prov:value "[{\"role\": \"assistant\", \"parts\": [{\"content\": \"The Altman Z'' score does not apply to SPCX here: the tool couldn't compute it because the SEC filing data was missing a required input, trailing-twelve-month operating income (operating_income_ttm). Without that figure, no score, zone, or driving component can be reported, and I won't estimate one.\", \"type\": \"text\"}], \"finish_reason\": \"stop\", \"name\": null}]" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-49f5-7821-8692-49008c81bed7> ;
+    provvoc:digest "sha256:812ae9fde81e03502914ad78e7f595f260f777efd529022e43062063881360b0" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F10> a prov:Entity ;
+    rdfs:label "Operating income, calendar Q2 2026" ;
+    dcterms:date "2026-10-18T07:47:53+00:00" ;
+    dcterms:identifier "0001628280-26-052535" ;
+    dcterms:issued "2026-08-04" ;
+    dcterms:source "SEC EDGAR, XBRL company facts" ;
+    dcterms:subject "us-gaap:OperatingIncomeLoss" ;
+    dcterms:temporal "CY2026Q2" ;
+    dcterms:type "filing" ;
+    rdfs:seeAlso <https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json>,
+        <https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm> ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F10/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    prov:value "SPACE EXPLORATION TECHNOLOGIES CORP operating income for calendar Q2 2026 (period ending 2026-06-30) was $-143.0M, as reported in its 10-Q filed 2026-08-04." ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:digest "sha256:820a1d480f5c825df3b04bd4855505f9d1e209fbdc3f0ef18f4745a4f38e8789" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F13> a prov:Entity ;
+    rdfs:label "Net income, calendar Q2 2026" ;
+    dcterms:date "2026-10-18T07:47:53+00:00" ;
+    dcterms:identifier "0001628280-26-052535" ;
+    dcterms:issued "2026-08-04" ;
+    dcterms:source "SEC EDGAR, XBRL company facts" ;
+    dcterms:subject "us-gaap:NetIncomeLoss" ;
+    dcterms:temporal "CY2026Q2" ;
+    dcterms:type "filing" ;
+    rdfs:seeAlso <https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json>,
+        <https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm> ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F13/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    prov:value "SPACE EXPLORATION TECHNOLOGIES CORP net income for calendar Q2 2026 (period ending 2026-06-30) was $-541.0M, as reported in its 10-Q filed 2026-08-04." ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:digest "sha256:2bb947a6ab92de430e19b50604862e7d376914ffad81307e5fbeb10f11c9c3f6" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/state-fault-1> a prov:Entity ;
+    rdfs:label "fault v1" ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/user> .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/state-requester-1> a prov:Entity ;
+    rdfs:label "requester v1" ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/user> .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/state-run_id-1> a prov:Entity ;
+    rdfs:label "run_id v1" ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/user> .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/state-ticker-1> a prov:Entity ;
+    rdfs:label "ticker v1" ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/user> .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/model/anthropic%2Fclaude-sonnet-5-5> a provvoc:Model ;
+    rdfs:label "claude-sonnet-5-5" ;
+    provvoc:provider "anthropic" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-1de2-7492-a5e4-db9370500920> a provvoc:Step ;
+    rdfs:label "graph invocation" ;
+    prov:endedAtTime "2026-10-18T07:48:12.200975+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-18T07:47:45.251126+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/run> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-1e12-7e01-b847-e85069ef3a9a> a provvoc:AgentInvocation ;
+    rdfs:label "filings_analyst" ;
+    prov:endedAtTime "2026-10-18T07:48:01.392112+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-18T07:47:45.322258+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-1de6-7610-b3f4-5dd6fd333879> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3f3b-7d20-aac7-37a8b79515d1-output> a provvoc:Message ;
+    rdfs:label "model output" ;
+    prov:value "[{\"role\": \"assistant\", \"parts\": [{\"content\": \"Growth: Q2 2026 revenue was $7.81B, up 91.9% from $4.07B a year earlier, while cost of revenue rose a slower 53.2% to $3.50B. Margins: Operating income was -$143.0M, compared with -$970.0M a year ago, and net income was -$541.0M (diluted EPS -$0.09), compared with -$1.01B (-$0.34). R&D grew 81.2% to $3.55B, so the company is still loss-making, but the losses are narrowing quickly. Cash flow: The tool output was cut off and showed no operating cash flow or free cash flow figures, so I can't comment on cash generation. Balance sheet: At June 30, 2026, cash was $93.52B, total assets were $192.77B, total liabilities were $65.55B and stockholders' equity was $127.22B (vs. $5.22B a year earlier). Current assets of $108.05B against current liabilities of $21.12B give a current ratio of about 5.1, and retained earnings are -$41.85B. Recent filings: The most notable is the 8-K filed 2026-08-14 (items 2.01, 3.02, 9.01), which covers completion of an acquisition or disposition and an unregistered equity sale. It follows the Q2 10-Q and earnings 8-K, both filed 2026-08-04, and a cluster of June 2026 8-Ks. Those June filings include a senior notes launch (2026-06-22), a pricing 8-K (2026-06-23), a closing 8-K (2026-06-26) and a material agreement 8-K (2026-06-16).\", \"type\": \"text\"}], \"finish_reason\": \"stop\", \"name\": null}]" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-3f3b-7d20-aac7-37a8b79515d1> ;
+    provvoc:digest "sha256:71cc5ba38d30738a64d67e8fbc331af1eb5c022bb131c91231ecf0247077c21e" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F1> a prov:Entity ;
+    rdfs:label "Revenue, calendar Q2 2026" ;
+    dcterms:date "2026-10-18T07:47:53+00:00" ;
+    dcterms:identifier "0001628280-26-052535" ;
+    dcterms:issued "2026-08-04" ;
+    dcterms:source "SEC EDGAR, XBRL company facts" ;
+    dcterms:subject "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax" ;
+    dcterms:temporal "CY2026Q2" ;
+    dcterms:type "filing" ;
+    rdfs:seeAlso <https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json>,
+        <https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm> ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/evidence-F1/derivation/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    prov:value "SPACE EXPLORATION TECHNOLOGIES CORP revenue for calendar Q2 2026 (period ending 2026-06-30) was $7.81B, as reported in its 10-Q filed 2026-08-04." ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> ;
+    provvoc:digest "sha256:6d403816bd74a84275acc6b6dd69f715c9fc97445f5eff3d0cf776f8269a5ff8" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/user> a prov:Person,
+        ns2:DataSubject ;
+    rdfs:label "user" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c19-7620-a115-a373ff216c33-result> a prov:Entity ;
+    rdfs:label "get_recent_filings result" ;
+    prov:value "{\"ticker\": \"SPCX\", \"company\": \"SPACE EXPLORATION TECHNOLOGIES CORP\", \"filings\": [{\"key\": \"filing@0001628280-26-056945\", \"kind\": \"filing\", \"metric\": \"filing\", \"label\": \"8-K filing\", \"title\": \"8-K filed 2026-08-14 (items 2.01,3.02,9.01)\", \"form\": \"8-K\", \"filed\": \"2026-08-14\", \"accession\": \"0001628280-26-056945\", \"period\": \"2026-08-14\", \"source\": \"SEC EDGAR, filing index\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1181412/000162828026056945/spcx-20260814.htm\", \"api_url\": \"https://data.sec.gov/submissions/CIK0001181412.json\", \"fetched_at\": \"2026-10-18T07:47:53+00:00\", \"as_of\": \"2026-08-14\", \"items\": \"2.01,3.02,9.01\", \"statement\": \"SPACE EXPLORATION TECHNOLOGIES CORP filed a 8-K on 2026-08-14 covering items 2.01,3.02,9.01.\"}, {\"key\": \"filing@0001628280-26-052535\", \"kind\": \"filing\", \"metric\": \"filing\", \"label\": \"10-Q filing\", \"title\": \"10-Q filed 2026-08-04\", \"form\": \"10-Q\", \"filed\": \"2026-08-04\", \"accession\": \"0001628280-26-052535\", \"period\": \"2026-06-30\", \"source\": \"SEC EDGAR, filing index\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\", \"api_url\": \"https://data.sec.gov/submissions/CIK0001181412.json\", \"fetched_at\": \"2026-10-18T07:47:53+00:00\", \"as_of\": \"2026-08-04\", \"items\": \"\", \"statement\": \"SPACE EXPLORATION TECHNOLOGIES CORP filed a 10-Q on 2026-08-04.\"}, {\"key\": \"filing@0001628280-26-052515\", \"kind\": \"filing\", \"metric\": \"filing\", \"label\": \"8-K filing\", \"title\": \"8-K filed 2026-08-04 (items 2.02,9.01)\", \"form\": \"8-K\", \"filed\": \"2026-08-04\", \"accession\": \"0001628280-26-052515\", \"period\": \"2026-08-04\", \"source\": \"SEC EDGAR, filing index\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052515/spcx-20260804.htm\", \"api_url\": \"https://data.sec.gov/submissions/CIK0001181412.json\", \"fetched_at\": \"2026-10-18T07:47:53+00:00\", \"as_of\": \"2026-08-04\", \"items\": \"2.02,9.01\", \"statement\": \"SPACE EXPLORATION TECHNOLOGIES CORP filed a 8-K on 2026-08-04 covering items 2.02,9.01.\"}, {\"key\": \"filing@0001628280-26-045763\", \"kind\": \"filing\", \"metric\": \"filing\", \"label\": \"8-K filing\", \"title\": \"8-K filed 2026-06-26 (items 8.01,9.01)\", \"form\": \"8-K\", \"filed\": \"2026-06-26\", \"accession\": \"0001628280-26-045763\", \"period\": \"2026-06-26\", \"source\": \"SEC EDGAR, filing index\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1181412/000162828026045763/spcx-closing8xkjune2026.htm\", \"api_url\": \"https://data.sec.gov/submissions/CIK0001181412.json\", \"fetched_at\": \"2026-10-18T07:47:53+00:00\", \"as_of\": \"2026-06-26\", \"items\": \"8.01,9.01\", \"statement\": \"SPACE EXPLORATION TECHNOLOGIES CORP filed a 8-K on 2026-06-26 covering items 8.01,9.01.\"}, {\"key\": \"filing@0001628280-26-044955\", \"kind\": \"filing\", \"metric\": \"filing\", \"label\": \"8-K filing\", \"title\": \"8-K filed 2026-06-23 (items 8.01,9.01)\", \"form\": \"8-K\", \"filed\": \"2026-06-23\", \"accession\": \"0001628280-26-044955\", \"period\": \"2026-06-23\", \"source\": \"SEC EDGAR, filing index\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1181412/000162828026044955/spcx-pricing8xk.htm\", \"api_url\": \"https://data.sec.gov/submissions/CIK0001181412.json\", \"fetched_at\": \"2026-10-18T07:47:53+00:00\", \"as_of\": \"2026-06-23\", \"items\": \"8.01,9.01\", \"statement\": \"SPACE EXPLORATION TECHNOLOGIES CORP filed a 8-K on 2026-06-23 covering items 8.01,9.01.\"}, {\"key\": \"filing@0001628280-26-044489\", \"kind\": \"filing\", \"metric\": \"filing\", \"label\": \"8-K filing\", \"title\": \"8-K filed 2026-06-22 (items 7.01,8.01,9.01)\", \"form\": \"8-K\", \"filed\": \"2026-06-22\", \"accession\": \"0001628280-26-044489\", \"period\": \"2026-06-22\", \"source\": \"SEC EDGAR, filing index\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1181412/000162828026044489/spcx8-kxlaunchseniornotes.htm\", \"api_url\": \"https://data.sec.gov/submissions/CIK0001181412.json\", \"fetched_at\": \"2026-10-18T07:47:53+00:00\", \"as_of\": \"2026-06-22\", \"items\": \"7.01,8.01,9.01\", \"statement\": \"SPACE EXPLORATION TECHNOLOGIES CORP filed a 8-K on 2026-06-22 covering items 7.01,8.01,9.01.\"}, {\"key\": \"filing@0001628280-26-043865\", \"kind\": \"filing\", \"metric\": \"filing\", \"label\": \"8-K filing\", \"title\": \"8-K filed 2026-06-17 (items 5.02)\", \"form\": \"8-K\", \"filed\": \"2026-06-17\", \"accession\": \"0001628280-26-043865\", \"period\": \"2026-06-16\", \"source\": \"SEC EDGAR, filing index\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1181412/000162828026043865/spaceexplorationtechnologi.htm\", \"api_url\": \"https://data.sec.gov/submissions/CIK0001181412.json\", \"fetched_at\": \"2026-10-18T07:47:53+00:00\", \"as_of\": \"2026-06-17\", \"items\": \"5.02\", \"statement\": \"SPACE EXPLORATION TECHNOLOGIES CORP filed a 8-K on 2026-06-17 covering items 5.02.\"}, {\"key\": \"filing@0001628280-26-043411\", \"kind\": \"filing\", \"metric\": \"filing\", \"label\": \"8-K filing\", \"title\": \"8-K filed 2026-06-16 (items 1.01,3.02,9.01)\", \"form\": \"8-K\", \"filed\": \"2026-06-16\", \"accession\": \"0001628280-26-043411\", \"period\": \"2026-06-16\", \"source\": \"SEC EDGAR, filing index\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1181412/000162828026043411/spaceexplorationtechnologi.htm\", \"api_url\": \"https://data.sec.gov/submissions/CIK0001181412.json\", \"fetched_at\": \"2026-10-18T07:47:53+00:00\", \"as_of\": \"2026-06-16\", \"items\": \"1.01,3.02,9.01\", \"statement\": \"SPACE EXPLORATION TECHNOLOGIES CORP filed a 8-K on 2026-06-16 covering items 1.01,3.02,9.01.\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-3c19-7620-a115-a373ff216c33> ;
+    provvoc:digest "sha256:454784ccf0c07b674e23d588a4c4d1db94d7c3b98b72a5f1f15e8d60d685ce1c" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/filings_analyst> a provvoc:Agent ;
+    rdfs:label "filings_analyst" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/agent/deployer> ;
+    provvoc:digest "sha256:e62d469827c4a23a46377544314d5b33cd30da131619d977874c47e6b78858b2" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/entity/01a14dfb-3c1a-7110-a21f-70b114746336-result> a prov:Entity ;
+    rdfs:label "get_financial_facts result" ;
+    prov:value "{\"ticker\": \"SPCX\", \"company\": \"SPACE EXPLORATION TECHNOLOGIES CORP\", \"cik\": \"0001181412\", \"evidence\": [{\"key\": \"revenue@CY2026Q2\", \"kind\": \"filing\", \"metric\": \"revenue\", \"label\": \"Revenue\", \"title\": \"Revenue, calendar Q2 2026\", \"value\": 7814000000, \"unit\": \"USD\", \"display\": \"$7.81B\", \"period\": \"CY2026Q2\", \"period_end\": \"2026-06-30\", \"form\": \"10-Q\", \"filed\": \"2026-08-04\", \"accession\": \"0001628280-26-052535\", \"concept\": \"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\", \"source\": \"SEC EDGAR, XBRL company facts\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\", \"api_url\": \"https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json\", \"fetched_at\": \"2026-10-18T07:47:53+00:00\", \"as_of\": \"2026-08-04\", \"statement\": \"SPACE EXPLORATION TECHNOLOGIES CORP revenue for calendar Q2 2026 (period ending 2026-06-30) was $7.81B, as reported in its 10-Q filed 2026-08-04.\"}, {\"key\": \"revenue@CY2025Q2\", \"kind\": \"filing\", \"metric\": \"revenue\", \"label\": \"Revenue\", \"title\": \"Revenue, calendar Q2 2025\", \"value\": 4071000000, \"unit\": \"USD\", \"display\": \"$4.07B\", \"period\": \"CY2025Q2\", \"period_end\": \"2025-06-30\", \"form\": \"10-Q\", \"filed\": \"2026-08-04\", \"accession\": \"0001628280-26-052535\", \"concept\": \"us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax\", \"source\": \"SEC EDGAR, XBRL company facts\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\", \"api_url\": \"https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json\", \"fetched_at\": \"2026-10-18T07:47:53+00:00\", \"as_of\": \"2026-08-04\", \"statement\": \"SPACE EXPLORATION TECHNOLOGIES CORP revenue for calendar Q2 2025 (period ending 2025-06-30) was $4.07B, as reported in its 10-Q filed 2026-08-04.\"}, {\"key\": \"revenue_yoy@CY2026Q2\", \"kind\": \"computed\", \"metric\": \"revenue_yoy\", \"label\": \"Revenue change from a year earlier\", \"title\": \"Revenue change from a year earlier, calendar Q2 2026\", \"value\": 91.94, \"unit\": \"%\", \"display\": \"91.9%\", \"period\": \"CY2026Q2\", \"derived_from\": [\"revenue@CY2026Q2\", \"revenue@CY2025Q2\"], \"source\": \"computed by lab from the items it names\", \"as_of\": \"2026-08-04\", \"fetched_at\": \"2026-10-18T07:47:53+00:00\", \"statement\": \"Revenue changed +91.9% from calendar Q2 2025 ($4.07B) to calendar Q2 2026 ($7.81B).\"}, {\"key\": \"cost_of_revenue@CY2026Q2\", \"kind\": \"filing\", \"metric\": \"cost_of_revenue\", \"label\": \"Cost of revenue\", \"title\": \"Cost of revenue, calendar Q2 2026\", \"value\": 3495000000, \"unit\": \"USD\", \"display\": \"$3.50B\", \"period\": \"CY2026Q2\", \"period_end\": \"2026-06-30\", \"form\": \"10-Q\", \"filed\": \"2026-08-04\", \"accession\": \"0001628280-26-052535\", \"concept\": \"us-gaap:CostOfRevenue\", \"source\": \"SEC EDGAR, XBRL company facts\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\", \"api_url\": \"https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json\", \"fetched_at\": \"2026-10-18T07:47:53+00:00\", \"as_of\": \"2026-08-04\", \"statement\": \"SPACE EXPLORATION TECHNOLOGIES CORP cost of revenue for calendar Q2 2026 (period ending 2026-06-30) was $3.50B, as reported in its 10-Q filed 2026-08-04.\"}, {\"key\": \"cost_of_revenue@CY2025Q2\", \"kind\": \"filing\", \"metric\": \"cost_of_revenue\", \"label\": \"Cost of revenue\", \"title\": \"Cost of revenue, calendar Q2 2025\", \"value\": 2282000000, \"unit\": \"USD\", \"display\": \"$2.28B\", \"period\": \"CY2025Q2\", \"period_end\": \"2025-06-30\", \"form\": \"10-Q\", \"filed\": \"2026-08-04\", \"accession\": \"0001628280-26-052535\", \"concept\": \"us-gaap:CostOfRevenue\", \"source\": \"SEC EDGAR, XBRL company facts\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\", \"api_url\": \"https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json\", \"fetched_at\": \"2026-10-18T07:47:53+00:00\", \"as_of\": \"2026-08-04\", \"statement\": \"SPACE EXPLORATION TECHNOLOGIES CORP cost of revenue for calendar Q2 2025 (period ending 2025-06-30) was $2.28B, as reported in its 10-Q filed 2026-08-04.\"}, {\"key\": \"cost_of_revenue_yoy@CY2026Q2\", \"kind\": \"computed\", \"metric\": \"cost_of_revenue_yoy\", \"label\": \"Cost of revenue change from a year earlier\", \"title\": \"Cost of revenue change from a year earlier, calendar Q2 2026\", \"value\": 53.16, \"unit\": \"%\", \"display\": \"53.2%\", \"period\": \"CY2026Q2\", \"derived_from\": [\"cost_of_revenue@CY2026Q2\", \"cost_of_revenue@CY2025Q2\"], \"source\": \"computed by lab from the items it names\", \"as_of\": \"2026-08-04\", \"fetched_at\": \"2026-10-18T07:47:53+00:00\", \"statement\": \"Cost of revenue changed +53.2% from calendar Q2 2025 ($2.28B) to calendar Q2 2026 ($3.50B).\"}, {\"key\": \"rd@CY2026Q2\", \"kind\": \"filing\", \"metric\": \"rd\", \"label\": \"Research and development\", \"title\": \"Research and development, calendar Q2 2026\", \"value\": 3548000000, \"unit\": \"USD\", \"display\": \"$3.55B\", \"period\": \"CY2026Q2\", \"period_end\": \"2026-06-30\", \"form\": \"10-Q\", \"filed\": \"2026-08-04\", \"accession\": \"0001628280-26-052535\", \"concept\": \"us-gaap:ResearchAndDevelopmentExpense\", \"source\": \"SEC EDGAR, XBRL company facts\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\", \"api_url\": \"https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json\", \"fetched_at\": \"2026-10-18T07:47:53+00:00\", \"as_of\": \"2026-08-04\", \"statement\": \"SPACE EXPLORATION TECHNOLOGIES CORP research and development for calendar Q2 2026 (period ending 2026-06-30) was $3.55B, as reported in its 10-Q filed 2026-08-04.\"}, {\"key\": \"rd@CY2025Q2\", \"kind\": \"filing\", \"metric\": \"rd\", \"label\": \"Research and development\", \"title\": \"Research and development, calendar Q2 2025\", \"value\": 1958000000, \"unit\": \"USD\", \"display\": \"$1.96B\", \"period\": \"CY2025Q2\", \"period_end\": \"2025-06-30\", \"form\": \"10-Q\", \"filed\": \"2026-08-04\", \"accession\": \"0001628280-26-052535\", \"concept\": \"us-gaap:ResearchAndDevelopmentExpense\", \"source\": \"SEC EDGAR, XBRL company facts\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\", \"api_url\": \"https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json\", \"fetched_at\": \"2026-10-18T07:47:53+00:00\", \"as_of\": \"2026-08-04\", \"statement\": \"SPACE EXPLORATION TECHNOLOGIES CORP research and development for calendar Q2 2025 (period ending 2025-06-30) was $1.96B, as reported in its 10-Q filed 2026-08-04.\"}, {\"key\": \"rd_yoy@CY2026Q2\", \"kind\": \"computed\", \"metric\": \"rd_yoy\", \"label\": \"Research and development change from a year earlier\", \"title\": \"Research and development change from a year earlier, calendar Q2 2026\", \"value\": 81.21, \"unit\": \"%\", \"display\": \"81.2%\", \"period\": \"CY2026Q2\", \"derived_from\": [\"rd@CY2026Q2\", \"rd@CY2025Q2\"], \"source\": \"computed by lab from the items it names\", \"as_of\": \"2026-08-04\", \"fetched_at\": \"2026-10-18T07:47:53+00:00\", \"statement\": \"Research and development changed +81.2% from calendar Q2 2025 ($1.96B) to calendar Q2 2026 ($3.55B).\"}, {\"key\": \"operating_income@CY2026Q2\", \"kind\": \"filing\", \"metric\": \"operating_income\", \"label\": \"Operating income\", \"title\": \"Operating income, calendar Q2 2026\", \"value\": -143000000, \"unit\": \"USD\", \"display\": \"$-143.0M\", \"period\": \"CY2026Q2\", \"period_end\": \"2026-06-30\", \"form\": \"10-Q\", \"filed\": \"2026-08-04\", \"accession\": \"0001628280-26-052535\", \"concept\": \"us-gaap:OperatingIncomeLoss\", \"source\": \"SEC EDGAR, XBRL company facts\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\", \"api_url\": \"https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json\", \"fetched_at\": \"2026-10-18T07:47:53+00:00\", \"as_of\": \"2026-08-04\", \"statement\": \"SPACE EXPLORATION TECHNOLOGIES CORP operating income for calendar Q2 2026 (period ending 2026-06-30) was $-143.0M, as reported in its 10-Q filed 2026-08-04.\"}, {\"key\": \"operating_income@CY2025Q2\", \"kind\": \"filing\", \"metric\": \"operating_income\", \"label\": \"Operating income\", \"title\": \"Operating income, calendar Q2 2025\", \"value\": -970000000, \"unit\": \"USD\", \"display\": \"$-970.0M\", \"period\": \"CY2025Q2\", \"period_end\": \"2025-06-30\", \"form\": \"10-Q\", \"filed\": \"2026-08-04\", \"accession\": \"0001628280-26-052535\", \"concept\": \"us-gaap:OperatingIncomeLoss\", \"source\": \"SEC EDGAR, XBRL company facts\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\", \"api_url\": \"https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json\", \"fetched_at\": \"2026-10-18T07:47:53+00:00\", \"as_of\": \"2026-08-04\", \"statement\": \"SPACE EXPLORATION TECHNOLOGIES CORP operating income for calendar Q2 2025 (period ending 2025-06-30) was $-970.0M, as reported in its 10-Q filed 2026-08-04.\"}, {\"key\": \"operating_income_yoy@CY2026Q2\", \"kind\": \"computed\", \"metric\": \"operating_income_yoy\", \"label\": \"Operating income change from a year earlier\", \"title\": \"Operating income change from a year earlier, calendar Q2 2026\", \"value\": 85.26, \"unit\": \"%\", \"display\": \"85.3%\", \"period\": \"CY2026Q2\", \"derived_from\": [\"operating_income@CY2026Q2\", \"operating_income@CY2025Q2\"], \"source\": \"computed by lab from the items it names\", \"as_of\": \"2026-08-04\", \"fetched_at\": \"2026-10-18T07:47:53+00:00\", \"statement\": \"Operating income changed +85.3% from calendar Q2 2025 ($-970.0M) to calendar Q2 2026 ($-143.0M).\"}, {\"key\": \"net_income@CY2026Q2\", \"kind\": \"filing\", \"metric\": \"net_income\", \"label\": \"Net income\", \"title\": \"Net income, calendar Q2 2026\", \"value\": -541000000, \"unit\": \"USD\", \"display\": \"$-541.0M\", \"period\": \"CY2026Q2\", \"period_end\": \"2026-06-30\", \"form\": \"10-Q\", \"filed\": \"2026-08-04\", \"accession\": \"0001628280-26-052535\", \"concept\": \"us-gaap:NetIncomeLoss\", \"source\": \"SEC EDGAR, XBRL company facts\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\", \"api_url\": \"https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json\", \"fetched_at\": \"2026-10-18T07:47:53+00:00\", \"as_of\": \"2026-08-04\", \"statement\": \"SPACE EXPLORATION TECHNOLOGIES CORP net income for calendar Q2 2026 (period ending 2026-06-30) was $-541.0M, as reported in its 10-Q filed 2026-08-04.\"}, {\"key\": \"net_income@CY2025Q2\", \"kind\": \"filing\", \"metric\": \"net_income\", \"label\": \"Net income\", \"title\": \"Net income, calendar Q2 2025\", \"value\": -1008000000, \"unit\": \"USD\", \"display\": \"$-1.01B\", \"period\": \"CY2025Q2\", \"period_end\": \"2025-06-30\", \"form\": \"10-Q\", \"filed\": \"2026-08-04\", \"accession\": \"0001628280-26-052535\", \"concept\": \"us-gaap:NetIncomeLoss\", \"source\": \"SEC EDGAR, XBRL company facts\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\", \"api_url\": \"https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json\", \"fetched_at\": \"2026-10-18T07:47:53+00:00\", \"as_of\": \"2026-08-04\", \"statement\": \"SPACE EXPLORATION TECHNOLOGIES CORP net income for calendar Q2 2025 (period ending 2025-06-30) was $-1.01B, as reported in its 10-Q filed 2026-08-04.\"}, {\"key\": \"net_income_yoy@CY2026Q2\", \"kind\": \"computed\", \"metric\": \"net_income_yoy\", \"label\": \"Net income change from a year earlier\", \"title\": \"Net income change from a year earlier, calendar Q2 2026\", \"value\": 46.33, \"unit\": \"%\", \"display\": \"46.3%\", \"period\": \"CY2026Q2\", \"derived_from\": [\"net_income@CY2026Q2\", \"net_income@CY2025Q2\"], \"source\": \"computed by lab from the items it names\", \"as_of\": \"2026-08-04\", \"fetched_at\": \"2026-10-18T07:47:53+00:00\", \"statement\": \"Net income changed +46.3% from calendar Q2 2025 ($-1.01B) to calendar Q2 2026 ($-541.0M).\"}, {\"key\": \"eps_diluted@CY2026Q2\", \"kind\": \"filing\", \"metric\": \"eps_diluted\", \"label\": \"Diluted EPS\", \"title\": \"Diluted EPS, calendar Q2 2026\", \"value\": -0.09, \"unit\": \"USD/shares\", \"display\": \"$-0.09\", \"period\": \"CY2026Q2\", \"period_end\": \"2026-06-30\", \"form\": \"10-Q\", \"filed\": \"2026-08-04\", \"accession\": \"0001628280-26-052535\", \"concept\": \"us-gaap:EarningsPerShareDiluted\", \"source\": \"SEC EDGAR, XBRL company facts\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\", \"api_url\": \"https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json\", \"fetched_at\": \"2026-10-18T07:47:53+00:00\", \"as_of\": \"2026-08-04\", \"statement\": \"SPACE EXPLORATION TECHNOLOGIES CORP diluted eps for calendar Q2 2026 (period ending 2026-06-30) was $-0.09, as reported in its 10-Q filed 2026-08-04.\"}, {\"key\": \"eps_diluted@CY2025Q2\", \"kind\": \"filing\", \"metric\": \"eps_diluted\", \"label\": \"Diluted EPS\", \"title\": \"Diluted EPS, calendar Q2 2025\", \"value\": -0.34, \"unit\": \"USD/shares\", \"display\": \"$-0.34\", \"period\": \"CY2025Q2\", \"period_end\": \"2025-06-30\", \"form\": \"10-Q\", \"filed\": \"2026-08-04\", \"accession\": \"0001628280-26-052535\", \"concept\": \"us-gaap:EarningsPerShareDiluted\", \"source\": \"SEC EDGAR, XBRL company facts\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\", \"api_url\": \"https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json\", \"fetched_at\": \"2026-10-18T07:47:53+00:00\", \"as_of\": \"2026-08-04\", \"statement\": \"SPACE EXPLORATION TECHNOLOGIES CORP diluted eps for calendar Q2 2025 (period ending 2025-06-30) was $-0.34, as reported in its 10-Q filed 2026-08-04.\"}, {\"key\": \"eps_diluted_yoy@CY2026Q2\", \"kind\": \"computed\", \"metric\": \"eps_diluted_yoy\", \"label\": \"Diluted EPS change from a year earlier\", \"title\": \"Diluted EPS change from a year earlier, calendar Q2 2026\", \"value\": 73.53, \"unit\": \"%\", \"display\": \"73.5%\", \"period\": \"CY2026Q2\", \"derived_from\": [\"eps_diluted@CY2026Q2\", \"eps_diluted@CY2025Q2\"], \"source\": \"computed by lab from the items it names\", \"as_of\": \"2026-08-04\", \"fetched_at\": \"2026-10-18T07:47:53+00:00\", \"statement\": \"Diluted EPS changed +73.5% from calendar Q2 2025 ($-0.34) to calendar Q2 2026 ($-0.09).\"}, {\"key\": \"cash@CY2026Q2I\", \"kind\": \"filing\", \"metric\": \"cash\", \"label\": \"Cash and equivalents\", \"title\": \"Cash and equivalents, calendar Q2 2026 (end)\", \"value\": 93522000000, \"unit\": \"USD\", \"display\": \"$93.52B\", \"period\": \"CY2026Q2I\", \"period_end\": \"2026-06-30\", \"form\": \"10-Q\", \"filed\": \"2026-08-04\", \"accession\": \"0001628280-26-052535\", \"concept\": \"us-gaap:CashAndCashEquivalentsAtCarryingValue\", \"source\": \"SEC EDGAR, XBRL company facts\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\", \"api_url\": \"https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json\", \"fetched_at\": \"2026-10-18T07:47:53+00:00\", \"as_of\": \"2026-08-04\", \"statement\": \"SPACE EXPLORATION TECHNOLOGIES CORP cash and equivalents for calendar Q2 2026 (end) (period ending 2026-06-30) was $93.52B, as reported in its 10-Q filed 2026-08-04.\"}, {\"key\": \"assets@CY2026Q2I\", \"kind\": \"filing\", \"metric\": \"assets\", \"label\": \"Total assets\", \"title\": \"Total assets, calendar Q2 2026 (end)\", \"value\": 192770000000, \"unit\": \"USD\", \"display\": \"$192.77B\", \"period\": \"CY2026Q2I\", \"period_end\": \"2026-06-30\", \"form\": \"10-Q\", \"filed\": \"2026-08-04\", \"accession\": \"0001628280-26-052535\", \"concept\": \"us-gaap:Assets\", \"source\": \"SEC EDGAR, XBRL company facts\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\", \"api_url\": \"https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json\", \"fetched_at\": \"2026-10-18T07:47:53+00:00\", \"as_of\": \"2026-08-04\", \"statement\": \"SPACE EXPLORATION TECHNOLOGIES CORP total assets for calendar Q2 2026 (end) (period ending 2026-06-30) was $192.77B, as reported in its 10-Q filed 2026-08-04.\"}, {\"key\": \"liabilities@CY2026Q2I\", \"kind\": \"filing\", \"metric\": \"liabilities\", \"label\": \"Total liabilities\", \"title\": \"Total liabilities, calendar Q2 2026 (end)\", \"value\": 65546000000, \"unit\": \"USD\", \"display\": \"$65.55B\", \"period\": \"CY2026Q2I\", \"period_end\": \"2026-06-30\", \"form\": \"10-Q\", \"filed\": \"2026-08-04\", \"accession\": \"0001628280-26-052535\", \"concept\": \"us-gaap:Liabilities\", \"source\": \"SEC EDGAR, XBRL company facts\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\", \"api_url\": \"https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json\", \"fetched_at\": \"2026-10-18T07:47:53+00:00\", \"as_of\": \"2026-08-04\", \"statement\": \"SPACE EXPLORATION TECHNOLOGIES CORP total liabilities for calendar Q2 2026 (end) (period ending 2026-06-30) was $65.55B, as reported in its 10-Q filed 2026-08-04.\"}, {\"key\": \"current_assets@CY2026Q2I\", \"kind\": \"filing\", \"metric\": \"current_assets\", \"label\": \"Current assets\", \"title\": \"Current assets, calendar Q2 2026 (end)\", \"value\": 108047000000, \"unit\": \"USD\", \"display\": \"$108.05B\", \"period\": \"CY2026Q2I\", \"period_end\": \"2026-06-30\", \"form\": \"10-Q\", \"filed\": \"2026-08-04\", \"accession\": \"0001628280-26-052535\", \"concept\": \"us-gaap:AssetsCurrent\", \"source\": \"SEC EDGAR, XBRL company facts\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\", \"api_url\": \"https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json\", \"fetched_at\": \"2026-10-18T07:47:53+00:00\", \"as_of\": \"2026-08-04\", \"statement\": \"SPACE EXPLORATION TECHNOLOGIES CORP current assets for calendar Q2 2026 (end) (period ending 2026-06-30) was $108.05B, as reported in its 10-Q filed 2026-08-04.\"}, {\"key\": \"current_liabilities@CY2026Q2I\", \"kind\": \"filing\", \"metric\": \"current_liabilities\", \"label\": \"Current liabilities\", \"title\": \"Current liabilities, calendar Q2 2026 (end)\", \"value\": 21122000000, \"unit\": \"USD\", \"display\": \"$21.12B\", \"period\": \"CY2026Q2I\", \"period_end\": \"2026-06-30\", \"form\": \"10-Q\", \"filed\": \"2026-08-04\", \"accession\": \"0001628280-26-052535\", \"concept\": \"us-gaap:LiabilitiesCurrent\", \"source\": \"SEC EDGAR, XBRL company facts\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\", \"api_url\": \"https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json\", \"fetched_at\": \"2026-10-18T07:47:53+00:00\", \"as_of\": \"2026-08-04\", \"statement\": \"SPACE EXPLORATION TECHNOLOGIES CORP current liabilities for calendar Q2 2026 (end) (period ending 2026-06-30) was $21.12B, as reported in its 10-Q filed 2026-08-04.\"}, {\"key\": \"retained_earnings@CY2026Q2I\", \"kind\": \"filing\", \"metric\": \"retained_earnings\", \"label\": \"Retained earnings\", \"title\": \"Retained earnings, calendar Q2 2026 (end)\", \"value\": -41852000000, \"unit\": \"USD\", \"display\": \"$-41.85B\", \"period\": \"CY2026Q2I\", \"period_end\": \"2026-06-30\", \"form\": \"10-Q\", \"filed\": \"2026-08-04\", \"accession\": \"0001628280-26-052535\", \"concept\": \"us-gaap:RetainedEarningsAccumulatedDeficit\", \"source\": \"SEC EDGAR, XBRL company facts\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\", \"api_url\": \"https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json\", \"fetched_at\": \"2026-10-18T07:47:53+00:00\", \"as_of\": \"2026-08-04\", \"statement\": \"SPACE EXPLORATION TECHNOLOGIES CORP retained earnings for calendar Q2 2026 (end) (period ending 2026-06-30) was $-41.85B, as reported in its 10-Q filed 2026-08-04.\"}, {\"key\": \"equity@CY2026Q2I\", \"kind\": \"filing\", \"metric\": \"equity\", \"label\": \"Stockholders' equity\", \"title\": \"Stockholders' equity, calendar Q2 2026 (end)\", \"value\": 127224000000, \"unit\": \"USD\", \"display\": \"$127.22B\", \"period\": \"CY2026Q2I\", \"period_end\": \"2026-06-30\", \"form\": \"10-Q\", \"filed\": \"2026-08-04\", \"accession\": \"0001628280-26-052535\", \"concept\": \"us-gaap:StockholdersEquity\", \"source\": \"SEC EDGAR, XBRL company facts\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\", \"api_url\": \"https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json\", \"fetched_at\": \"2026-10-18T07:47:53+00:00\", \"as_of\": \"2026-08-04\", \"statement\": \"SPACE EXPLORATION TECHNOLOGIES CORP stockholders' equity for calendar Q2 2026 (end) (period ending 2026-06-30) was $127.22B, as reported in its 10-Q filed 2026-08-04.\"}, {\"key\": \"equity@CY2025Q2I\", \"kind\": \"filing\", \"metric\": \"equity\", \"label\": \"Stockholders' equity\", \"title\": \"Stockholders' equity, calendar Q2 2025 (end)\", \"value\": 5217000000, \"unit\": \"USD\", \"display\": \"$5.22B\", \"period\": \"CY2025Q2I\", \"period_end\": \"2025-06-30\", \"form\": \"10-Q\", \"filed\": \"2026-08-04\", \"accession\": \"0001628280-26-052535\", \"concept\": \"us-gaap:StockholdersEquity\", \"source\": \"SEC EDGAR, XBRL company facts\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\", \"api_url\": \"https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json\", \"fetched_at\": \"2026-10-18T07:47:53+00:00\", \"as_of\": \"2026-08-04\", \"statement\": \"SPACE EXPLORATION TECHNOLOGIES CORP stockholders' equity for calendar Q2 2025 (end) (period ending 2025-06-30) was $5.22B, as reported in its 10-Q filed 2026-08-04.\"}, {\"key\": \"equity_yoy@CY2026Q2I\", \"kind\": \"computed\", \"metric\": \"equity_yoy\", \"label\": \"Stockholders' equity change from a year earlier\", \"title\": \"Stockholders' equity change from a year earlier, calendar Q2 2026 (end)\", \"value\": 2338.64, \"unit\": \"%\", \"display\": \"2338.6%\", \"period\": \"CY2026Q2I\", \"derived_from\": [\"equity@CY2026Q2I\", \"equity@CY2025Q2I\"], \"source\": \"computed by lab from the items it names\", \"as_of\": \"2026-08-04\", \"fetched_at\": \"2026-10-18T07:47:53+00:00\", \"statement\": \"Stockholders' equity changed +2338.6% from calendar Q2 2025 (end) ($5.22B) to calendar Q2 2026 (end) ($127.22B).\"}, {\"key\": \"long_term_debt@CY2026Q2I\", \"kind\": \"filing\", \"metric\": \"long_term_debt\", \"label\": \"Long-term debt\", \"title\": \"Long-term debt, calendar Q2 2026 (end)\", \"value\": 38285000000, \"unit\": \"USD\", \"display\": \"$38.28B\", \"period\": \"CY2026Q2I\", \"period_end\": \"2026-06-30\", \"form\": \"10-Q\", \"filed\": \"2026-08-04\", \"accession\": \"0001628280-26-052535\", \"concept\": \"us-gaap:LongTermDebt\", \"source\": \"SEC EDGAR, XBRL company facts\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm\", \"api_url\": \"https://data.sec.gov/api/xbrl/companyfacts/CIK0001181412.json\", \"fetched_at\": \"2026-10-18T07:47:53+00:00\", \"as_of\": \"2026-08-04\", \"statement\": \"SPACE EXPLORATION TECHNOLOGIES CORP long-term debt for calendar Q2 2026 (end) (period ending 2026-06-30) was $38.28B, as reported in its 10-Q filed 2026-08-04.\"}, {\"key\": \"operating_margin@CY2026Q2\", \"kind\": \"computed\", \"metric\": \"operating_margin\", \"label\": \"Operating margin\", \"title\": \"Operating margin, calendar Q2 2026\", \"value\": -1.83, \"unit\": \"%\", \"display\": \"-1.8%\", \"period\": \"CY2026Q2\", \"derived_from\": [\"operating_income@CY2026Q2\", \"revenue@CY2026Q2\"], \"source\": \"computed by lab from the items it names\", \"as_of\": \"2026-08-04\", \"fetched_at\": \"2026-10-18T07:47:53+00:00\", \"statement\": \"Operating margin for calendar Q2 2026 was -1.8% ($-143.0M of $7.81B revenue).\"}, {\"key\": \"net_margin@CY2026Q2\", \"kind\": \"computed\", \"metric\": \"net_margin\", \"label\": \"Net margin\", \"title\": \"Net margin, calendar Q2 2026\", \"value\": -6.92, \"unit\": \"%\", \"display\": \"-6.9%\", \"period\": \"CY2026Q2\", \"derived_from\": [\"net_income@CY2026Q2\", \"revenue@CY2026Q2\"], \"source\": \"computed by lab from the items it names\", \"as_of\": \"2026-08-04\", \"fetched_at\": \"2026-10-18T07:47:53+00:00\", \"statement\": \"Net margin for calendar Q2 2026 was -6.9% ($-541.0M of $7.81B revenue).\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261018T074740-388fa8/step/01a14dfb-3c1a-7110-a21f-70b114746336> ;
+    provvoc:digest "sha256:fc492b2077ad9814694919d88467ada87a981f8e7a11a8f56b16bac165d01022" .
+

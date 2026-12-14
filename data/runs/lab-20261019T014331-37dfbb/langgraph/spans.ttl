@@ -1,0 +1,592 @@
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix provvoc: <https://w3id.org/prov-voc#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/entity/0x4d3a9f0aa87f5319-output> a provvoc:Message ;
+    rdfs:label "model output" ;
+    prov:value "[{\"role\": \"assistant\", \"parts\": [{\"content\": \"The Altman Z'' score does not apply to ETH: the tool could not compute it because the SEC filing data lacked the required inputs (current assets, current liabilities, retained earnings, equity, and trailing-twelve-month operating income). Without those, no score, zone, or driving component can be reported, and I won't estimate any numbers the tool didn't return.\", \"type\": \"text\"}], \"finish_reason\": \"stop\", \"name\": null}]" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x4d3a9f0aa87f5319> .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/entity/0xeec5b911b809f006-output> a provvoc:Message ;
+    rdfs:label "model output" ;
+    prov:value "[{\"role\": \"assistant\", \"parts\": [{\"content\": \"Growth: Grayscale Ethereum Staking Mini ETF (ETH) has no revenue figures in the data, but total assets were $1.35B at 2026-06-30, up 1.4% from $1.33B a year earlier, and 88.0M shares were outstanding on 2026-08-03. Margins: The tools returned no margin data, and net income was -$459.1M in Q2 2026 (against +$328.6M in Q2 2025, a -239.7% change) and -$681.1M in Q1 2026, which leaves trailing-twelve-month net income at -$1.07B. Cash flow and balance sheet: Operating cash flow for FY2025 was -$928.4M, and no free cash flow figure was returned. Total liabilities were only $2,000 at 2026-06-30 (zero a year earlier), so the balance sheet has essentially no liabilities against $1.35B of assets. Recent filings: The latest are the 10-Q filed 2026-08-07 and an 8-K filed the same day under Items 1.01 (entry into a material agreement) and 9.01. Earlier 8-Ks include one under Item 5.02 (officer or director changes) on 2026-07-02 and one under Item 8.01 on 2026-07-17. The tool results don't describe what the agreement or the Item 5.02 change involved.\", \"type\": \"text\"}], \"finish_reason\": \"stop\", \"name\": null}]" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xeec5b911b809f006> .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x021c2099ebbe8e8a> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource.enqueue_event" ;
+    prov:endedAtTime "2026-10-19T01:44:03.213626+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:44:03.213589+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xf46a5474e7b14b96> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x035b14e1023c9cfc> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource.dequeue_event" ;
+    prov:endedAtTime "2026-10-19T01:44:03.207362+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:43:44.025627+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xf46a5474e7b14b96> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x08338ec0da7dfb00> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource._deliver_to_sink" ;
+    prov:endedAtTime "2026-10-19T01:43:44.019039+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:43:44.018996+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xa7ad82dab17849cb> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x13e1158fbf870744> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource._deliver_to_sink" ;
+    prov:endedAtTime "2026-10-19T01:43:44.021145+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:43:44.021129+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x9b35ae599ed4f0c0> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x1422a8f8982a7a6e> a provvoc:Step ;
+    rdfs:label "a2a.server.tasks.task_manager.append_artifact_to_task" ;
+    prov:endedAtTime "2026-10-19T01:44:03.211888+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:44:03.211814+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xf46a5474e7b14b96> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x167f868b97b88dd7> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource.enqueue_event" ;
+    prov:endedAtTime "2026-10-19T01:44:03.197765+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:44:03.197734+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xf46a5474e7b14b96> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x1d7f8977ef12b9d5> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource._deliver_to_sink" ;
+    prov:endedAtTime "2026-10-19T01:44:03.244225+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:44:03.244189+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xa7ad82dab17849cb> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x215921e142301ef6> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource.task_done" ;
+    prov:endedAtTime "2026-10-19T01:44:03.272076+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:44:03.272051+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xf46a5474e7b14b96> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x358742ec2ea1d8c7> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource.dequeue_event" ;
+    prov:endedAtTime "2026-10-19T01:43:44.023453+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:43:44.020984+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xf46a5474e7b14b96> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x3d65a5bc2f19680f> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource._deliver_to_sink" ;
+    prov:endedAtTime "2026-10-19T01:43:44.021421+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:43:44.021408+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xa7ad82dab17849cb> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x409223dfaa76d534> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource.task_done" ;
+    prov:endedAtTime "2026-10-19T01:43:44.019808+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:43:44.019791+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xf46a5474e7b14b96> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x413a27a1ea4a96d1> a provvoc:Step ;
+    rdfs:label "a2a.server.request_handlers.default_request_handler_v2.DefaultRequestHandlerV2._validate_task_id_match" ;
+    prov:endedAtTime "2026-10-19T01:44:03.245872+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:44:03.245852+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xec79743c9312f57d> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x4a43914ee010545f> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource.enqueue_event" ;
+    prov:endedAtTime "2026-10-19T01:44:03.194933+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:44:03.194904+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xf46a5474e7b14b96> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x4e6ec27d7654d080> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource.tap" ;
+    prov:endedAtTime "2026-10-19T01:43:43.991233+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:43:43.991205+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xec79743c9312f57d> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x530192b93b07c9ea> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource._deliver_to_sink" ;
+    prov:endedAtTime "2026-10-19T01:43:44.020304+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:43:44.020283+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xa7ad82dab17849cb> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x5531dfa9b6b00cfd> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource._deliver_to_sink" ;
+    prov:endedAtTime "2026-10-19T01:44:03.201607+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:44:03.201569+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xa7ad82dab17849cb> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x57d4f6336cacb8d2> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource.enqueue_event" ;
+    prov:endedAtTime "2026-10-19T01:43:43.991630+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:43:43.991611+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xf46a5474e7b14b96> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x58e5b367f7a5780b> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource._deliver_to_sink" ;
+    prov:endedAtTime "2026-10-19T01:43:44.025809+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:43:44.025791+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x9b35ae599ed4f0c0> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x5bae1ad8129176c5> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource.enqueue_event" ;
+    prov:endedAtTime "2026-10-19T01:44:03.190550+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:44:03.190503+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xf46a5474e7b14b96> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x5da65ed05e401c8c> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource.dequeue_event" ;
+    prov:endedAtTime "2026-10-19T01:44:03.266552+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:44:03.238881+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xf46a5474e7b14b96> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x65be90e26428000c> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource._deliver_to_sink" ;
+    prov:endedAtTime "2026-10-19T01:43:44.020122+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:43:44.020101+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x9b35ae599ed4f0c0> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x69ed8d07ac5dda81> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource.enqueue_event" ;
+    prov:endedAtTime "2026-10-19T01:43:44.024282+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:43:44.024266+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xf46a5474e7b14b96> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x6c77ebdb75d3878e> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource.close" ;
+    prov:endedAtTime "2026-10-19T01:44:03.302568+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:44:03.302516+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xf46a5474e7b14b96> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x7015448b257b66f3> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource._join_incoming_queue" ;
+    prov:endedAtTime "2026-10-19T01:44:03.280923+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:44:03.239225+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x94bdd140433ed7eb> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x71ebac0e95c6b87d> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource.remove_sink" ;
+    prov:endedAtTime "2026-10-19T01:44:03.277927+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:44:03.277908+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xec79743c9312f57d> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x767882c104c14ee6> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource.task_done" ;
+    prov:endedAtTime "2026-10-19T01:43:44.024802+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:43:44.024728+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xf46a5474e7b14b96> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x802dd1e9e5371ed6> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource.enqueue_event" ;
+    prov:endedAtTime "2026-10-19T01:44:03.269178+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:44:03.269148+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xf46a5474e7b14b96> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x86469ec8555268a3> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource._deliver_to_sink" ;
+    prov:endedAtTime "2026-10-19T01:44:03.239389+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:44:03.239355+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x9b35ae599ed4f0c0> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x9879901febeec48e> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource._deliver_to_sink" ;
+    prov:endedAtTime "2026-10-19T01:44:03.220853+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:44:03.220822+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xa7ad82dab17849cb> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x990f1ef72624f095> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource._join_incoming_queue" ;
+    prov:endedAtTime "2026-10-19T01:44:03.310196+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:44:03.309328+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x8cb01ec0ceb670e5> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x9d8d5191bd79e518> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource.dequeue_event" ;
+    prov:endedAtTime "2026-10-19T01:44:03.223501+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:44:03.218726+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xf46a5474e7b14b96> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x9e8809b1701f3bb3> a provvoc:Step ;
+    rdfs:label "a2a.server.routes.jsonrpc_dispatcher.JsonRpcDispatcher._create_response" ;
+    prov:endedAtTime "2026-10-19T01:44:03.259487+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:44:03.259259+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xcf8a729548db17de> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xb59ec86fcc6ac16b> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource.remove_sink" ;
+    prov:endedAtTime "2026-10-19T01:44:03.282230+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:44:03.282215+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x94bdd140433ed7eb> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xbb15d8ed5cc8e1e5> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource.enqueue_event" ;
+    prov:endedAtTime "2026-10-19T01:43:44.019597+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:43:44.019574+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xf46a5474e7b14b96> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xc0f79125e65f76c1> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource.dequeue_event" ;
+    prov:endedAtTime "2026-10-19T01:43:44.019345+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:43:44.017148+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xf46a5474e7b14b96> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xc1d3bad433770ca5> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource._deliver_to_sink" ;
+    prov:endedAtTime "2026-10-19T01:44:03.219397+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:44:03.219268+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x9b35ae599ed4f0c0> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xc346644e662999aa> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource.task_done" ;
+    prov:endedAtTime "2026-10-19T01:43:44.020856+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:43:44.020846+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xf46a5474e7b14b96> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xd01b3a3c07782a93> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource.enqueue_event" ;
+    prov:endedAtTime "2026-10-19T01:44:03.229617+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:44:03.229586+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xf46a5474e7b14b96> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xd89c5bc922bee439> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource.task_done" ;
+    prov:endedAtTime "2026-10-19T01:44:03.217868+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:44:03.217810+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xf46a5474e7b14b96> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xdf99cc2390ee4e4c> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource.dequeue_event" ;
+    prov:endedAtTime "2026-10-19T01:44:03.301387+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:44:03.272577+00:00"^^xsd:dateTime ;
+    provvoc:errorType "asyncio.queues.QueueShutDown" ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xf46a5474e7b14b96> ;
+    provvoc:status "failed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xe08f4537e168a0bf> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource.dequeue_event" ;
+    prov:endedAtTime "2026-10-19T01:43:44.020471+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:43:44.019941+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xf46a5474e7b14b96> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xe48dc4ea466e98f4> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource.enqueue_event" ;
+    prov:endedAtTime "2026-10-19T01:43:43.991855+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:43:43.991842+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xf46a5474e7b14b96> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xeace6544dc34c9d7> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource.task_done" ;
+    prov:endedAtTime "2026-10-19T01:44:03.231890+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:44:03.231865+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xf46a5474e7b14b96> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xecbc6f95428babdf> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource.enqueue_event" ;
+    prov:endedAtTime "2026-10-19T01:43:43.992061+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:43:43.992049+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xf46a5474e7b14b96> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xf4f68251774ceb86> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource.enqueue_event" ;
+    prov:endedAtTime "2026-10-19T01:43:44.020726+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:43:44.020710+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xf46a5474e7b14b96> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xfb1865bce3c3e18f> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource._deliver_to_sink" ;
+    prov:endedAtTime "2026-10-19T01:44:03.280288+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:44:03.280270+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x9b35ae599ed4f0c0> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/entity/0x00addba2f0a108d1-arguments> a prov:Entity ;
+    rdfs:label "get_recent_filings arguments" ;
+    prov:value "{\"ticker\":\"ETH\"}" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/entity/0x00addba2f0a108d1-result> a prov:Entity ;
+    rdfs:label "get_recent_filings result" ;
+    prov:value "{\"ticker\": \"ETH\", \"company\": \"Grayscale Ethereum Staking Mini ETF\", \"filings\": [{\"key\": \"filing@0002020455-26-000016\", \"kind\": \"filing\", \"metric\": \"filing\", \"label\": \"10-Q filing\", \"title\": \"10-Q filed 2026-08-07\", \"form\": \"10-Q\", \"filed\": \"2026-08-07\", \"accession\": \"0002020455-26-000016\", \"period\": \"2026-06-30\", \"source\": \"SEC EDGAR, filing index\", \"url\": \"https://www.sec.gov/Archives/edgar/data/2020455/000202045526000016/eth-20260630.htm\", \"api_url\": \"https://data.sec.gov/submissions/CIK0002020455.json\", \"fetched_at\": \"2026-10-18T21:50:18+00:00\", \"as_of\": \"2026-08-07\", \"items\": \"\", \"subject\": \"Grayscale Ethereum Staking Mini ETF\", \"statement\": \"Grayscale Ethereum Staking Mini ETF filed a 10-Q on 2026-08-07.\"}, {\"key\": \"filing@0001193125-26-339266\", \"kind\": \"filing\", \"metric\": \"filing\", \"label\": \"8-K filing\", \"title\": \"8-K filed 2026-08-07 (items 1.01,9.01)\", \"form\": \"8-K\", \"filed\": \"2026-08-07\", \"accession\": \"0001193125-26-339266\", \"period\": \"2026-08-06\", \"source\": \"SEC EDGAR, filing index\", \"url\": \"https://www.sec.gov/Archives/edgar/data/2020455/000119312526339266/eth-20260806.htm\", \"api_url\": \"https://data.sec.gov/submissions/CIK0002020455.json\", \"fetched_at\": \"2026-10-18T21:50:18+00:00\", \"as_of\": \"2026-08-07\", \"items\": \"1.01,9.01\", \"subject\": \"Grayscale Ethereum Staking Mini ETF\", \"statement\": \"Grayscale Ethereum Staking Mini ETF filed a 8-K on 2026-08-07 covering items 1.01,9.01.\"}, {\"key\": \"filing@0002020455-26-000010\", \"kind\": \"filing\", \"metric\": \"filing\", \"label\": \"8-K filing\", \"title\": \"8-K filed 2026-07-17 (items 8.01,9.01)\", \"form\": \"8-K\", \"filed\": \"2026-07-17\", \"accession\": \"0002020455-26-000010\", \"period\": \"2026-07-17\", \"source\": \"SEC EDGAR, filing index\", \"url\": \"https://www.sec.gov/Archives/edgar/data/2020455/000202045526000010/eth-20260717.htm\", \"api_url\": \"https://data.sec.gov/submissions/CIK0002020455.json\", \"fetched_at\": \"2026-10-18T21:50:18+00:00\", \"as_of\": \"2026-07-17\", \"items\": \"8.01,9.01\", \"subject\": \"Grayscale Ethereum Staking Mini ETF\", \"statement\": \"Grayscale Ethereum Staking Mini ETF filed a 8-K on 2026-07-17 covering items 8.01,9.01.\"}, {\"key\": \"filing@0002020455-26-000005\", \"kind\": \"filing\", \"metric\": \"filing\", \"label\": \"8-K filing\", \"title\": \"8-K filed 2026-07-02 (items 5.02)\", \"form\": \"8-K\", \"filed\": \"2026-07-02\", \"accession\": \"0002020455-26-000005\", \"period\": \"2026-06-26\", \"source\": \"SEC EDGAR, filing index\", \"url\": \"https://www.sec.gov/Archives/edgar/data/2020455/000202045526000005/eth-20260626.htm\", \"api_url\": \"https://data.sec.gov/submissions/CIK0002020455.json\", \"fetched_at\": \"2026-10-18T21:50:18+00:00\", \"as_of\": \"2026-07-02\", \"items\": \"5.02\", \"subject\": \"Grayscale Ethereum Staking Mini ETF\", \"statement\": \"Grayscale Ethereum Staking Mini ETF filed a 8-K on 2026-07-02 covering items 5.02.\"}, {\"key\": \"filing@0001193125-26-214599\", \"kind\": \"filing\", \"metric\": \"filing\", \"label\": \"10-Q filing\", \"title\": \"10-Q filed 2026-05-08\", \"form\": \"10-Q\", \"filed\": \"2026-05-08\", \"accession\": \"0001193125-26-214599\", \"period\": \"2026-03-31\", \"source\": \"SEC EDGAR, filing index\", \"url\": \"https://www.sec.gov/Archives/edgar/data/2020455/000119312526214599/eth-20260331.htm\", \"api_url\": \"https://data.sec.gov/submissions/CIK0002020455.json\", \"fetched_at\": \"2026-10-18T21:50:18+00:00\", \"as_of\": \"2026-05-08\", \"items\": \"\", \"subject\": \"Grayscale Ethereum Staking Mini ETF\", \"statement\": \"Grayscale Ethereum Staking Mini ETF filed a 10-Q on 2026-05-08.\"}, {\"key\": \"filing@0001193125-26-144595\", \"kind\": \"filing\", \"metric\": \"filing\", \"label\": \"8-K filing\", \"title\": \"8-K filed 2026-04-07 (items 8.01,9.01)\", \"form\": \"8-K\", \"filed\": \"2026-04-07\", \"accession\": \"0001193125-26-144595\", \"period\": \"2026-04-02\", \"source\": \"SEC EDGAR, filing index\", \"url\": \"https://www.sec.gov/Archives/edgar/data/2020455/000119312526144595/eth-20260402.htm\", \"api_url\": \"https://data.sec.gov/submissions/CIK0002020455.json\", \"fetched_at\": \"2026-10-18T21:50:18+00:00\", \"as_of\": \"2026-04-07\", \"items\": \"8.01,9.01\", \"subject\": \"Grayscale Ethereum Staking Mini ETF\", \"statement\": \"Grayscale Ethereum Staking Mini ETF filed a 8-K on 2026-04-07 covering items 8.01,9.01.\"}, {\"key\": \"filing@0001193125-26-108396\", \"kind\": \"filing\", \"metric\": \"filing\", \"label\": \"8-K filing\", \"title\": \"8-K filed 2026-03-16 (items 8.01)\", \"form\": \"8-K\", \"filed\": \"2026-03-16\", \"accession\": \"0001193125-26-108396\", \"period\": \"2026-03-16\", \"source\": \"SEC EDGAR, filing index\", \"url\": \"https://www.sec.gov/Archives/edgar/data/2020455/000119312526108396/eth-20260316.htm\", \"api_url\": \"https://data.sec.gov/submissions/CIK0002020455.json\", \"fetched_at\": \"2026-10-18T21:50:18+00:00\", \"as_of\": \"2026-03-16\", \"items\": \"8.01\", \"subject\": \"Grayscale Ethereum Staking Mini ETF\", \"statement\": \"Grayscale Ethereum Staking Mini ETF filed a 8-K on 2026-03-16 covering items 8.01.\"}, {\"key\": \"filing@0001193125-26-071961\", \"kind\": \"filing\", \"metric\": \"filing\", \"label\": \"10-K filing\", \"title\": \"10-K filed 2026-02-25\", \"form\": \"10-K\", \"filed\": \"2026-02-25\", \"accession\": \"0001193125-26-071961\", \"period\": \"2025-12-31\", \"source\": \"SEC EDGAR, filing index\", \"url\": \"https://www.sec.gov/Archives/edgar/data/2020455/000119312526071961/eth-20251231.htm\", \"api_url\": \"https://data.sec.gov/submissions/CIK0002020455.json\", \"fetched_at\": \"2026-10-18T21:50:18+00:00\", \"as_of\": \"2026-02-25\", \"items\": \"\", \"subject\": \"Grayscale Ethereum Staking Mini ETF\", \"statement\": \"Grayscale Ethereum Staking Mini ETF filed a 10-K on 2026-02-25.\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x00addba2f0a108d1> .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/entity/0x4d3a9f0aa87f5319-input> a provvoc:Message ;
+    rdfs:label "model input" ;
+    prov:value "[{\"role\": \"system\", \"parts\": [{\"content\": \"You are a credit analyst. Call compute_altman_z for the ticker, then give two sentences on the score, its zone, and which component drives it. If the tool reports missing inputs, say the score does not apply to this company and why. Use only numbers the tool returned.\", \"type\": \"text\"}], \"name\": null}, {\"role\": \"user\", \"parts\": [{\"content\": \"Ticker: ETH.\", \"type\": \"text\"}], \"name\": null}, {\"role\": \"assistant\", \"parts\": [{\"arguments\": {\"ticker\": \"ETH\"}, \"name\": \"compute_altman_z\", \"id\": \"call_b2e4e6237c7a\", \"type\": \"tool_call\"}], \"name\": \"solvency_analyst\"}, {\"role\": \"tool\", \"parts\": [{\"response\": \"{\\\"ticker\\\": \\\"ETH\\\", \\\"error\\\": \\\"missing XBRL inputs: ['current_assets', 'current_liabilities', 'retained_earnings', 'equity', 'operating_income_ttm']\\\", \\\"evidence\\\": []}\", \"id\": \"call_b2e4e6237c7a\", \"type\": \"tool_call_response\"}], \"name\": \"compute_altman_z\"}]" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/entity/0x74c0a65f3efa21af-input> a provvoc:Message ;
+    rdfs:label "model input" ;
+    prov:value "[{\"role\": \"system\", \"parts\": [{\"content\": \"You are a credit analyst. Call compute_altman_z for the ticker, then give two sentences on the score, its zone, and which component drives it. If the tool reports missing inputs, say the score does not apply to this company and why. Use only numbers the tool returned.\", \"type\": \"text\"}], \"name\": null}, {\"role\": \"user\", \"parts\": [{\"content\": \"Ticker: ETH.\", \"type\": \"text\"}], \"name\": null}]" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/entity/0x74c0a65f3efa21af-output> a provvoc:Message ;
+    rdfs:label "model output" ;
+    prov:value "[{\"role\": \"assistant\", \"parts\": [{\"arguments\": {\"ticker\": \"ETH\"}, \"name\": \"compute_altman_z\", \"id\": \"call_b2e4e6237c7a\", \"type\": \"tool_call\"}], \"finish_reason\": \"tool_calls\", \"name\": null}]" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x74c0a65f3efa21af> .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/entity/0x7b8badb55f25af2d-input> a provvoc:Message ;
+    rdfs:label "model input" ;
+    prov:value "[{\"role\": \"system\", \"parts\": [{\"content\": \"You are a filings analyst. Call get_financial_facts and get_recent_filings for the ticker (both at once), then give four sentences on growth, margins, cash flow and balance sheet, and any notable recent filing. Use only numbers the tools returned.\", \"type\": \"text\"}], \"name\": null}, {\"role\": \"user\", \"parts\": [{\"content\": \"Ticker: ETH.\", \"type\": \"text\"}], \"name\": null}]" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/entity/0xbaa473784fbfef3d-arguments> a prov:Entity ;
+    rdfs:label "get_financial_facts arguments" ;
+    prov:value "{\"ticker\":\"ETH\"}" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/entity/0xbaa473784fbfef3d-result> a prov:Entity ;
+    rdfs:label "get_financial_facts result" ;
+    prov:value "{\"ticker\": \"ETH\", \"company\": \"Grayscale Ethereum Staking Mini ETF\", \"cik\": \"0002020455\", \"evidence\": [{\"key\": \"net_income@CY2026Q2\", \"kind\": \"filing\", \"metric\": \"net_income\", \"label\": \"Net income\", \"title\": \"Net income, calendar Q2 2026\", \"value\": -459129000, \"unit\": \"USD\", \"display\": \"$-459.1M\", \"period\": \"CY2026Q2\", \"period_end\": \"2026-06-30\", \"form\": \"10-Q\", \"filed\": \"2026-08-07\", \"accession\": \"0002020455-26-000016\", \"concept\": \"us-gaap:NetIncomeLoss\", \"source\": \"SEC EDGAR, XBRL company facts\", \"url\": \"https://www.sec.gov/Archives/edgar/data/2020455/000202045526000016/eth-20260630.htm\", \"api_url\": \"https://data.sec.gov/api/xbrl/companyfacts/CIK0002020455.json\", \"fetched_at\": \"2026-10-18T21:50:18+00:00\", \"as_of\": \"2026-08-07\", \"statement\": \"Grayscale Ethereum Staking Mini ETF net income for calendar Q2 2026 (period ending 2026-06-30) was $-459.1M, as reported in its 10-Q filed 2026-08-07.\", \"subject\": \"Grayscale Ethereum Staking Mini ETF\"}, {\"key\": \"net_income@CY2025Q2\", \"kind\": \"filing\", \"metric\": \"net_income\", \"label\": \"Net income\", \"title\": \"Net income, calendar Q2 2025\", \"value\": 328556000, \"unit\": \"USD\", \"display\": \"$328.6M\", \"period\": \"CY2025Q2\", \"period_end\": \"2025-06-30\", \"form\": \"10-Q\", \"filed\": \"2026-08-07\", \"accession\": \"0002020455-26-000016\", \"concept\": \"us-gaap:NetIncomeLoss\", \"source\": \"SEC EDGAR, XBRL company facts\", \"url\": \"https://www.sec.gov/Archives/edgar/data/2020455/000202045526000016/eth-20260630.htm\", \"api_url\": \"https://data.sec.gov/api/xbrl/companyfacts/CIK0002020455.json\", \"fetched_at\": \"2026-10-18T21:50:18+00:00\", \"as_of\": \"2026-08-07\", \"statement\": \"Grayscale Ethereum Staking Mini ETF net income for calendar Q2 2025 (period ending 2025-06-30) was $328.6M, as reported in its 10-Q filed 2026-08-07.\", \"subject\": \"Grayscale Ethereum Staking Mini ETF\"}, {\"key\": \"net_income_yoy@CY2026Q2\", \"kind\": \"computed\", \"metric\": \"net_income_yoy\", \"label\": \"Net income change from a year earlier\", \"title\": \"Net income change from a year earlier, calendar Q2 2026\", \"value\": -239.74, \"unit\": \"%\", \"display\": \"-239.7%\", \"period\": \"CY2026Q2\", \"derived_from\": [\"net_income@CY2026Q2\", \"net_income@CY2025Q2\"], \"source\": \"computed by lab from the items it names\", \"as_of\": \"2026-08-07\", \"fetched_at\": \"2026-10-19T01:43:50+00:00\", \"statement\": \"Net income changed -239.7% from calendar Q2 2025 ($328.6M) to calendar Q2 2026 ($-459.1M).\", \"subject\": \"Grayscale Ethereum Staking Mini ETF\"}, {\"key\": \"operating_cash_flow@CY2025\", \"kind\": \"filing\", \"metric\": \"operating_cash_flow\", \"label\": \"Operating cash flow\", \"title\": \"Operating cash flow, fiscal year ending in 2025\", \"value\": -928408000, \"unit\": \"USD\", \"display\": \"$-928.4M\", \"period\": \"CY2025\", \"period_end\": \"2025-12-31\", \"form\": \"10-K\", \"filed\": \"2026-02-25\", \"accession\": \"0001193125-26-071961\", \"concept\": \"us-gaap:NetCashProvidedByUsedInOperatingActivities\", \"source\": \"SEC EDGAR, XBRL company facts\", \"url\": \"https://www.sec.gov/Archives/edgar/data/2020455/000119312526071961/eth-20251231.htm\", \"api_url\": \"https://data.sec.gov/api/xbrl/companyfacts/CIK0002020455.json\", \"fetched_at\": \"2026-10-18T21:50:18+00:00\", \"as_of\": \"2026-02-25\", \"statement\": \"Grayscale Ethereum Staking Mini ETF operating cash flow for fiscal year ending in 2025 (period ending 2025-12-31) was $-928.4M, as reported in its 10-K filed 2026-02-25.\", \"subject\": \"Grayscale Ethereum Staking Mini ETF\"}, {\"key\": \"assets@CY2026Q2I\", \"kind\": \"filing\", \"metric\": \"assets\", \"label\": \"Total assets\", \"title\": \"Total assets, calendar Q2 2026 (end)\", \"value\": 1349079000, \"unit\": \"USD\", \"display\": \"$1.35B\", \"period\": \"CY2026Q2I\", \"period_end\": \"2026-06-30\", \"form\": \"10-Q\", \"filed\": \"2026-08-07\", \"accession\": \"0002020455-26-000016\", \"concept\": \"us-gaap:Assets\", \"source\": \"SEC EDGAR, XBRL company facts\", \"url\": \"https://www.sec.gov/Archives/edgar/data/2020455/000202045526000016/eth-20260630.htm\", \"api_url\": \"https://data.sec.gov/api/xbrl/companyfacts/CIK0002020455.json\", \"fetched_at\": \"2026-10-18T21:50:18+00:00\", \"as_of\": \"2026-08-07\", \"statement\": \"Grayscale Ethereum Staking Mini ETF total assets for calendar Q2 2026 (end) (period ending 2026-06-30) was $1.35B, as reported in its 10-Q filed 2026-08-07.\", \"subject\": \"Grayscale Ethereum Staking Mini ETF\"}, {\"key\": \"assets@CY2025Q2I\", \"kind\": \"filing\", \"metric\": \"assets\", \"label\": \"Total assets\", \"title\": \"Total assets, calendar Q2 2025 (end)\", \"value\": 1330256000, \"unit\": \"USD\", \"display\": \"$1.33B\", \"period\": \"CY2025Q2I\", \"period_end\": \"2025-06-30\", \"form\": \"10-Q\", \"filed\": \"2025-08-01\", \"accession\": \"0000950170-25-101409\", \"concept\": \"us-gaap:Assets\", \"source\": \"SEC EDGAR, XBRL company facts\", \"url\": \"https://www.sec.gov/Archives/edgar/data/2020455/000095017025101409/eth-20250630.htm\", \"api_url\": \"https://data.sec.gov/api/xbrl/companyfacts/CIK0002020455.json\", \"fetched_at\": \"2026-10-18T21:50:18+00:00\", \"as_of\": \"2025-08-01\", \"statement\": \"Grayscale Ethereum Staking Mini ETF total assets for calendar Q2 2025 (end) (period ending 2025-06-30) was $1.33B, as reported in its 10-Q filed 2025-08-01.\", \"subject\": \"Grayscale Ethereum Staking Mini ETF\"}, {\"key\": \"assets_yoy@CY2026Q2I\", \"kind\": \"computed\", \"metric\": \"assets_yoy\", \"label\": \"Total assets change from a year earlier\", \"title\": \"Total assets change from a year earlier, calendar Q2 2026 (end)\", \"value\": 1.41, \"unit\": \"%\", \"display\": \"1.4%\", \"period\": \"CY2026Q2I\", \"derived_from\": [\"assets@CY2026Q2I\", \"assets@CY2025Q2I\"], \"source\": \"computed by lab from the items it names\", \"as_of\": \"2026-08-07\", \"fetched_at\": \"2026-10-19T01:43:50+00:00\", \"statement\": \"Total assets changed +1.4% from calendar Q2 2025 (end) ($1.33B) to calendar Q2 2026 (end) ($1.35B).\", \"subject\": \"Grayscale Ethereum Staking Mini ETF\"}, {\"key\": \"liabilities@CY2026Q2I\", \"kind\": \"filing\", \"metric\": \"liabilities\", \"label\": \"Total liabilities\", \"title\": \"Total liabilities, calendar Q2 2026 (end)\", \"value\": 2000, \"unit\": \"USD\", \"display\": \"$2,000.00\", \"period\": \"CY2026Q2I\", \"period_end\": \"2026-06-30\", \"form\": \"10-Q\", \"filed\": \"2026-08-07\", \"accession\": \"0002020455-26-000016\", \"concept\": \"us-gaap:Liabilities\", \"source\": \"SEC EDGAR, XBRL company facts\", \"url\": \"https://www.sec.gov/Archives/edgar/data/2020455/000202045526000016/eth-20260630.htm\", \"api_url\": \"https://data.sec.gov/api/xbrl/companyfacts/CIK0002020455.json\", \"fetched_at\": \"2026-10-18T21:50:18+00:00\", \"as_of\": \"2026-08-07\", \"statement\": \"Grayscale Ethereum Staking Mini ETF total liabilities for calendar Q2 2026 (end) (period ending 2026-06-30) was $2,000.00, as reported in its 10-Q filed 2026-08-07.\", \"subject\": \"Grayscale Ethereum Staking Mini ETF\"}, {\"key\": \"liabilities@CY2025Q2I\", \"kind\": \"filing\", \"metric\": \"liabilities\", \"label\": \"Total liabilities\", \"title\": \"Total liabilities, calendar Q2 2025 (end)\", \"value\": 0, \"unit\": \"USD\", \"display\": \"$0.00\", \"period\": \"CY2025Q2I\", \"period_end\": \"2025-06-30\", \"form\": \"10-Q\", \"filed\": \"2025-08-01\", \"accession\": \"0000950170-25-101409\", \"concept\": \"us-gaap:Liabilities\", \"source\": \"SEC EDGAR, XBRL company facts\", \"url\": \"https://www.sec.gov/Archives/edgar/data/2020455/000095017025101409/eth-20250630.htm\", \"api_url\": \"https://data.sec.gov/api/xbrl/companyfacts/CIK0002020455.json\", \"fetched_at\": \"2026-10-18T21:50:18+00:00\", \"as_of\": \"2025-08-01\", \"statement\": \"Grayscale Ethereum Staking Mini ETF total liabilities for calendar Q2 2025 (end) (period ending 2025-06-30) was $0.00, as reported in its 10-Q filed 2025-08-01.\", \"subject\": \"Grayscale Ethereum Staking Mini ETF\"}, {\"key\": \"net_income@CY2025\", \"kind\": \"filing\", \"metric\": \"net_income\", \"label\": \"Net income\", \"title\": \"Net income, fiscal year ending in 2025\", \"value\": -317667000, \"unit\": \"USD\", \"display\": \"$-317.7M\", \"period\": \"CY2025\", \"period_end\": \"2025-12-31\", \"form\": \"10-K\", \"filed\": \"2026-02-25\", \"accession\": \"0001193125-26-071961\", \"concept\": \"us-gaap:NetIncomeLoss\", \"source\": \"SEC EDGAR, XBRL company facts\", \"url\": \"https://www.sec.gov/Archives/edgar/data/2020455/000119312526071961/eth-20251231.htm\", \"api_url\": \"https://data.sec.gov/api/xbrl/companyfacts/CIK0002020455.json\", \"fetched_at\": \"2026-10-18T21:50:18+00:00\", \"as_of\": \"2026-02-25\", \"statement\": \"Grayscale Ethereum Staking Mini ETF net income for fiscal year ending in 2025 (period ending 2025-12-31) was $-317.7M, as reported in its 10-K filed 2026-02-25.\", \"subject\": \"Grayscale Ethereum Staking Mini ETF\"}, {\"key\": \"net_income@CY2025Q1\", \"kind\": \"filing\", \"metric\": \"net_income\", \"label\": \"Net income\", \"title\": \"Net income, calendar Q1 2025\", \"value\": -717285000, \"unit\": \"USD\", \"display\": \"$-717.3M\", \"period\": \"CY2025Q1\", \"period_end\": \"2025-03-31\", \"form\": \"10-Q\", \"filed\": \"2026-05-08\", \"accession\": \"0001193125-26-214599\", \"concept\": \"us-gaap:NetIncomeLoss\", \"source\": \"SEC EDGAR, XBRL company facts\", \"url\": \"https://www.sec.gov/Archives/edgar/data/2020455/000119312526214599/eth-20260331.htm\", \"api_url\": \"https://data.sec.gov/api/xbrl/companyfacts/CIK0002020455.json\", \"fetched_at\": \"2026-10-18T21:50:18+00:00\", \"as_of\": \"2026-05-08\", \"statement\": \"Grayscale Ethereum Staking Mini ETF net income for calendar Q1 2025 (period ending 2025-03-31) was $-717.3M, as reported in its 10-Q filed 2026-05-08.\", \"subject\": \"Grayscale Ethereum Staking Mini ETF\"}, {\"key\": \"net_income@CY2025Q3\", \"kind\": \"filing\", \"metric\": \"net_income\", \"label\": \"Net income\", \"title\": \"Net income, calendar Q3 2025\", \"value\": 931931000, \"unit\": \"USD\", \"display\": \"$931.9M\", \"period\": \"CY2025Q3\", \"period_end\": \"2025-09-30\", \"form\": \"10-Q\", \"filed\": \"2025-11-05\", \"accession\": \"0001193125-25-266931\", \"concept\": \"us-gaap:NetIncomeLoss\", \"source\": \"SEC EDGAR, XBRL company facts\", \"url\": \"https://www.sec.gov/Archives/edgar/data/2020455/000119312525266931/eth-20250930.htm\", \"api_url\": \"https://data.sec.gov/api/xbrl/companyfacts/CIK0002020455.json\", \"fetched_at\": \"2026-10-18T21:50:18+00:00\", \"as_of\": \"2025-11-05\", \"statement\": \"Grayscale Ethereum Staking Mini ETF net income for calendar Q3 2025 (period ending 2025-09-30) was $931.9M, as reported in its 10-Q filed 2025-11-05.\", \"subject\": \"Grayscale Ethereum Staking Mini ETF\"}, {\"key\": \"net_income@CY2025Q4\", \"kind\": \"computed\", \"metric\": \"net_income\", \"label\": \"Net income (derived)\", \"title\": \"Net income (derived), calendar Q4 2025\", \"value\": -860869000, \"unit\": \"USD\", \"display\": \"$-860.9M\", \"period\": \"CY2025Q4\", \"derived_from\": [\"net_income@CY2025\", \"net_income@CY2025Q1\", \"net_income@CY2025Q2\", \"net_income@CY2025Q3\"], \"source\": \"computed by lab from the items it names\", \"as_of\": \"2026-02-25\", \"fetched_at\": \"2026-10-19T01:43:50+00:00\", \"statement\": \"Net income for calendar Q4 2025 is $-860.9M: the fiscal-year value in the 10-K filed 2026-02-25 ($-317.7M) minus the three quarters reported in 10-Qs.\", \"subject\": \"Grayscale Ethereum Staking Mini ETF\"}, {\"key\": \"net_income@CY2026Q1\", \"kind\": \"filing\", \"metric\": \"net_income\", \"label\": \"Net income\", \"title\": \"Net income, calendar Q1 2026\", \"value\": -681101000, \"unit\": \"USD\", \"display\": \"$-681.1M\", \"period\": \"CY2026Q1\", \"period_end\": \"2026-03-31\", \"form\": \"10-Q\", \"filed\": \"2026-05-08\", \"accession\": \"0001193125-26-214599\", \"concept\": \"us-gaap:NetIncomeLoss\", \"source\": \"SEC EDGAR, XBRL company facts\", \"url\": \"https://www.sec.gov/Archives/edgar/data/2020455/000119312526214599/eth-20260331.htm\", \"api_url\": \"https://data.sec.gov/api/xbrl/companyfacts/CIK0002020455.json\", \"fetched_at\": \"2026-10-18T21:50:18+00:00\", \"as_of\": \"2026-05-08\", \"statement\": \"Grayscale Ethereum Staking Mini ETF net income for calendar Q1 2026 (period ending 2026-03-31) was $-681.1M, as reported in its 10-Q filed 2026-05-08.\", \"subject\": \"Grayscale Ethereum Staking Mini ETF\"}, {\"key\": \"net_income_ttm@4 quarters to 2026-06-30\", \"kind\": \"computed\", \"metric\": \"net_income_ttm\", \"label\": \"Net income, trailing twelve months\", \"title\": \"Net income, trailing twelve months, 4 quarters to 2026-06-30\", \"value\": -1069168000, \"unit\": \"USD\", \"display\": \"$-1.07B\", \"period\": \"4 quarters to 2026-06-30\", \"derived_from\": [\"net_income@CY2025Q3\", \"net_income@CY2025Q4\", \"net_income@CY2026Q1\", \"net_income@CY2026Q2\"], \"source\": \"computed by lab from the items it names\", \"as_of\": \"2026-08-07\", \"fetched_at\": \"2026-10-19T01:43:50+00:00\", \"statement\": \"Net income over the four quarters to 2026-06-30 (calendar Q3 2025, calendar Q4 2025, calendar Q1 2026, calendar Q2 2026) was $-1.07B.\", \"subject\": \"Grayscale Ethereum Staking Mini ETF\"}, {\"key\": \"shares_outstanding\", \"kind\": \"filing\", \"metric\": \"shares_outstanding\", \"label\": \"Shares outstanding\", \"title\": \"Shares outstanding on 2026-08-03\", \"value\": 88040788, \"unit\": \"shares\", \"display\": \"88.0M shares\", \"period\": \"2026-08-03\", \"form\": \"10-Q\", \"filed\": \"2026-08-07\", \"accession\": \"0002020455-26-000016\", \"concept\": \"dei:EntityCommonStockSharesOutstanding\", \"source\": \"SEC EDGAR, XBRL company facts\", \"url\": \"https://www.sec.gov/Archives/edgar/data/2020455/000202045526000016/eth-20260630.htm\", \"api_url\": \"https://data.sec.gov/api/xbrl/companyfacts/CIK0002020455.json\", \"fetched_at\": \"2026-10-18T21:50:18+00:00\", \"as_of\": \"2026-08-07\", \"statement\": \"Grayscale Ethereum Staking Mini ETF had 88.0M shares outstanding on 2026-08-03, per the cover of its 10-Q filed 2026-08-07.\", \"subject\": \"Grayscale Ethereum Staking Mini ETF\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xbaa473784fbfef3d> .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/entity/0xeec5b911b809f006-input> a provvoc:Message ;
+    rdfs:label "model input" ;
+    prov:value "[{\"role\": \"system\", \"parts\": [{\"content\": \"You are a filings analyst. Call get_financial_facts and get_recent_filings for the ticker (both at once), then give four sentences on growth, margins, cash flow and balance sheet, and any notable recent filing. Use only numbers the tools returned.\", \"type\": \"text\"}], \"name\": null}, {\"role\": \"user\", \"parts\": [{\"content\": \"Ticker: ETH.\", \"type\": \"text\"}], \"name\": null}, {\"role\": \"assistant\", \"parts\": [{\"arguments\": {\"ticker\": \"ETH\"}, \"name\": \"get_financial_facts\", \"id\": \"call_5dedf9775c27\", \"type\": \"tool_call\"}, {\"arguments\": {\"ticker\": \"ETH\"}, \"name\": \"get_recent_filings\", \"id\": \"call_bf0e1272d0ec\", \"type\": \"tool_call\"}], \"name\": \"filings_analyst\"}, {\"role\": \"tool\", \"parts\": [{\"response\": \"{\\\"ticker\\\": \\\"ETH\\\", \\\"company\\\": \\\"Grayscale Ethereum Staking Mini ETF\\\", \\\"cik\\\": \\\"0002020455\\\", \\\"evidence\\\": [{\\\"key\\\": \\\"net_income@CY2026Q2\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"net_income\\\", \\\"label\\\": \\\"Net income\\\", \\\"title\\\": \\\"Net income, calendar Q2 2026\\\", \\\"value\\\": -459129000, \\\"unit\\\": \\\"USD\\\", \\\"display\\\": \\\"$-459.1M\\\", \\\"period\\\": \\\"CY2026Q2\\\", \\\"period_end\\\": \\\"2026-06-30\\\", \\\"form\\\": \\\"10-Q\\\", \\\"filed\\\": \\\"2026-08-07\\\", \\\"accession\\\": \\\"0002020455-26-000016\\\", \\\"concept\\\": \\\"us-gaap:NetIncomeLoss\\\", \\\"source\\\": \\\"SEC EDGAR, XBRL company facts\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/2020455/000202045526000016/eth-20260630.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/api/xbrl/companyfacts/CIK0002020455.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T21:50:18+00:00\\\", \\\"as_of\\\": \\\"2026-08-07\\\", \\\"statement\\\": \\\"Grayscale Ethereum Staking Mini ETF net income for calendar Q2 2026 (period ending 2026-06-30) was $-459.1M, as reported in its 10-Q filed 2026-08-07.\\\", \\\"subject\\\": \\\"Grayscale Ethereum Staking Mini ETF\\\"}, {\\\"key\\\": \\\"net_income@CY2025Q2\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"net_income\\\", \\\"label\\\": \\\"Net income\\\", \\\"title\\\": \\\"Net income, calendar Q2 2025\\\", \\\"value\\\": 328556000, \\\"unit\\\": \\\"USD\\\", \\\"display\\\": \\\"$328.6M\\\", \\\"period\\\": \\\"CY2025Q2\\\", \\\"period_end\\\": \\\"2025-06-30\\\", \\\"form\\\": \\\"10-Q\\\", \\\"filed\\\": \\\"2026-08-07\\\", \\\"accession\\\": \\\"0002020455-26-000016\\\", \\\"concept\\\": \\\"us-gaap:NetIncomeLoss\\\", \\\"source\\\": \\\"SEC EDGAR, XBRL company facts\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/2020455/000202045526000016/eth-20260630.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/api/xbrl/companyfacts/CIK0002020455.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T21:50:18+00:00\\\", \\\"as_of\\\": \\\"2026-08-07\\\", \\\"statement\\\": \\\"Grayscale Ethereum Staking Mini ETF net income for calendar Q2 2025 (period ending 2025-06-30) was $328.6M, as reported in its 10-Q filed 2026-08-07.\\\", \\\"subject\\\": \\\"Grayscale Ethereum Staking Mini ETF\\\"}, {\\\"key\\\": \\\"net_income_yoy@CY2026Q2\\\", \\\"kind\\\": \\\"computed\\\", \\\"metric\\\": \\\"net_income_yoy\\\", \\\"label\\\": \\\"Net income change from a year earlier\\\", \\\"title\\\": \\\"Net income change from a year earlier, calendar Q2 2026\\\", \\\"value\\\": -239.74, \\\"unit\\\": \\\"%\\\", \\\"display\\\": \\\"-239.7%\\\", \\\"period\\\": \\\"CY2026Q2\\\", \\\"derived_from\\\": [\\\"net_income@CY2026Q2\\\", \\\"net_income@CY2025Q2\\\"], \\\"source\\\": \\\"computed by lab from the items it names\\\", \\\"as_of\\\": \\\"2026-08-07\\\", \\\"fetched_at\\\": \\\"2026-10-19T01:43:50+00:00\\\", \\\"statement\\\": \\\"Net income changed -239.7% from calendar Q2 2025 ($328.6M) to calendar Q2 2026 ($-459.1M).\\\", \\\"subject\\\": \\\"Grayscale Ethereum Staking Mini ETF\\\"}, {\\\"key\\\": \\\"operating_cash_flow@CY2025\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"operating_cash_flow\\\", \\\"label\\\": \\\"Operating cash flow\\\", \\\"title\\\": \\\"Operating cash flow, fiscal year ending in 2025\\\", \\\"value\\\": -928408000, \\\"unit\\\": \\\"USD\\\", \\\"display\\\": \\\"$-928.4M\\\", \\\"period\\\": \\\"CY2025\\\", \\\"period_end\\\": \\\"2025-12-31\\\", \\\"form\\\": \\\"10-K\\\", \\\"filed\\\": \\\"2026-02-25\\\", \\\"accession\\\": \\\"0001193125-26-071961\\\", \\\"concept\\\": \\\"us-gaap:NetCashProvidedByUsedInOperatingActivities\\\", \\\"source\\\": \\\"SEC EDGAR, XBRL company facts\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/2020455/000119312526071961/eth-20251231.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/api/xbrl/companyfacts/CIK0002020455.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T21:50:18+00:00\\\", \\\"as_of\\\": \\\"2026-02-25\\\", \\\"statement\\\": \\\"Grayscale Ethereum Staking Mini ETF operating cash flow for fiscal year ending in 2025 (period ending 2025-12-31) was $-928.4M, as reported in its 10-K filed 2026-02-25.\\\", \\\"subject\\\": \\\"Grayscale Ethereum Staking Mini ETF\\\"}, {\\\"key\\\": \\\"assets@CY2026Q2I\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"assets\\\", \\\"label\\\": \\\"Total assets\\\", \\\"title\\\": \\\"Total assets, calendar Q2 2026 (end)\\\", \\\"value\\\": 1349079000, \\\"unit\\\": \\\"USD\\\", \\\"display\\\": \\\"$1.35B\\\", \\\"period\\\": \\\"CY2026Q2I\\\", \\\"period_end\\\": \\\"2026-06-30\\\", \\\"form\\\": \\\"10-Q\\\", \\\"filed\\\": \\\"2026-08-07\\\", \\\"accession\\\": \\\"0002020455-26-000016\\\", \\\"concept\\\": \\\"us-gaap:Assets\\\", \\\"source\\\": \\\"SEC EDGAR, XBRL company facts\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/2020455/000202045526000016/eth-20260630.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/api/xbrl/companyfacts/CIK0002020455.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T21:50:18+00:00\\\", \\\"as_of\\\": \\\"2026-08-07\\\", \\\"statement\\\": \\\"Grayscale Ethereum Staking Mini ETF total assets for calendar Q2 2026 (end) (period ending 2026-06-30) was $1.35B, as reported in its 10-Q filed 2026-08-07.\\\", \\\"subject\\\": \\\"Grayscale Ethereum Staking Mini ETF\\\"}, {\\\"key\\\": \\\"assets@CY2025Q2I\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"assets\\\", \\\"label\\\": \\\"Total assets\\\", \\\"title\\\": \\\"Total assets, calendar Q2 2025 (end)\\\", \\\"value\\\": 1330256000, \\\"unit\\\": \\\"USD\\\", \\\"display\\\": \\\"$1.33B\\\", \\\"period\\\": \\\"CY2025Q2I\\\", \\\"period_end\\\": \\\"2025-06-30\\\", \\\"form\\\": \\\"10-Q\\\", \\\"filed\\\": \\\"2025-08-01\\\", \\\"accession\\\": \\\"0000950170-25-101409\\\", \\\"concept\\\": \\\"us-gaap:Assets\\\", \\\"source\\\": \\\"SEC EDGAR, XBRL company facts\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/2020455/000095017025101409/eth-20250630.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/api/xbrl/companyfacts/CIK0002020455.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T21:50:18+00:00\\\", \\\"as_of\\\": \\\"2025-08-01\\\", \\\"statement\\\": \\\"Grayscale Ethereum Staking Mini ETF total assets for calendar Q2 2025 (end) (period ending 2025-06-30) was $1.33B, as reported in its 10-Q filed 2025-08-01.\\\", \\\"subject\\\": \\\"Grayscale Ethereum Staking Mini ETF\\\"}, {\\\"key\\\": \\\"assets_yoy@CY2026Q2I\\\", \\\"kind\\\": \\\"computed\\\", \\\"metric\\\": \\\"assets_yoy\\\", \\\"label\\\": \\\"Total assets change from a year earlier\\\", \\\"title\\\": \\\"Total assets change from a year earlier, calendar Q2 2026 (end)\\\", \\\"value\\\": 1.41, \\\"unit\\\": \\\"%\\\", \\\"display\\\": \\\"1.4%\\\", \\\"period\\\": \\\"CY2026Q2I\\\", \\\"derived_from\\\": [\\\"assets@CY2026Q2I\\\", \\\"assets@CY2025Q2I\\\"], \\\"source\\\": \\\"computed by lab from the items it names\\\", \\\"as_of\\\": \\\"2026-08-07\\\", \\\"fetched_at\\\": \\\"2026-10-19T01:43:50+00:00\\\", \\\"statement\\\": \\\"Total assets changed +1.4% from calendar Q2 2025 (end) ($1.33B) to calendar Q2 2026 (end) ($1.35B).\\\", \\\"subject\\\": \\\"Grayscale Ethereum Staking Mini ETF\\\"}, {\\\"key\\\": \\\"liabilities@CY2026Q2I\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"liabilities\\\", \\\"label\\\": \\\"Total liabilities\\\", \\\"title\\\": \\\"Total liabilities, calendar Q2 2026 (end)\\\", \\\"value\\\": 2000, \\\"unit\\\": \\\"USD\\\", \\\"display\\\": \\\"$2,000.00\\\", \\\"period\\\": \\\"CY2026Q2I\\\", \\\"period_end\\\": \\\"2026-06-30\\\", \\\"form\\\": \\\"10-Q\\\", \\\"filed\\\": \\\"2026-08-07\\\", \\\"accession\\\": \\\"0002020455-26-000016\\\", \\\"concept\\\": \\\"us-gaap:Liabilities\\\", \\\"source\\\": \\\"SEC EDGAR, XBRL company facts\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/2020455/000202045526000016/eth-20260630.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/api/xbrl/companyfacts/CIK0002020455.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T21:50:18+00:00\\\", \\\"as_of\\\": \\\"2026-08-07\\\", \\\"statement\\\": \\\"Grayscale Ethereum Staking Mini ETF total liabilities for calendar Q2 2026 (end) (period ending 2026-06-30) was $2,000.00, as reported in its 10-Q filed 2026-08-07.\\\", \\\"subject\\\": \\\"Grayscale Ethereum Staking Mini ETF\\\"}, {\\\"key\\\": \\\"liabilities@CY2025Q2I\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"liabilities\\\", \\\"label\\\": \\\"Total liabilities\\\", \\\"title\\\": \\\"Total liabilities, calendar Q2 2025 (end)\\\", \\\"value\\\": 0, \\\"unit\\\": \\\"USD\\\", \\\"display\\\": \\\"$0.00\\\", \\\"period\\\": \\\"CY2025Q2I\\\", \\\"period_end\\\": \\\"2025-06-30\\\", \\\"form\\\": \\\"10-Q\\\", \\\"filed\\\": \\\"2025-08-01\\\", \\\"accession\\\": \\\"0000950170-25-101409\\\", \\\"concept\\\": \\\"us-gaap:Liabilities\\\", \\\"source\\\": \\\"SEC EDGAR, XBRL company facts\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/2020455/000095017025101409/eth-20250630.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/api/xbrl/companyfacts/CIK0002020455.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T21:50:18+00:00\\\", \\\"as_of\\\": \\\"2025-08-01\\\", \\\"statement\\\": \\\"Grayscale Ethereum Staking Mini ETF total liabilities for calendar Q2 2025 (end) (period ending 2025-06-30) was $0.00, as reported in its 10-Q filed 2025-08-01.\\\", \\\"subject\\\": \\\"Grayscale Ethereum Staking Mini ETF\\\"}, {\\\"key\\\": \\\"net_income@CY2025\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"net_income\\\", \\\"label\\\": \\\"Net income\\\", \\\"title\\\": \\\"Net income, fiscal year ending in 2025\\\", \\\"value\\\": -317667000, \\\"unit\\\": \\\"USD\\\", \\\"display\\\": \\\"$-317.7M\\\", \\\"period\\\": \\\"CY2025\\\", \\\"period_end\\\": \\\"2025-12-31\\\", \\\"form\\\": \\\"10-K\\\", \\\"filed\\\": \\\"2026-02-25\\\", \\\"accession\\\": \\\"0001193125-26-071961\\\", \\\"concept\\\": \\\"us-gaap:NetIncomeLoss\\\", \\\"source\\\": \\\"SEC EDGAR, XBRL company facts\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/2020455/000119312526071961/eth-20251231.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/api/xbrl/companyfacts/CIK0002020455.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T21:50:18+00:00\\\", \\\"as_of\\\": \\\"2026-02-25\\\", \\\"statement\\\": \\\"Grayscale Ethereum Staking Mini ETF net income for fiscal year ending in 2025 (period ending 2025-12-31) was $-317.7M, as reported in its 10-K filed 2026-02-25.\\\", \\\"subject\\\": \\\"Grayscale Ethereum Staking Mini ETF\\\"}, {\\\"key\\\": \\\"net_income@CY2025Q1\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"net_income\\\", \\\"label\\\": \\\"Net income\\\", \\\"title\\\": \\\"Net income, calendar Q1 2025\\\", \\\"value\\\": -717285000, \\\"unit\\\": \\\"USD\\\", \\\"display\\\": \\\"$-717.3M\\\", \\\"period\\\": \\\"CY2025Q1\\\", \\\"period_end\\\": \\\"2025-03-31\\\", \\\"form\\\": \\\"10-Q\\\", \\\"filed\\\": \\\"2026-05-08\\\", \\\"accession\\\": \\\"0001193125-26-214599\\\", \\\"concept\\\": \\\"us-gaap:NetIncomeLoss\\\", \\\"source\\\": \\\"SEC EDGAR, XBRL company facts\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/2020455/000119312526214599/eth-20260331.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/api/xbrl/companyfacts/CIK0002020455.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T21:50:18+00:00\\\", \\\"as_of\\\": \\\"2026-05-08\\\", \\\"statement\\\": \\\"Grayscale Ethereum Staking Mini ETF net income for calendar Q1 2025 (period ending 2025-03-31) was $-717.3M, as reported in its 10-Q filed 2026-05-08.\\\", \\\"subject\\\": \\\"Grayscale Ethereum Staking Mini ETF\\\"}, {\\\"key\\\": \\\"net_income@CY2025Q3\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"net_income\\\", \\\"label\\\": \\\"Net income\\\", \\\"title\\\": \\\"Net income, calendar Q3 2025\\\", \\\"value\\\": 931931000, \\\"unit\\\": \\\"USD\\\", \\\"display\\\": \\\"$931.9M\\\", \\\"period\\\": \\\"CY2025Q3\\\", \\\"period_end\\\": \\\"2025-09-30\\\", \\\"form\\\": \\\"10-Q\\\", \\\"filed\\\": \\\"2025-11-05\\\", \\\"accession\\\": \\\"0001193125-25-266931\\\", \\\"concept\\\": \\\"us-gaap:NetIncomeLoss\\\", \\\"source\\\": \\\"SEC EDGAR, XBRL company facts\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/2020455/000119312525266931/eth-20250930.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/api/xbrl/companyfacts/CIK0002020455.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T21:50:18+00:00\\\", \\\"as_of\\\": \\\"2025-11-05\\\", \\\"statement\\\": \\\"Grayscale Ethereum Staking Mini ETF net income for calendar Q3 2025 (period ending 2025-09-30) was $931.9M, as reported in its 10-Q filed 2025-11-05.\\\", \\\"subject\\\": \\\"Grayscale Ethereum Staking Mini ETF\\\"}, {\\\"key\\\": \\\"net_income@CY2025Q4\\\", \\\"kind\\\": \\\"computed\\\", \\\"metric\\\": \\\"net_income\\\", \\\"label\\\": \\\"Net income (derived)\\\", \\\"title\\\": \\\"Net income (derived), calendar Q4 2025\\\", \\\"value\\\": -860869000, \\\"unit\\\": \\\"USD\\\", \\\"display\\\": \\\"$-860.9M\\\", \\\"period\\\": \\\"CY2025Q4\\\", \\\"derived_from\\\": [\\\"net_income@CY2025\\\", \\\"net_income@CY2025Q1\\\", \\\"net_income@CY2025Q2\\\", \\\"net_income@CY2025Q3\\\"], \\\"source\\\": \\\"computed by lab from the items it names\\\", \\\"as_of\\\": \\\"2026-02-25\\\", \\\"fetched_at\\\": \\\"2026-10-19T01:43:50+00:00\\\", \\\"statement\\\": \\\"Net income for calendar Q4 2025 is $-860.9M: the fiscal-year value in the 10-K filed 2026-02-25 ($-317.7M) minus the three quarters reported in 10-Qs.\\\", \\\"subject\\\": \\\"Grayscale Ethereum Staking Mini ETF\\\"}, {\\\"key\\\": \\\"net_income@CY2026Q1\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"net_income\\\", \\\"label\\\": \\\"Net income\\\", \\\"title\\\": \\\"Net income, calendar Q1 2026\\\", \\\"value\\\": -681101000, \\\"unit\\\": \\\"USD\\\", \\\"display\\\": \\\"$-681.1M\\\", \\\"period\\\": \\\"CY2026Q1\\\", \\\"period_end\\\": \\\"2026-03-31\\\", \\\"form\\\": \\\"10-Q\\\", \\\"filed\\\": \\\"2026-05-08\\\", \\\"accession\\\": \\\"0001193125-26-214599\\\", \\\"concept\\\": \\\"us-gaap:NetIncomeLoss\\\", \\\"source\\\": \\\"SEC EDGAR, XBRL company facts\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/2020455/000119312526214599/eth-20260331.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/api/xbrl/companyfacts/CIK0002020455.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T21:50:18+00:00\\\", \\\"as_of\\\": \\\"2026-05-08\\\", \\\"statement\\\": \\\"Grayscale Ethereum Staking Mini ETF net income for calendar Q1 2026 (period ending 2026-03-31) was $-681.1M, as reported in its 10-Q filed 2026-05-08.\\\", \\\"subject\\\": \\\"Grayscale Ethereum Staking Mini ETF\\\"}, {\\\"key\\\": \\\"net_income_ttm@4 quarters to 2026-06-30\\\", \\\"kind\\\": \\\"computed\\\", \\\"metric\\\": \\\"net_income_ttm\\\", \\\"label\\\": \\\"Net income, trailing twelve months\\\", \\\"title\\\": \\\"Net income, trailing twelve months, 4 quarters to 2026-06-30\\\", \\\"value\\\": -1069168000, \\\"unit\\\": \\\"USD\\\", \\\"display\\\": \\\"$-1.07B\\\", \\\"period\\\": \\\"4 quarters to 2026-06-30\\\", \\\"derived_from\\\": [\\\"net_income@CY2025Q3\\\", \\\"net_income@CY2025Q4\\\", \\\"net_income@CY2026Q1\\\", \\\"net_income@CY2026Q2\\\"], \\\"source\\\": \\\"computed by lab from the items it names\\\", \\\"as_of\\\": \\\"2026-08-07\\\", \\\"fetched_at\\\": \\\"2026-10-19T01:43:50+00:00\\\", \\\"statement\\\": \\\"Net income over the four quarters to 2026-06-30 (calendar Q3 2025, calendar Q4 2025, calendar Q1 2026, calendar Q2 2026) was $-1.07B.\\\", \\\"subject\\\": \\\"Grayscale Ethereum Staking Mini ETF\\\"}, {\\\"key\\\": \\\"shares_outstanding\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"shares_outstanding\\\", \\\"label\\\": \\\"Shares outstanding\\\", \\\"title\\\": \\\"Shares outstanding on 2026-08-03\\\", \\\"value\\\": 88040788, \\\"unit\\\": \\\"shares\\\", \\\"display\\\": \\\"88.0M shares\\\", \\\"period\\\": \\\"2026-08-03\\\", \\\"form\\\": \\\"10-Q\\\", \\\"filed\\\": \\\"2026-08-07\\\", \\\"accession\\\": \\\"0002020455-26-000016\\\", \\\"concept\\\": \\\"dei:EntityCommonStockSharesOutstanding\\\", \\\"source\\\": \\\"SEC EDGAR, XBRL company facts\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/2020455/000202045526000016/eth-20260630.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/api/xbrl/companyfacts/CIK0002020455.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T21:50:18+00:00\\\", \\\"as_of\\\": \\\"2026-08-07\\\", \\\"statement\\\": \\\"Grayscale Ethereum Staking Mini ETF had 88.0M shares outstanding on 2026-08-03, per the cover of its 10-Q filed 2026-08-07.\\\", \\\"subject\\\": \\\"Grayscale Ethereum Staking Mini ETF\\\"}]}\", \"id\": \"call_5dedf9775c27\", \"type\": \"tool_call_response\"}], \"name\": \"get_financial_facts\"}, {\"role\": \"tool\", \"parts\": [{\"response\": \"{\\\"ticker\\\": \\\"ETH\\\", \\\"company\\\": \\\"Grayscale Ethereum Staking Mini ETF\\\", \\\"filings\\\": [{\\\"key\\\": \\\"filing@0002020455-26-000016\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"filing\\\", \\\"label\\\": \\\"10-Q filing\\\", \\\"title\\\": \\\"10-Q filed 2026-08-07\\\", \\\"form\\\": \\\"10-Q\\\", \\\"filed\\\": \\\"2026-08-07\\\", \\\"accession\\\": \\\"0002020455-26-000016\\\", \\\"period\\\": \\\"2026-06-30\\\", \\\"source\\\": \\\"SEC EDGAR, filing index\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/2020455/000202045526000016/eth-20260630.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/submissions/CIK0002020455.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T21:50:18+00:00\\\", \\\"as_of\\\": \\\"2026-08-07\\\", \\\"items\\\": \\\"\\\", \\\"subject\\\": \\\"Grayscale Ethereum Staking Mini ETF\\\", \\\"statement\\\": \\\"Grayscale Ethereum Staking Mini ETF filed a 10-Q on 2026-08-07.\\\"}, {\\\"key\\\": \\\"filing@0001193125-26-339266\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"filing\\\", \\\"label\\\": \\\"8-K filing\\\", \\\"title\\\": \\\"8-K filed 2026-08-07 (items 1.01,9.01)\\\", \\\"form\\\": \\\"8-K\\\", \\\"filed\\\": \\\"2026-08-07\\\", \\\"accession\\\": \\\"0001193125-26-339266\\\", \\\"period\\\": \\\"2026-08-06\\\", \\\"source\\\": \\\"SEC EDGAR, filing index\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/2020455/000119312526339266/eth-20260806.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/submissions/CIK0002020455.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T21:50:18+00:00\\\", \\\"as_of\\\": \\\"2026-08-07\\\", \\\"items\\\": \\\"1.01,9.01\\\", \\\"subject\\\": \\\"Grayscale Ethereum Staking Mini ETF\\\", \\\"statement\\\": \\\"Grayscale Ethereum Staking Mini ETF filed a 8-K on 2026-08-07 covering items 1.01,9.01.\\\"}, {\\\"key\\\": \\\"filing@0002020455-26-000010\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"filing\\\", \\\"label\\\": \\\"8-K filing\\\", \\\"title\\\": \\\"8-K filed 2026-07-17 (items 8.01,9.01)\\\", \\\"form\\\": \\\"8-K\\\", \\\"filed\\\": \\\"2026-07-17\\\", \\\"accession\\\": \\\"0002020455-26-000010\\\", \\\"period\\\": \\\"2026-07-17\\\", \\\"source\\\": \\\"SEC EDGAR, filing index\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/2020455/000202045526000010/eth-20260717.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/submissions/CIK0002020455.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T21:50:18+00:00\\\", \\\"as_of\\\": \\\"2026-07-17\\\", \\\"items\\\": \\\"8.01,9.01\\\", \\\"subject\\\": \\\"Grayscale Ethereum Staking Mini ETF\\\", \\\"statement\\\": \\\"Grayscale Ethereum Staking Mini ETF filed a 8-K on 2026-07-17 covering items 8.01,9.01.\\\"}, {\\\"key\\\": \\\"filing@0002020455-26-000005\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"filing\\\", \\\"label\\\": \\\"8-K filing\\\", \\\"title\\\": \\\"8-K filed 2026-07-02 (items 5.02)\\\", \\\"form\\\": \\\"8-K\\\", \\\"filed\\\": \\\"2026-07-02\\\", \\\"accession\\\": \\\"0002020455-26-000005\\\", \\\"period\\\": \\\"2026-06-26\\\", \\\"source\\\": \\\"SEC EDGAR, filing index\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/2020455/000202045526000005/eth-20260626.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/submissions/CIK0002020455.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T21:50:18+00:00\\\", \\\"as_of\\\": \\\"2026-07-02\\\", \\\"items\\\": \\\"5.02\\\", \\\"subject\\\": \\\"Grayscale Ethereum Staking Mini ETF\\\", \\\"statement\\\": \\\"Grayscale Ethereum Staking Mini ETF filed a 8-K on 2026-07-02 covering items 5.02.\\\"}, {\\\"key\\\": \\\"filing@0001193125-26-214599\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"filing\\\", \\\"label\\\": \\\"10-Q filing\\\", \\\"title\\\": \\\"10-Q filed 2026-05-08\\\", \\\"form\\\": \\\"10-Q\\\", \\\"filed\\\": \\\"2026-05-08\\\", \\\"accession\\\": \\\"0001193125-26-214599\\\", \\\"period\\\": \\\"2026-03-31\\\", \\\"source\\\": \\\"SEC EDGAR, filing index\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/2020455/000119312526214599/eth-20260331.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/submissions/CIK0002020455.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T21:50:18+00:00\\\", \\\"as_of\\\": \\\"2026-05-08\\\", \\\"items\\\": \\\"\\\", \\\"subject\\\": \\\"Grayscale Ethereum Staking Mini ETF\\\", \\\"statement\\\": \\\"Grayscale Ethereum Staking Mini ETF filed a 10-Q on 2026-05-08.\\\"}, {\\\"key\\\": \\\"filing@0001193125-26-144595\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"filing\\\", \\\"label\\\": \\\"8-K filing\\\", \\\"title\\\": \\\"8-K filed 2026-04-07 (items 8.01,9.01)\\\", \\\"form\\\": \\\"8-K\\\", \\\"filed\\\": \\\"2026-04-07\\\", \\\"accession\\\": \\\"0001193125-26-144595\\\", \\\"period\\\": \\\"2026-04-02\\\", \\\"source\\\": \\\"SEC EDGAR, filing index\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/2020455/000119312526144595/eth-20260402.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/submissions/CIK0002020455.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T21:50:18+00:00\\\", \\\"as_of\\\": \\\"2026-04-07\\\", \\\"items\\\": \\\"8.01,9.01\\\", \\\"subject\\\": \\\"Grayscale Ethereum Staking Mini ETF\\\", \\\"statement\\\": \\\"Grayscale Ethereum Staking Mini ETF filed a 8-K on 2026-04-07 covering items 8.01,9.01.\\\"}, {\\\"key\\\": \\\"filing@0001193125-26-108396\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"filing\\\", \\\"label\\\": \\\"8-K filing\\\", \\\"title\\\": \\\"8-K filed 2026-03-16 (items 8.01)\\\", \\\"form\\\": \\\"8-K\\\", \\\"filed\\\": \\\"2026-03-16\\\", \\\"accession\\\": \\\"0001193125-26-108396\\\", \\\"period\\\": \\\"2026-03-16\\\", \\\"source\\\": \\\"SEC EDGAR, filing index\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/2020455/000119312526108396/eth-20260316.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/submissions/CIK0002020455.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T21:50:18+00:00\\\", \\\"as_of\\\": \\\"2026-03-16\\\", \\\"items\\\": \\\"8.01\\\", \\\"subject\\\": \\\"Grayscale Ethereum Staking Mini ETF\\\", \\\"statement\\\": \\\"Grayscale Ethereum Staking Mini ETF filed a 8-K on 2026-03-16 covering items 8.01.\\\"}, {\\\"key\\\": \\\"filing@0001193125-26-071961\\\", \\\"kind\\\": \\\"filing\\\", \\\"metric\\\": \\\"filing\\\", \\\"label\\\": \\\"10-K filing\\\", \\\"title\\\": \\\"10-K filed 2026-02-25\\\", \\\"form\\\": \\\"10-K\\\", \\\"filed\\\": \\\"2026-02-25\\\", \\\"accession\\\": \\\"0001193125-26-071961\\\", \\\"period\\\": \\\"2025-12-31\\\", \\\"source\\\": \\\"SEC EDGAR, filing index\\\", \\\"url\\\": \\\"https://www.sec.gov/Archives/edgar/data/2020455/000119312526071961/eth-20251231.htm\\\", \\\"api_url\\\": \\\"https://data.sec.gov/submissions/CIK0002020455.json\\\", \\\"fetched_at\\\": \\\"2026-10-18T21:50:18+00:00\\\", \\\"as_of\\\": \\\"2026-02-25\\\", \\\"items\\\": \\\"\\\", \\\"subject\\\": \\\"Grayscale Ethereum Staking Mini ETF\\\", \\\"statement\\\": \\\"Grayscale Ethereum Staking Mini ETF filed a 10-K on 2026-02-25.\\\"}]}\", \"id\": \"call_bf0e1272d0ec\", \"type\": \"tool_call_response\"}], \"name\": \"get_recent_filings\"}]" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/entity/0xf10693eb9144a207-arguments> a prov:Entity ;
+    rdfs:label "compute_altman_z arguments" ;
+    prov:value "{\"ticker\":\"ETH\"}" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/entity/0xf10693eb9144a207-result> a prov:Entity ;
+    rdfs:label "compute_altman_z result" ;
+    prov:value "{\"ticker\": \"ETH\", \"error\": \"missing XBRL inputs: ['current_assets', 'current_liabilities', 'retained_earnings', 'equity', 'operating_income_ttm']\", \"evidence\": []}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xf10693eb9144a207> .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/run> a provvoc:Run ;
+    provvoc:contentCaptured true ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/session/lab-20261019T014331-37dfbb> ;
+    provvoc:source "otel-genai spans" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/session/lab-20261019T014331-37dfbb> a provvoc:Session ;
+    rdfs:label "lab-20261019T014331-37dfbb" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x00addba2f0a108d1> a provvoc:ToolCall ;
+    rdfs:label "execute_tool get_recent_filings" ;
+    prov:endedAtTime "2026-10-19T01:43:50.272827+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:43:50.243384+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/entity/0x00addba2f0a108d1-arguments>,
+        <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/entity/0x7b8badb55f25af2d-output> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/agent/filings_analyst> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x17ec1acd506c5325> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/tool/get_recent_filings> .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x4d3a9f0aa87f5319> a provvoc:ModelCall ;
+    rdfs:label "chat sonnet" ;
+    prov:endedAtTime "2026-10-19T01:44:02.800828+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:43:54.619352+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/entity/0x4d3a9f0aa87f5319-input>,
+        <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/entity/0xf10693eb9144a207-result> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/agent/solvency_analyst> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 1682 ;
+    provvoc:outputTokens 190 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x333d44d0ee85e562> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/model/anthropic%2Fclaude-sonnet-5-5> .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x74c0a65f3efa21af> a provvoc:ModelCall ;
+    rdfs:label "chat sonnet" ;
+    prov:endedAtTime "2026-10-19T01:43:54.486989+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:43:44.061780+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/entity/0x74c0a65f3efa21af-input> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/agent/solvency_analyst> ;
+    provvoc:finishReason "tool_calls" ;
+    provvoc:inputTokens 1538 ;
+    provvoc:outputTokens 106 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x333d44d0ee85e562> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/model/anthropic%2Fclaude-sonnet-5-5> .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x7b8badb55f25af2d> a provvoc:ModelCall ;
+    rdfs:label "chat sonnet" ;
+    prov:endedAtTime "2026-10-19T01:43:50.205674+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:43:44.060887+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/entity/0x7b8badb55f25af2d-input> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/agent/filings_analyst> ;
+    provvoc:finishReason "tool_calls" ;
+    provvoc:inputTokens 1657 ;
+    provvoc:outputTokens 136 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x17ec1acd506c5325> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/model/anthropic%2Fclaude-sonnet-5-5> .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x8cb01ec0ceb670e5> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource.close" ;
+    prov:endedAtTime "2026-10-19T01:44:03.311852+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:44:03.309247+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xf46a5474e7b14b96> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xbaa473784fbfef3d> a provvoc:ToolCall ;
+    rdfs:label "execute_tool get_financial_facts" ;
+    prov:endedAtTime "2026-10-19T01:43:50.270948+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:43:50.225913+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/entity/0x7b8badb55f25af2d-output>,
+        <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/entity/0xbaa473784fbfef3d-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/agent/filings_analyst> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x17ec1acd506c5325> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/tool/get_financial_facts> .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xe7186d592e5e2f73> a provvoc:Step ;
+    rdfs:label "a2a.server.routes.jsonrpc_dispatcher.JsonRpcDispatcher._process_non_streaming_request" ;
+    prov:endedAtTime "2026-10-19T01:44:03.258519+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:43:43.990267+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xcf8a729548db17de> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xecc8e8459842a3f5> a provvoc:Step ;
+    rdfs:label "a2a.server.routes.jsonrpc_dispatcher.JsonRpcDispatcher._handle_send_message" ;
+    prov:endedAtTime "2026-10-19T01:44:03.257459+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:43:43.990346+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xe7186d592e5e2f73> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xeec5b911b809f006> a provvoc:ModelCall ;
+    rdfs:label "chat sonnet" ;
+    prov:endedAtTime "2026-10-19T01:44:03.132956+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:43:50.298418+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/entity/0x00addba2f0a108d1-result>,
+        <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/entity/0xbaa473784fbfef3d-result>,
+        <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/entity/0xeec5b911b809f006-input> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/agent/filings_analyst> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 10805 ;
+    provvoc:outputTokens 514 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x17ec1acd506c5325> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/model/anthropic%2Fclaude-sonnet-5-5> .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xf10693eb9144a207> a provvoc:ToolCall ;
+    rdfs:label "execute_tool compute_altman_z" ;
+    prov:endedAtTime "2026-10-19T01:43:54.612337+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:43:54.496263+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/entity/0x74c0a65f3efa21af-output>,
+        <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/entity/0xf10693eb9144a207-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/agent/solvency_analyst> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x333d44d0ee85e562> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/tool/compute_altman_z> .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/tool/compute_altman_z> a provvoc:Tool ;
+    rdfs:label "compute_altman_z" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/tool/get_financial_facts> a provvoc:Tool ;
+    rdfs:label "get_financial_facts" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/tool/get_recent_filings> a provvoc:Tool ;
+    rdfs:label "get_recent_filings" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/entity/0x7b8badb55f25af2d-output> a provvoc:Message ;
+    rdfs:label "model output" ;
+    prov:value "[{\"role\": \"assistant\", \"parts\": [{\"arguments\": {\"ticker\": \"ETH\"}, \"name\": \"get_financial_facts\", \"id\": \"call_5dedf9775c27\", \"type\": \"tool_call\"}, {\"arguments\": {\"ticker\": \"ETH\"}, \"name\": \"get_recent_filings\", \"id\": \"call_bf0e1272d0ec\", \"type\": \"tool_call\"}], \"finish_reason\": \"tool_calls\", \"name\": null}]" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x7b8badb55f25af2d> .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x1d2fcc4ca5b62f5b> a provvoc:Step ;
+    rdfs:label "invoke_workflow LangGraph" ;
+    prov:endedAtTime "2026-10-19T01:44:03.188155+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:43:44.018584+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xf46a5474e7b14b96> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x94bdd140433ed7eb> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource.close" ;
+    prov:endedAtTime "2026-10-19T01:44:03.307486+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:44:03.239158+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xf46a5474e7b14b96> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xcf8a729548db17de> a provvoc:Step ;
+    rdfs:label "a2a.server.routes.jsonrpc_dispatcher.JsonRpcDispatcher.handle_requests" ;
+    prov:endedAtTime "2026-10-19T01:44:03.262050+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:43:43.989541+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/run> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x333d44d0ee85e562> a provvoc:AgentInvocation ;
+    rdfs:label "invoke_agent solvency_analyst" ;
+    prov:endedAtTime "2026-10-19T01:44:02.804151+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:43:44.046374+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/agent/solvency_analyst> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x1d2fcc4ca5b62f5b> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/agent/solvency_analyst> a provvoc:Agent ;
+    rdfs:label "solvency_analyst" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/model/anthropic%2Fclaude-sonnet-5-5> a provvoc:Model ;
+    rdfs:label "claude-sonnet-5-5" ;
+    provvoc:provider "anthropic" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x17ec1acd506c5325> a provvoc:AgentInvocation ;
+    rdfs:label "invoke_agent filings_analyst" ;
+    prov:endedAtTime "2026-10-19T01:44:03.142264+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:43:44.047447+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/agent/filings_analyst> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x1d2fcc4ca5b62f5b> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xec79743c9312f57d> a provvoc:Step ;
+    rdfs:label "a2a.server.request_handlers.default_request_handler_v2.DefaultRequestHandlerV2.on_message_send" ;
+    prov:endedAtTime "2026-10-19T01:44:03.253026+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:43:43.990394+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xecc8e8459842a3f5> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/agent/filings_analyst> a provvoc:Agent ;
+    rdfs:label "filings_analyst" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0x9b35ae599ed4f0c0> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource._dispatch_loop" ;
+    prov:endedAtTime "2026-10-19T01:44:03.309476+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:43:43.991517+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xf46a5474e7b14b96> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xa7ad82dab17849cb> a provvoc:Step ;
+    rdfs:label "a2a.server.events.event_queue_v2.EventQueueSource._dispatch_loop" ;
+    prov:endedAtTime "2026-10-19T01:44:03.272768+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:43:43.991456+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xf46a5474e7b14b96> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xf46a5474e7b14b96> a provvoc:Step ;
+    rdfs:label "a2a.server.request_handlers.default_request_handler_v2.DefaultRequestHandlerV2._setup_active_task" ;
+    prov:endedAtTime "2026-10-19T01:43:43.990916+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-19T01:43:43.990609+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261019T014331-37dfbb/step/0xec79743c9312f57d> ;
+    provvoc:status "completed" .
+

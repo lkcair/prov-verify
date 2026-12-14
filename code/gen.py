@@ -220,9 +220,13 @@ def record(m, statement_matches):
     m["AudChecksN"] = len(audits["a3"]["checks"])
     m["AudAccN"] = len(audits["a3"]["accountable"])
 
-    explained = dict(re.findall(r"\\newcommand\{\\SamWhy([A-Za-z]+)\}\{([^}]*)\}", (THESIS / "gen-lab.tex").read_text()))
-    for key in ("Claims", "Replays", "PhiMin", "PhiMax"):
-        m[f"Why{key}"] = explained[key]
+    why = load("why")
+    shapley = [j for j in why if j["method"] == "shapley"]
+    phis = [p["shapley"] for j in shapley for p in j["result"]["players"]]
+    m["WhyClaims"] = len({(j["run"], j["claim_id"]) for j in why})
+    m["WhyReplays"] = sum(j["result"].get("replays", 0) for j in shapley) + sum(
+        j["result"]["repeats"] * (1 + len(j["result"]["removed"])) for j in why if j["method"] == "counterfactual")
+    m["WhyPhiMin"], m["WhyPhiMax"] = f"{min(phis):.2f}", f"{max(phis):.2f}"
 
 
 def setup(m):

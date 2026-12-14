@@ -1,0 +1,109 @@
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix provvoc: <https://w3id.org/prov-voc#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261113T200533-283874/entity/0x945a35439b68894e-output> a provvoc:Message ;
+    rdfs:label "model output" ;
+    prov:value "[{\"role\": \"assistant\", \"parts\": [{\"content\": \"{\\\"symbol\\\": \\\"SPY\\\", \\\"name\\\": \\\"State Street SPDR S&P 500 ETF Trust\\\", \\\"asset_class\\\": \\\"etf\\\", \\\"sec_filer\\\": true, \\\"reason\\\": \\\"SPY is an exact match for the typed symbol, listed on PCX in USD, and it is the same entity as the SEC registrant SPDR S&P 500 ETF TRUST. Other symbols that could be meant are SPYM, SPYI, SPYD and SPYG, which are different State Street or Neos S&P 500 ETFs with separate tickers.\\\", \\\"alternatives\\\": [\\\"SPYM\\\", \\\"SPYI\\\", \\\"SPYD\\\", \\\"SPYG\\\"], \\\"search_for\\\": \\\"\\\"}\", \"type\": \"text\"}], \"finish_reason\": \"stop\"}]" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/otel-genai/lab-20261113T200533-283874/step/0x945a35439b68894e> .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261113T200533-283874/step/0x0abff2b4a26f8972> a provvoc:ModelCall ;
+    rdfs:label "generate_content openrouter/anthropic/claude-haiku-5.5" ;
+    prov:endedAtTime "2026-11-13T20:05:48.321194+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-11-13T20:05:48.250856+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/otel-genai/lab-20261113T200533-283874/entity/0x0abff2b4a26f8972-input> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/lab-20261113T200533-283874/agent/research_director> ;
+    provvoc:errorType "litellm.exceptions.APIConnectionError" ;
+    provvoc:maxTokens 8000 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261113T200533-283874/step/0xcf1e82a4c7db951d> ;
+    provvoc:status "failed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/otel-genai/lab-20261113T200533-283874/model/openrouter%2Fopenrouter%2Fanthropic%2Fclaude-haiku-5.5> .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261113T200533-283874/step/0xe50f4d3fd9787d3d> a provvoc:Step ;
+    rdfs:label "invoke_node intake" ;
+    prov:endedAtTime "2026-11-13T20:05:35.524107+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-11-13T20:05:34.668072+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261113T200533-283874/step/0x04a158215fbc9541> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261113T200533-283874/entity/0x0abff2b4a26f8972-input> a provvoc:Message ;
+    rdfs:label "model input" ;
+    prov:value "[{\"role\": \"user\", \"parts\": [{\"content\": \"Instrument: State Street SPDR S&P 500 ETF Trust (etf, symbol SPY). The symbol SPY can also mean SPYM, SPYI, SPYD, SPYG; every finding must be about this instrument, with its subject in 'about'. SEC registrant: SPDR S&P 500 ETF TRUST. Gather sourced evidence for a full research report: prices and valuation, the latest results or fundamentals that apply to this kind of instrument, drivers, material risks and legal or regulatory matters, and notable events of the last three months.\", \"type\": \"text\"}]}]" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261113T200533-283874/entity/0x945a35439b68894e-input> a provvoc:Message ;
+    rdfs:label "model input" ;
+    prov:value "[{\"role\": \"user\", \"parts\": [{\"content\": \"Symbol typed: SPY.\\nCandidates: [{\\\"symbol\\\": \\\"SPY\\\", \\\"name\\\": \\\"State Street SPDR S&P 500 ETF Trust\\\", \\\"asset_class\\\": \\\"etf\\\", \\\"exchange\\\": \\\"PCX\\\", \\\"currency\\\": \\\"USD\\\", \\\"found_by\\\": \\\"Yahoo Finance quote\\\", \\\"url\\\": \\\"https://finance.yahoo.com/quote/SPY\\\", \\\"same_entity_as_sec\\\": true}, {\\\"symbol\\\": \\\"SPYM\\\", \\\"name\\\": \\\"State Street SPDR Portfolio S&P 500 ETF\\\", \\\"asset_class\\\": \\\"etf\\\", \\\"exchange\\\": \\\"NYSEArca\\\", \\\"currency\\\": null, \\\"found_by\\\": \\\"Yahoo Finance search\\\", \\\"url\\\": \\\"https://finance.yahoo.com/quote/SPYM\\\", \\\"same_entity_as_sec\\\": false}, {\\\"symbol\\\": \\\"SPYI\\\", \\\"name\\\": \\\"Neos S&P 500(R) High Income ETF\\\", \\\"asset_class\\\": \\\"etf\\\", \\\"exchange\\\": \\\"BATS Trading\\\", \\\"currency\\\": null, \\\"found_by\\\": \\\"Yahoo Finance search\\\", \\\"url\\\": \\\"https://finance.yahoo.com/quote/SPYI\\\", \\\"same_entity_as_sec\\\": false}, {\\\"symbol\\\": \\\"SPYD\\\", \\\"name\\\": \\\"State Street SPDR Portfolio S&P 500 High Dividend ETF\\\", \\\"asset_class\\\": \\\"etf\\\", \\\"exchange\\\": \\\"NYSEArca\\\", \\\"currency\\\": null, \\\"found_by\\\": \\\"Yahoo Finance search\\\", \\\"url\\\": \\\"https://finance.yahoo.com/quote/SPYD\\\", \\\"same_entity_as_sec\\\": false}, {\\\"symbol\\\": \\\"SPYG\\\", \\\"name\\\": \\\"State Street SPDR Portfolio S&P 500 Growth ETF\\\", \\\"asset_class\\\": \\\"etf\\\", \\\"exchange\\\": \\\"NYSEArca\\\", \\\"currency\\\": null, \\\"found_by\\\": \\\"Yahoo Finance search\\\", \\\"url\\\": \\\"https://finance.yahoo.com/quote/SPYG\\\", \\\"same_entity_as_sec\\\": false}]\\nSEC registrant with this ticker: {\\\"cik\\\": \\\"0000884394\\\", \\\"name\\\": \\\"SPDR S&P 500 ETF TRUST\\\", \\\"url\\\": \\\"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000884394\\\"}\\n\", \"type\": \"text\"}]}]" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261113T200533-283874/run> a provvoc:Run ;
+    provvoc:contentCaptured true ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261113T200533-283874/session/lab-20261113T200533-283874> ;
+    provvoc:source "otel-genai spans" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261113T200533-283874/session/lab-20261113T200533-283874> a provvoc:Session ;
+    rdfs:label "lab-20261113T200533-283874" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261113T200533-283874/step/0x0b32eb627472a06d> a provvoc:AgentInvocation ;
+    rdfs:label "invoke_agent instrument_resolver" ;
+    prov:endedAtTime "2026-11-13T20:05:48.223965+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-11-13T20:05:35.528614+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/lab-20261113T200533-283874/agent/instrument_resolver> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261113T200533-283874/step/0x692d6e9f7e72f1ac> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261113T200533-283874/step/0x692d6e9f7e72f1ac> a provvoc:Step ;
+    rdfs:label "invoke_node instrument" ;
+    prov:endedAtTime "2026-11-13T20:05:48.245381+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-11-13T20:05:35.526268+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261113T200533-283874/step/0x04a158215fbc9541> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261113T200533-283874/step/0x945a35439b68894e> a provvoc:ModelCall ;
+    rdfs:label "generate_content openrouter/anthropic/claude-haiku-5.5" ;
+    prov:endedAtTime "2026-11-13T20:05:48.202848+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-11-13T20:05:35.533203+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/otel-genai/lab-20261113T200533-283874/entity/0x945a35439b68894e-input> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/lab-20261113T200533-283874/agent/instrument_resolver> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 1698 ;
+    provvoc:maxTokens 8000 ;
+    provvoc:outputTokens 219 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261113T200533-283874/step/0x0b32eb627472a06d> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/otel-genai/lab-20261113T200533-283874/model/openrouter%2Fopenrouter%2Fanthropic%2Fclaude-haiku-5.5> .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261113T200533-283874/step/0xcf1e82a4c7db951d> a provvoc:AgentInvocation ;
+    rdfs:label "invoke_agent research_director" ;
+    prov:endedAtTime "2026-11-13T20:05:48.348517+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-11-13T20:05:48.247741+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/lab-20261113T200533-283874/agent/research_director> ;
+    provvoc:errorType "litellm.exceptions.APIConnectionError" ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261113T200533-283874/step/0xf973839acec959b5> ;
+    provvoc:status "failed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261113T200533-283874/step/0xf973839acec959b5> a provvoc:Step ;
+    rdfs:label "invoke_node research" ;
+    prov:endedAtTime "2026-11-13T20:05:48.398207+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-11-13T20:05:48.246982+00:00"^^xsd:dateTime ;
+    provvoc:errorType "google.adk.workflow._errors.DynamicNodeFailError" ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261113T200533-283874/step/0x04a158215fbc9541> ;
+    provvoc:status "failed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261113T200533-283874/agent/instrument_resolver> a provvoc:Agent ;
+    rdfs:label "instrument_resolver" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261113T200533-283874/agent/research_director> a provvoc:Agent ;
+    rdfs:label "research_director" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261113T200533-283874/model/openrouter%2Fopenrouter%2Fanthropic%2Fclaude-haiku-5.5> a provvoc:Model ;
+    rdfs:label "openrouter/anthropic/claude-haiku-5.5" ;
+    provvoc:provider "openrouter" .
+
+<https://w3id.org/prov-voc/run/otel-genai/lab-20261113T200533-283874/step/0x04a158215fbc9541> a provvoc:Step ;
+    rdfs:label "invoke_workflow lab_report" ;
+    prov:endedAtTime "2026-11-13T20:05:48.433027+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-11-13T20:05:34.546653+00:00"^^xsd:dateTime ;
+    provvoc:errorType "litellm.exceptions.APIConnectionError" ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/lab-20261113T200533-283874/run> ;
+    provvoc:status "failed" .
+

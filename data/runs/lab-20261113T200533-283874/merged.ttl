@@ -1,0 +1,297 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://purl.org/net/p-plan#> .
+@prefix ns2: <https://w3id.org/dpv#> .
+@prefix ns3: <https://w3id.org/prov-voc-collab#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix provvoc: <https://w3id.org/prov-voc#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/agent/approver> a prov:Person,
+        <https://w3id.org/dpv/legal/eu/aiact#HumanOverseer> ;
+    rdfs:label "approver" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/entity/0x945a35439b68894e-output> a provvoc:Message ;
+    rdfs:label "model output" ;
+    prov:value "[{\"role\": \"assistant\", \"parts\": [{\"content\": \"{\\\"symbol\\\": \\\"SPY\\\", \\\"name\\\": \\\"State Street SPDR S&P 500 ETF Trust\\\", \\\"asset_class\\\": \\\"etf\\\", \\\"sec_filer\\\": true, \\\"reason\\\": \\\"SPY is an exact match for the typed symbol, listed on PCX in USD, and it is the same entity as the SEC registrant SPDR S&P 500 ETF TRUST. Other symbols that could be meant are SPYM, SPYI, SPYD and SPYG, which are different State Street or Neos S&P 500 ETFs with separate tickers.\\\", \\\"alternatives\\\": [\\\"SPYM\\\", \\\"SPYI\\\", \\\"SPYD\\\", \\\"SPYG\\\"], \\\"search_for\\\": \\\"\\\"}\", \"type\": \"text\"}], \"finish_reason\": \"stop\"}]" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/step/0x945a35439b68894e> ;
+    provvoc:digest "sha256:db29811761ab2f682654cf44156657295cb98705cbc236b47a9e520cceedc0bd" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/entity/subject-SPY> a prov:Entity ;
+    rdfs:label "State Street SPDR S&P 500 ETF Trust" ;
+    dcterms:identifier "SPY" ;
+    dcterms:publisher "PCX" ;
+    dcterms:type "etf" ;
+    rdfs:seeAlso <https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000884394> ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/entity/subject-SPY/derivation/instrument-SPY> ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/entity/instrument-SPY> ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/step/3e65ef6d-6162-46e0-a268-7099b631eee2-instrument> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/step/0x0abff2b4a26f8972> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-11-13T20:05:48.321194+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-11-13T20:05:48.250856+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/entity/0x0abff2b4a26f8972-input> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/agent/research_director> ;
+    provvoc:errorType "litellm.exceptions.APIConnectionError" ;
+    provvoc:maxTokens 8000 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/step/0xcf1e82a4c7db951d> ;
+    provvoc:status "failed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/model/openrouter%2Fopenrouter%2Fanthropic%2Fclaude-haiku-5.5> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/step/0xe50f4d3fd9787d3d> a provvoc:Step ;
+    rdfs:label "intake" ;
+    ns1:correspondsToStep <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/planned/intake> ;
+    prov:endedAtTime "2026-11-13T20:05:35.524107+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-11-13T20:05:34.668072+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/agent/lab_report> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/step/0x04a158215fbc9541> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193652-2c3c6b/run> a provvoc:Run ;
+    provvoc:digest "sha256:55d610dda075f132b4171ed962461ea50e9f1796db450e4b90e8b43895f60e88" ;
+    provvoc:source "langgraph 1.2.20 with opentelemetry-instrumentation-genai-langchain 1.3b0" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/agent/market_analyst> a provvoc:Agent ;
+    rdfs:label "market_analyst" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/agent/deployer> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/agent/provider> a prov:Organization,
+        <https://w3id.org/dpv/legal/eu/aiact#AIProvider> ;
+    rdfs:label "report-lab" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/agent/requester-user-2> a prov:Person ;
+    rdfs:label "user-2" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/agent/research_lead> a provvoc:Agent ;
+    rdfs:label "research_lead" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/agent/deployer> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/association/0x04a158215fbc9541> a prov:Association ;
+    prov:agent <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/agent/lab_report> ;
+    prov:hadPlan <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/plan/lab_report> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/entity/0x0abff2b4a26f8972-input> a provvoc:Message ;
+    rdfs:label "model input" ;
+    prov:value "[{\"role\": \"user\", \"parts\": [{\"content\": \"Instrument: State Street SPDR S&P 500 ETF Trust (etf, symbol SPY). The symbol SPY can also mean SPYM, SPYI, SPYD, SPYG; every finding must be about this instrument, with its subject in 'about'. SEC registrant: SPDR S&P 500 ETF TRUST. Gather sourced evidence for a full research report: prices and valuation, the latest results or fundamentals that apply to this kind of instrument, drivers, material risks and legal or regulatory matters, and notable events of the last three months.\", \"type\": \"text\"}]}]" ;
+    provvoc:digest "sha256:efb52897b9c9c3721d3bce5d0d8d3b2b09160e116b61ba7dc262e86999001a1a" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/entity/0x945a35439b68894e-input> a provvoc:Message ;
+    rdfs:label "model input" ;
+    prov:value "[{\"role\": \"user\", \"parts\": [{\"content\": \"Symbol typed: SPY.\\nCandidates: [{\\\"symbol\\\": \\\"SPY\\\", \\\"name\\\": \\\"State Street SPDR S&P 500 ETF Trust\\\", \\\"asset_class\\\": \\\"etf\\\", \\\"exchange\\\": \\\"PCX\\\", \\\"currency\\\": \\\"USD\\\", \\\"found_by\\\": \\\"Yahoo Finance quote\\\", \\\"url\\\": \\\"https://finance.yahoo.com/quote/SPY\\\", \\\"same_entity_as_sec\\\": true}, {\\\"symbol\\\": \\\"SPYM\\\", \\\"name\\\": \\\"State Street SPDR Portfolio S&P 500 ETF\\\", \\\"asset_class\\\": \\\"etf\\\", \\\"exchange\\\": \\\"NYSEArca\\\", \\\"currency\\\": null, \\\"found_by\\\": \\\"Yahoo Finance search\\\", \\\"url\\\": \\\"https://finance.yahoo.com/quote/SPYM\\\", \\\"same_entity_as_sec\\\": false}, {\\\"symbol\\\": \\\"SPYI\\\", \\\"name\\\": \\\"Neos S&P 500(R) High Income ETF\\\", \\\"asset_class\\\": \\\"etf\\\", \\\"exchange\\\": \\\"BATS Trading\\\", \\\"currency\\\": null, \\\"found_by\\\": \\\"Yahoo Finance search\\\", \\\"url\\\": \\\"https://finance.yahoo.com/quote/SPYI\\\", \\\"same_entity_as_sec\\\": false}, {\\\"symbol\\\": \\\"SPYD\\\", \\\"name\\\": \\\"State Street SPDR Portfolio S&P 500 High Dividend ETF\\\", \\\"asset_class\\\": \\\"etf\\\", \\\"exchange\\\": \\\"NYSEArca\\\", \\\"currency\\\": null, \\\"found_by\\\": \\\"Yahoo Finance search\\\", \\\"url\\\": \\\"https://finance.yahoo.com/quote/SPYD\\\", \\\"same_entity_as_sec\\\": false}, {\\\"symbol\\\": \\\"SPYG\\\", \\\"name\\\": \\\"State Street SPDR Portfolio S&P 500 Growth ETF\\\", \\\"asset_class\\\": \\\"etf\\\", \\\"exchange\\\": \\\"NYSEArca\\\", \\\"currency\\\": null, \\\"found_by\\\": \\\"Yahoo Finance search\\\", \\\"url\\\": \\\"https://finance.yahoo.com/quote/SPYG\\\", \\\"same_entity_as_sec\\\": false}]\\nSEC registrant with this ticker: {\\\"cik\\\": \\\"0000884394\\\", \\\"name\\\": \\\"SPDR S&P 500 ETF TRUST\\\", \\\"url\\\": \\\"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000884394\\\"}\\n\", \"type\": \"text\"}]}]" ;
+    provvoc:digest "sha256:749c28aa1afe4d1cb91ae0cd5c00637d23026c4477b114a643249d27e67f10c8" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/entity/instrument-SPYD> a prov:Entity ;
+    rdfs:label "State Street SPDR Portfolio S&P 500 High Dividend ETF" ;
+    dcterms:identifier "SPYD" ;
+    dcterms:type "etf" ;
+    rdfs:seeAlso <https://finance.yahoo.com/quote/SPYD> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/entity/instrument-SPYG> a prov:Entity ;
+    rdfs:label "State Street SPDR Portfolio S&P 500 Growth ETF" ;
+    dcterms:identifier "SPYG" ;
+    dcterms:type "etf" ;
+    rdfs:seeAlso <https://finance.yahoo.com/quote/SPYG> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/entity/instrument-SPYI> a prov:Entity ;
+    rdfs:label "Neos S&P 500(R) High Income ETF" ;
+    dcterms:identifier "SPYI" ;
+    dcterms:type "etf" ;
+    rdfs:seeAlso <https://finance.yahoo.com/quote/SPYI> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/entity/instrument-SPYM> a prov:Entity ;
+    rdfs:label "State Street SPDR Portfolio S&P 500 ETF" ;
+    dcterms:identifier "SPYM" ;
+    dcterms:type "etf" ;
+    rdfs:seeAlso <https://finance.yahoo.com/quote/SPYM> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/entity/subject-SPY/derivation/instrument-SPY> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/entity/instrument-SPY> ;
+    provvoc:knownBy "declared" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/personal-data> a ns2:PersonalData ;
+    rdfs:label "the ticker the requester asked about and the report written for them" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/planned/approval> a ns1:Step ;
+    rdfs:label "approval" ;
+    ns1:isPreceededBy <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/planned/verify> ;
+    ns1:isStepOfPlan <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/plan/lab_report> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/planned/handoff> a ns1:Step ;
+    rdfs:label "handoff" ;
+    ns1:isPreceededBy <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/planned/research> ;
+    ns1:isStepOfPlan <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/plan/lab_report> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/planned/publish> a ns1:Step ;
+    rdfs:label "publish" ;
+    ns1:isPreceededBy <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/planned/approval> ;
+    ns1:isStepOfPlan <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/plan/lab_report> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/planned/write> a ns1:Step ;
+    rdfs:label "write" ;
+    ns1:isPreceededBy <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/planned/handoff>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/planned/verify> ;
+    ns1:isStepOfPlan <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/plan/lab_report> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/purpose> a ns2:RequestedServiceProvision ;
+    rdfs:label "write the equity report the requester asked for" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/retention> a ns2:StorageDuration,
+        ns2:TemporalDuration ;
+    rdf:value "P6M"^^xsd:duration .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/run> a provvoc:Run ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/agent/deployer>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/agent/provider>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/agent/user> ;
+    ns2:hasDataSubject <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/agent/user> ;
+    ns2:hasPersonalData <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/personal-data> ;
+    ns2:hasPurpose <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/purpose> ;
+    ns2:hasStorageCondition <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/retention> ;
+    provvoc:contentCaptured true ;
+    provvoc:digest "sha256:be4163107f8a7a8fd8b6852efe6e860166f419e2e181565c8554e123c97c0ee7" ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/session/adk-lab-20261113T200533-283874> ;
+    provvoc:previousDigest "sha256:55d610dda075f132b4171ed962461ea50e9f1796db450e4b90e8b43895f60e88" ;
+    provvoc:source "google-adk 2.13.0 with litellm 1.106.2" ;
+    ns3:requestedBy <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/agent/requester-user-2> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/session/adk-lab-20261113T200533-283874> a provvoc:Session ;
+    rdfs:label "adk-lab-20261113T200533-283874" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/step/0x0b32eb627472a06d> a provvoc:AgentInvocation ;
+    rdfs:label "instrument_resolver" ;
+    prov:endedAtTime "2026-11-13T20:05:48.223965+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-11-13T20:05:35.528614+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/agent/instrument_resolver> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/step/0x692d6e9f7e72f1ac> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/step/0x945a35439b68894e> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-11-13T20:05:48.202848+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-11-13T20:05:35.533203+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/entity/0x945a35439b68894e-input> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/agent/instrument_resolver> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 1698 ;
+    provvoc:maxTokens 8000 ;
+    provvoc:outputTokens 219 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/step/0x0b32eb627472a06d> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/model/openrouter%2Fopenrouter%2Fanthropic%2Fclaude-haiku-5.5> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/step/0xcf1e82a4c7db951d> a provvoc:AgentInvocation,
+        provvoc:Routing ;
+    rdfs:label "research_director" ;
+    prov:endedAtTime "2026-11-13T20:05:48.348517+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-11-13T20:05:48.247741+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/agent/research_director> ;
+    provvoc:candidate <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/agent/market_analyst>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/agent/research_lead> ;
+    provvoc:errorType "litellm.exceptions.APIConnectionError" ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/step/0xf973839acec959b5> ;
+    provvoc:status "failed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/step/0xf973839acec959b5> a provvoc:Step ;
+    rdfs:label "research" ;
+    ns1:correspondsToStep <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/planned/research> ;
+    prov:endedAtTime "2026-11-13T20:05:48.398207+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-11-13T20:05:48.246982+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/agent/lab_report> ;
+    provvoc:errorType "google.adk.workflow._errors.DynamicNodeFailError" ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/step/0x04a158215fbc9541> ;
+    provvoc:status "failed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/step/3e65ef6d-6162-46e0-a268-7099b631eee2-instrument> a provvoc:Step ;
+    rdfs:label "instrument resolution" ;
+    prov:endedAtTime "2026-11-13T20:05:48.225234+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-11-13T20:05:48.225234+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/entity/instrument-SPY>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/entity/instrument-SPYD>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/entity/instrument-SPYG>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/entity/instrument-SPYI>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/entity/instrument-SPYM> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/agent/instrument_resolver> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/step/0x692d6e9f7e72f1ac> ;
+    provvoc:reason "SPY is an exact match for the typed symbol, listed on PCX in USD, and it is the same entity as the SEC registrant SPDR S&P 500 ETF TRUST. Other symbols that could be meant are SPYM, SPYI, SPYD and SPYG, which are different State Street or Neos S&P 500 ETFs with separate tickers." ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/agent/research_director> a provvoc:Agent ;
+    rdfs:label "research_director" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/agent/deployer>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/agent/user> ;
+    provvoc:digest "sha256:b7cef84f8151e1a95a807ed642db5c09f019a4a0670c81af6c06a18fcc461612" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/model/openrouter%2Fopenrouter%2Fanthropic%2Fclaude-haiku-5.5> a provvoc:Model ;
+    rdfs:label "openrouter/anthropic/claude-haiku-5.5" ;
+    provvoc:provider "openrouter" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/planned/instrument> a ns1:Step ;
+    rdfs:label "instrument" ;
+    ns1:isPreceededBy <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/planned/intake>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/planned/publish> ;
+    ns1:isStepOfPlan <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/plan/lab_report> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/planned/intake> a ns1:Step ;
+    rdfs:label "intake" ;
+    ns1:isStepOfPlan <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/plan/lab_report> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/planned/research> a ns1:Step ;
+    rdfs:label "research" ;
+    ns1:isPreceededBy <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/planned/instrument>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/planned/verify> ;
+    ns1:isStepOfPlan <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/plan/lab_report> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/step/0x692d6e9f7e72f1ac> a provvoc:Step ;
+    rdfs:label "instrument" ;
+    ns1:correspondsToStep <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/planned/instrument> ;
+    prov:endedAtTime "2026-11-13T20:05:48.245381+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-11-13T20:05:35.526268+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/agent/lab_report> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/step/0x04a158215fbc9541> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/agent/instrument_resolver> a provvoc:Agent ;
+    rdfs:label "instrument_resolver" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/agent/deployer> ;
+    provvoc:digest "sha256:46160d583ff4db3d05b180a733bb98231cd3bcdd13507c8aca53c0b9d5331b01" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/entity/instrument-SPY> a prov:Entity ;
+    rdfs:label "State Street SPDR S&P 500 ETF Trust" ;
+    dcterms:identifier "SPY" ;
+    dcterms:type "etf" ;
+    rdfs:seeAlso <https://finance.yahoo.com/quote/SPY> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/planned/verify> a ns1:Step ;
+    rdfs:label "verify" ;
+    ns1:isPreceededBy <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/planned/write> ;
+    ns1:isStepOfPlan <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/plan/lab_report> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/step/0x04a158215fbc9541> a provvoc:Step ;
+    rdfs:label "lab_report" ;
+    prov:endedAtTime "2026-11-13T20:05:48.433027+00:00"^^xsd:dateTime ;
+    prov:qualifiedAssociation <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/association/0x04a158215fbc9541> ;
+    prov:startedAtTime "2026-11-13T20:05:34.546653+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/agent/lab_report> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/run> ;
+    provvoc:status "failed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/agent/user> a prov:Person,
+        ns2:DataSubject ;
+    rdfs:label "user" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/agent/lab_report> a provvoc:Agent ;
+    rdfs:label "lab_report" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/agent/deployer>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/agent/user> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/agent/deployer> a prov:Organization,
+        <https://w3id.org/dpv/legal/eu/aiact#AIDeployer> ;
+    rdfs:label "report-lab" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261113T200533-283874/plan/lab_report> a ns1:Plan ;
+    rdfs:label "lab_report" .
+

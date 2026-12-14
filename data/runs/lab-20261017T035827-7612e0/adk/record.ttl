@@ -1,0 +1,1820 @@
+@prefix ns1: <https://w3id.org/prov-voc-collab#> .
+@prefix ns2: <https://w3id.org/dpv#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix provvoc: <https://w3id.org/prov-voc#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/approver> a prov:Person,
+        <https://w3id.org/dpv/legal/eu/aiact#HumanOverseer> ;
+    rdfs:label "approver" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x086167047f044e03-output> a provvoc:Message ;
+    rdfs:label "model output" ;
+    prov:value "[{\"role\": \"assistant\", \"parts\": [{\"content\": \"Here are the Apple (AAPL) filings that matched your searches. The latest 10-Q is for the quarter ended 2026-06-27. The latest 10-K is for the fiscal year ended 2025-09-27. The search returns only filing metadata, so I haven't read the filings and can't give you the actual net sales growth figures or risk factor details. Open the documents to get those.\\n\\n[\\n{\\\"form\\\":\\\"10-Q\\\",\\\"filed\\\":\\\"2026-07-31\\\",\\\"period\\\":\\\"2026-06-27\\\",\\\"url\\\":\\\"https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm\\\",\\\"phrase\\\":\\\"net sales increased; Risk Factors\\\"},\\n{\\\"form\\\":\\\"10-Q\\\",\\\"filed\\\":\\\"2026-05-01\\\",\\\"period\\\":\\\"2026-03-28\\\",\\\"url\\\":\\\"https://www.sec.gov/Archives/edgar/data/320193/000032019326000013/aapl-20260328.htm\\\",\\\"phrase\\\":\\\"net sales increased; Risk Factors\\\"},\\n{\\\"form\\\":\\\"10-Q\\\",\\\"filed\\\":\\\"2026-01-30\\\",\\\"period\\\":\\\"2025-12-27\\\",\\\"url\\\":\\\"https://www.sec.gov/Archives/edgar/data/320193/000032019326000006/aapl-20251227.htm\\\",\\\"phrase\\\":\\\"net sales increased; Risk Factors\\\"},\\n{\\\"form\\\":\\\"10-K\\\",\\\"filed\\\":\\\"2025-10-31\\\",\\\"period\\\":\\\"2025-09-27\\\",\\\"url\\\":\\\"https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm\\\",\\\"phrase\\\":\\\"net sales increased; Risk Factors\\\"}\\n]\\n\\nApple's fiscal 2026 10-K, covering the year ending in September 2026, isn't in the results. It hasn't been filed yet, going by today's date (2026-10-17) and last year's 10-K, which was filed on 2025-10-31.\", \"type\": \"text\"}], \"finish_reason\": \"stop\"}]" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x086167047f044e03> ;
+    provvoc:digest "sha256:204235d76b79be939fd91ca6487bdf0896552e09804a881f56e4671c86a5ac1e" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x451658841bb9dd23-output> a provvoc:Message ;
+    rdfs:label "model output" ;
+    prov:value "[{\"role\": \"assistant\", \"parts\": [{\"content\": \"{\\\"findings\\\":[{\\\"statement\\\":\\\"Apple's Form 10-Q for the quarter ended 2026-06-27 was filed 2026-07-31. The filings search returned only metadata, so its growth figures and risk factor text have not been read. The filing's own phrases flagged were 'net sales increased' and 'Risk Factors'.\\\",\\\"url\\\":\\\"https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm\\\",\\\"published\\\":\\\"2026-07-31\\\",\\\"found_by\\\":\\\"filings_searcher\\\"},{\\\"statement\\\":\\\"A third-party mirror of the 10-Q (StockTitan) shows net sales of $109,417M (up 16%), iPhone $54,252M, Services $30,739M, diluted EPS $2.02 and net income $29,789M. These match the 8-K exhibit. The mirror is not the primary source.\\\",\\\"url\\\":\\\"https://www.stocktitan.net/sec-filings/AAPL/10-q-apple-inc-quarterly-earnings-report-48f418e98283.html\\\",\\\"published\\\":\\\"2026-07-31\\\",\\\"found_by\\\":\\\"web_searcher\\\"},{\\\"statement\\\":\\\"Apple's 8-K Exhibit 99.1 (SEC) reports fiscal Q3 2026 total net sales of $109,417M against $94,036M a year earlier. Diluted EPS was $2.02 against $1.57, and net income was $29,789M against $23,434M. This supports the growth claim from a primary source.\\\",\\\"url\\\":\\\"https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000018/a8-kex991q3202606272026.htm\\\",\\\"published\\\":\\\"2026-07-30\\\",\\\"found_by\\\":\\\"web_searcher\\\"},{\\\"statement\\\":\\\"Segment detail from the same 8-K: iPhone net sales were $54,252M against $44,582M. Services net sales were $30,739M against $27,423M. Products net sales were $78,678M. Growth is led by iPhone, up about 22%, with Services up about 12%.\\\",\\\"url\\\":\\\"https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000018/a8-kex991q3202606272026.htm\\\",\\\"published\\\":\\\"2026-07-30\\\",\\\"found_by\\\":\\\"web_searcher\\\"},{\\\"statement\\\":\\\"Apple's press release says revenue was $109.4B, up 16% year over year, a June-quarter record. Diluted EPS was $2.02, up 29%. Apple said EPS included a favorable $0.11 impact from tariff refunds, so about $0.11 of the EPS growth is not recurring operating performance and tariff exposure remains a risk item.\\\",\\\"url\\\":\\\"https://www.apple.com/newsroom/2026/07/apple-reports-third-quarter-results/\\\",\\\"published\\\":\\\"2026-07-30\\\",\\\"found_by\\\":\\\"web_searcher\\\"},{\\\"statement\\\":\\\"The news search found no material tariff, regulatory, antitrust or legal event for Apple since the July earnings. A Bank of America note cited in the news says Starlink Mobile could disrupt US carrier subsidies and challenge Apple's iPhone sales model, but it sees limited near-term earnings impact. This is a third-party, unverified competitive-risk signal.\\\",\\\"url\\\":\\\"https://finance.yahoo.com/markets/stocks/articles/starlink-mobile-matter-apple-010939746.html?.tsrc=rss\\\",\\\"published\\\":\\\"2026-10-17\\\",\\\"found_by\\\":\\\"news_searcher\\\"},{\\\"statement\\\":\\\"The Yahoo Finance piece 'What Apple Holders Bought Into' mentions 'fresh legal fire directed at a high profile AI rival'. This reads as legal action against a rival, not a threat to Apple. The summary gives no details, so it is a weak signal.\\\",\\\"url\\\":\\\"https://finance.yahoo.com/markets/stocks/articles/apple-holders-bought-001436767.html?.tsrc=rss\\\",\\\"published\\\":\\\"2026-10-17\\\",\\\"found_by\\\":\\\"news_searcher\\\"},{\\\"statement\\\":\\\"The latest 10-K covers the fiscal year ended 2025-09-27 and was filed 2025-10-31. It is the baseline source for Apple's formal risk factors. The fiscal 2026 10-K is not yet filed, and last year's filing date suggests it is due around late October 2026.\\\",\\\"url\\\":\\\"https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm\\\",\\\"published\\\":\\\"2025-10-31\\\",\\\"found_by\\\":\\\"filings_searcher\\\"}]}\", \"type\": \"text\"}], \"finish_reason\": \"stop\"}]" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x451658841bb9dd23> ;
+    provvoc:digest "sha256:4db6a6192bd271f031bdd5051a72dc1e78d9ad62eb6cc94b43c25a106053df34" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xb74e134dcc4fb2e7-output> a provvoc:Message ;
+    rdfs:label "model output" ;
+    prov:value "[{\"role\": \"assistant\", \"parts\": [{\"content\": \"[{\\\"statement\\\":\\\"Apple's total revenue for fiscal Q3 2026 (quarter ended June 27, 2026) was $109.4 billion, up 16 percent year over year, a June-quarter record.\\\",\\\"url\\\":\\\"https://www.apple.com/newsroom/2026/07/apple-reports-third-quarter-results/\\\",\\\"published\\\":\\\"2026-07-30\\\",\\\"publisher\\\":\\\"Apple Newsroom\\\"},{\\\"statement\\\":\\\"Diluted EPS for the quarter ended June 27, 2026 was $2.02, up 29 percent year over year. Apple said this included a favorable $0.11 impact from tariff refunds.\\\",\\\"url\\\":\\\"https://www.apple.com/newsroom/2026/07/apple-reports-third-quarter-results/\\\",\\\"published\\\":\\\"2026-07-30\\\",\\\"publisher\\\":\\\"Apple Newsroom\\\"},{\\\"statement\\\":\\\"Total net sales were $109,417M for the three months ended June 27, 2026, against $94,036M for the three months ended June 28, 2025. Diluted EPS was $2.02, against $1.57. Net income was $29,789M, against $23,434M.\\\",\\\"url\\\":\\\"https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000018/a8-kex991q3202606272026.htm\\\",\\\"published\\\":\\\"2026-07-30\\\",\\\"publisher\\\":\\\"SEC (Apple Form 8-K, Exhibit 99.1)\\\"},{\\\"statement\\\":\\\"Services net sales were $30,739M for the quarter ended June 27, 2026, against $27,423M a year earlier. Apple's press release says Services set a June-quarter record but gives no dollar figure.\\\",\\\"url\\\":\\\"https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000018/a8-kex991q3202606272026.htm\\\",\\\"published\\\":\\\"2026-07-30\\\",\\\"publisher\\\":\\\"SEC (Apple Form 8-K, Exhibit 99.1)\\\"},{\\\"statement\\\":\\\"iPhone net sales were $54,252M for the quarter ended June 27, 2026, against $44,582M a year earlier. Products net sales were $78,678M.\\\",\\\"url\\\":\\\"https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000018/a8-kex991q3202606272026.htm\\\",\\\"published\\\":\\\"2026-07-30\\\",\\\"publisher\\\":\\\"SEC (Apple Form 8-K, Exhibit 99.1)\\\"},{\\\"statement\\\":\\\"A third-party mirror of Apple's Form 10-Q for the three months ended June 27, 2026 reports net sales of $109,417 million (up 16%), iPhone of $54,252 million, Services of $30,739 million, diluted EPS of $2.02 and net income of $29,789 million. The page shows the 10-Q was accepted by EDGAR on July 31, 2026.\\\",\\\"url\\\":\\\"https://www.stocktitan.net/sec-filings/AAPL/10-q-apple-inc-quarterly-earnings-report-48f418e98283.html\\\",\\\"published\\\":\\\"2026-07-31\\\",\\\"publisher\\\":\\\"StockTitan (mirror of SEC Form 10-Q)\\\"}]\", \"type\": \"text\"}], \"finish_reason\": \"stop\"}]" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xb74e134dcc4fb2e7> ;
+    provvoc:digest "sha256:5eed0690bfa5a3d7acd708dff177f37c7dfda929abc6c6bf2c01910f3038f6d7" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xf1712c4f95208117-output> a provvoc:Message ;
+    rdfs:label "model output" ;
+    prov:value "[{\"role\": \"assistant\", \"parts\": [{\"content\": \"The headlines returned show no material tariff, regulatory, antitrust or legal event for Apple since the latest earnings. Only two items touch on risk or legal matters, and both are weak signals:\\n\\n[\\n  {\\\"title\\\": \\\"What Apple Holders Bought Into\\\", \\\"url\\\": \\\"https://finance.yahoo.com/markets/stocks/articles/apple-holders-bought-001436767.html?.tsrc=rss\\\", \\\"published\\\": \\\"2026-10-17T00:14:36+00:00\\\"},\\n  {\\\"title\\\": \\\"Will Starlink Mobile matter for Apple?\\\", \\\"url\\\": \\\"https://finance.yahoo.com/markets/stocks/articles/starlink-mobile-matter-apple-010939746.html?.tsrc=rss\\\", \\\"published\\\": \\\"2026-10-17T01:09:39+00:00\\\"}\\n]\\n\\n- **Legal:** The summary of \\\"What Apple Holders Bought Into\\\" mentions \\\"fresh legal fire directed at a high profile AI rival\\\". That reads as Apple taking action against a rival, not a legal threat to Apple. The summary gives no details.\\n- **Competitive risk (not legal or regulatory):** Bank of America says Starlink Mobile could disrupt US carrier subsidies and challenge Apple's iPhone sales model. It sees the near-term earnings impact as limited.\\n\\nThe other headlines cover the iPhone Duo preorders, the market rotation and defensive positioning, and valuation comparisons. None of them mention tariffs, regulation or antitrust. These are third-party reports and I haven't verified them. The feed also doesn't show the date of the latest earnings report. A search focused on tariffs, DOJ or EU matters, or court rulings might turn up more.\", \"type\": \"text\"}], \"finish_reason\": \"stop\"}]" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xf1712c4f95208117> ;
+    provvoc:digest "sha256:91caf77cbe23f0245df73cb3da8ab7333f6ac5d6b6de1b8d7a0dec590c379da7" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x003e258855160eec> a provvoc:Step ;
+    rdfs:label "_deliver_to_sink" ;
+    prov:endedAtTime "2026-10-17T03:59:24.114303+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:24.114280+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x44bf8e4b8bb66d23> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x03f7c3a8d3f3aa6a> a provvoc:Step ;
+    rdfs:label "_deliver_to_sink" ;
+    prov:endedAtTime "2026-10-17T03:59:24.126751+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:24.126716+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x44bf8e4b8bb66d23> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x0539509efdb7046f> a provvoc:Step ;
+    rdfs:label "dequeue_event" ;
+    prov:endedAtTime "2026-10-17T03:58:32.674804+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:32.451595+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x05ddebb205fd8b5c> a provvoc:Step ;
+    rdfs:label "dequeue_event" ;
+    prov:endedAtTime "2026-10-17T03:58:44.511759+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:38.991238+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x061aa98eaccb4ab8> a provvoc:Step ;
+    rdfs:label "task_done" ;
+    prov:endedAtTime "2026-10-17T03:59:17.427634+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:17.427618+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x076177718c59459c> a provvoc:Step ;
+    rdfs:label "task_done" ;
+    prov:endedAtTime "2026-10-17T03:58:44.726732+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:44.726721+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x086167047f044e03-authorization> a provvoc:Check,
+        ns1:Authorization ;
+    rdfs:label "authorization" ;
+    prov:endedAtTime "2026-10-17T03:59:01.913292+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:01.913292+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/bridge-policy> ;
+    provvoc:checked <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x086167047f044e03-input> ;
+    provvoc:outcome "approve" ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x086167047f044e03> ;
+    provvoc:status "completed" ;
+    ns1:authorized <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x086167047f044e03> ;
+    ns1:decisionSource "profile none: no tools" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x091f358aeba17051> a provvoc:Step ;
+    rdfs:label "task_done" ;
+    prov:endedAtTime "2026-10-17T03:59:01.928928+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:01.928912+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x0fceda9d3da71f8b> a provvoc:Step ;
+    rdfs:label "task_done" ;
+    prov:endedAtTime "2026-10-17T03:58:32.774432+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:32.774394+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x1161d81c812d6ec1> a provvoc:Step ;
+    rdfs:label "enqueue_event" ;
+    prov:endedAtTime "2026-10-17T03:59:42.587178+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:42.587143+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x12fd10baae8010bf> a provvoc:Step ;
+    rdfs:label "_deliver_to_sink" ;
+    prov:endedAtTime "2026-10-17T03:58:32.676162+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:32.676141+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xe20eb46aa58cdde9> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x132cd542d82d82da> a provvoc:Step ;
+    rdfs:label "dequeue_event" ;
+    prov:endedAtTime "2026-10-17T03:59:17.426798+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:01.929166+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x15489b1912ae4f5c> a provvoc:Step ;
+    rdfs:label "task_done" ;
+    prov:endedAtTime "2026-10-17T03:58:55.288501+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:55.288489+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x187a32517227ef21> a provvoc:Step ;
+    rdfs:label "enqueue_event" ;
+    prov:endedAtTime "2026-10-17T03:59:24.115324+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:24.115307+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x1892e297dca84fd3> a provvoc:Step ;
+    rdfs:label "enqueue_event" ;
+    prov:endedAtTime "2026-10-17T03:59:17.427336+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:17.427312+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x1c4f05bcaf8ea66d> a provvoc:Step ;
+    rdfs:label "_deliver_to_sink" ;
+    prov:endedAtTime "2026-10-17T03:59:42.600017+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:42.600005+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x44bf8e4b8bb66d23> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x1ce01aeef0b834c2-search-model-authorization> a provvoc:Check,
+        ns1:Authorization ;
+    rdfs:label "authorization" ;
+    prov:endedAtTime "2026-10-17T03:59:08.602984+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:08.602984+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/bridge-policy> ;
+    provvoc:checked <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x1ce01aeef0b834c2-search-model-input> ;
+    provvoc:outcome "approve" ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x1ce01aeef0b834c2-search-model> ;
+    provvoc:status "completed" ;
+    ns1:authorized <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x1ce01aeef0b834c2-search-model> ;
+    ns1:decisionSource "profile search: web read only: WebSearch, WebFetch" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x207ddbecb8c58b62> a provvoc:Step ;
+    rdfs:label "task_done" ;
+    prov:endedAtTime "2026-10-17T03:58:47.090317+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:47.090302+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x2297e81d658f9ade> a provvoc:Step ;
+    rdfs:label "_deliver_to_sink" ;
+    prov:endedAtTime "2026-10-17T03:58:45.877914+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:45.877891+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xe20eb46aa58cdde9> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x2654c03f3db7a078> a provvoc:Step ;
+    rdfs:label "enqueue_event" ;
+    prov:endedAtTime "2026-10-17T03:58:32.675265+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:32.675222+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x2cbe74cca336b17c> a provvoc:Step ;
+    rdfs:label "enqueue_event" ;
+    prov:endedAtTime "2026-10-17T03:59:01.916635+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:01.916596+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x2df9fbf2bb50f9ba-authorization> a provvoc:Check,
+        ns1:Authorization ;
+    rdfs:label "authorization" ;
+    prov:endedAtTime "2026-10-17T03:58:38.981688+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:38.981688+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/bridge-policy> ;
+    provvoc:checked <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x2df9fbf2bb50f9ba-input> ;
+    provvoc:outcome "approve" ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x2df9fbf2bb50f9ba> ;
+    provvoc:status "completed" ;
+    ns1:authorized <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x2df9fbf2bb50f9ba> ;
+    ns1:decisionSource "profile none: no tools" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x2f1b4ee8abcf0672-authorization> a provvoc:Check,
+        ns1:Authorization ;
+    rdfs:label "authorization" ;
+    prov:endedAtTime "2026-10-17T03:58:44.507673+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:44.507673+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/bridge-policy> ;
+    provvoc:checked <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x2f1b4ee8abcf0672-input> ;
+    provvoc:outcome "approve" ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x2f1b4ee8abcf0672> ;
+    provvoc:status "completed" ;
+    ns1:authorized <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x2f1b4ee8abcf0672> ;
+    ns1:decisionSource "profile none: no tools" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x30ad3c439f90f54c> a provvoc:Step ;
+    rdfs:label "task_done" ;
+    prov:endedAtTime "2026-10-17T03:58:44.512434+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:44.512422+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x32afbf2cf3bf2fd4> a provvoc:Step ;
+    rdfs:label "_deliver_to_sink" ;
+    prov:endedAtTime "2026-10-17T03:59:42.591886+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:42.591873+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xe20eb46aa58cdde9> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x34781b2f04e29891> a provvoc:Step ;
+    rdfs:label "_deliver_to_sink" ;
+    prov:endedAtTime "2026-10-17T03:59:42.594635+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:42.594620+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x44bf8e4b8bb66d23> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x3628264c25f34f93> a provvoc:Step ;
+    rdfs:label "dequeue_event" ;
+    prov:endedAtTime "2026-10-17T03:59:24.117179+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:24.113489+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x3667a0cb7ebcbd30> a provvoc:Step ;
+    rdfs:label "_deliver_to_sink" ;
+    prov:endedAtTime "2026-10-17T03:58:47.089165+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:47.089132+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xe20eb46aa58cdde9> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x367f60e99a3a03da> a provvoc:Step ;
+    rdfs:label "task_done" ;
+    prov:endedAtTime "2026-10-17T03:59:24.113263+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:24.113246+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x376d1152788f2e8a> a provvoc:Step ;
+    rdfs:label "dequeue_event" ;
+    prov:endedAtTime "2026-10-17T03:58:38.990477+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:32.778888+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x37be5ac5aba669d2> a provvoc:Step ;
+    rdfs:label "dequeue_event" ;
+    prov:endedAtTime "2026-10-17T03:58:55.287929+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:47.090572+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x39715b1e8aa50ab4> a provvoc:Step ;
+    rdfs:label "enqueue_event" ;
+    prov:endedAtTime "2026-10-17T03:58:44.510817+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:44.510787+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x3a3766ec62ec8c6c> a provvoc:Step ;
+    rdfs:label "enqueue_event" ;
+    prov:endedAtTime "2026-10-17T03:58:32.427193+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:32.427173+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x3c9bc2233fbd515c> a provvoc:Step ;
+    rdfs:label "_deliver_to_sink" ;
+    prov:endedAtTime "2026-10-17T03:59:17.436786+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:17.436753+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x44bf8e4b8bb66d23> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x41f01b9065eb6cec> a provvoc:Step ;
+    rdfs:label "dequeue_event" ;
+    prov:endedAtTime "2026-10-17T03:59:42.603523+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:42.599217+00:00"^^xsd:dateTime ;
+    provvoc:errorType "asyncio.queues.QueueShutDown" ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "failed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x44f546d6574837b6> a provvoc:Step ;
+    rdfs:label "enqueue_event" ;
+    prov:endedAtTime "2026-10-17T03:58:45.111855+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:45.111820+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x451658841bb9dd23-authorization> a provvoc:Check,
+        ns1:Authorization ;
+    rdfs:label "authorization" ;
+    prov:endedAtTime "2026-10-17T03:59:42.584037+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:42.584037+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/bridge-policy> ;
+    provvoc:checked <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x451658841bb9dd23-input> ;
+    provvoc:outcome "approve" ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x451658841bb9dd23> ;
+    provvoc:status "completed" ;
+    ns1:authorized <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x451658841bb9dd23> ;
+    ns1:decisionSource "profile none: no tools" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x46b3703ec0170f7a> a provvoc:Step ;
+    rdfs:label "_deliver_to_sink" ;
+    prov:endedAtTime "2026-10-17T03:58:55.288866+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:55.288850+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x44bf8e4b8bb66d23> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x476f362e6fda7b50> a provvoc:Step ;
+    rdfs:label "enqueue_event" ;
+    prov:endedAtTime "2026-10-17T03:58:55.285650+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:55.285617+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x4e1df6d1cddbbf6f> a provvoc:Step ;
+    rdfs:label "close" ;
+    prov:endedAtTime "2026-10-17T03:59:42.603948+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:42.603907+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x4e2cd495c23201cf> a provvoc:Step ;
+    rdfs:label "enqueue_event" ;
+    prov:endedAtTime "2026-10-17T03:59:24.112967+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:24.112944+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x5476e4a203374246> a provvoc:Step ;
+    rdfs:label "task_done" ;
+    prov:endedAtTime "2026-10-17T03:58:45.879089+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:45.879073+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x55f011a200466bf8> a provvoc:Step ;
+    rdfs:label "enqueue_event" ;
+    prov:endedAtTime "2026-10-17T03:59:42.591167+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:42.591150+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x5e18f22754cdbffd> a provvoc:Step ;
+    rdfs:label "enqueue_event" ;
+    prov:endedAtTime "2026-10-17T03:58:44.512190+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:44.512168+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x5e842131a2079233> a provvoc:Step ;
+    rdfs:label "tap" ;
+    prov:endedAtTime "2026-10-17T03:58:32.422626+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:32.422580+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x99bf8d12bc77a9ff> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x66235b1dc5fd4461> a provvoc:Step ;
+    rdfs:label "_deliver_to_sink" ;
+    prov:endedAtTime "2026-10-17T03:59:42.593020+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:42.593003+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x44bf8e4b8bb66d23> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x6642dd3d119af530> a provvoc:Step ;
+    rdfs:label "_deliver_to_sink" ;
+    prov:endedAtTime "2026-10-17T03:58:44.512824+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:44.512806+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x44bf8e4b8bb66d23> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x670c4ead0d8a9432> a provvoc:Step ;
+    rdfs:label "dequeue_event" ;
+    prov:endedAtTime "2026-10-17T03:59:42.592031+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:42.590312+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x69834f5f6ae6f0a1> a provvoc:Step ;
+    rdfs:label "enqueue_event" ;
+    prov:endedAtTime "2026-10-17T03:58:38.989428+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:38.989382+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x6bd229fb547a9201> a provvoc:Step ;
+    rdfs:label "remove_sink" ;
+    prov:endedAtTime "2026-10-17T03:59:42.599715+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:42.599700+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x99bf8d12bc77a9ff> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x6dc7fe8aece7035c> a provvoc:Step ;
+    rdfs:label "_deliver_to_sink" ;
+    prov:endedAtTime "2026-10-17T03:58:44.725868+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:44.725843+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xe20eb46aa58cdde9> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x6e3f21a120f059f7> a provvoc:Step ;
+    rdfs:label "enqueue_event" ;
+    prov:endedAtTime "2026-10-17T03:58:45.115072+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:45.115045+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x6fa86474f2618508> a provvoc:Step ;
+    rdfs:label "enqueue_event" ;
+    prov:endedAtTime "2026-10-17T03:58:44.726506+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:44.726489+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x714f2146427fefd6> a provvoc:Step ;
+    rdfs:label "enqueue_event" ;
+    prov:endedAtTime "2026-10-17T03:58:45.877304+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:45.877267+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x72847474031dc901> a provvoc:Step ;
+    rdfs:label "enqueue_event" ;
+    prov:endedAtTime "2026-10-17T03:58:47.087013+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:47.086981+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x73549028f5e3893e> a provvoc:Step ;
+    rdfs:label "_deliver_to_sink" ;
+    prov:endedAtTime "2026-10-17T03:58:32.779489+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:32.779469+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x44bf8e4b8bb66d23> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x73721ab7b369551c> a provvoc:Step ;
+    rdfs:label "_deliver_to_sink" ;
+    prov:endedAtTime "2026-10-17T03:58:45.879530+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:45.879508+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x44bf8e4b8bb66d23> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x751cf97135fe788b> a provvoc:Step ;
+    rdfs:label "_validate_task_id_match" ;
+    prov:endedAtTime "2026-10-17T03:59:42.595158+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:42.595149+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x99bf8d12bc77a9ff> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x754352cee31633ef> a provvoc:Step ;
+    rdfs:label "_deliver_to_sink" ;
+    prov:endedAtTime "2026-10-17T03:59:01.929426+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:01.929403+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x44bf8e4b8bb66d23> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x785abc2731cb2c3f> a provvoc:Step ;
+    rdfs:label "enqueue_event" ;
+    prov:endedAtTime "2026-10-17T03:58:32.773947+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:32.773909+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x794cc24e56dd5691> a provvoc:Step ;
+    rdfs:label "enqueue_event" ;
+    prov:endedAtTime "2026-10-17T03:59:42.598767+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:42.598755+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x7dd0e8a89104cb4d> a provvoc:Step ;
+    rdfs:label "task_done" ;
+    prov:endedAtTime "2026-10-17T03:59:42.590107+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:42.590093+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x7deb7e51d6331e15> a provvoc:Step ;
+    rdfs:label "_deliver_to_sink" ;
+    prov:endedAtTime "2026-10-17T03:58:44.727045+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:44.727024+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x44bf8e4b8bb66d23> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x7ecab48b210ef465> a provvoc:Step ;
+    rdfs:label "task_done" ;
+    prov:endedAtTime "2026-10-17T03:59:42.592693+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:42.592679+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x7f502720c115b7f6> a provvoc:Step ;
+    rdfs:label "_create_response" ;
+    prov:endedAtTime "2026-10-17T03:59:42.597362+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:42.597018+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xa660450075ca9efd> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x82023974cdc4fc46> a provvoc:Step ;
+    rdfs:label "dequeue_event" ;
+    prov:endedAtTime "2026-10-17T03:59:42.598464+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:42.594361+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x86ac047118ce9f44> a provvoc:Step ;
+    rdfs:label "_deliver_to_sink" ;
+    prov:endedAtTime "2026-10-17T03:58:44.511421+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:44.511393+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xe20eb46aa58cdde9> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x86c9f605f5ace57f> a provvoc:Step ;
+    rdfs:label "_deliver_to_sink" ;
+    prov:endedAtTime "2026-10-17T03:58:32.452342+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:32.452300+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xe20eb46aa58cdde9> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x8984438763f90847> a provvoc:Step ;
+    rdfs:label "_deliver_to_sink" ;
+    prov:endedAtTime "2026-10-17T03:58:38.990079+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:38.990052+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xe20eb46aa58cdde9> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x8a1bf8be8f0b0aff> a provvoc:Step ;
+    rdfs:label "_deliver_to_sink" ;
+    prov:endedAtTime "2026-10-17T03:58:47.108539+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:47.108486+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x44bf8e4b8bb66d23> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x8a724f5e0ad20df4> a provvoc:Step ;
+    rdfs:label "_deliver_to_sink" ;
+    prov:endedAtTime "2026-10-17T03:58:45.128064+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:45.128022+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x44bf8e4b8bb66d23> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x8ae89251dc6614dc> a provvoc:Step ;
+    rdfs:label "_join_incoming_queue" ;
+    prov:endedAtTime "2026-10-17T03:59:42.600237+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:42.594511+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x21091c0eb30bcbc6> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x8cea9854244dc8b9> a provvoc:Step ;
+    rdfs:label "task_done" ;
+    prov:endedAtTime "2026-10-17T03:58:32.778742+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:32.778724+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x8f496c8312049fd2> a provvoc:Step ;
+    rdfs:label "dequeue_event" ;
+    prov:endedAtTime "2026-10-17T03:58:47.089545+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:45.879338+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x93374882f3559795> a provvoc:Step ;
+    rdfs:label "enqueue_event" ;
+    prov:endedAtTime "2026-10-17T03:58:55.288275+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:55.288260+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x964a119d13a1fc2f> a provvoc:Step ;
+    rdfs:label "_deliver_to_sink" ;
+    prov:endedAtTime "2026-10-17T03:58:32.777695+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:32.777654+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x44bf8e4b8bb66d23> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x967c4a1b0069fcf2> a provvoc:Step ;
+    rdfs:label "_deliver_to_sink" ;
+    prov:endedAtTime "2026-10-17T03:59:42.589078+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:42.589052+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xe20eb46aa58cdde9> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x9b23cef24ac37352> a provvoc:Step ;
+    rdfs:label "dequeue_event" ;
+    prov:endedAtTime "2026-10-17T03:58:45.878267+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:45.115663+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x9b30bcc2fcb09fed> a provvoc:Step ;
+    rdfs:label "enqueue_event" ;
+    prov:endedAtTime "2026-10-17T03:59:24.109749+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:24.109719+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x9b50b0b304249af4> a provvoc:Step ;
+    rdfs:label "enqueue_event" ;
+    prov:endedAtTime "2026-10-17T03:58:45.878794+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:45.878774+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x9bcdb8797072b434> a provvoc:Step ;
+    rdfs:label "_deliver_to_sink" ;
+    prov:endedAtTime "2026-10-17T03:58:45.114172+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:45.114139+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xe20eb46aa58cdde9> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x9bef29a045782be5> a provvoc:Step ;
+    rdfs:label "_deliver_to_sink" ;
+    prov:endedAtTime "2026-10-17T03:59:24.112128+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:24.112101+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xe20eb46aa58cdde9> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x9cf692a38d885c9d> a provvoc:Step ;
+    rdfs:label "_deliver_to_sink" ;
+    prov:endedAtTime "2026-10-17T03:58:32.777961+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:32.777938+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xe20eb46aa58cdde9> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x9dbb70aa6ad2ee82> a provvoc:Step ;
+    rdfs:label "dequeue_event" ;
+    prov:endedAtTime "2026-10-17T03:59:42.593613+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:42.592906+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x9e84c14d95ed480a> a provvoc:Step ;
+    rdfs:label "_deliver_to_sink" ;
+    prov:endedAtTime "2026-10-17T03:59:42.593427+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:42.593413+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xe20eb46aa58cdde9> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xa03bdab07533f61c> a provvoc:Step ;
+    rdfs:label "dequeue_event" ;
+    prov:endedAtTime "2026-10-17T03:59:24.112349+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:17.427959+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xa1b8fdfe89c1c952> a provvoc:Step ;
+    rdfs:label "enqueue_event" ;
+    prov:endedAtTime "2026-10-17T03:59:42.592497+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:42.592485+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xa1e48a9a68bec5bf> a provvoc:Step ;
+    rdfs:label "task_done" ;
+    prov:endedAtTime "2026-10-17T03:59:24.117909+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:24.117899+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xa1e8b8e3b72124e9-authorization> a provvoc:Check,
+        ns1:Authorization ;
+    rdfs:label "authorization" ;
+    prov:endedAtTime "2026-10-17T03:58:44.723011+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:44.723011+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/bridge-policy> ;
+    provvoc:checked <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xa1e8b8e3b72124e9-input> ;
+    provvoc:outcome "approve" ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xa1e8b8e3b72124e9> ;
+    provvoc:status "completed" ;
+    ns1:authorized <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xa1e8b8e3b72124e9> ;
+    ns1:decisionSource "profile none: no tools" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xa45d3270710e4df6> a provvoc:Step ;
+    rdfs:label "enqueue_event" ;
+    prov:endedAtTime "2026-10-17T03:59:42.593970+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:42.593953+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xa59ceaa35e7a6bb2> a provvoc:Step ;
+    rdfs:label "_deliver_to_sink" ;
+    prov:endedAtTime "2026-10-17T03:59:17.426414+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:17.426383+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xe20eb46aa58cdde9> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xac50da8d482c905c> a provvoc:Step ;
+    rdfs:label "_join_incoming_queue" ;
+    prov:endedAtTime "2026-10-17T03:59:42.604774+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:42.604438+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x0f6f4f2d69279909> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xadb54e5bcbdd084a> a provvoc:Step ;
+    rdfs:label "_deliver_to_sink" ;
+    prov:endedAtTime "2026-10-17T03:58:38.991430+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:38.991407+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x44bf8e4b8bb66d23> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xb27d55134c08a21d> a provvoc:Step ;
+    rdfs:label "enqueue_event" ;
+    prov:endedAtTime "2026-10-17T03:59:42.591435+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:42.591424+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xb74e134dcc4fb2e7-authorization> a provvoc:Check,
+        ns1:Authorization ;
+    rdfs:label "authorization" ;
+    prov:endedAtTime "2026-10-17T03:59:24.106591+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:24.106591+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/bridge-policy> ;
+    provvoc:checked <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xb74e134dcc4fb2e7-input> ;
+    provvoc:outcome "approve" ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xb74e134dcc4fb2e7> ;
+    provvoc:status "completed" ;
+    ns1:authorized <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xb74e134dcc4fb2e7> ;
+    ns1:decisionSource "profile none: no tools" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xb967e25c830354fc> a provvoc:Step ;
+    rdfs:label "enqueue_event" ;
+    prov:endedAtTime "2026-10-17T03:58:47.090040+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:47.090015+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xba2515d5286fcc61> a provvoc:Step ;
+    rdfs:label "enqueue_event" ;
+    prov:endedAtTime "2026-10-17T03:59:42.591659+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:42.591648+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xbb0df2c586fb90f7> a provvoc:Step ;
+    rdfs:label "enqueue_event" ;
+    prov:endedAtTime "2026-10-17T03:59:42.589865+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:42.589849+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xbbf8979800e3fbe0> a provvoc:Step ;
+    rdfs:label "dequeue_event" ;
+    prov:endedAtTime "2026-10-17T03:58:32.741002+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:32.675559+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xbe444f8456af4c04> a provvoc:Step ;
+    rdfs:label "enqueue_event" ;
+    prov:endedAtTime "2026-10-17T03:58:38.990864+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:38.990847+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xbe71139243ff78c6> a provvoc:Step ;
+    rdfs:label "_deliver_to_sink" ;
+    prov:endedAtTime "2026-10-17T03:58:55.287718+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:55.287696+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xe20eb46aa58cdde9> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xc41ef0c55214eeda> a provvoc:Step ;
+    rdfs:label "task_done" ;
+    prov:endedAtTime "2026-10-17T03:59:42.599022+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:42.599008+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xc579f0762242c658> a provvoc:Step ;
+    rdfs:label "dequeue_event" ;
+    prov:endedAtTime "2026-10-17T03:58:45.114539+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:44.726897+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xc6cc2fd58c10b9fb> a provvoc:Step ;
+    rdfs:label "enqueue_event" ;
+    prov:endedAtTime "2026-10-17T03:59:01.928531+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:01.928504+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xca2e9f27d9b7fc06> a provvoc:Step ;
+    rdfs:label "task_done" ;
+    prov:endedAtTime "2026-10-17T03:58:38.991070+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:38.991059+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xcb144ca877a2a1a6> a provvoc:Step ;
+    rdfs:label "task_done" ;
+    prov:endedAtTime "2026-10-17T03:58:45.115388+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:45.115371+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xcb1bbbec2d5eda21> a provvoc:Step ;
+    rdfs:label "enqueue_event" ;
+    prov:endedAtTime "2026-10-17T03:58:32.423115+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:32.423088+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xcd388d703669e943> a provvoc:Step ;
+    rdfs:label "enqueue_event" ;
+    prov:endedAtTime "2026-10-17T03:58:32.423645+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:32.423616+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xcd56dddd385080c9> a provvoc:Step ;
+    rdfs:label "dequeue_event" ;
+    prov:endedAtTime "2026-10-17T03:59:42.589392+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:24.118122+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xd25cfb3ec0ffd714-authorization> a provvoc:Check,
+        ns1:Authorization ;
+    rdfs:label "authorization" ;
+    prov:endedAtTime "2026-10-17T03:58:45.874479+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:45.874479+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/bridge-policy> ;
+    provvoc:checked <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xd25cfb3ec0ffd714-input> ;
+    provvoc:outcome "approve" ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xd25cfb3ec0ffd714> ;
+    provvoc:status "completed" ;
+    ns1:authorized <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xd25cfb3ec0ffd714> ;
+    ns1:decisionSource "profile none: no tools" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xd511e7ff2add8cb8> a provvoc:Step ;
+    rdfs:label "dequeue_event" ;
+    prov:endedAtTime "2026-10-17T03:58:44.726149+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:44.512650+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xd73b1622b223bbdc> a provvoc:Step ;
+    rdfs:label "task_done" ;
+    prov:endedAtTime "2026-10-17T03:58:32.675464+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:32.675445+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xd9c5074a56dfcd7e> a provvoc:Step ;
+    rdfs:label "_deliver_to_sink" ;
+    prov:endedAtTime "2026-10-17T03:59:01.927490+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:01.927454+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xe20eb46aa58cdde9> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xdb2a53490618ba05-search-model-authorization> a provvoc:Check,
+        ns1:Authorization ;
+    rdfs:label "authorization" ;
+    prov:endedAtTime "2026-10-17T03:59:17.418982+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:17.418982+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/bridge-policy> ;
+    provvoc:checked <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xdb2a53490618ba05-search-model-input> ;
+    provvoc:outcome "approve" ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xdb2a53490618ba05-search-model> ;
+    provvoc:status "completed" ;
+    ns1:authorized <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xdb2a53490618ba05-search-model> ;
+    ns1:decisionSource "profile search: web read only: WebSearch, WebFetch" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xdc08523150573d00> a provvoc:Step ;
+    rdfs:label "dequeue_event" ;
+    prov:endedAtTime "2026-10-17T03:58:32.778229+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:32.774773+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xde7ad709904d89bf> a provvoc:Step ;
+    rdfs:label "enqueue_event" ;
+    prov:endedAtTime "2026-10-17T03:58:44.725405+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:44.725381+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xdf9c0ac3821a8f71> a provvoc:Step ;
+    rdfs:label "enqueue_event" ;
+    prov:endedAtTime "2026-10-17T03:58:32.778561+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:32.778541+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xe0f48f6b190a30da> a provvoc:Step ;
+    rdfs:label "remove_sink" ;
+    prov:endedAtTime "2026-10-17T03:59:42.600529+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:42.600517+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x21091c0eb30bcbc6> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xe2fd630bae94e088> a provvoc:Step ;
+    rdfs:label "enqueue_event" ;
+    prov:endedAtTime "2026-10-17T03:59:17.423848+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:17.423811+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xea69c53f40f0ebd5> a provvoc:Step ;
+    rdfs:label "enqueue_event" ;
+    prov:endedAtTime "2026-10-17T03:59:24.117675+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:24.117656+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb98657b38aaebaa> a provvoc:Step ;
+    rdfs:label "append_artifact_to_task" ;
+    prov:endedAtTime "2026-10-17T03:59:42.592242+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:42.592219+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xed88c14543f4d117> a provvoc:Step ;
+    rdfs:label "dequeue_event" ;
+    prov:endedAtTime "2026-10-17T03:59:01.927957+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:55.288726+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xefbda69e1884a60b> a provvoc:Step ;
+    rdfs:label "task_done" ;
+    prov:endedAtTime "2026-10-17T03:59:42.594191+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:42.594182+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xf1712c4f95208117-authorization> a provvoc:Check,
+        ns1:Authorization ;
+    rdfs:label "authorization" ;
+    prov:endedAtTime "2026-10-17T03:58:55.283063+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:55.283063+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/bridge-policy> ;
+    provvoc:checked <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xf1712c4f95208117-input> ;
+    provvoc:outcome "approve" ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xf1712c4f95208117> ;
+    provvoc:status "completed" ;
+    ns1:authorized <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xf1712c4f95208117> ;
+    ns1:decisionSource "profile none: no tools" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xf4895c88545c1cdf> a provvoc:Step ;
+    rdfs:label "_deliver_to_sink" ;
+    prov:endedAtTime "2026-10-17T03:59:42.590473+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:42.590453+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x44bf8e4b8bb66d23> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xf50e3251a3920f09> a provvoc:Step ;
+    rdfs:label "_deliver_to_sink" ;
+    prov:endedAtTime "2026-10-17T03:58:32.675841+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:32.675815+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x44bf8e4b8bb66d23> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xf71e105326179891> a provvoc:Step ;
+    rdfs:label "_deliver_to_sink" ;
+    prov:endedAtTime "2026-10-17T03:59:24.116936+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:24.116912+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xe20eb46aa58cdde9> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xfb5e57a72de4cdea> a provvoc:Step ;
+    rdfs:label "_deliver_to_sink" ;
+    prov:endedAtTime "2026-10-17T03:59:42.594885+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:42.594871+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xe20eb46aa58cdde9> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/provider> a prov:Organization,
+        <https://w3id.org/dpv/legal/eu/aiact#AIProvider> ;
+    rdfs:label "report-lab" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/requester-check%40lab> a prov:Person ;
+    rdfs:label "check@lab" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x0bdda0fa4a4e25bc-arguments> a prov:Entity ;
+    rdfs:label "web_searcher arguments" ;
+    prov:value "{\"request\": \"Apple latest reported quarter results net sales EPS services revenue iPhone, from Apple newsroom or SEC\"}" ;
+    provvoc:digest "sha256:1fbeb0f49b7ed30f8476500b557cc50475506a78d159aa55e48e439e89078755" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x0bdda0fa4a4e25bc-result> a prov:Entity ;
+    rdfs:label "web_searcher result" ;
+    prov:value "[{\"statement\":\"Apple's total revenue for fiscal Q3 2026 (quarter ended June 27, 2026) was $109.4 billion, up 16 percent year over year, a June-quarter record.\",\"url\":\"https://www.apple.com/newsroom/2026/07/apple-reports-third-quarter-results/\",\"published\":\"2026-07-30\",\"publisher\":\"Apple Newsroom\"},{\"statement\":\"Diluted EPS for the quarter ended June 27, 2026 was $2.02, up 29 percent year over year. Apple said this included a favorable $0.11 impact from tariff refunds.\",\"url\":\"https://www.apple.com/newsroom/2026/07/apple-reports-third-quarter-results/\",\"published\":\"2026-07-30\",\"publisher\":\"Apple Newsroom\"},{\"statement\":\"Total net sales were $109,417M for the three months ended June 27, 2026, against $94,036M for the three months ended June 28, 2025. Diluted EPS was $2.02, against $1.57. Net income was $29,789M, against $23,434M.\",\"url\":\"https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000018/a8-kex991q3202606272026.htm\",\"published\":\"2026-07-30\",\"publisher\":\"SEC (Apple Form 8-K, Exhibit 99.1)\"},{\"statement\":\"Services net sales were $30,739M for the quarter ended June 27, 2026, against $27,423M a year earlier. Apple's press release says Services set a June-quarter record but gives no dollar figure.\",\"url\":\"https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000018/a8-kex991q3202606272026.htm\",\"published\":\"2026-07-30\",\"publisher\":\"SEC (Apple Form 8-K, Exhibit 99.1)\"},{\"statement\":\"iPhone net sales were $54,252M for the quarter ended June 27, 2026, against $44,582M a year earlier. Products net sales were $78,678M.\",\"url\":\"https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000018/a8-kex991q3202606272026.htm\",\"published\":\"2026-07-30\",\"publisher\":\"SEC (Apple Form 8-K, Exhibit 99.1)\"},{\"statement\":\"A third-party mirror of Apple's Form 10-Q for the three months ended June 27, 2026 reports net sales of $109,417 million (up 16%), iPhone of $54,252 million, Services of $30,739 million, diluted EPS of $2.02 and net income of $29,789 million. The page shows the 10-Q was accepted by EDGAR on July 31, 2026.\",\"url\":\"https://www.stocktitan.net/sec-filings/AAPL/10-q-apple-inc-quarterly-earnings-report-48f418e98283.html\",\"published\":\"2026-07-31\",\"publisher\":\"StockTitan (mirror of SEC Form 10-Q)\"}]" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x0bdda0fa4a4e25bc> ;
+    provvoc:digest "sha256:7e50244f584271b2af8c8766c05df2a465e6b7c5e903386842cff21e38e4fd67" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x0fdea13282f0f62d-arguments> a prov:Entity ;
+    rdfs:label "edgar_full_text_search arguments" ;
+    prov:value "{\"query\": \"Risk Factors\", \"ticker\": \"AAPL\", \"forms\": \"10-K,10-Q\"}" ;
+    provvoc:digest "sha256:b0da86a5f1401719b3e2467ccb8ed5d15846c663a75d3fe7e862ccb831dc311b" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x0fdea13282f0f62d-result> a prov:Entity ;
+    rdfs:label "edgar_full_text_search result" ;
+    prov:value "{\"query\": \"Risk Factors\", \"ticker\": \"AAPL\", \"filings\": [{\"form\": \"10-Q\", \"filed\": \"2026-01-30\", \"period\": \"2025-12-27\", \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019326000006/aapl-20251227.htm\"}, {\"form\": \"10-Q\", \"filed\": \"2026-07-31\", \"period\": \"2026-06-27\", \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm\"}, {\"form\": \"10-Q\", \"filed\": \"2026-05-01\", \"period\": \"2026-03-28\", \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019326000013/aapl-20260328.htm\"}, {\"form\": \"10-K\", \"filed\": \"2025-10-31\", \"period\": \"2025-09-27\", \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x0fdea13282f0f62d> ;
+    provvoc:digest "sha256:4489bda4480755a64a95275fad01790b415834719da4293214301897190faf37" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x13b1ae9b8f1ac855-arguments> a prov:Entity ;
+    rdfs:label "news_searcher arguments" ;
+    prov:value "{\"request\": \"Apple AAPL material risk or event since latest earnings: tariffs, regulation, antitrust, legal\"}" ;
+    provvoc:digest "sha256:91ada5bac5243f8e89c90b50ea153453fe7346ceb0fb7e7688c36b9cfbca0b8e" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x13b1ae9b8f1ac855-result> a prov:Entity ;
+    rdfs:label "news_searcher result" ;
+    prov:value """The headlines returned show no material tariff, regulatory, antitrust or legal event for Apple since the latest earnings. Only two items touch on risk or legal matters, and both are weak signals:
+
+[
+  {"title": "What Apple Holders Bought Into", "url": "https://finance.yahoo.com/markets/stocks/articles/apple-holders-bought-001436767.html?.tsrc=rss", "published": "2026-10-17T00:14:36+00:00"},
+  {"title": "Will Starlink Mobile matter for Apple?", "url": "https://finance.yahoo.com/markets/stocks/articles/starlink-mobile-matter-apple-010939746.html?.tsrc=rss", "published": "2026-10-17T01:09:39+00:00"}
+]
+
+- **Legal:** The summary of "What Apple Holders Bought Into" mentions "fresh legal fire directed at a high profile AI rival". That reads as Apple taking action against a rival, not a legal threat to Apple. The summary gives no details.
+- **Competitive risk (not legal or regulatory):** Bank of America says Starlink Mobile could disrupt US carrier subsidies and challenge Apple's iPhone sales model. It sees the near-term earnings impact as limited.
+
+The other headlines cover the iPhone Duo preorders, the market rotation and defensive positioning, and valuation comparisons. None of them mention tariffs, regulation or antitrust. These are third-party reports and I haven't verified them. The feed also doesn't show the date of the latest earnings report. A search focused on tariffs, DOJ or EU matters, or court rulings might turn up more.""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x13b1ae9b8f1ac855> ;
+    provvoc:digest "sha256:bb761138dce72b7773288f7a653c329538d798d7a9424305215c9e9ed4f25d5a" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x1ce01aeef0b834c2-arguments> a prov:Entity ;
+    rdfs:label "web_search arguments" ;
+    prov:value "{\"query\": \"Apple 10-Q quarter ended June 2026 net sales iPhone Services diluted earnings per share SEC\"}" ;
+    provvoc:digest "sha256:c9653ab96a5185a41b2f5a48c4a6546c3129980ebe3dcc65970b8c5d4f035e02" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x1ce01aeef0b834c2-result> a prov:Entity ;
+    rdfs:label "web_search result" ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x1ce01aeef0b834c2-result/derivation/0x1ce01aeef0b834c2-page-2>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x1ce01aeef0b834c2-result/derivation/0x1ce01aeef0b834c2-page-3>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x1ce01aeef0b834c2-result/derivation/0x1ce01aeef0b834c2-search-1> ;
+    prov:value "{\"findings\": [{\"statement\": \"Apple total net sales for the quarter ended June 27, 2026 were $109,417 million, versus $94,036 million for the quarter ended June 28, 2025.\", \"url\": \"https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000018/a8-kex991q3202606272026.htm\", \"publisher\": \"SEC (Apple Form 8-K, Ex. 99.1)\", \"published\": \"2026-07-30\"}, {\"statement\": \"iPhone net sales for the quarter ended June 27, 2026 were $54,252 million, versus $44,582 million a year earlier.\", \"url\": \"https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000018/a8-kex991q3202606272026.htm\", \"publisher\": \"SEC (Apple Form 8-K, Ex. 99.1)\", \"published\": \"2026-07-30\"}, {\"statement\": \"Services net sales for the quarter ended June 27, 2026 were $30,739 million, versus $27,423 million a year earlier.\", \"url\": \"https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000018/a8-kex991q3202606272026.htm\", \"publisher\": \"SEC (Apple Form 8-K, Ex. 99.1)\", \"published\": \"2026-07-30\"}, {\"statement\": \"Diluted EPS for the quarter ended June 27, 2026 was $2.02, versus $1.57 a year earlier. Net income was $29,789 million, versus $23,434 million.\", \"url\": \"https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000018/a8-kex991q3202606272026.htm\", \"publisher\": \"SEC (Apple Form 8-K, Ex. 99.1)\", \"published\": \"2026-07-30\"}, {\"statement\": \"Apple's Form 10-Q for the three months ended June 27, 2026 reports net sales of $109,417 million (up 16%), iPhone of $54,252 million, Services of $30,739 million, diluted EPS of $2.02 and net income of $29,789 million. The page shows the 10-Q was accepted by EDGAR on July 31, 2026. This is a third-party mirror of the filing.\", \"url\": \"https://www.stocktitan.net/sec-filings/AAPL/10-q-apple-inc-quarterly-earnings-report-48f418e98283.html\", \"publisher\": \"StockTitan (mirror of SEC Form 10-Q)\", \"published\": \"2026-07-31\"}], \"searched\": [\"Apple reports third quarter results 2026 net sales iPhone Services diluted earnings per share\"], \"fetched\": [\"https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000018/a8-kex991q3202606272026.htm\", \"https://www.stocktitan.net/sec-filings/AAPL/10-q-apple-inc-quarterly-earnings-report-48f418e98283.html\"]}" ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x1ce01aeef0b834c2-page-2>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x1ce01aeef0b834c2-page-3>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x1ce01aeef0b834c2-search-1> ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x1ce01aeef0b834c2> ;
+    provvoc:digest "sha256:fe34e372f00ad4de2ce9b41746c7db1fb1fb21fe7e74537e8b30fc2b3187a961" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x1ce01aeef0b834c2-result/derivation/0x1ce01aeef0b834c2-page-2> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x1ce01aeef0b834c2-page-2> ;
+    provvoc:knownBy "inferred" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x1ce01aeef0b834c2-result/derivation/0x1ce01aeef0b834c2-page-3> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x1ce01aeef0b834c2-page-3> ;
+    provvoc:knownBy "inferred" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x1ce01aeef0b834c2-result/derivation/0x1ce01aeef0b834c2-search-1> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x1ce01aeef0b834c2-search-1> ;
+    provvoc:knownBy "inferred" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x1ef35db41ded9f3a-arguments> a prov:Entity ;
+    rdfs:label "edgar_full_text_search arguments" ;
+    prov:value "{\"query\": \"net sales increased\", \"ticker\": \"AAPL\", \"forms\": \"10-K\"}" ;
+    provvoc:digest "sha256:56660a26097eccd7bb732cb1b064171443e4c2847114d22653b5eda984308329" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x1ef35db41ded9f3a-result> a prov:Entity ;
+    rdfs:label "edgar_full_text_search result" ;
+    prov:value "{\"query\": \"net sales increased\", \"ticker\": \"AAPL\", \"filings\": [{\"form\": \"10-K\", \"filed\": \"2025-10-31\", \"period\": \"2025-09-27\", \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x1ef35db41ded9f3a> ;
+    provvoc:digest "sha256:50a4e1beca1771fac014bd595a66222493144fa293cfe354eab5265a8bdc790d" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x2f1b4ee8abcf0672-output> a provvoc:Message ;
+    rdfs:label "model output" ;
+    prov:value "[{\"role\": \"assistant\", \"parts\": [{\"id\": \"call_79eb14e89f57\", \"name\": \"company_news\", \"arguments\": {\"ticker\": \"AAPL\"}, \"type\": \"tool_call\"}], \"finish_reason\": \"stop\"}]" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x2f1b4ee8abcf0672> ;
+    provvoc:digest "sha256:1d823f4d3a25f4098a79d2b20409e8d2db045f2914e190d96ea2ba4d7b112550" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x539b6859ae4f6281-arguments> a prov:Entity ;
+    rdfs:label "company_news arguments" ;
+    prov:value "{\"ticker\": \"AAPL\"}" ;
+    provvoc:digest "sha256:c352555c0f200934fa2f1209869fc3c8867014ce4994c74b85302906bf8b0522" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x539b6859ae4f6281-result> a prov:Entity ;
+    rdfs:label "company_news result" ;
+    prov:value "{\"ticker\": \"AAPL\", \"source\": \"Yahoo Finance RSS\", \"news\": [{\"title\": \"Can Apple's Duo hype offset soft iPhone 18 demand?\", \"url\": \"https://finance.yahoo.com/video/can-apples-duo-hype-offset-soft-iphone-18-demand-194532749.html?.tsrc=rss\", \"published\": \"2026-10-16T19:45:32+00:00\", \"summary\": \"Preorders for Apple's (AAPL) foldable iPhone Duo sold out within minutes on Friday. Creative Strategies president and principal analyst Carolina Milanesi sits down with Ines Ferr\\u00e9 to talk about what the demand for the Duo model means for the iPhone 18 lineup.\"}, {\"title\": \"Will Starlink Mobile matter for Apple?\", \"url\": \"https://finance.yahoo.com/markets/stocks/articles/starlink-mobile-matter-apple-010939746.html?.tsrc=rss\", \"published\": \"2026-10-17T01:09:39+00:00\", \"summary\": \"Investing.com -- Starlink Mobile could challenge Apple\\u2019s (NASDAQ) iPhone sales model by disrupting US carrier subsidies, although the near-term earnings impact appears limited, according to Bank of America.\"}, {\"title\": \"What Apple Holders Bought Into\", \"url\": \"https://finance.yahoo.com/markets/stocks/articles/apple-holders-bought-001436767.html?.tsrc=rss\", \"published\": \"2026-10-17T00:14:36+00:00\", \"summary\": \"The story of Apple over the past year now includes a foldable iPhone launch, a new CEO on stage, and fresh legal fire directed at a high profile AI rival. Holding Apple over the past year would have returned 36.6%, including dividends. If you had been deciding back on 16 October 2025, what would you\"}, {\"title\": \"Prediction: Alphabet Will Be a Larger Company Than Apple by the End of 2027\", \"url\": \"https://www.fool.com/investing/2026/10/16/prediction-alphabet-will-be-a-larger-company-than/?.tsrc=rss\", \"published\": \"2026-10-16T23:29:00+00:00\", \"summary\": \"If Alphabet keeps doing what it has been doing, it could claim the title of the world's second-largest company.\"}, {\"title\": \"Stock Market Today, Oct. 16: Apple Edges Higher on iPhone Duo Preorder Surge\", \"url\": \"https://www.fool.com/coverage/stock-market-today/2026/10/16/stock-market-today-oct-16-apple-edges-higher-on-iphone-duo-preorder-surge/?.tsrc=rss\", \"published\": \"2026-10-16T21:49:34+00:00\", \"summary\": \"On Oct. 16, 2026, preorders for the new iPhone Duo sold out quickly, stretching delivery estimates into January.\"}, {\"title\": \"Coca-Cola, Visa and Mastercard Hit Records as Investors Rotate Out of Chip Stocks\", \"url\": \"https://finance.yahoo.com/m/f547526c-55f6-33da-9b20-bad443c7f965/coca-cola%2C-visa-and.html?.tsrc=rss\", \"published\": \"2026-10-16T20:43:00+00:00\", \"summary\": \"Coca-Cola, Visa and Mastercard are among the stocks hitting records as investors look beyond the AI trade. Earnings could help broaden the rally.\"}, {\"title\": \"9 Dow Jones Stocks Make Bullish Moves In A Defensive Market Rotation\", \"url\": \"https://finance.yahoo.com/m/217b2fbe-f5f1-39d8-8e84-c3b2ae2d5101/9-dow-jones-stocks-make.html?.tsrc=rss\", \"published\": \"2026-10-16T20:17:52+00:00\", \"summary\": \"A week that tested the financial markets showed the resilience of Dow Jones stocks. Apple and Coca-Cola were among nine standouts.\"}, {\"title\": \"Apple Called Top Defensive Play With AI Stocks Under Pressure\", \"url\": \"https://finance.yahoo.com/m/045f87ac-8907-3285-9a92-e85a335bbc48/apple-called-top-defensive.html?.tsrc=rss\", \"published\": \"2026-10-16T20:06:52+00:00\", \"summary\": \"A Wall Street analyst called Apple stock a top defensive name amid the sell-off in stocks tied to the artificial intelligence megatrend.\"}, {\"title\": \"Elon Musk\\u2019s Roadster, Nvidia\\u2019s Space AI Push, Nadella\\u2019s Security Warning: Mag 7 Voices This Week\", \"url\": \"https://stocktwits.com/news-articles/markets/equity/elon-musk-roadster-nvidia-space-ai-push-nadella-security-warning-mag-7-ceos-this-week/cZxjushRBtE?.tsrc=rss\", \"published\": \"2026-10-17T02:46:45+00:00\", \"summary\": \"Elon Musk said Tesla\\u2019s long-awaited Roadster will enter production in 2028, though he has acknowledged that the car is unlikely to materially affect the company\\u2019s revenue.\"}, {\"title\": \"Berkshire\\u2019s Mind-Bender\", \"url\": \"https://finance.yahoo.com/m/1b30f58f-c6f1-3c9e-a7a3-eebb1dcf0764/berkshire%E2%80%99s-mind-bender.html?.tsrc=rss\", \"published\": \"2026-10-16T23:29:00+00:00\", \"summary\": \"Why is Berkshire Hathaway betting on richly valued Bending Spoons?\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x539b6859ae4f6281> ;
+    provvoc:digest "sha256:ddfb3151cc451804a7f712ea0c46d1ab8e761e71014299c0b5500c20716e5c05" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x718567613219014d-arguments> a prov:Entity ;
+    rdfs:label "load_memory arguments" ;
+    prov:value "{\"query\": \"AAPL\"}" ;
+    provvoc:digest "sha256:20db1e804744b8f23365e750b50ca9d482547d88d65f38585a26c339ed007cc1" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x718567613219014d-result> a prov:Entity ;
+    rdfs:label "load_memory result" ;
+    prov:value "{\"memories\": []}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x718567613219014d> ;
+    provvoc:digest "sha256:2c57b9947c8f227b2be9bf01d8e9622c8ce0173ae8ba5ea7a7fc3992c1e51dc7" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x91f1ec7f8efdfb71-arguments> a prov:Entity ;
+    rdfs:label "edgar_full_text_search arguments" ;
+    prov:value "{\"query\": \"net sales increased\", \"ticker\": \"AAPL\", \"forms\": \"10-Q\"}" ;
+    provvoc:digest "sha256:0a4bc49909c102b9e5885d18428c803f183072606abaf9296783f45f505d2aae" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x91f1ec7f8efdfb71-result> a prov:Entity ;
+    rdfs:label "edgar_full_text_search result" ;
+    prov:value "{\"query\": \"net sales increased\", \"ticker\": \"AAPL\", \"filings\": [{\"form\": \"10-Q\", \"filed\": \"2026-01-30\", \"period\": \"2025-12-27\", \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019326000006/aapl-20251227.htm\"}, {\"form\": \"10-Q\", \"filed\": \"2026-07-31\", \"period\": \"2026-06-27\", \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm\"}, {\"form\": \"10-Q\", \"filed\": \"2026-05-01\", \"period\": \"2026-03-28\", \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019326000013/aapl-20260328.htm\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x91f1ec7f8efdfb71> ;
+    provvoc:digest "sha256:8d2ef8ed086533d23b90eaf50dc1628274924341206679728526b5b2c9e9881a" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xace2c0090511d6a8-arguments> a prov:Entity ;
+    rdfs:label "filings_searcher arguments" ;
+    prov:value "{\"request\": \"Apple AAPL latest 10-Q and 10-K: quarterly results, net sales growth, risk factors\"}" ;
+    provvoc:digest "sha256:fda574ff68e781967dccb55aeae62aeef5531a5b582b4e748bd21bb7d4f60739" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xace2c0090511d6a8-result> a prov:Entity ;
+    rdfs:label "filings_searcher result" ;
+    prov:value """Here are the Apple (AAPL) filings that matched your searches. The latest 10-Q is for the quarter ended 2026-06-27. The latest 10-K is for the fiscal year ended 2025-09-27. The search returns only filing metadata, so I haven't read the filings and can't give you the actual net sales growth figures or risk factor details. Open the documents to get those.
+
+[
+{"form":"10-Q","filed":"2026-07-31","period":"2026-06-27","url":"https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm","phrase":"net sales increased; Risk Factors"},
+{"form":"10-Q","filed":"2026-05-01","period":"2026-03-28","url":"https://www.sec.gov/Archives/edgar/data/320193/000032019326000013/aapl-20260328.htm","phrase":"net sales increased; Risk Factors"},
+{"form":"10-Q","filed":"2026-01-30","period":"2025-12-27","url":"https://www.sec.gov/Archives/edgar/data/320193/000032019326000006/aapl-20251227.htm","phrase":"net sales increased; Risk Factors"},
+{"form":"10-K","filed":"2025-10-31","period":"2025-09-27","url":"https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm","phrase":"net sales increased; Risk Factors"}
+]
+
+Apple's fiscal 2026 10-K, covering the year ending in September 2026, isn't in the results. It hasn't been filed yet, going by today's date (2026-10-17) and last year's 10-K, which was filed on 2025-10-31.""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xace2c0090511d6a8> ;
+    provvoc:digest "sha256:49c3e708dbe1b7d6b28af9f84beffc12aedb9435e5bb48f79965cc1611c8f0c6" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xdb2a53490618ba05-arguments> a prov:Entity ;
+    rdfs:label "web_search arguments" ;
+    prov:value "{\"query\": \"Apple Newsroom reports third quarter results fiscal 2026 net sales EPS Services revenue iPhone\"}" ;
+    provvoc:digest "sha256:b3b6d25a684a6bcf679cc0f907d2dfbf4906ede54d3bbe9ffd69dde7558acfe4" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xdb2a53490618ba05-result> a prov:Entity ;
+    rdfs:label "web_search result" ;
+    prov:qualifiedDerivation <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xdb2a53490618ba05-result/derivation/0xdb2a53490618ba05-page-2>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xdb2a53490618ba05-result/derivation/0xdb2a53490618ba05-page-3>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xdb2a53490618ba05-result/derivation/0xdb2a53490618ba05-search-1> ;
+    prov:value "{\"findings\": [{\"statement\": \"Apple's total revenue for the fiscal Q3 2026 (quarter ended June 27, 2026) was $109.4 billion, up 16 percent year over year, a June-quarter record.\", \"url\": \"https://www.apple.com/newsroom/2026/07/apple-reports-third-quarter-results/\", \"publisher\": \"Apple Newsroom\", \"published\": \"2026-07-30\"}, {\"statement\": \"Diluted EPS for the quarter ended June 27, 2026 was $2.02, up 29 percent year over year. Apple said this included a favorable $0.11 impact from tariff refunds.\", \"url\": \"https://www.apple.com/newsroom/2026/07/apple-reports-third-quarter-results/\", \"publisher\": \"Apple Newsroom\", \"published\": \"2026-07-30\"}, {\"statement\": \"Gross margin for the quarter was 50.1 percent, including a favorable impact of about 2 percentage points from tariff refunds.\", \"url\": \"https://www.apple.com/newsroom/2026/07/apple-reports-third-quarter-results/\", \"publisher\": \"Apple Newsroom\", \"published\": \"2026-07-30\"}, {\"statement\": \"Total net sales were $109,417M for the three months ended June 27, 2026, against $94,036M for the three months ended June 28, 2025. Diluted EPS was $2.02, against $1.57.\", \"url\": \"https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000018/a8-kex991q3202606272026.htm\", \"publisher\": \"SEC (Apple Form 8-K, Exhibit 99.1)\", \"published\": \"2026-07-30\"}, {\"statement\": \"Services net sales were $30,739M for the quarter ended June 27, 2026, against $27,423M a year earlier. Apple's press release says Services set a June-quarter record but gives no dollar figure.\", \"url\": \"https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000018/a8-kex991q3202606272026.htm\", \"publisher\": \"SEC (Apple Form 8-K, Exhibit 99.1)\", \"published\": \"2026-07-30\"}, {\"statement\": \"iPhone net sales were $54,252M for the quarter ended June 27, 2026, against $44,582M a year earlier. Products net sales were $78,678M.\", \"url\": \"https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000018/a8-kex991q3202606272026.htm\", \"publisher\": \"SEC (Apple Form 8-K, Exhibit 99.1)\", \"published\": \"2026-07-30\"}], \"searched\": [\"Apple reports third quarter results fiscal 2026 Apple Newsroom\"], \"fetched\": [\"https://www.apple.com/newsroom/2026/07/apple-reports-third-quarter-results/\", \"https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000018/a8-kex991q3202606272026.htm\"]}" ;
+    prov:wasDerivedFrom <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xdb2a53490618ba05-page-2>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xdb2a53490618ba05-page-3>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xdb2a53490618ba05-search-1> ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xdb2a53490618ba05> ;
+    provvoc:digest "sha256:751f2053b1a2122433fb5b48c2d30944a0c754e9b108e69207846685b472e080" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xdb2a53490618ba05-result/derivation/0xdb2a53490618ba05-page-2> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xdb2a53490618ba05-page-2> ;
+    provvoc:knownBy "inferred" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xdb2a53490618ba05-result/derivation/0xdb2a53490618ba05-page-3> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xdb2a53490618ba05-page-3> ;
+    provvoc:knownBy "inferred" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xdb2a53490618ba05-result/derivation/0xdb2a53490618ba05-search-1> a prov:Derivation ;
+    prov:entity <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xdb2a53490618ba05-search-1> ;
+    provvoc:knownBy "inferred" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/personal-data> a ns2:PersonalData ;
+    rdfs:label "the ticker the requester asked about and the report written for them" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/purpose> a ns2:RequestedServiceProvision ;
+    rdfs:label "write the equity report the requester asked for" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/retention> a ns2:StorageDuration,
+        ns2:TemporalDuration ;
+    rdf:value "P6M"^^xsd:duration .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/run> a provvoc:Run ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/deployer>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/provider>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/user> ;
+    ns2:hasDataSubject <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/user> ;
+    ns2:hasPersonalData <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/personal-data> ;
+    ns2:hasPurpose <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/purpose> ;
+    ns2:hasStorageCondition <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/retention> ;
+    provvoc:contentCaptured true ;
+    provvoc:digest "sha256:caa4b22020daf24b8c03f2ce052fd18e2ff1b8cf90e4c2aa0bd51b07792dd74c" ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/session/adk-lab-20261017T035827-7612e0> ;
+    provvoc:source "google-adk 2.12.0 with litellm 1.105.1" ;
+    ns1:requestedBy <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/requester-check%40lab> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/session/adk-lab-20261017T035827-7612e0> a provvoc:Session ;
+    rdfs:label "adk-lab-20261017T035827-7612e0" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x0bdda0fa4a4e25bc> a provvoc:ToolCall ;
+    rdfs:label "web_searcher" ;
+    prov:endedAtTime "2026-10-17T03:59:24.111726+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:38.999645+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x0bdda0fa4a4e25bc-arguments>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x2df9fbf2bb50f9ba-output> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/research_lead> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xfa77a78dfe7d35ef> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/tool/web_searcher> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x0f6f4f2d69279909> a provvoc:Step ;
+    rdfs:label "close" ;
+    prov:endedAtTime "2026-10-17T03:59:42.604969+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:42.604380+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x0fdea13282f0f62d> a provvoc:ToolCall ;
+    rdfs:label "edgar_full_text_search" ;
+    prov:endedAtTime "2026-10-17T03:58:46.871790+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:45.904608+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x0fdea13282f0f62d-arguments>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xd25cfb3ec0ffd714-output> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/filings_searcher> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x5a115f334f2ad30f> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/tool/edgar_full_text_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x13b1ae9b8f1ac855> a provvoc:ToolCall ;
+    rdfs:label "news_searcher" ;
+    prov:endedAtTime "2026-10-17T03:58:55.287180+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:39.001626+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x13b1ae9b8f1ac855-arguments>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x2df9fbf2bb50f9ba-output> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/research_lead> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xfa77a78dfe7d35ef> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/tool/news_searcher> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x1ce01aeef0b834c2-web-1> a provvoc:ToolCall ;
+    rdfs:label "WebSearch: Apple reports third quarter results 2026 net sales iPhone Services diluted earnings per share" ;
+    prov:endedAtTime "2026-10-17T03:59:08.602984+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:08.602984+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/claude-cli-web> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x1ce01aeef0b834c2-search-model> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/tool/WebSearch> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x1ce01aeef0b834c2-web-2> a provvoc:ToolCall ;
+    rdfs:label "WebFetch: https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000018/a8-kex991q3202606272026.htm" ;
+    prov:endedAtTime "2026-10-17T03:59:08.602984+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:08.602984+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/claude-cli-web> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x1ce01aeef0b834c2-search-model> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/tool/WebFetch> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x1ce01aeef0b834c2-web-3> a provvoc:ToolCall ;
+    rdfs:label "WebFetch: https://www.stocktitan.net/sec-filings/AAPL/10-q-apple-inc-quarterly-earnings-report-48f418e98283.html" ;
+    prov:endedAtTime "2026-10-17T03:59:08.602984+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:08.602984+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/claude-cli-web> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x1ce01aeef0b834c2-search-model> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/tool/WebFetch> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x1ef35db41ded9f3a> a provvoc:ToolCall ;
+    rdfs:label "edgar_full_text_search" ;
+    prov:endedAtTime "2026-10-17T03:58:47.084095+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:45.893053+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x1ef35db41ded9f3a-arguments>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xd25cfb3ec0ffd714-output> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/filings_searcher> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x5a115f334f2ad30f> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/tool/edgar_full_text_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x539b6859ae4f6281> a provvoc:ToolCall ;
+    rdfs:label "company_news" ;
+    prov:endedAtTime "2026-10-17T03:58:45.109946+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:44.513483+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x2f1b4ee8abcf0672-output>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x539b6859ae4f6281-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/news_searcher> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x7dffff7a45cdab6d> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/tool/company_news> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x718567613219014d> a provvoc:ToolCall ;
+    rdfs:label "load_memory" ;
+    prov:endedAtTime "2026-10-17T03:58:38.994602+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:38.991709+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x2df9fbf2bb50f9ba-output>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x718567613219014d-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/research_lead> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xfa77a78dfe7d35ef> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/tool/load_memory> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x89747acd5a6795c0> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-10-17T03:59:42.590827+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:32.437051+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x91f1ec7f8efdfb71> a provvoc:ToolCall ;
+    rdfs:label "edgar_full_text_search" ;
+    prov:endedAtTime "2026-10-17T03:58:46.847786+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:45.879779+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x91f1ec7f8efdfb71-arguments>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xd25cfb3ec0ffd714-output> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/filings_searcher> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x5a115f334f2ad30f> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/tool/edgar_full_text_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xace2c0090511d6a8> a provvoc:ToolCall ;
+    rdfs:label "filings_searcher" ;
+    prov:endedAtTime "2026-10-17T03:59:01.926958+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:38.994975+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x2df9fbf2bb50f9ba-output>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xace2c0090511d6a8-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/research_lead> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xfa77a78dfe7d35ef> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/tool/filings_searcher> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xd153857f67ddfdcb> a provvoc:Step ;
+    rdfs:label "_handle_send_message" ;
+    prov:endedAtTime "2026-10-17T03:59:42.596482+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:32.421552+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xee9eea7decddc0fd> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xdb2a53490618ba05-web-1> a provvoc:ToolCall ;
+    rdfs:label "WebSearch: Apple reports third quarter results fiscal 2026 Apple Newsroom" ;
+    prov:endedAtTime "2026-10-17T03:59:17.418982+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:17.418982+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/claude-cli-web> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xdb2a53490618ba05-search-model> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/tool/WebSearch> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xdb2a53490618ba05-web-2> a provvoc:ToolCall ;
+    rdfs:label "WebFetch: https://www.apple.com/newsroom/2026/07/apple-reports-third-quarter-results/" ;
+    prov:endedAtTime "2026-10-17T03:59:17.418982+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:17.418982+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/claude-cli-web> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xdb2a53490618ba05-search-model> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/tool/WebFetch> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xdb2a53490618ba05-web-3> a provvoc:ToolCall ;
+    rdfs:label "WebFetch: https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000018/a8-kex991q3202606272026.htm" ;
+    prov:endedAtTime "2026-10-17T03:59:17.418982+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:17.418982+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/claude-cli-web> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xdb2a53490618ba05-search-model> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/tool/WebFetch> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xee9eea7decddc0fd> a provvoc:Step ;
+    rdfs:label "_process_non_streaming_request" ;
+    prov:endedAtTime "2026-10-17T03:59:42.596719+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:32.421460+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xa660450075ca9efd> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/tool/company_news> a provvoc:Tool ;
+    rdfs:label "company_news" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/tool/filings_searcher> a provvoc:Tool ;
+    rdfs:label "filings_searcher" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/tool/load_memory> a provvoc:Tool ;
+    rdfs:label "load_memory" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/tool/news_searcher> a provvoc:Tool ;
+    rdfs:label "news_searcher" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/tool/web_searcher> a provvoc:Tool ;
+    rdfs:label "web_searcher" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x086167047f044e03-input> a provvoc:Message ;
+    rdfs:label "model input" ;
+    prov:value "[{\"role\": \"user\", \"parts\": [{\"content\": \"Apple AAPL latest 10-Q and 10-K: quarterly results, net sales growth, risk factors\", \"type\": \"text\"}]}, {\"role\": \"assistant\", \"parts\": [{\"id\": \"call_b1be5bc6a3f0\", \"name\": \"edgar_full_text_search\", \"arguments\": {\"query\": \"net sales increased\", \"ticker\": \"AAPL\", \"forms\": \"10-Q\"}, \"type\": \"tool_call\"}, {\"id\": \"call_80d707b6dd34\", \"name\": \"edgar_full_text_search\", \"arguments\": {\"query\": \"net sales increased\", \"ticker\": \"AAPL\", \"forms\": \"10-K\"}, \"type\": \"tool_call\"}, {\"id\": \"call_a2a914cb6285\", \"name\": \"edgar_full_text_search\", \"arguments\": {\"query\": \"Risk Factors\", \"ticker\": \"AAPL\", \"forms\": \"10-K,10-Q\"}, \"type\": \"tool_call\"}]}, {\"role\": \"user\", \"parts\": [{\"id\": \"call_b1be5bc6a3f0\", \"response\": {\"query\": \"net sales increased\", \"ticker\": \"AAPL\", \"filings\": [{\"form\": \"10-Q\", \"filed\": \"2026-01-30\", \"period\": \"2025-12-27\", \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019326000006/aapl-20251227.htm\"}, {\"form\": \"10-Q\", \"filed\": \"2026-07-31\", \"period\": \"2026-06-27\", \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm\"}, {\"form\": \"10-Q\", \"filed\": \"2026-05-01\", \"period\": \"2026-03-28\", \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019326000013/aapl-20260328.htm\"}]}, \"type\": \"tool_call_response\"}, {\"id\": \"call_80d707b6dd34\", \"response\": {\"query\": \"net sales increased\", \"ticker\": \"AAPL\", \"filings\": [{\"form\": \"10-K\", \"filed\": \"2025-10-31\", \"period\": \"2025-09-27\", \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm\"}]}, \"type\": \"tool_call_response\"}, {\"id\": \"call_a2a914cb6285\", \"response\": {\"query\": \"Risk Factors\", \"ticker\": \"AAPL\", \"filings\": [{\"form\": \"10-Q\", \"filed\": \"2026-01-30\", \"period\": \"2025-12-27\", \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019326000006/aapl-20251227.htm\"}, {\"form\": \"10-Q\", \"filed\": \"2026-07-31\", \"period\": \"2026-06-27\", \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm\"}, {\"form\": \"10-Q\", \"filed\": \"2026-05-01\", \"period\": \"2026-03-28\", \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019326000013/aapl-20260328.htm\"}, {\"form\": \"10-K\", \"filed\": \"2025-10-31\", \"period\": \"2025-09-27\", \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm\"}]}, \"type\": \"tool_call_response\"}]}]" ;
+    provvoc:digest "sha256:a2bc1b9c2c7968e424e17b4a4ada7f78d0a05e114cba109e260fece386cff226" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x1ce01aeef0b834c2-page-2> a prov:Entity ;
+    rdfs:label "https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000018/a8-kex991q3202606272026.htm" ;
+    rdfs:seeAlso <https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000018/a8-kex991q3202606272026.htm> ;
+    prov:value "https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000018/a8-kex991q3202606272026.htm" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x1ce01aeef0b834c2-web-2> ;
+    provvoc:digest "sha256:5467ed9e85c528939ef9094dd235e43732b719535fbcad70feb3f6b6a25f6cea" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x1ce01aeef0b834c2-page-3> a prov:Entity ;
+    rdfs:label "https://www.stocktitan.net/sec-filings/AAPL/10-q-apple-inc-quarterly-earnings-report-48f418e98283.html" ;
+    rdfs:seeAlso <https://www.stocktitan.net/sec-filings/AAPL/10-q-apple-inc-quarterly-earnings-report-48f418e98283.html> ;
+    prov:value "https://www.stocktitan.net/sec-filings/AAPL/10-q-apple-inc-quarterly-earnings-report-48f418e98283.html" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x1ce01aeef0b834c2-web-3> ;
+    provvoc:digest "sha256:15453edb4cd95a4854b2b29b3a01eb06b66c1db919210b10101dda9c9e0a470b" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x1ce01aeef0b834c2-search-1> a prov:Entity ;
+    rdfs:label "search results for \"Apple reports third quarter results 2026 net sales iPhone Services diluted earni\"" ;
+    prov:value "Apple reports third quarter results 2026 net sales iPhone Services diluted earnings per share" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x1ce01aeef0b834c2-web-1> ;
+    provvoc:digest "sha256:9285a8c099592b1ce2635bc6aeb5e53c73097140a194980f0a6ad62d82477cf9" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x2df9fbf2bb50f9ba-input> a provvoc:Message ;
+    rdfs:label "model input" ;
+    prov:value "[{\"role\": \"user\", \"parts\": [{\"content\": \"Ticker AAPL. Find evidence about: Is Apple's recent growth backed by its filings, and what are the main risks?. Include the latest reported quarter's results from the company or the SEC, and any material risk or event since.\", \"type\": \"text\"}]}]" ;
+    provvoc:digest "sha256:ad51e3afaecc4a43885d3d3b1922c7c336e399666452f755e95cad37c25d66e9" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x2f1b4ee8abcf0672-input> a provvoc:Message ;
+    rdfs:label "model input" ;
+    prov:value "[{\"role\": \"user\", \"parts\": [{\"content\": \"Apple AAPL material risk or event since latest earnings: tariffs, regulation, antitrust, legal\", \"type\": \"text\"}]}]" ;
+    provvoc:digest "sha256:e91bcf00e860991583b4f8fe49434928f74680de9e3e8c146fd684974c738090" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x451658841bb9dd23-input> a provvoc:Message ;
+    rdfs:label "model input" ;
+    prov:value "[{\"role\": \"user\", \"parts\": [{\"content\": \"Ticker AAPL. Find evidence about: Is Apple's recent growth backed by its filings, and what are the main risks?. Include the latest reported quarter's results from the company or the SEC, and any material risk or event since.\", \"type\": \"text\"}]}, {\"role\": \"assistant\", \"parts\": [{\"id\": \"call_edb9e29a69cb\", \"name\": \"load_memory\", \"arguments\": {\"query\": \"AAPL\"}, \"type\": \"tool_call\"}, {\"id\": \"call_fbf037e2e6fc\", \"name\": \"filings_searcher\", \"arguments\": {\"request\": \"Apple AAPL latest 10-Q and 10-K: quarterly results, net sales growth, risk factors\"}, \"type\": \"tool_call\"}, {\"id\": \"call_4e720750ba41\", \"name\": \"web_searcher\", \"arguments\": {\"request\": \"Apple latest reported quarter results net sales EPS services revenue iPhone, from Apple newsroom or SEC\"}, \"type\": \"tool_call\"}, {\"id\": \"call_b9c997cb7231\", \"name\": \"news_searcher\", \"arguments\": {\"request\": \"Apple AAPL material risk or event since latest earnings: tariffs, regulation, antitrust, legal\"}, \"type\": \"tool_call\"}]}, {\"role\": \"user\", \"parts\": [{\"id\": \"call_edb9e29a69cb\", \"response\": {\"result\": {\"memories\": []}}, \"type\": \"tool_call_response\"}, {\"id\": \"call_fbf037e2e6fc\", \"response\": {\"result\": \"Here are the Apple (AAPL) filings that matched your searches. The latest 10-Q is for the quarter ended 2026-06-27. The latest 10-K is for the fiscal year ended 2025-09-27. The search returns only filing metadata, so I haven't read the filings and can't give you the actual net sales growth figures or risk factor details. Open the documents to get those.\\n\\n[\\n{\\\"form\\\":\\\"10-Q\\\",\\\"filed\\\":\\\"2026-07-31\\\",\\\"period\\\":\\\"2026-06-27\\\",\\\"url\\\":\\\"https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm\\\",\\\"phrase\\\":\\\"net sales increased; Risk Factors\\\"},\\n{\\\"form\\\":\\\"10-Q\\\",\\\"filed\\\":\\\"2026-05-01\\\",\\\"period\\\":\\\"2026-03-28\\\",\\\"url\\\":\\\"https://www.sec.gov/Archives/edgar/data/320193/000032019326000013/aapl-20260328.htm\\\",\\\"phrase\\\":\\\"net sales increased; Risk Factors\\\"},\\n{\\\"form\\\":\\\"10-Q\\\",\\\"filed\\\":\\\"2026-01-30\\\",\\\"period\\\":\\\"2025-12-27\\\",\\\"url\\\":\\\"https://www.sec.gov/Archives/edgar/data/320193/000032019326000006/aapl-20251227.htm\\\",\\\"phrase\\\":\\\"net sales increased; Risk Factors\\\"},\\n{\\\"form\\\":\\\"10-K\\\",\\\"filed\\\":\\\"2025-10-31\\\",\\\"period\\\":\\\"2025-09-27\\\",\\\"url\\\":\\\"https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm\\\",\\\"phrase\\\":\\\"net sales increased; Risk Factors\\\"}\\n]\\n\\nApple's fiscal 2026 10-K, covering the year ending in September 2026, isn't in the results. It hasn't been filed yet, going by today's date (2026-10-17) and last year's 10-K, which was filed on 2025-10-31.\"}, \"type\": \"tool_call_response\"}, {\"id\": \"call_4e720750ba41\", \"response\": {\"result\": \"[{\\\"statement\\\":\\\"Apple's total revenue for fiscal Q3 2026 (quarter ended June 27, 2026) was $109.4 billion, up 16 percent year over year, a June-quarter record.\\\",\\\"url\\\":\\\"https://www.apple.com/newsroom/2026/07/apple-reports-third-quarter-results/\\\",\\\"published\\\":\\\"2026-07-30\\\",\\\"publisher\\\":\\\"Apple Newsroom\\\"},{\\\"statement\\\":\\\"Diluted EPS for the quarter ended June 27, 2026 was $2.02, up 29 percent year over year. Apple said this included a favorable $0.11 impact from tariff refunds.\\\",\\\"url\\\":\\\"https://www.apple.com/newsroom/2026/07/apple-reports-third-quarter-results/\\\",\\\"published\\\":\\\"2026-07-30\\\",\\\"publisher\\\":\\\"Apple Newsroom\\\"},{\\\"statement\\\":\\\"Total net sales were $109,417M for the three months ended June 27, 2026, against $94,036M for the three months ended June 28, 2025. Diluted EPS was $2.02, against $1.57. Net income was $29,789M, against $23,434M.\\\",\\\"url\\\":\\\"https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000018/a8-kex991q3202606272026.htm\\\",\\\"published\\\":\\\"2026-07-30\\\",\\\"publisher\\\":\\\"SEC (Apple Form 8-K, Exhibit 99.1)\\\"},{\\\"statement\\\":\\\"Services net sales were $30,739M for the quarter ended June 27, 2026, against $27,423M a year earlier. Apple's press release says Services set a June-quarter record but gives no dollar figure.\\\",\\\"url\\\":\\\"https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000018/a8-kex991q3202606272026.htm\\\",\\\"published\\\":\\\"2026-07-30\\\",\\\"publisher\\\":\\\"SEC (Apple Form 8-K, Exhibit 99.1)\\\"},{\\\"statement\\\":\\\"iPhone net sales were $54,252M for the quarter ended June 27, 2026, against $44,582M a year earlier. Products net sales were $78,678M.\\\",\\\"url\\\":\\\"https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000018/a8-kex991q3202606272026.htm\\\",\\\"published\\\":\\\"2026-07-30\\\",\\\"publisher\\\":\\\"SEC (Apple Form 8-K, Exhibit 99.1)\\\"},{\\\"statement\\\":\\\"A third-party mirror of Apple's Form 10-Q for the three months ended June 27, 2026 reports net sales of $109,417 million (up 16%), iPhone of $54,252 million, Services of $30,739 million, diluted EPS of $2.02 and net income of $29,789 million. The page shows the 10-Q was accepted by EDGAR on July 31, 2026.\\\",\\\"url\\\":\\\"https://www.stocktitan.net/sec-filings/AAPL/10-q-apple-inc-quarterly-earnings-report-48f418e98283.html\\\",\\\"published\\\":\\\"2026-07-31\\\",\\\"publisher\\\":\\\"StockTitan (mirror of SEC Form 10-Q)\\\"}]\"}, \"type\": \"tool_call_response\"}, {\"id\": \"call_b9c997cb7231\", \"response\": {\"result\": \"The headlines returned show no material tariff, regulatory, antitrust or legal event for Apple since the latest earnings. Only two items touch on risk or legal matters, and both are weak signals:\\n\\n[\\n  {\\\"title\\\": \\\"What Apple Holders Bought Into\\\", \\\"url\\\": \\\"https://finance.yahoo.com/markets/stocks/articles/apple-holders-bought-001436767.html?.tsrc=rss\\\", \\\"published\\\": \\\"2026-10-17T00:14:36+00:00\\\"},\\n  {\\\"title\\\": \\\"Will Starlink Mobile matter for Apple?\\\", \\\"url\\\": \\\"https://finance.yahoo.com/markets/stocks/articles/starlink-mobile-matter-apple-010939746.html?.tsrc=rss\\\", \\\"published\\\": \\\"2026-10-17T01:09:39+00:00\\\"}\\n]\\n\\n- **Legal:** The summary of \\\"What Apple Holders Bought Into\\\" mentions \\\"fresh legal fire directed at a high profile AI rival\\\". That reads as Apple taking action against a rival, not a legal threat to Apple. The summary gives no details.\\n- **Competitive risk (not legal or regulatory):** Bank of America says Starlink Mobile could disrupt US carrier subsidies and challenge Apple's iPhone sales model. It sees the near-term earnings impact as limited.\\n\\nThe other headlines cover the iPhone Duo preorders, the market rotation and defensive positioning, and valuation comparisons. None of them mention tariffs, regulation or antitrust. These are third-party reports and I haven't verified them. The feed also doesn't show the date of the latest earnings report. A search focused on tariffs, DOJ or EU matters, or court rulings might turn up more.\"}, \"type\": \"tool_call_response\"}]}]" ;
+    provvoc:digest "sha256:dcf158a5a2b36a64a037a1e07009f24341643180dfbc3def18a225ef622e7c8e" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xa1e8b8e3b72124e9-input> a provvoc:Message ;
+    rdfs:label "model input" ;
+    prov:value "[{\"role\": \"user\", \"parts\": [{\"content\": \"Apple latest reported quarter results net sales EPS services revenue iPhone, from Apple newsroom or SEC\", \"type\": \"text\"}]}]" ;
+    provvoc:digest "sha256:c15876b9d411befce17cf69714c7e31965d67f0f9535817acd67e072e61e9bfd" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xa1e8b8e3b72124e9-output> a provvoc:Message ;
+    rdfs:label "model output" ;
+    prov:value "[{\"role\": \"assistant\", \"parts\": [{\"id\": \"call_0774ae1ee39e\", \"name\": \"web_search\", \"arguments\": {\"query\": \"Apple Newsroom reports third quarter results fiscal 2026 net sales EPS Services revenue iPhone\"}, \"type\": \"tool_call\"}, {\"id\": \"call_81fc03d1890c\", \"name\": \"web_search\", \"arguments\": {\"query\": \"Apple 10-Q quarter ended June 2026 net sales iPhone Services diluted earnings per share SEC\"}, \"type\": \"tool_call\"}], \"finish_reason\": \"stop\"}]" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xa1e8b8e3b72124e9> ;
+    provvoc:digest "sha256:756bffa6ff9a23fa0160621f0fe29d100579d8fd97fa0562f18828a1f99ddde6" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xb74e134dcc4fb2e7-input> a provvoc:Message ;
+    rdfs:label "model input" ;
+    prov:value "[{\"role\": \"user\", \"parts\": [{\"content\": \"Apple latest reported quarter results net sales EPS services revenue iPhone, from Apple newsroom or SEC\", \"type\": \"text\"}]}, {\"role\": \"assistant\", \"parts\": [{\"id\": \"call_0774ae1ee39e\", \"name\": \"web_search\", \"arguments\": {\"query\": \"Apple Newsroom reports third quarter results fiscal 2026 net sales EPS Services revenue iPhone\"}, \"type\": \"tool_call\"}, {\"id\": \"call_81fc03d1890c\", \"name\": \"web_search\", \"arguments\": {\"query\": \"Apple 10-Q quarter ended June 2026 net sales iPhone Services diluted earnings per share SEC\"}, \"type\": \"tool_call\"}]}, {\"role\": \"user\", \"parts\": [{\"id\": \"call_0774ae1ee39e\", \"response\": {\"findings\": [{\"statement\": \"Apple's total revenue for the fiscal Q3 2026 (quarter ended June 27, 2026) was $109.4 billion, up 16 percent year over year, a June-quarter record.\", \"url\": \"https://www.apple.com/newsroom/2026/07/apple-reports-third-quarter-results/\", \"publisher\": \"Apple Newsroom\", \"published\": \"2026-07-30\"}, {\"statement\": \"Diluted EPS for the quarter ended June 27, 2026 was $2.02, up 29 percent year over year. Apple said this included a favorable $0.11 impact from tariff refunds.\", \"url\": \"https://www.apple.com/newsroom/2026/07/apple-reports-third-quarter-results/\", \"publisher\": \"Apple Newsroom\", \"published\": \"2026-07-30\"}, {\"statement\": \"Gross margin for the quarter was 50.1 percent, including a favorable impact of about 2 percentage points from tariff refunds.\", \"url\": \"https://www.apple.com/newsroom/2026/07/apple-reports-third-quarter-results/\", \"publisher\": \"Apple Newsroom\", \"published\": \"2026-07-30\"}, {\"statement\": \"Total net sales were $109,417M for the three months ended June 27, 2026, against $94,036M for the three months ended June 28, 2025. Diluted EPS was $2.02, against $1.57.\", \"url\": \"https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000018/a8-kex991q3202606272026.htm\", \"publisher\": \"SEC (Apple Form 8-K, Exhibit 99.1)\", \"published\": \"2026-07-30\"}, {\"statement\": \"Services net sales were $30,739M for the quarter ended June 27, 2026, against $27,423M a year earlier. Apple's press release says Services set a June-quarter record but gives no dollar figure.\", \"url\": \"https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000018/a8-kex991q3202606272026.htm\", \"publisher\": \"SEC (Apple Form 8-K, Exhibit 99.1)\", \"published\": \"2026-07-30\"}, {\"statement\": \"iPhone net sales were $54,252M for the quarter ended June 27, 2026, against $44,582M a year earlier. Products net sales were $78,678M.\", \"url\": \"https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000018/a8-kex991q3202606272026.htm\", \"publisher\": \"SEC (Apple Form 8-K, Exhibit 99.1)\", \"published\": \"2026-07-30\"}], \"searched\": [\"Apple reports third quarter results fiscal 2026 Apple Newsroom\"], \"fetched\": [\"https://www.apple.com/newsroom/2026/07/apple-reports-third-quarter-results/\", \"https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000018/a8-kex991q3202606272026.htm\"]}, \"type\": \"tool_call_response\"}, {\"id\": \"call_81fc03d1890c\", \"response\": {\"findings\": [{\"statement\": \"Apple total net sales for the quarter ended June 27, 2026 were $109,417 million, versus $94,036 million for the quarter ended June 28, 2025.\", \"url\": \"https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000018/a8-kex991q3202606272026.htm\", \"publisher\": \"SEC (Apple Form 8-K, Ex. 99.1)\", \"published\": \"2026-07-30\"}, {\"statement\": \"iPhone net sales for the quarter ended June 27, 2026 were $54,252 million, versus $44,582 million a year earlier.\", \"url\": \"https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000018/a8-kex991q3202606272026.htm\", \"publisher\": \"SEC (Apple Form 8-K, Ex. 99.1)\", \"published\": \"2026-07-30\"}, {\"statement\": \"Services net sales for the quarter ended June 27, 2026 were $30,739 million, versus $27,423 million a year earlier.\", \"url\": \"https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000018/a8-kex991q3202606272026.htm\", \"publisher\": \"SEC (Apple Form 8-K, Ex. 99.1)\", \"published\": \"2026-07-30\"}, {\"statement\": \"Diluted EPS for the quarter ended June 27, 2026 was $2.02, versus $1.57 a year earlier. Net income was $29,789 million, versus $23,434 million.\", \"url\": \"https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000018/a8-kex991q3202606272026.htm\", \"publisher\": \"SEC (Apple Form 8-K, Ex. 99.1)\", \"published\": \"2026-07-30\"}, {\"statement\": \"Apple's Form 10-Q for the three months ended June 27, 2026 reports net sales of $109,417 million (up 16%), iPhone of $54,252 million, Services of $30,739 million, diluted EPS of $2.02 and net income of $29,789 million. The page shows the 10-Q was accepted by EDGAR on July 31, 2026. This is a third-party mirror of the filing.\", \"url\": \"https://www.stocktitan.net/sec-filings/AAPL/10-q-apple-inc-quarterly-earnings-report-48f418e98283.html\", \"publisher\": \"StockTitan (mirror of SEC Form 10-Q)\", \"published\": \"2026-07-31\"}], \"searched\": [\"Apple reports third quarter results 2026 net sales iPhone Services diluted earnings per share\"], \"fetched\": [\"https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000018/a8-kex991q3202606272026.htm\", \"https://www.stocktitan.net/sec-filings/AAPL/10-q-apple-inc-quarterly-earnings-report-48f418e98283.html\"]}, \"type\": \"tool_call_response\"}]}]" ;
+    provvoc:digest "sha256:a44579789cb6a59394820be51cc376a431048ff46054b0ed0fc84d7115892184" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xd25cfb3ec0ffd714-input> a provvoc:Message ;
+    rdfs:label "model input" ;
+    prov:value "[{\"role\": \"user\", \"parts\": [{\"content\": \"Apple AAPL latest 10-Q and 10-K: quarterly results, net sales growth, risk factors\", \"type\": \"text\"}]}]" ;
+    provvoc:digest "sha256:fd1790ebd43c00300e745a203bb38fc7c6db49135ab6157d471de0cfa2697fcc" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xdb2a53490618ba05-page-2> a prov:Entity ;
+    rdfs:label "https://www.apple.com/newsroom/2026/07/apple-reports-third-quarter-results/" ;
+    rdfs:seeAlso <https://www.apple.com/newsroom/2026/07/apple-reports-third-quarter-results/> ;
+    prov:value "https://www.apple.com/newsroom/2026/07/apple-reports-third-quarter-results/" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xdb2a53490618ba05-web-2> ;
+    provvoc:digest "sha256:04ef74017fda9e7ee41afa17b74bb6c1363ab0d7202539e003407b519df540ff" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xdb2a53490618ba05-page-3> a prov:Entity ;
+    rdfs:label "https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000018/a8-kex991q3202606272026.htm" ;
+    rdfs:seeAlso <https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000018/a8-kex991q3202606272026.htm> ;
+    prov:value "https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000018/a8-kex991q3202606272026.htm" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xdb2a53490618ba05-web-3> ;
+    provvoc:digest "sha256:5467ed9e85c528939ef9094dd235e43732b719535fbcad70feb3f6b6a25f6cea" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xdb2a53490618ba05-search-1> a prov:Entity ;
+    rdfs:label "search results for \"Apple reports third quarter results fiscal 2026 Apple Newsroom\"" ;
+    prov:value "Apple reports third quarter results fiscal 2026 Apple Newsroom" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xdb2a53490618ba05-web-1> ;
+    provvoc:digest "sha256:aaee41dc91cd990189df4d8f0364889b37a7ca2517ad46776dcd8edcf8dca278" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xf1712c4f95208117-input> a provvoc:Message ;
+    rdfs:label "model input" ;
+    prov:value "[{\"role\": \"user\", \"parts\": [{\"content\": \"Apple AAPL material risk or event since latest earnings: tariffs, regulation, antitrust, legal\", \"type\": \"text\"}]}, {\"role\": \"assistant\", \"parts\": [{\"id\": \"call_79eb14e89f57\", \"name\": \"company_news\", \"arguments\": {\"ticker\": \"AAPL\"}, \"type\": \"tool_call\"}]}, {\"role\": \"user\", \"parts\": [{\"id\": \"call_79eb14e89f57\", \"response\": {\"ticker\": \"AAPL\", \"source\": \"Yahoo Finance RSS\", \"news\": [{\"title\": \"Can Apple's Duo hype offset soft iPhone 18 demand?\", \"url\": \"https://finance.yahoo.com/video/can-apples-duo-hype-offset-soft-iphone-18-demand-194532749.html?.tsrc=rss\", \"published\": \"2026-10-16T19:45:32+00:00\", \"summary\": \"Preorders for Apple's (AAPL) foldable iPhone Duo sold out within minutes on Friday. Creative Strategies president and principal analyst Carolina Milanesi sits down with Ines Ferr\\u00e9 to talk about what the demand for the Duo model means for the iPhone 18 lineup.\"}, {\"title\": \"Will Starlink Mobile matter for Apple?\", \"url\": \"https://finance.yahoo.com/markets/stocks/articles/starlink-mobile-matter-apple-010939746.html?.tsrc=rss\", \"published\": \"2026-10-17T01:09:39+00:00\", \"summary\": \"Investing.com -- Starlink Mobile could challenge Apple\\u2019s (NASDAQ) iPhone sales model by disrupting US carrier subsidies, although the near-term earnings impact appears limited, according to Bank of America.\"}, {\"title\": \"What Apple Holders Bought Into\", \"url\": \"https://finance.yahoo.com/markets/stocks/articles/apple-holders-bought-001436767.html?.tsrc=rss\", \"published\": \"2026-10-17T00:14:36+00:00\", \"summary\": \"The story of Apple over the past year now includes a foldable iPhone launch, a new CEO on stage, and fresh legal fire directed at a high profile AI rival. Holding Apple over the past year would have returned 36.6%, including dividends. If you had been deciding back on 16 October 2025, what would you\"}, {\"title\": \"Prediction: Alphabet Will Be a Larger Company Than Apple by the End of 2027\", \"url\": \"https://www.fool.com/investing/2026/10/16/prediction-alphabet-will-be-a-larger-company-than/?.tsrc=rss\", \"published\": \"2026-10-16T23:29:00+00:00\", \"summary\": \"If Alphabet keeps doing what it has been doing, it could claim the title of the world's second-largest company.\"}, {\"title\": \"Stock Market Today, Oct. 16: Apple Edges Higher on iPhone Duo Preorder Surge\", \"url\": \"https://www.fool.com/coverage/stock-market-today/2026/10/16/stock-market-today-oct-16-apple-edges-higher-on-iphone-duo-preorder-surge/?.tsrc=rss\", \"published\": \"2026-10-16T21:49:34+00:00\", \"summary\": \"On Oct. 16, 2026, preorders for the new iPhone Duo sold out quickly, stretching delivery estimates into January.\"}, {\"title\": \"Coca-Cola, Visa and Mastercard Hit Records as Investors Rotate Out of Chip Stocks\", \"url\": \"https://finance.yahoo.com/m/f547526c-55f6-33da-9b20-bad443c7f965/coca-cola%2C-visa-and.html?.tsrc=rss\", \"published\": \"2026-10-16T20:43:00+00:00\", \"summary\": \"Coca-Cola, Visa and Mastercard are among the stocks hitting records as investors look beyond the AI trade. Earnings could help broaden the rally.\"}, {\"title\": \"9 Dow Jones Stocks Make Bullish Moves In A Defensive Market Rotation\", \"url\": \"https://finance.yahoo.com/m/217b2fbe-f5f1-39d8-8e84-c3b2ae2d5101/9-dow-jones-stocks-make.html?.tsrc=rss\", \"published\": \"2026-10-16T20:17:52+00:00\", \"summary\": \"A week that tested the financial markets showed the resilience of Dow Jones stocks. Apple and Coca-Cola were among nine standouts.\"}, {\"title\": \"Apple Called Top Defensive Play With AI Stocks Under Pressure\", \"url\": \"https://finance.yahoo.com/m/045f87ac-8907-3285-9a92-e85a335bbc48/apple-called-top-defensive.html?.tsrc=rss\", \"published\": \"2026-10-16T20:06:52+00:00\", \"summary\": \"A Wall Street analyst called Apple stock a top defensive name amid the sell-off in stocks tied to the artificial intelligence megatrend.\"}, {\"title\": \"Elon Musk\\u2019s Roadster, Nvidia\\u2019s Space AI Push, Nadella\\u2019s Security Warning: Mag 7 Voices This Week\", \"url\": \"https://stocktwits.com/news-articles/markets/equity/elon-musk-roadster-nvidia-space-ai-push-nadella-security-warning-mag-7-ceos-this-week/cZxjushRBtE?.tsrc=rss\", \"published\": \"2026-10-17T02:46:45+00:00\", \"summary\": \"Elon Musk said Tesla\\u2019s long-awaited Roadster will enter production in 2028, though he has acknowledged that the car is unlikely to materially affect the company\\u2019s revenue.\"}, {\"title\": \"Berkshire\\u2019s Mind-Bender\", \"url\": \"https://finance.yahoo.com/m/1b30f58f-c6f1-3c9e-a7a3-eebb1dcf0764/berkshire%E2%80%99s-mind-bender.html?.tsrc=rss\", \"published\": \"2026-10-16T23:29:00+00:00\", \"summary\": \"Why is Berkshire Hathaway betting on richly valued Bending Spoons?\"}]}, \"type\": \"tool_call_response\"}]}]" ;
+    provvoc:digest "sha256:d299940b68a569130c940140fb911955fd8b563a7639fd7f1514b943217d131c" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/model/anthropic%2Fclaude-sonnet-5-5> a provvoc:Model ;
+    rdfs:label "claude-sonnet-5-5" ;
+    provvoc:provider "anthropic" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x1ce01aeef0b834c2> a provvoc:ToolCall ;
+    rdfs:label "web_search" ;
+    prov:endedAtTime "2026-10-17T03:59:08.603710+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:44.734133+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x1ce01aeef0b834c2-arguments>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xa1e8b8e3b72124e9-output> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/web_searcher> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xe2a2a6a05312d88d> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/tool/web_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x21091c0eb30bcbc6> a provvoc:Step ;
+    rdfs:label "close" ;
+    prov:endedAtTime "2026-10-17T03:59:42.604167+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:42.594449+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xa660450075ca9efd> a provvoc:Step ;
+    rdfs:label "handle_requests" ;
+    prov:endedAtTime "2026-10-17T03:59:42.597599+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:32.420627+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/run> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xdb2a53490618ba05> a provvoc:ToolCall ;
+    rdfs:label "web_search" ;
+    prov:endedAtTime "2026-10-17T03:59:17.420400+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:44.727351+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xa1e8b8e3b72124e9-output>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xdb2a53490618ba05-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/web_searcher> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xe2a2a6a05312d88d> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/tool/web_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/tool/WebSearch> a provvoc:Tool ;
+    rdfs:label "WebSearch" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/tool/web_search> a provvoc:Tool ;
+    rdfs:label "web_search" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/user> a prov:Person,
+        ns2:DataSubject ;
+    rdfs:label "user" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xd25cfb3ec0ffd714-output> a provvoc:Message ;
+    rdfs:label "model output" ;
+    prov:value "[{\"role\": \"assistant\", \"parts\": [{\"id\": \"call_b1be5bc6a3f0\", \"name\": \"edgar_full_text_search\", \"arguments\": {\"query\": \"net sales increased\", \"ticker\": \"AAPL\", \"forms\": \"10-Q\"}, \"type\": \"tool_call\"}, {\"id\": \"call_80d707b6dd34\", \"name\": \"edgar_full_text_search\", \"arguments\": {\"query\": \"net sales increased\", \"ticker\": \"AAPL\", \"forms\": \"10-K\"}, \"type\": \"tool_call\"}, {\"id\": \"call_a2a914cb6285\", \"name\": \"edgar_full_text_search\", \"arguments\": {\"query\": \"Risk Factors\", \"ticker\": \"AAPL\", \"forms\": \"10-K,10-Q\"}, \"type\": \"tool_call\"}], \"finish_reason\": \"stop\"}]" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xd25cfb3ec0ffd714> ;
+    provvoc:digest "sha256:54d789f6d48bc2a743537c8ff0c16df1fa8ad0a8aed431075c0d5487087693ba" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x086167047f044e03> a provvoc:ModelCall ;
+    rdfs:label "call_llm" ;
+    prov:endedAtTime "2026-10-17T03:59:01.920672+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:47.091014+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x086167047f044e03-input>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x0fdea13282f0f62d-result>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x1ef35db41ded9f3a-result>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x91f1ec7f8efdfb71-result> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/filings_searcher> ;
+    provvoc:cost 0.0152261 ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 2853 ;
+    provvoc:maxTokens 2000 ;
+    provvoc:outputTokens 663 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x5a115f334f2ad30f> ;
+    provvoc:status "completed" ;
+    provvoc:temperature 0.2 ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/model/%2Fsonnet> ;
+    ns1:account <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/account-claude-cli%20host%20login> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x2df9fbf2bb50f9ba> a provvoc:ModelCall ;
+    rdfs:label "call_llm" ;
+    prov:endedAtTime "2026-10-17T03:59:24.115832+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:32.688806+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x2df9fbf2bb50f9ba-input> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/research_lead> ;
+    provvoc:cost 0.0102341 ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 4149 ;
+    provvoc:maxTokens 2000 ;
+    provvoc:outputTokens 379 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xfa77a78dfe7d35ef> ;
+    provvoc:status "completed" ;
+    provvoc:temperature 0.2 ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/model/%2Fsonnet> ;
+    ns1:account <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/account-claude-cli%20host%20login> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x2f1b4ee8abcf0672> a provvoc:ModelCall ;
+    rdfs:label "call_llm" ;
+    prov:endedAtTime "2026-10-17T03:58:45.112622+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:39.027600+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x2f1b4ee8abcf0672-input> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/news_searcher> ;
+    provvoc:cost 0.0057272 ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 1733 ;
+    provvoc:maxTokens 2000 ;
+    provvoc:outputTokens 103 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x7dffff7a45cdab6d> ;
+    provvoc:status "completed" ;
+    provvoc:temperature 0.2 ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/model/%2Fsonnet> ;
+    ns1:account <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/account-claude-cli%20host%20login> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x451658841bb9dd23> a provvoc:ModelCall ;
+    rdfs:label "call_llm" ;
+    prov:endedAtTime "2026-10-17T03:59:42.587808+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:24.118684+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x0bdda0fa4a4e25bc-result>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x13b1ae9b8f1ac855-result>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x451658841bb9dd23-input>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x718567613219014d-result>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xace2c0090511d6a8-result> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/research_lead> ;
+    provvoc:cost 0.0551794 ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 11314 ;
+    provvoc:maxTokens 2000 ;
+    provvoc:outputTokens 3222 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xfa77a78dfe7d35ef> ;
+    provvoc:status "completed" ;
+    provvoc:temperature 0.2 ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/model/%2Fsonnet> ;
+    ns1:account <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/account-claude-cli%20host%20login> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x7dffff7a45cdab6d> a provvoc:AgentInvocation ;
+    rdfs:label "news_searcher" ;
+    prov:endedAtTime "2026-10-17T03:58:55.286479+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:39.004160+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/news_searcher> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xfa77a78dfe7d35ef> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xa1e8b8e3b72124e9> a provvoc:ModelCall ;
+    rdfs:label "call_llm" ;
+    prov:endedAtTime "2026-10-17T03:59:17.424816+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:39.017934+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xa1e8b8e3b72124e9-input> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/web_searcher> ;
+    provvoc:cost 0.0067572 ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 1763 ;
+    provvoc:maxTokens 2000 ;
+    provvoc:outputTokens 194 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xe2a2a6a05312d88d> ;
+    provvoc:status "completed" ;
+    provvoc:temperature 0.2 ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/model/%2Fsonnet> ;
+    ns1:account <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/account-claude-cli%20host%20login> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xb74e134dcc4fb2e7> a provvoc:ModelCall ;
+    rdfs:label "call_llm" ;
+    prov:endedAtTime "2026-10-17T03:59:24.110356+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:17.428437+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x1ce01aeef0b834c2-result>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xb74e134dcc4fb2e7-input>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xdb2a53490618ba05-result> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/web_searcher> ;
+    provvoc:cost 0.023711700000000002 ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 3956 ;
+    provvoc:maxTokens 2000 ;
+    provvoc:outputTokens 1061 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xe2a2a6a05312d88d> ;
+    provvoc:status "completed" ;
+    provvoc:temperature 0.2 ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/model/%2Fsonnet> ;
+    ns1:account <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/account-claude-cli%20host%20login> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xd25cfb3ec0ffd714> a provvoc:ModelCall ;
+    rdfs:label "call_llm" ;
+    prov:endedAtTime "2026-10-17T03:58:47.087686+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:39.007488+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xd25cfb3ec0ffd714-input> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/filings_searcher> ;
+    provvoc:cost 0.0074358 ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 1841 ;
+    provvoc:maxTokens 2000 ;
+    provvoc:outputTokens 233 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x5a115f334f2ad30f> ;
+    provvoc:status "completed" ;
+    provvoc:temperature 0.2 ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/model/%2Fsonnet> ;
+    ns1:account <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/account-claude-cli%20host%20login> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xf1712c4f95208117> a provvoc:ModelCall ;
+    rdfs:label "call_llm" ;
+    prov:endedAtTime "2026-10-17T03:58:55.286100+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:45.116554+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x539b6859ae4f6281-result>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0xf1712c4f95208117-input> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/news_searcher> ;
+    provvoc:cost 0.0185191 ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 3742 ;
+    provvoc:maxTokens 2000 ;
+    provvoc:outputTokens 625 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x7dffff7a45cdab6d> ;
+    provvoc:status "completed" ;
+    provvoc:temperature 0.2 ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/model/%2Fsonnet> ;
+    ns1:account <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/account-claude-cli%20host%20login> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/tool/edgar_full_text_search> a provvoc:Tool ;
+    rdfs:label "edgar_full_text_search" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/entity/0x2df9fbf2bb50f9ba-output> a provvoc:Message ;
+    rdfs:label "model output" ;
+    prov:value "[{\"role\": \"assistant\", \"parts\": [{\"id\": \"call_edb9e29a69cb\", \"name\": \"load_memory\", \"arguments\": {\"query\": \"AAPL\"}, \"type\": \"tool_call\"}, {\"id\": \"call_fbf037e2e6fc\", \"name\": \"filings_searcher\", \"arguments\": {\"request\": \"Apple AAPL latest 10-Q and 10-K: quarterly results, net sales growth, risk factors\"}, \"type\": \"tool_call\"}, {\"id\": \"call_4e720750ba41\", \"name\": \"web_searcher\", \"arguments\": {\"request\": \"Apple latest reported quarter results net sales EPS services revenue iPhone, from Apple newsroom or SEC\"}, \"type\": \"tool_call\"}, {\"id\": \"call_b9c997cb7231\", \"name\": \"news_searcher\", \"arguments\": {\"request\": \"Apple AAPL material risk or event since latest earnings: tariffs, regulation, antitrust, legal\"}, \"type\": \"tool_call\"}], \"finish_reason\": \"stop\"}]" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x2df9fbf2bb50f9ba> ;
+    provvoc:digest "sha256:a4225c83d002e12dad5bd78c918fba8baf8ac5200a2a4362be46260df3b8a744" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x99bf8d12bc77a9ff> a provvoc:Step ;
+    rdfs:label "on_message_send" ;
+    prov:endedAtTime "2026-10-17T03:59:42.595375+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:32.421618+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xd153857f67ddfdcb> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xe2a2a6a05312d88d> a provvoc:AgentInvocation ;
+    rdfs:label "web_searcher" ;
+    prov:endedAtTime "2026-10-17T03:59:24.110903+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:39.000437+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/web_searcher> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xfa77a78dfe7d35ef> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/tool/WebFetch> a provvoc:Tool ;
+    rdfs:label "WebFetch" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/deployer> a prov:Organization,
+        <https://w3id.org/dpv/legal/eu/aiact#AIDeployer> ;
+    rdfs:label "report-lab" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x1ce01aeef0b834c2-search-model> a provvoc:ModelCall ;
+    rdfs:label "web research model call" ;
+    prov:endedAtTime "2026-10-17T03:59:08.602984+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:08.602984+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/claude-cli-web> ;
+    provvoc:cost 0.0764632 ;
+    provvoc:inputTokens 9895 ;
+    provvoc:outputTokens 1350 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x1ce01aeef0b834c2> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/model/anthropic%2Fclaude-sonnet-5-5> ;
+    ns1:account <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/account-claude-cli%20host%20login> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x5a115f334f2ad30f> a provvoc:AgentInvocation ;
+    rdfs:label "filings_searcher" ;
+    prov:endedAtTime "2026-10-17T03:59:01.925820+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:38.995902+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/filings_searcher> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xfa77a78dfe7d35ef> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xdb2a53490618ba05-search-model> a provvoc:ModelCall ;
+    rdfs:label "web research model call" ;
+    prov:endedAtTime "2026-10-17T03:59:17.418982+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:59:17.418982+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/claude-cli-web> ;
+    provvoc:cost 0.0713346 ;
+    provvoc:inputTokens 13800 ;
+    provvoc:outputTokens 1338 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xdb2a53490618ba05> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/model/anthropic%2Fclaude-sonnet-5-5> ;
+    ns1:account <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/account-claude-cli%20host%20login> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/news_searcher> a provvoc:Agent ;
+    rdfs:label "news_searcher" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/deployer>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/research_lead> ;
+    provvoc:digest "sha256:1085ba5316b6c7c2a1b4da48a95429fed1c41608d3dcd0765357b09a060e6dc4" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/web_searcher> a provvoc:Agent ;
+    rdfs:label "web_searcher" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/deployer>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/research_lead> ;
+    provvoc:digest "sha256:f873ee045a31647a46517bc87e214e0ef41929e9bcdb2da354ec756aeccb396a" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/claude-cli-web> a prov:SoftwareAgent ;
+    rdfs:label "Claude CLI web research (bridge search profile)" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/filings_searcher> a provvoc:Agent ;
+    rdfs:label "filings_searcher" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/deployer>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/research_lead> ;
+    provvoc:digest "sha256:0046265f8daec13e94f44a7dfd86a892d2df712c78d2ef9baf44b3ac05ec4a29" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/model/%2Fsonnet> a provvoc:Model ;
+    rdfs:label "sonnet" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xfa77a78dfe7d35ef> a provvoc:AgentInvocation,
+        provvoc:Routing ;
+    rdfs:label "research_lead" ;
+    prov:endedAtTime "2026-10-17T03:59:42.588545+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:32.453290+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/research_lead> ;
+    provvoc:candidate <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/filings_searcher>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/news_searcher>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/web_searcher> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x89747acd5a6795c0> ;
+    provvoc:selected <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/filings_searcher>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/news_searcher>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/web_searcher> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/account-claude-cli%20host%20login> a prov:Agent ;
+    rdfs:label "claude-cli host login" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/bridge-policy> a prov:SoftwareAgent ;
+    rdfs:label "Claude CLI bridge policy" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/research_lead> a provvoc:Agent ;
+    rdfs:label "research_lead" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/deployer>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/agent/user> ;
+    provvoc:digest "sha256:8fc238bbda3bffd2f14bd0e028c7368ee52160b6394d2b4c0f52a4c1440fabf3" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x44bf8e4b8bb66d23> a provvoc:Step ;
+    rdfs:label "_dispatch_loop" ;
+    prov:endedAtTime "2026-10-17T03:59:42.604510+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:32.422989+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xe20eb46aa58cdde9> a provvoc:Step ;
+    rdfs:label "_dispatch_loop" ;
+    prov:endedAtTime "2026-10-17T03:59:42.599331+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:32.422920+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0xeb8610eda2e2f241> a provvoc:Step ;
+    rdfs:label "_setup_active_task" ;
+    prov:endedAtTime "2026-10-17T03:58:32.422251+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-10-17T03:58:32.421925+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-lab-20261017T035827-7612e0/step/0x99bf8d12bc77a9ff> ;
+    provvoc:status "completed" .
+

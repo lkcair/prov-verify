@@ -1,0 +1,237 @@
+@prefix ns1: <https://w3id.org/dpv#> .
+@prefix ns2: <https://w3id.org/prov-voc-collab#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix provvoc: <https://w3id.org/prov-voc#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/agent/approver> a prov:Person,
+        <https://w3id.org/dpv/legal/eu/aiact#HumanOverseer> ;
+    rdfs:label "approver" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/step/01a1d66a-8a8c-7060-8913-9a035bb23515-authorization> a provvoc:Check,
+        ns2:Authorization ;
+    rdfs:label "authorization" ;
+    prov:endedAtTime "2026-11-13T19:37:57.802887+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-11-13T19:37:57.802887+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/agent/bridge-policy> ;
+    provvoc:checked <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/entity/01a1d66a-8a8c-7060-8913-9a035bb23515-input> ;
+    provvoc:outcome "approve" ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/step/01a1d66a-8a8c-7060-8913-9a035bb23515> ;
+    provvoc:status "completed" ;
+    ns2:authorized <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/step/01a1d66a-8a8c-7060-8913-9a035bb23515> ;
+    ns2:decisionSource "profile none: no tools" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/step/01a1d66a-8ace-74be-a68b-9d3ec888a8eb> a provvoc:ModelCall ;
+    rdfs:label "chat sonnet" ;
+    prov:startedAtTime "2026-11-13T19:37:49.026613+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/entity/01a1d66a-8ace-74be-a68b-9d3ec888a8eb-input> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/agent/filings_analyst> ;
+    provvoc:errorType "asyncio.exceptions.CancelledError" ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/step/01a1d66a-86ba-71a3-99fc-181bb83b9c95> ;
+    provvoc:status "failed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/model/anthropic%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/step/01a1d66a-add5-7643-b42d-c2053ddf73ca> a provvoc:ToolCall ;
+    rdfs:label "compute_altman_z" ;
+    prov:endedAtTime "2026-11-13T19:37:58.808168+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-11-13T19:37:58.061148+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/entity/01a1d66a-8a8c-7060-8913-9a035bb23515-output>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/entity/01a1d66a-add5-7643-b42d-c2053ddf73ca-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/agent/solvency_analyst> ;
+    provvoc:errorType "httpx.HTTPStatusError" ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/step/01a1d66a-8612-7648-9064-1cb36c14da84> ;
+    provvoc:status "failed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/tool/compute_altman_z> .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/agent/account-claude-cli%20host%20login> a prov:Agent ;
+    rdfs:label "claude-cli host login" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/agent/bridge-policy> a prov:SoftwareAgent ;
+    rdfs:label "Claude CLI bridge policy" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/agent/provider> a prov:Organization,
+        <https://w3id.org/dpv/legal/eu/aiact#AIProvider> ;
+    rdfs:label "report-lab" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/agent/requester-user-2> a prov:Person ;
+    rdfs:label "user-2" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/entity/01a1d66a-8a8c-7060-8913-9a035bb23515-output> a provvoc:Message ;
+    rdfs:label "model output" ;
+    prov:value "[{\"role\": \"assistant\", \"parts\": [{\"arguments\": {\"ticker\": \"SPY\"}, \"name\": \"compute_altman_z\", \"id\": \"call_f0f1b5f691f8\", \"type\": \"tool_call\"}], \"finish_reason\": \"tool_calls\", \"name\": null}]" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/step/01a1d66a-8a8c-7060-8913-9a035bb23515> ;
+    provvoc:digest "sha256:c9a39f4936e7f8e3aade90346d9086b6caaf4aa7c981e64436af355fb5f25203" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/entity/01a1d66a-8ace-74be-a68b-9d3ec888a8eb-input> a provvoc:Message ;
+    rdfs:label "model input" ;
+    prov:value "[{\"role\": \"system\", \"parts\": [{\"content\": \"You are a filings analyst. Call get_financial_facts and get_recent_filings for the ticker (both at once), then give four sentences on growth, margins, cash flow and balance sheet, and any notable recent filing. Use only numbers the tools returned.\", \"type\": \"text\"}], \"name\": null}, {\"role\": \"user\", \"parts\": [{\"content\": \"Ticker: SPY.\", \"type\": \"text\"}], \"name\": null}]" ;
+    provvoc:digest "sha256:14ceecc53c9dbdb69336b2f228fa66773aea21e8021a9d1a5ff15c5e2721a6f8" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/entity/01a1d66a-add5-7643-b42d-c2053ddf73ca-arguments> a prov:Entity ;
+    rdfs:label "compute_altman_z arguments" ;
+    prov:value "{\"ticker\":\"SPY\"}" ;
+    provvoc:digest "sha256:42a852f1db08ce1794a6abeac8cfe8b272282ee1ce495e31cbcbfd3eb48e55e5" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/model/anthropic%2Fclaude-sonnet-5-5> a provvoc:Model ;
+    rdfs:label "claude-sonnet-5-5" ;
+    provvoc:provider "anthropic" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/model/anthropic%2Fsonnet> a provvoc:Model ;
+    rdfs:label "sonnet" ;
+    provvoc:provider "anthropic" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/personal-data> a ns1:PersonalData ;
+    rdfs:label "the ticker the requester asked about and the report written for them" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/purpose> a ns1:RequestedServiceProvision ;
+    rdfs:label "write the equity report the requester asked for" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/retention> a ns1:StorageDuration,
+        ns1:TemporalDuration ;
+    rdf:value "P6M"^^xsd:duration .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/run> a provvoc:Run ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/agent/deployer>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/agent/provider>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/agent/user> ;
+    ns1:hasDataSubject <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/agent/user> ;
+    ns1:hasPersonalData <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/personal-data> ;
+    ns1:hasPurpose <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/purpose> ;
+    ns1:hasStorageCondition <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/retention> ;
+    provvoc:contentCaptured true ;
+    provvoc:digest "sha256:bd0dc15230f7ac0a5e039eaa0f3dcb4acc05891e1ece8f625b23c838a796ca08" ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/session/lab-20261113T193708-74cf02> ;
+    provvoc:previousDigest "sha256:a4437076057e1784f0ff758a2e28537690da5b7cf7b5fce4be67f1ba62a89780" ;
+    provvoc:source "langgraph 1.2.20 with opentelemetry-instrumentation-genai-langchain 1.3b0" ;
+    ns2:requestedBy <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/agent/requester-user-2> .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/session/lab-20261113T193708-74cf02> a provvoc:Session ;
+    rdfs:label "lab-20261113T193708-74cf02" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/step/01a1d66a-835d-744c-b338-23f416c3c1db> a provvoc:Step ;
+    rdfs:label "filings" ;
+    prov:endedAtTime "2026-11-13T19:37:58.910294+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-11-13T19:37:47.141678+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/entity/state-evidence-1>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/entity/state-fault-1>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/entity/state-notes-1>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/entity/state-requester-1>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/entity/state-run_id-1>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/entity/state-ticker-1> ;
+    provvoc:errorType "CancelledError" ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/step/01a1d66a-7ea0-7109-9bd0-dc6dd04bf124> ;
+    provvoc:sequence 1 ;
+    provvoc:status "failed" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/step/01a1d66a-835e-767e-849e-fb9c6736670e> a provvoc:Step ;
+    rdfs:label "solvency" ;
+    prov:endedAtTime "2026-11-13T19:37:58.875601+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-11-13T19:37:47.115007+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/entity/state-evidence-1>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/entity/state-fault-1>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/entity/state-notes-1>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/entity/state-requester-1>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/entity/state-run_id-1>,
+        <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/entity/state-ticker-1> ;
+    provvoc:errorType "HTTPStatusError" ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/step/01a1d66a-7ea0-7109-9bd0-dc6dd04bf124> ;
+    provvoc:sequence 1 ;
+    provvoc:status "failed" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/step/01a1d66a-86ba-71a3-99fc-181bb83b9c95> a provvoc:AgentInvocation ;
+    rdfs:label "filings_analyst" ;
+    prov:endedAtTime "2026-11-13T19:37:58.906469+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-11-13T19:37:48.689607+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/agent/filings_analyst> ;
+    provvoc:errorType "CancelledError" ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/step/01a1d66a-835d-744c-b338-23f416c3c1db> ;
+    provvoc:status "failed" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/tool/compute_altman_z> a provvoc:Tool ;
+    rdfs:label "compute_altman_z" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/agent/filings_analyst> a provvoc:Agent ;
+    rdfs:label "filings_analyst" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/agent/deployer> ;
+    provvoc:digest "sha256:9d98c0c8e3effe2da3eb3e62e0c70831afb7ed41d8492977ff239fe690c2925e" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/entity/01a1d66a-8a8c-7060-8913-9a035bb23515-input> a provvoc:Message ;
+    rdfs:label "model input" ;
+    prov:value "[{\"role\": \"system\", \"parts\": [{\"content\": \"You are a credit analyst. Call compute_altman_z for the ticker, then give two sentences on the score, its zone, and which component drives it. If the tool reports missing inputs, say the score does not apply to this company and why. Use only numbers the tool returned.\", \"type\": \"text\"}], \"name\": null}, {\"role\": \"user\", \"parts\": [{\"content\": \"Ticker: SPY.\", \"type\": \"text\"}], \"name\": null}]" ;
+    provvoc:digest "sha256:1c68c06e22cb1e2dd5d2daa0878275433dcb0b2b551d99990fe91a53c9d88079" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/entity/state-evidence-1> a prov:Entity ;
+    rdfs:label "evidence v1" ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/agent/user> .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/entity/state-fault-1> a prov:Entity ;
+    rdfs:label "fault v1" ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/agent/user> .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/entity/state-notes-1> a prov:Entity ;
+    rdfs:label "notes v1" ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/agent/user> .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/entity/state-requester-1> a prov:Entity ;
+    rdfs:label "requester v1" ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/agent/user> .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/entity/state-run_id-1> a prov:Entity ;
+    rdfs:label "run_id v1" ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/agent/user> .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/entity/state-ticker-1> a prov:Entity ;
+    rdfs:label "ticker v1" ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/agent/user> .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/step/01a1d66a-7ea0-7109-9bd0-dc6dd04bf124> a provvoc:Step ;
+    rdfs:label "graph invocation" ;
+    prov:endedAtTime "2026-11-13T19:37:58.913699+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-11-13T19:37:45.899686+00:00"^^xsd:dateTime ;
+    provvoc:errorType "HTTPStatusError" ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/run> ;
+    provvoc:status "failed" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/step/01a1d66a-8612-7648-9064-1cb36c14da84> a provvoc:AgentInvocation ;
+    rdfs:label "solvency_analyst" ;
+    prov:endedAtTime "2026-11-13T19:37:58.852757+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-11-13T19:37:47.809122+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/agent/solvency_analyst> ;
+    provvoc:errorType "HTTPStatusError" ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/step/01a1d66a-835e-767e-849e-fb9c6736670e> ;
+    provvoc:status "failed" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/agent/deployer> a prov:Organization,
+        <https://w3id.org/dpv/legal/eu/aiact#AIDeployer> ;
+    rdfs:label "report-lab" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/agent/solvency_analyst> a provvoc:Agent ;
+    rdfs:label "solvency_analyst" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/agent/deployer> ;
+    provvoc:digest "sha256:a3e7884149eddec09126a80790bcf7cbf73c819314c85466d3780d0355950310" .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/step/01a1d66a-8a8c-7060-8913-9a035bb23515> a provvoc:ModelCall ;
+    rdfs:label "chat sonnet" ;
+    prov:endedAtTime "2026-11-13T19:37:57.802887+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-11-13T19:37:48.960372+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/entity/01a1d66a-8a8c-7060-8913-9a035bb23515-input> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/agent/solvency_analyst> ;
+    provvoc:cost 0.007308 ;
+    provvoc:finishReason "tool_calls" ;
+    provvoc:inputTokens 1563 ;
+    provvoc:outputTokens 106 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/step/01a1d66a-8612-7648-9064-1cb36c14da84> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/model/anthropic%2Fclaude-sonnet-5-5> ;
+    ns2:account <https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/agent/account-claude-cli%20host%20login> .
+
+<https://w3id.org/prov-voc/run/langgraph/desk-lab-20261113T193708-74cf02/agent/user> a prov:Person,
+        ns1:DataSubject ;
+    rdfs:label "user" .
+

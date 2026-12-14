@@ -1,0 +1,828 @@
+[
+ {
+  "job_id": "shapley-a06a99",
+  "method": "shapley",
+  "claim_id": "C2",
+  "by": "lab-check",
+  "status": "done",
+  "created": "2026-11-05T19:46:31.058243+00:00",
+  "claim_iri": "https://w3id.org/prov-voc/run/google-adk/adk-lab-20261105T192157-413b18/entity/claim-d1-C2",
+  "replay_of": null,
+  "model": null,
+  "total": 8,
+  "done": 8,
+  "result": {
+   "players": [
+    {
+     "id": "F27",
+     "statement": "Capital expenditure changed +79.6% from fiscal year ending in 2025 ($64.55B) to fiscal year ending in 2026 ($115.95B).",
+     "source": "computed by lab from the items it names",
+     "url": null,
+     "shapley": 0.3083,
+     "alone": 0.3
+    },
+    {
+     "id": "F24",
+     "statement": "Operating cash flow changed +34.4% from fiscal year ending in 2025 ($136.16B) to fiscal year ending in 2026 ($182.94B).",
+     "source": "computed by lab from the items it names",
+     "url": null,
+     "shapley": 0.2333,
+     "alone": 0.2
+    },
+    {
+     "id": "F73",
+     "statement": "Free cash flow for fiscal year ending in 2026 was $66.99B (operating cash flow $182.94B minus capital expenditure $115.95B).",
+     "source": "computed by lab from the items it names",
+     "url": null,
+     "shapley": 0.1483,
+     "alone": 0.3
+    }
+   ],
+   "full": 0.72,
+   "empty": 0.03,
+   "sum": 0.69,
+   "efficiency_gap": 0.0,
+   "method": "exact Shapley over 3 inputs, 1 replay per subset",
+   "value_function": "verifier's probability that the claim is supported given only the evidence subset",
+   "replays": 8
+  },
+  "finished": "2026-11-05T19:47:05.425414+00:00",
+  "run": "lab-20261105T192157-413b18"
+ },
+ {
+  "job_id": "counterfactual-c56dca",
+  "method": "counterfactual",
+  "claim_id": "C2",
+  "by": "lab-check",
+  "status": "done",
+  "created": "2026-11-05T19:47:16.114226+00:00",
+  "claim_iri": "https://w3id.org/prov-voc/run/google-adk/adk-lab-20261105T192157-413b18/entity/claim-d1-C2",
+  "replay_of": null,
+  "model": null,
+  "total": 16,
+  "done": 16,
+  "result": {
+   "removed": [
+    {
+     "id": "F27",
+     "statement": "Capital expenditure changed +79.6% from fiscal year ending in 2025 ($64.55B) to fiscal year ending in 2026 ($115.95B).",
+     "source": "computed by lab from the items it names",
+     "supported_without": 4,
+     "effect": 0.0,
+     "p_value": 1.0,
+     "p_adjusted": 1.0
+    },
+    {
+     "id": "F24",
+     "statement": "Operating cash flow changed +34.4% from fiscal year ending in 2025 ($136.16B) to fiscal year ending in 2026 ($182.94B).",
+     "source": "computed by lab from the items it names",
+     "supported_without": 4,
+     "effect": 0.0,
+     "p_value": 1.0,
+     "p_adjusted": 1.0
+    },
+    {
+     "id": "F73",
+     "statement": "Free cash flow for fiscal year ending in 2026 was $66.99B (operating cash flow $182.94B minus capital expenditure $115.95B).",
+     "source": "computed by lab from the items it names",
+     "supported_without": 4,
+     "effect": 0.0,
+     "p_value": 1.0,
+     "p_adjusted": 1.0
+    }
+   ],
+   "repeats": 4,
+   "verdicts": {
+    "with": [
+     "partially_supported",
+     "partially_supported",
+     "partially_supported",
+     "partially_supported"
+    ],
+    "F27": [
+     "partially_supported",
+     "partially_supported",
+     "partially_supported",
+     "partially_supported"
+    ],
+    "F24": [
+     "partially_supported",
+     "partially_supported",
+     "partially_supported",
+     "partially_supported"
+    ],
+    "F73": [
+     "partially_supported",
+     "partially_supported",
+     "partially_supported",
+     "partially_supported"
+    ]
+   },
+   "supported_with": 4,
+   "effect": 0.0,
+   "p_value": 1.0,
+   "supported_without": 4,
+   "kept": [],
+   "method": "Fisher exact test, two-sided; Benjamini-Hochberg over the pieces withheld in this job",
+   "value_function": "the share of replays that judge the claim supported"
+  },
+  "finished": "2026-11-05T19:47:56.756968+00:00",
+  "run": "lab-20261105T192157-413b18"
+ },
+ {
+  "job_id": "shapley-4d88da",
+  "method": "shapley",
+  "claim_id": "C4",
+  "by": "lab-check",
+  "status": "done",
+  "created": "2026-11-05T19:48:01.161862+00:00",
+  "claim_iri": "https://w3id.org/prov-voc/run/google-adk/adk-lab-20261105T192157-413b18/entity/claim-d1-C4",
+  "replay_of": null,
+  "model": null,
+  "total": 8,
+  "done": 8,
+  "result": {
+   "players": [
+    {
+     "id": "F1",
+     "statement": "MICROSOFT CORP revenue for calendar Q3 2026 (period ending 2026-09-30) was $92.28B, as reported in its 10-Q filed 2026-10-28.",
+     "source": "SEC EDGAR, XBRL company facts",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+     "shapley": 0.2817,
+     "alone": 0.3
+    },
+    {
+     "id": "F3",
+     "statement": "Revenue changed +18.8% from calendar Q3 2025 ($77.67B) to calendar Q3 2026 ($92.28B).",
+     "source": "computed by lab from the items it names",
+     "url": null,
+     "shapley": 0.5017,
+     "alone": 0.95
+    },
+    {
+     "id": "F2",
+     "statement": "MICROSOFT CORP revenue for calendar Q3 2025 (period ending 2025-09-30) was $77.67B, as reported in its 10-Q filed 2026-10-28.",
+     "source": "SEC EDGAR, XBRL company facts",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+     "shapley": 0.1267,
+     "alone": 0.2
+    }
+   ],
+   "full": 0.96,
+   "empty": 0.05,
+   "sum": 0.91,
+   "efficiency_gap": -0.0,
+   "method": "exact Shapley over 3 inputs, 1 replay per subset",
+   "value_function": "verifier's probability that the claim is supported given only the evidence subset",
+   "replays": 8
+  },
+  "finished": "2026-11-05T19:48:24.910663+00:00",
+  "run": "lab-20261105T192157-413b18"
+ },
+ {
+  "job_id": "counterfactual-bc29c6",
+  "method": "counterfactual",
+  "claim_id": "C4",
+  "by": "lab-check",
+  "status": "done",
+  "created": "2026-11-05T19:48:31.232776+00:00",
+  "claim_iri": "https://w3id.org/prov-voc/run/google-adk/adk-lab-20261105T192157-413b18/entity/claim-d1-C4",
+  "replay_of": null,
+  "model": null,
+  "total": 16,
+  "done": 16,
+  "result": {
+   "removed": [
+    {
+     "id": "F1",
+     "statement": "MICROSOFT CORP revenue for calendar Q3 2026 (period ending 2026-09-30) was $92.28B, as reported in its 10-Q filed 2026-10-28.",
+     "source": "SEC EDGAR, XBRL company facts",
+     "supported_without": 4,
+     "effect": 0.0,
+     "p_value": 1.0,
+     "p_adjusted": 1.0
+    },
+    {
+     "id": "F3",
+     "statement": "Revenue changed +18.8% from calendar Q3 2025 ($77.67B) to calendar Q3 2026 ($92.28B).",
+     "source": "computed by lab from the items it names",
+     "supported_without": 4,
+     "effect": 0.0,
+     "p_value": 1.0,
+     "p_adjusted": 1.0
+    },
+    {
+     "id": "F2",
+     "statement": "MICROSOFT CORP revenue for calendar Q3 2025 (period ending 2025-09-30) was $77.67B, as reported in its 10-Q filed 2026-10-28.",
+     "source": "SEC EDGAR, XBRL company facts",
+     "supported_without": 4,
+     "effect": 0.0,
+     "p_value": 1.0,
+     "p_adjusted": 1.0
+    }
+   ],
+   "repeats": 4,
+   "verdicts": {
+    "with": [
+     "supported",
+     "supported",
+     "supported",
+     "supported"
+    ],
+    "F1": [
+     "supported",
+     "supported",
+     "supported",
+     "supported"
+    ],
+    "F3": [
+     "supported",
+     "supported",
+     "supported",
+     "supported"
+    ],
+    "F2": [
+     "supported",
+     "supported",
+     "supported",
+     "supported"
+    ]
+   },
+   "supported_with": 4,
+   "effect": 0.0,
+   "p_value": 1.0,
+   "supported_without": 4,
+   "kept": [],
+   "method": "Fisher exact test, two-sided; Benjamini-Hochberg over the pieces withheld in this job",
+   "value_function": "the share of replays that judge the claim supported"
+  },
+  "finished": "2026-11-05T19:49:12.864617+00:00",
+  "run": "lab-20261105T192157-413b18"
+ },
+ {
+  "job_id": "shapley-4013aa",
+  "method": "shapley",
+  "claim_id": "C9",
+  "by": "lab-check",
+  "status": "done",
+  "created": "2026-11-05T19:49:16.307293+00:00",
+  "claim_iri": "https://w3id.org/prov-voc/run/google-adk/adk-lab-20261105T192157-413b18/entity/claim-d1-C9",
+  "replay_of": null,
+  "model": null,
+  "total": 8,
+  "done": 8,
+  "result": {
+   "players": [
+    {
+     "id": "F14",
+     "statement": "MICROSOFT CORP operating income for calendar Q3 2025 (period ending 2025-09-30) was $37.96B, as reported in its 10-Q filed 2026-10-28.",
+     "source": "SEC EDGAR, XBRL company facts",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+     "shapley": 0.2783,
+     "alone": 0.15
+    },
+    {
+     "id": "F2",
+     "statement": "MICROSOFT CORP revenue for calendar Q3 2025 (period ending 2025-09-30) was $77.67B, as reported in its 10-Q filed 2026-10-28.",
+     "source": "SEC EDGAR, XBRL company facts",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+     "shapley": 0.2933,
+     "alone": 0.18
+    },
+    {
+     "id": "F56",
+     "statement": "Operating margin for calendar Q3 2026 was 49.8% ($45.91B of $92.28B revenue).",
+     "source": "computed by lab from the items it names",
+     "url": null,
+     "shapley": 0.3283,
+     "alone": 0.3
+    }
+   ],
+   "full": 0.95,
+   "empty": 0.05,
+   "sum": 0.9,
+   "efficiency_gap": 0.0,
+   "method": "exact Shapley over 3 inputs, 1 replay per subset",
+   "value_function": "verifier's probability that the claim is supported given only the evidence subset",
+   "replays": 8
+  },
+  "finished": "2026-11-05T19:49:43.256180+00:00",
+  "run": "lab-20261105T192157-413b18"
+ },
+ {
+  "job_id": "counterfactual-83739b",
+  "method": "counterfactual",
+  "claim_id": "C9",
+  "by": "lab-check",
+  "status": "done",
+  "created": "2026-11-05T19:49:46.344030+00:00",
+  "claim_iri": "https://w3id.org/prov-voc/run/google-adk/adk-lab-20261105T192157-413b18/entity/claim-d1-C9",
+  "replay_of": null,
+  "model": null,
+  "total": 16,
+  "done": 16,
+  "result": {
+   "removed": [
+    {
+     "id": "F14",
+     "statement": "MICROSOFT CORP operating income for calendar Q3 2025 (period ending 2025-09-30) was $37.96B, as reported in its 10-Q filed 2026-10-28.",
+     "source": "SEC EDGAR, XBRL company facts",
+     "supported_without": 4,
+     "effect": 0.0,
+     "p_value": 1.0,
+     "p_adjusted": 1.0
+    },
+    {
+     "id": "F2",
+     "statement": "MICROSOFT CORP revenue for calendar Q3 2025 (period ending 2025-09-30) was $77.67B, as reported in its 10-Q filed 2026-10-28.",
+     "source": "SEC EDGAR, XBRL company facts",
+     "supported_without": 4,
+     "effect": 0.0,
+     "p_value": 1.0,
+     "p_adjusted": 1.0
+    },
+    {
+     "id": "F56",
+     "statement": "Operating margin for calendar Q3 2026 was 49.8% ($45.91B of $92.28B revenue).",
+     "source": "computed by lab from the items it names",
+     "supported_without": 4,
+     "effect": 0.0,
+     "p_value": 1.0,
+     "p_adjusted": 1.0
+    }
+   ],
+   "repeats": 4,
+   "verdicts": {
+    "with": [
+     "supported",
+     "supported",
+     "supported",
+     "supported"
+    ],
+    "F14": [
+     "partially_supported",
+     "partially_supported",
+     "partially_supported",
+     "partially_supported"
+    ],
+    "F2": [
+     "partially_supported",
+     "partially_supported",
+     "partially_supported",
+     "partially_supported"
+    ],
+    "F56": [
+     "partially_supported",
+     "partially_supported",
+     "partially_supported",
+     "partially_supported"
+    ]
+   },
+   "supported_with": 4,
+   "effect": 0.0,
+   "p_value": 1.0,
+   "supported_without": 4,
+   "kept": [],
+   "method": "Fisher exact test, two-sided; Benjamini-Hochberg over the pieces withheld in this job",
+   "value_function": "the share of replays that judge the claim supported"
+  },
+  "finished": "2026-11-05T19:50:31.844894+00:00",
+  "run": "lab-20261105T192157-413b18"
+ },
+ {
+  "job_id": "shapley-523ae9",
+  "method": "shapley",
+  "claim_id": "C12",
+  "by": "lab-check",
+  "status": "done",
+  "created": "2026-11-05T19:58:44.646605+00:00",
+  "claim_iri": "https://w3id.org/prov-voc/run/google-adk/adk-lab-20261105T192157-413b18/entity/claim-d1-C12",
+  "replay_of": null,
+  "model": null,
+  "total": 32,
+  "done": 32,
+  "result": {
+   "players": [
+    {
+     "id": "F31",
+     "statement": "MICROSOFT CORP cash and equivalents for calendar Q3 2026 (end) (period ending 2026-09-30) was $20.28B, as reported in its 10-Q filed 2026-10-28.",
+     "source": "SEC EDGAR, XBRL company facts",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+     "shapley": 0.0422,
+     "alone": 0.15
+    },
+    {
+     "id": "F33",
+     "statement": "Cash and equivalents changed -29.7% from calendar Q3 2025 (end) ($28.85B) to calendar Q3 2026 (end) ($20.28B).",
+     "source": "computed by lab from the items it names",
+     "url": null,
+     "shapley": 0.2805,
+     "alone": 0.2
+    },
+    {
+     "id": "F52",
+     "statement": "MICROSOFT CORP long-term debt for calendar Q3 2026 (end) (period ending 2026-09-30) was $31.09B, as reported in its 10-Q filed 2026-10-28.",
+     "source": "SEC EDGAR, XBRL company facts",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+     "shapley": 0.0397,
+     "alone": 0.15
+    },
+    {
+     "id": "F54",
+     "statement": "Long-term debt changed -12.1% from calendar Q3 2025 (end) ($35.38B) to calendar Q3 2026 (end) ($31.09B).",
+     "source": "computed by lab from the items it names",
+     "url": null,
+     "shapley": 0.2888,
+     "alone": 0.2
+    },
+    {
+     "id": "F49",
+     "statement": "MICROSOFT CORP stockholders' equity for calendar Q3 2026 (end) (period ending 2026-09-30) was $470.51B, as reported in its 10-Q filed 2026-10-28.",
+     "source": "SEC EDGAR, XBRL company facts",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+     "shapley": 0.2888,
+     "alone": 0.2
+    }
+   ],
+   "full": 0.96,
+   "empty": 0.02,
+   "sum": 0.94,
+   "efficiency_gap": 0.0,
+   "method": "exact Shapley over 5 inputs, 1 replay per subset",
+   "value_function": "verifier's probability that the claim is supported given only the evidence subset",
+   "replays": 32
+  },
+  "finished": "2026-11-05T19:59:59.042675+00:00",
+  "run": "lab-20261105T192157-413b18"
+ },
+ {
+  "job_id": "counterfactual-a9f2c3",
+  "method": "counterfactual",
+  "claim_id": "C12",
+  "by": "lab-check",
+  "status": "done",
+  "created": "2026-11-05T19:59:59.735721+00:00",
+  "claim_iri": "https://w3id.org/prov-voc/run/google-adk/adk-lab-20261105T192157-413b18/entity/claim-d1-C12",
+  "replay_of": null,
+  "model": null,
+  "total": 24,
+  "done": 24,
+  "result": {
+   "removed": [
+    {
+     "id": "F31",
+     "statement": "MICROSOFT CORP cash and equivalents for calendar Q3 2026 (end) (period ending 2026-09-30) was $20.28B, as reported in its 10-Q filed 2026-10-28.",
+     "source": "SEC EDGAR, XBRL company facts",
+     "supported_without": 4,
+     "effect": 0.0,
+     "p_value": 1.0,
+     "p_adjusted": 1.0
+    },
+    {
+     "id": "F33",
+     "statement": "Cash and equivalents changed -29.7% from calendar Q3 2025 (end) ($28.85B) to calendar Q3 2026 (end) ($20.28B).",
+     "source": "computed by lab from the items it names",
+     "supported_without": 4,
+     "effect": 0.0,
+     "p_value": 1.0,
+     "p_adjusted": 1.0
+    },
+    {
+     "id": "F52",
+     "statement": "MICROSOFT CORP long-term debt for calendar Q3 2026 (end) (period ending 2026-09-30) was $31.09B, as reported in its 10-Q filed 2026-10-28.",
+     "source": "SEC EDGAR, XBRL company facts",
+     "supported_without": 4,
+     "effect": 0.0,
+     "p_value": 1.0,
+     "p_adjusted": 1.0
+    },
+    {
+     "id": "F54",
+     "statement": "Long-term debt changed -12.1% from calendar Q3 2025 (end) ($35.38B) to calendar Q3 2026 (end) ($31.09B).",
+     "source": "computed by lab from the items it names",
+     "supported_without": 4,
+     "effect": 0.0,
+     "p_value": 1.0,
+     "p_adjusted": 1.0
+    },
+    {
+     "id": "F49",
+     "statement": "MICROSOFT CORP stockholders' equity for calendar Q3 2026 (end) (period ending 2026-09-30) was $470.51B, as reported in its 10-Q filed 2026-10-28.",
+     "source": "SEC EDGAR, XBRL company facts",
+     "supported_without": 4,
+     "effect": 0.0,
+     "p_value": 1.0,
+     "p_adjusted": 1.0
+    }
+   ],
+   "repeats": 4,
+   "verdicts": {
+    "with": [
+     "supported",
+     "supported",
+     "supported",
+     "supported"
+    ],
+    "F31": [
+     "supported",
+     "supported",
+     "supported",
+     "supported"
+    ],
+    "F33": [
+     "partially_supported",
+     "partially_supported",
+     "partially_supported",
+     "partially_supported"
+    ],
+    "F52": [
+     "supported",
+     "supported",
+     "supported",
+     "supported"
+    ],
+    "F54": [
+     "partially_supported",
+     "partially_supported",
+     "partially_supported",
+     "partially_supported"
+    ],
+    "F49": [
+     "partially_supported",
+     "partially_supported",
+     "partially_supported",
+     "partially_supported"
+    ]
+   },
+   "supported_with": 4,
+   "effect": 0.0,
+   "p_value": 1.0,
+   "supported_without": 4,
+   "kept": [],
+   "method": "Fisher exact test, two-sided; Benjamini-Hochberg over the pieces withheld in this job",
+   "value_function": "the share of replays that judge the claim supported"
+  },
+  "finished": "2026-11-05T20:01:11.063782+00:00",
+  "run": "lab-20261105T192157-413b18"
+ },
+ {
+  "job_id": "shapley-1fe3ee",
+  "method": "shapley",
+  "claim_id": "C22",
+  "by": "lab-check",
+  "status": "done",
+  "created": "2026-11-05T20:01:14.795178+00:00",
+  "claim_iri": "https://w3id.org/prov-voc/run/google-adk/adk-lab-20261105T192157-413b18/entity/claim-d1-C22",
+  "replay_of": null,
+  "model": null,
+  "total": 8,
+  "done": 8,
+  "result": {
+   "players": [
+    {
+     "id": "R5",
+     "statement": "Guidance for fiscal Q2 2027, as reported by CNBC: revenue of $96B to $97.1B and Azure growth of 49% to 50% in constant currency. Capex including finance leases is guided above $50B. Calendar 2027 capex is expected to be about $170B, which makes AI spending a key driver and risk.",
+     "source": "web page from cnbc.com, found by web_searcher (Google ADK research team)",
+     "url": "https://www.cnbc.com/2026/10/28/microsoft-msft-q1-earnings-report-2027.html",
+     "shapley": 0.3117,
+     "alone": 0.5
+    },
+    {
+     "id": "F25",
+     "statement": "MICROSOFT CORP capital expenditure for fiscal year ending in 2026 (period ending 2026-06-30) was $115.95B, as reported in its 10-K filed 2026-07-29.",
+     "source": "SEC EDGAR, XBRL company facts",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+     "shapley": 0.2417,
+     "alone": 0.62
+    },
+    {
+     "id": "F73",
+     "statement": "Free cash flow for fiscal year ending in 2026 was $66.99B (operating cash flow $182.94B minus capital expenditure $115.95B).",
+     "source": "computed by lab from the items it names",
+     "url": null,
+     "shapley": 0.1967,
+     "alone": 0.5
+    }
+   ],
+   "full": 0.85,
+   "empty": 0.1,
+   "sum": 0.75,
+   "efficiency_gap": 0.0,
+   "method": "exact Shapley over 3 inputs, 1 replay per subset",
+   "value_function": "verifier's probability that the claim is supported given only the evidence subset",
+   "replays": 8
+  },
+  "finished": "2026-11-05T20:01:45.153360+00:00",
+  "run": "lab-20261105T192157-413b18"
+ },
+ {
+  "job_id": "counterfactual-14edbb",
+  "method": "counterfactual",
+  "claim_id": "C22",
+  "by": "lab-check",
+  "status": "done",
+  "created": "2026-11-05T20:03:06.493435+00:00",
+  "claim_iri": "https://w3id.org/prov-voc/run/google-adk/adk-lab-20261105T192157-413b18/entity/claim-d1-C22",
+  "replay_of": null,
+  "model": null,
+  "total": 16,
+  "done": 16,
+  "result": {
+   "removed": [
+    {
+     "id": "R5",
+     "statement": "Guidance for fiscal Q2 2027, as reported by CNBC: revenue of $96B to $97.1B and Azure growth of 49% to 50% in constant currency. Capex including finance leases is guided above $50B. Calendar 2027 capex is expected to be about $170B, which makes AI spending a key driver and risk.",
+     "source": "web page from cnbc.com, found by web_searcher (Google ADK research team)",
+     "supported_without": 4,
+     "effect": 0.0,
+     "p_value": 1.0,
+     "p_adjusted": 1.0
+    },
+    {
+     "id": "F25",
+     "statement": "MICROSOFT CORP capital expenditure for fiscal year ending in 2026 (period ending 2026-06-30) was $115.95B, as reported in its 10-K filed 2026-07-29.",
+     "source": "SEC EDGAR, XBRL company facts",
+     "supported_without": 4,
+     "effect": 0.0,
+     "p_value": 1.0,
+     "p_adjusted": 1.0
+    },
+    {
+     "id": "F73",
+     "statement": "Free cash flow for fiscal year ending in 2026 was $66.99B (operating cash flow $182.94B minus capital expenditure $115.95B).",
+     "source": "computed by lab from the items it names",
+     "supported_without": 4,
+     "effect": 0.0,
+     "p_value": 1.0,
+     "p_adjusted": 1.0
+    }
+   ],
+   "repeats": 4,
+   "verdicts": {
+    "with": [
+     "supported",
+     "supported",
+     "supported",
+     "supported"
+    ],
+    "R5": [
+     "partially_supported",
+     "partially_supported",
+     "partially_supported",
+     "partially_supported"
+    ],
+    "F25": [
+     "supported",
+     "supported",
+     "supported",
+     "supported"
+    ],
+    "F73": [
+     "supported",
+     "supported",
+     "supported",
+     "supported"
+    ]
+   },
+   "supported_with": 4,
+   "effect": 0.0,
+   "p_value": 1.0,
+   "supported_without": 4,
+   "kept": [],
+   "method": "Fisher exact test, two-sided; Benjamini-Hochberg over the pieces withheld in this job",
+   "value_function": "the share of replays that judge the claim supported"
+  },
+  "finished": "2026-11-05T20:03:46.116451+00:00",
+  "run": "lab-20261105T192157-413b18"
+ },
+ {
+  "job_id": "shapley-3c1d38",
+  "method": "shapley",
+  "claim_id": "C1",
+  "by": "lab-check",
+  "status": "done",
+  "created": "2026-11-05T23:23:45.021309+00:00",
+  "claim_iri": "https://w3id.org/prov-voc/run/google-adk/adk-lab-20261105T230823-5e8bd4/entity/claim-d2-C1",
+  "replay_of": "https://w3id.org/prov-voc/run/google-adk/adk-lab-20261105T230823-5e8bd4/step/0x102f97a2941c360a",
+  "model": "gcp.gemini%2Fopus",
+  "total": 8,
+  "done": 8,
+  "result": {
+   "players": [
+    {
+     "id": "F3",
+     "statement": "Revenue changed +16.4% from calendar Q2 2025 ($94.04B) to calendar Q2 2026 ($109.42B).",
+     "source": "computed by lab from the items it names",
+     "url": null,
+     "shapley": 0.235,
+     "alone": 0.1
+    },
+    {
+     "id": "F18",
+     "statement": "Net income changed +27.1% from calendar Q2 2025 ($23.43B) to calendar Q2 2026 ($29.79B).",
+     "source": "computed by lab from the items it names",
+     "url": null,
+     "shapley": 0.3,
+     "alone": 0.15
+    },
+    {
+     "id": "F24",
+     "statement": "Operating cash flow changed +30.2% from fiscal year ending in 2025 ($111.48B) to fiscal year ending in 2026 ($145.10B).",
+     "source": "computed by lab from the items it names",
+     "url": null,
+     "shapley": 0.335,
+     "alone": 0.3
+    }
+   ],
+   "full": 0.9,
+   "empty": 0.03,
+   "sum": 0.87,
+   "efficiency_gap": 0.0,
+   "method": "exact Shapley over 3 inputs, 1 replay per subset",
+   "value_function": "verifier's probability that the claim is supported given only the evidence subset",
+   "replays": 8
+  },
+  "finished": "2026-11-05T23:24:18.345372+00:00",
+  "run": "lab-20261105T230823-5e8bd4"
+ },
+ {
+  "job_id": "counterfactual-181953",
+  "method": "counterfactual",
+  "claim_id": "C1",
+  "by": "lab-check",
+  "status": "done",
+  "created": "2026-11-05T23:24:25.391165+00:00",
+  "claim_iri": "https://w3id.org/prov-voc/run/google-adk/adk-lab-20261105T230823-5e8bd4/entity/claim-d2-C1",
+  "replay_of": "https://w3id.org/prov-voc/run/google-adk/adk-lab-20261105T230823-5e8bd4/step/0x102f97a2941c360a",
+  "model": "gcp.gemini%2Fopus",
+  "total": 16,
+  "done": 16,
+  "result": {
+   "removed": [
+    {
+     "id": "F3",
+     "statement": "Revenue changed +16.4% from calendar Q2 2025 ($94.04B) to calendar Q2 2026 ($109.42B).",
+     "source": "computed by lab from the items it names",
+     "supported_without": 4,
+     "effect": 0.0,
+     "p_value": 1.0,
+     "p_adjusted": 1.0
+    },
+    {
+     "id": "F18",
+     "statement": "Net income changed +27.1% from calendar Q2 2025 ($23.43B) to calendar Q2 2026 ($29.79B).",
+     "source": "computed by lab from the items it names",
+     "supported_without": 4,
+     "effect": 0.0,
+     "p_value": 1.0,
+     "p_adjusted": 1.0
+    },
+    {
+     "id": "F24",
+     "statement": "Operating cash flow changed +30.2% from fiscal year ending in 2025 ($111.48B) to fiscal year ending in 2026 ($145.10B).",
+     "source": "computed by lab from the items it names",
+     "supported_without": 4,
+     "effect": 0.0,
+     "p_value": 1.0,
+     "p_adjusted": 1.0
+    }
+   ],
+   "repeats": 4,
+   "verdicts": {
+    "with": [
+     "supported",
+     "supported",
+     "supported",
+     "supported"
+    ],
+    "F3": [
+     "partially_supported",
+     "partially_supported",
+     "partially_supported",
+     "partially_supported"
+    ],
+    "F18": [
+     "partially_supported",
+     "partially_supported",
+     "partially_supported",
+     "partially_supported"
+    ],
+    "F24": [
+     "partially_supported",
+     "partially_supported",
+     "partially_supported",
+     "partially_supported"
+    ]
+   },
+   "supported_with": 4,
+   "effect": 0.0,
+   "p_value": 1.0,
+   "supported_without": 4,
+   "kept": [],
+   "method": "Fisher exact test, two-sided; Benjamini-Hochberg over the pieces withheld in this job",
+   "value_function": "the share of replays that judge the claim supported"
+  },
+  "finished": "2026-11-05T23:25:42.719147+00:00",
+  "run": "lab-20261105T230823-5e8bd4"
+ }
+]
