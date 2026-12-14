@@ -1,0 +1,1322 @@
+@prefix ns1: <https://w3id.org/prov-voc-collab#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix provvoc: <https://w3id.org/prov-voc#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/approver> a prov:Person ;
+    rdfs:label "approver" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/entity/0x0c339e49741e5b0a-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"Nvidia (NVDA) fell 5.72% to close at $130.87 on Dec 7, 2026, its fourth straight losing session. The drop followed Nvidia's Dec 4 notice that it could not file its 10-Q on time. The company also disclosed material weaknesses in internal controls, including that senior management failed to set an appropriate tone at the top.\", \"url\": \"https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-8-2026/\", \"publisher\": \"HeyGoTrade\", \"published\": \"2026-12-08\"}, {\"statement\": \"NVDA closed at $138.81 on Dec 4, 2026, down 7.81% (-$11.76) from $150.57. Reports said Nvidia would miss its 10-Q deadline, and after the close it confirmed the delay in a late-filing notice to the SEC. The notice cited an independent board investigation into CEO Jensen Huang's relationship with a former Megaspeed International executive. AI-linked stocks also fell after a WSJ report that OpenAI's revenue had stalled.\", \"url\": \"https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-7-2026/\", \"publisher\": \"HeyGoTrade\", \"published\": \"2026-12-07\"}, {\"statement\": \"The Dec 8 article says the independent board investigation into Huang's relationship with the former Megaspeed executive is ongoing. It also says the board is reviewing possible export control violations.\", \"url\": \"https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-8-2026/\", \"publisher\": \"HeyGoTrade\", \"published\": \"2026-12-08\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x0c339e49741e5b0a> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/entity/0x3344066c0b70378b-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"Nvidia's FY2026 10-K says that as of fiscal year-end it was \\\"effectively foreclosed from competing in China's data center computing/compute market,\\\" and that Chinese government guidance has encouraged customers to buy from China-based competitors and discouraged purchases of Nvidia data center products.\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm\", \"publisher\": \"SEC (Nvidia Form 10-K, FY ended Jan 25, 2026)\", \"published\": \"2026 (exact filing date not stated on the page; it references events up to Feb 20, 2026)\"}, {\"statement\": \"The 10-K reports a $4.5 billion charge in Q1 fiscal 2026 for excess H20 inventory and purchase obligations after the U.S. required an H20 export license in April 2025. Later licenses allowed about $60 million of H20 revenue (Aug 2025). A Feb 2026 license allowed small H200 shipments to China, with no revenue yet and a 25% U.S. tariff on importation.\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm\", \"publisher\": \"SEC (Nvidia Form 10-K, FY ended Jan 25, 2026)\", \"published\": \"2026 (exact filing date not stated on the page)\"}, {\"statement\": \"A shareholder derivative suit filed Nov 11, 2026 in N.D. Cal. against Jensen Huang and Nvidia's directors alleges Huang breached his duty of loyalty by concealing a conflict. It also alleges the other directors breached oversight duties by \\\"consciously ignor[ing] red flags\\\" about the CEO, a customer under export-control investigation, and a foreign intelligence threat.\", \"url\": \"https://www.insurancejournal.com/news/national/2026/11/19/893085.htm\", \"publisher\": \"Insurance Journal (The D&O Diary, Kevin LaCroix)\", \"published\": \"2026-11-19\"}, {\"statement\": \"The same article cites a parallel Applied Materials derivative suit (filed Oct 26, 2026). It follows AMAT's Feb 11, 2026 agreement to pay a $252.5 million BIS penalty over ion implanter sales to SMIC. This shows the scale of export-control enforcement exposure in the sector.\", \"url\": \"https://www.insurancejournal.com/news/national/2026/11/19/893085.htm\", \"publisher\": \"Insurance Journal (The D&O Diary, Kevin LaCroix)\", \"published\": \"2026-11-19\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x3344066c0b70378b> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/entity/0x5a2e9dfe0218e81f-result> a prov:Entity ;
+    rdfs:label "trading_analyst_agent result" ;
+    prov:value """**Prerequisite check:** `market_data_analysis_output` is present, and the risk attitude (moderate) and investment period (medium-term) were both provided, so I can proceed.
+
+**Storage note:** I have no state-write tool in this conversation. The strategies below are structured as the `proposed_trading_strategies` payload, and the orchestrator needs to persist them.
+
+Based on the market analysis and your preferences, I have formulated six [computed] potential trading strategy outlines for your consideration.
+
+## Context driving all strategies
+
+- **Price:** NVDA traded near $133.58 [report] on Dec 8, which is intraday, not a close. The Dec 7 close was $130.87 [report], and the stock is down about 16.5% [report] from Dec 1.
+- **Fundamentals:** Q3 revenue was $115.8B [report], up 103% [report]. Q4 guidance of about $130.0B [report] implies roughly 12.3% [computed] sequential growth, with no China Data Center compute revenue assumed.
+- **Event risk:** The board investigation, the material weaknesses and the late 10-Q are binary, unresolved risks. The consequences of the late filing were not researched.
+- **Sizing and horizon:** The strategies are alternatives, not a package. Combined NVDA exposure across any you adopt should stay at or below 5% [computed] of the portfolio. Position sizes are my illustrative suggestions for a moderate profile, not computed from your actual portfolio.
+
+---
+
+### Strategy A: Staged Core Accumulation Around the Event
+- **description_rationale:** Fundamentals are strong, but governance risk is unresolved. Splitting the entry into tranches tied to event milestones avoids committing the full position before the 10-Q and investigation outcomes are known.
+- **alignment_with_user_profile:** Moderate risk: staged entry and a hard invalidation level. Medium-term: designed to hold through the guidance period and re-rating over about 12 to 24 months [computed].
+- **key_market_indicators_to_watch:** The $127.68 [report] and $121.77 [report] supports, the 20-day SMA at $144.67 [report], RSI (37.27 [report], single source), negative MACD, and volume versus 265.50M [report] on Dec 3.
+- **potential_entry_conditions:** Total target is 3% [computed] of the portfolio in three tranches of 1% [computed] each.
+  - Tranche 1: three consecutive closes above $127.68 [report].
+  - Tranche 2: the 10-Q is filed with no restatement and no new adverse findings.
+  - Tranche 3: a close above $144.67 [report], about 8.3% [computed] above $133.58 [report].
+- **potential_exit_conditions_or_targets:** Trim half near the $170 [report] analyst-target area (about 27.3% [computed] above $133.58 [report]) and re-evaluate the rest. Exit all tranches on a close below $121.77 [report].
+- **invalidation:** Findings of export control violations, a restatement or auditor issue, an unplanned CEO exit, or a cut to the $130.0B [report] guidance.
+- **primary_risks_specific_to_this_strategy:** Gap risk can carry the price through stops, and early tranches may catch a falling knife.
+
+### Strategy B: Post-Filing Confirmation Entry
+- **description_rationale:** Stay out until the 10-Q is filed and the investigation's scope is clearer, then buy confirmed strength. This gives up some upside to avoid the largest event risk.
+- **alignment_with_user_profile:** Fits a moderate profile that prefers clarity over catching the bottom. It suits a medium-term hold of about 12 months [computed].
+- **key_market_indicators_to_watch:** The filing itself, the auditor's opinion, the remediation plan, the 7-day SMA at $138.90 [report] and the 20-day SMA at $144.67 [report].
+- **potential_entry_conditions:** Start with 1.5% [computed] of the portfolio after the filing, with no new adverse disclosures and a close above $138.90 [report]. Add up to 3% [computed] in total on a close above $144.67 [report].
+- **potential_exit_conditions_or_targets:** Trail the stop below the 20-day SMA. Take partial profits near $170 [report], and review after about 6 months [computed] if the thesis has not played out.
+- **invalidation:** The filing is delayed further, an auditor or regulatory action emerges, or the price closes below $121.77 [report].
+- **primary_risks_specific_to_this_strategy:** A clean filing could trigger a sharp gap up that you miss, and a late entry means a worse risk/reward.
+
+### Strategy C: Protective Collar on Existing Holdings
+- **description_rationale:** For existing shareholders, a put near key support is financed by selling a call near the analyst-target cluster. This caps both downside and upside through the event window.
+- **alignment_with_user_profile:** Suited to a moderate investor who wants to keep the position but cap tail risk. Tenor of roughly 6 to 12 months [computed] matches a medium-term view.
+- **key_market_indicators_to_watch:** Implied volatility and put/call pricing (not retrieved, so unverified), the $121.77 [report] support, and the $170 [report] target.
+- **potential_entry_conditions:** Buy a put near $121.77 [report], about 8.8% [computed] below $133.58 [report], and sell a call near $170 [report]. Only proceed if the net cost is near zero.
+- **potential_exit_conditions_or_targets:** Roll or unwind after the 10-Q and investigation clarity. If shares are called away at $170 [report], the gain from $133.58 [report] is about 27.3% [computed].
+- **invalidation:** Skip the collar if elevated implied volatility makes the put too expensive to finance.
+- **primary_risks_specific_to_this_strategy:** Upside is capped, and options liquidity and pricing are unverified. The collar also adds complexity and assignment risk.
+
+### Strategy D: Defined-Risk Bull Call Spread
+- **description_rationale:** This expresses a recovery view with a known maximum loss. It is useful if you want exposure without full share risk through the event.
+- **alignment_with_user_profile:** Moderate, because the loss is limited to the premium. Use a tenor of about 9 to 12 months [computed] for a medium-term view.
+- **key_market_indicators_to_watch:** Implied volatility (not retrieved, likely elevated but unverified), the pivot at $132.57 [report], and the 7-day SMA at $138.90 [report].
+- **potential_entry_conditions:** Buy a call near the money and sell one near the $170 [report] cluster. Cap total premium at 0.75% [computed] of the portfolio, and enter after stabilization above $127.68 [report].
+- **potential_exit_conditions_or_targets:** Close if the spread loses 50% [computed] of its premium. Take profit once most of the maximum value is captured, and close before expiry rather than hold into it.
+- **invalidation:** A close below $121.77 [report], or adverse board findings.
+- **primary_risks_specific_to_this_strategy:** Time decay, and an event-driven volatility collapse could hurt even if the price recovers. The premium can be lost in full.
+
+### Strategy E: Tactical Range Trade (Support to Resistance)
+- **description_rationale:** The stock is oversold on one source, with a technical range between supports and the moving averages. A small tactical position seeks a rebound toward the moving averages.
+- **alignment_with_user_profile:** This is shorter than a medium-term horizon, so treat it as a small satellite position. It is moderate only because of the small size and strict stop.
+- **key_market_indicators_to_watch:** The pivot at $132.57 [report], supports at $127.68 [report] and $121.77 [report], and the 7-day SMA at $138.90 [report]. The Dec 8 intraday low of $126.67 [report] already pierced the first support, so level reliability is questionable.
+- **potential_entry_conditions:** Size at 1% [computed] of the portfolio. Enter on a bullish reversal close above $132.57 [report] after a test of the support zone.
+- **potential_exit_conditions_or_targets:** Take the first target at $138.90 [report] and the second at $144.67 [report]. Stop on a close below $121.77 [report].
+- **invalidation:** A volume-backed breakdown below $121.77 [report], or continued negative MACD with lower highs.
+- **primary_risks_specific_to_this_strategy:** Whipsaw in a news-driven downtrend. The technicals come from a single aggregator source.
+
+### Strategy F: Defensive Hold-Off with Trigger Watchlist (Bearish/Neutral Scenario)
+- **description_rationale:** If the investigation widens or export-control or counterparty risks escalate, the best trade may be no new exposure, plus reducing existing exposure.
+- **alignment_with_user_profile:** Prioritizes capital preservation within a moderate profile. It holds for the event window, then moves to Strategy A or B.
+- **key_market_indicators_to_watch:** Closes below $121.77 [report] on volume above 265.50M [report], new board findings, OpenAI counterparty stress (tied to up to $105B [report] of capped obligations), and the status of the Hugging Face deal at about $11.9B [report].
+- **potential_entry_conditions:** No new exposure (0% [computed]). Move to Strategy A or B once the filing is made and the investigation is clarified.
+- **potential_exit_conditions_or_targets:** If any trigger is hit, trim existing exposure toward 2% [computed] of the portfolio or lower.
+- **invalidation:** A clean filing, a closed investigation, and a price recovery above $144.67 [report].
+- **primary_risks_specific_to_this_strategy:** Opportunity cost if the stock rebounds quickly, and the risk of selling near a low.
+
+---
+
+## Where the data is unverified
+- The technicals (RSI, SMAs, pivot, supports) come from a single aggregator source.
+- The late-filing details come from news coverage, not the filing. The 10-Q itself was not retrieved.
+- No consensus rating or target was retrieved, and the rationale for the December analyst cuts is unknown.
+- Options pricing and implied volatility were not retrieved, which affects Strategies C and D.
+- The Dec 8 price is intraday and may change.
+
+---
+
+**Important Disclaimer: For Educational and Informational Purposes Only.**
+
+The information and trading strategy outlines provided by this tool, including any analysis, commentary, or potential scenarios, are generated by an AI model and are for educational and informational purposes only. They do not constitute, and should not be interpreted as, financial advice, investment recommendations, endorsements, or offers to buy or sell any securities or other financial instruments.
+
+Google and its affiliates make no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability, or availability with respect to the information provided. Any reliance you place on such information is therefore strictly at your own risk.
+
+This is not an offer to buy or sell any security. Investment decisions should not be made based solely on the information provided here. Financial markets are subject to risks, and past performance is not indicative of future results. You should conduct your own thorough research and consult with a qualified independent financial advisor before making any investment decisions.
+
+By using this tool and reviewing these strategies, you acknowledge that you understand this disclaimer and agree that Google and its affiliates are not liable for any losses or damages arising from your use of or reliance on this information.""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x5a2e9dfe0218e81f> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/entity/0x5ebc4af09d91ee52-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"NVIDIA 8-K (earliest event Nov 22, 2026; signed Nov 23, 2026), Item 5.02: the Board reinstated Jen-Hsun Huang as President, and he returns as CEO and board member, effective immediately. Colette Kress remains EVP and CFO. A Nov 23, 2026 press release is Exhibit 99.1. The filing doesn't give reasons.\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm\", \"published\": \"2026-11-23\", \"publisher\": \"SEC EDGAR\"}, {\"statement\": \"NVIDIA 8-K dated Aug 17, 2026 (Items 1.01, 2.03, 7.01, 9.01): NVIDIA entered a multi-year partnership with SB Energy to develop the PORTS Technology Campus, an AI data center in Pike County, Ohio. NVIDIA signed residual value guaranties covering leases for about 4.25 GW of IT load, and its cumulative payment obligation for the initial commitment is capped at $105 billion.\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000069/nvda-20260817.htm\", \"published\": \"2026-08-17\", \"publisher\": \"SEC EDGAR\"}, {\"statement\": \"In the same Aug 17, 2026 8-K, an affiliate of OpenAI Group PBC will be the tenant and will deploy NVIDIA's DSX AI factory platform. OpenAI agreed to reimburse and indemnify NVIDIA for any amounts it pays under the guaranties. NVIDIA may also provide credit support for about 3.8 GW more, at its sole discretion.\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000069/nvda-20260817.htm\", \"published\": \"2026-08-17\", \"publisher\": \"SEC EDGAR\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x5ebc4af09d91ee52> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/entity/0x65d5120d64237315-result> a prov:Entity ;
+    rdfs:label "data_analyst_agent result" ;
+    prov:value """**Market Analysis Report for: NVDA (NVIDIA Corporation)**
+
+**Report Date:** 2026-12-08
+**Information Freshness Target:** Data primarily from the last 7 days [report]. Much of the material is older and is flagged by date. The SEC filings and analyst items from August to mid-November are included because they are material context.
+**Number of Unique Primary Sources Consulted:** 14 [computed]
+
+**Tool status:** The Google Search tool worked on this attempt. All eight queries returned results. Everything below comes only from those results. I did not retrieve the 10-Q, because it has not been filed. I also did not retrieve the full text of any filing, only the search summaries.
+
+---
+
+**1. Executive Summary**
+* NVDA is under acute governance and compliance stress. On Dec 4 the company said it could not file its 10-Q on time. It disclosed material weaknesses in internal controls, including a failure by senior management to set an appropriate tone at the top. The notice cited an independent board investigation into CEO Jensen Huang's relationship with a former Megaspeed International executive. The board is also reviewing possible export control violations.
+* The stock fell sharply. It closed at $156.67 on Dec 1 [tool] and $130.87 on Dec 7 [tool], a decline of about 16.5% [computed]. Dec 4 was down 7.81% [tool] and Dec 7 was down 5.72% [tool]. On Dec 8 it traded near $133.58 [tool], below its 7-day and 20-day moving averages, with a negative MACD.
+* Fundamentals remain very strong. Q3 FY2027 revenue was $115.8B [tool], up 103% year over year [tool]. Data Center revenue was $107.6B [tool]. Q4 guidance is about $130.0B ±3% [tool], with no China Data Center compute revenue assumed.
+* Analyst sentiment has turned cautious. Several firms downgraded or cut targets in November, and UBS and Citi cut again on Dec 7 while keeping Buy ratings. The Evercore, Bernstein, Truist and HSBC downgrades are from November, so they are outside the 7-day window.
+* Legal and regulatory exposure is rising. A shareholder derivative suit was filed on Nov 11 [tool] against Huang and the directors. The company also carries large off-balance-sheet commitments, including up to $105B [tool] in capped payment obligations tied to the SB Energy/OpenAI data center project.
+
+**2. Recent SEC Filings & Regulatory Information**
+* **Late-filing notice (Dec 4, reported by news):** NVIDIA confirmed after the close that its 10-Q would be delayed. The notice cited the independent board investigation into Huang's relationship with a former Megaspeed executive. I retrieved this through news coverage, not the filing itself. A Semafor report, relayed by Blockchain.News, said some board members were wary of rushing the delayed filing to meet the deadline.
+* **8-K, Item 5.02 (event Nov 22, signed Nov 23):** The Board reinstated Jen-Hsun Huang as President, and he returns as CEO and a board member, effective immediately. Colette Kress remains EVP and CFO. The filing gives no reasons. This is older than 7 days.
+* **Form 4 activity (latest filing date shown Dec 4):**
+  * Director Tench Coxe gifted 500,000 shares [tool] on Dec 2, a non-sale transaction.
+  * Huang had a Dec 2 entry showing 0 shares [tool], also non-sale.
+  * The most recent open-market sale was by EVP and General Counsel Timothy Teter. He sold 30,000 shares [tool] on Nov 19 at an average of $151.43 [tool], about $4.54M [tool].
+  * No open-market sale dated December appeared on the page.
+* **Earlier insider selling (September):** Director Mark Stevens sold 1,366,000 shares [tool] on Sep 18 at $219.73 [tool], and 1,022,239 shares [tool] on Sep 3 at $230.51 [tool]. CFO Kress sold 34,918 shares [tool] on Sep 17. Per Trend & Ticker, directors and officers sold about $1.42B [tool] between Mar 20 and Sep 21, with Stevens accounting for about $1.39B [tool]. Huang made no open-market sales in 2026. The 10-Q for the quarter ended July 26 listed three new Rule 10b5-1 plans, for Aarti Shah, Teter and Kress.
+* **8-K (Aug 17):** NVIDIA entered a multi-year partnership with SB Energy for the PORTS Technology Campus in Pike County, Ohio. NVIDIA signed residual value guaranties covering leases for about 4.25 GW [tool] of IT load. Its cumulative payment obligation for the initial commitment is capped at $105B [tool]. An OpenAI affiliate will be the tenant and has agreed to reimburse and indemnify NVIDIA for any amounts it pays. NVIDIA may provide credit support for about 3.8 GW [tool] more, at its sole discretion.
+* **8-K (Sep 2):** NVIDIA agreed to acquire Hugging Face for about $11.9B [tool], plus an equity retention program of up to about $1.0B [tool]. Closing is expected in the first half of 2027, subject to regulatory approvals.
+* **FY2026 10-K:** NVIDIA said it was "effectively foreclosed from competing in China's data center computing/compute market." It took a $4.5B [tool] charge in Q1 FY2026 for excess H20 inventory and purchase obligations. A Feb 2026 license allowed small H200 shipments to China, with no revenue yet and a 25% [tool] U.S. tariff on importation.
+
+**3. Recent News, Stock Performance Context & Market Sentiment**
+* **Significant News:**
+  * **Governance and internal controls:** See Section 2. The Dec 8 coverage says the board investigation is ongoing.
+  * **OpenAI concern:** AI-linked stocks also fell on Dec 4 after a WSJ report that OpenAI's revenue had stalled. This matters because OpenAI is the tenant and indemnitor on the $105B [tool] SB Energy guaranty structure.
+  * **Q3 FY2027 results (Nov 17):** Revenue was $115.8B [tool], up 20% [tool] from the prior quarter. Data Center revenue was $107.6B [tool], up 110% [tool] year over year. Q4 guidance is about $130.0B [tool] ±3% [tool] and includes an extra week. Gross margin is guided to 71.0% to 72.0% [tool] on both a GAAP and a non-GAAP basis.
+  * **Litigation:** A derivative suit filed Nov 11 in N.D. Cal. alleges Huang breached his duty of loyalty by concealing a conflict. It also alleges the other directors "consciously ignor[ed] red flags" about the CEO, a customer under export-control investigation, and a foreign intelligence threat. The same article notes that Applied Materials agreed in Feb 2026 to pay a $252.5M [tool] BIS penalty, as a gauge of sector enforcement exposure.
+  * **Synopsys partnership (Dec 2025):** NVIDIA bought $2B [tool] of Synopsys stock at $414.79 [tool] per share. This is old context, not recent news.
+* **Stock Performance Context:**
+  * Closes were as follows. Dec 1 was $156.67 (+2.70%) [tool]. Dec 2 was $151.72 (-3.16%) [tool]. Dec 3 was $150.57 (-0.76%) [tool]. Dec 4 was $138.81 (-7.81%) [tool]. Dec 7 was $130.87 (-5.72%) [tool]. That is four straight losing sessions per HeyGoTrade.
+  * Volume was about 345.83M shares [tool] on Dec 4 and about 330.57M [tool] on Dec 7, against 265.50M [tool] on Dec 3.
+  * November volume was heavier: 782.59M [tool] on Nov 23 and 633.42M [tool] on Nov 20. Investing.com also warns that its data may not be real-time or accurate.
+  * Technicals from Blockchain.News: the Dec 8 intraday range was $126.67 to $137.47 [tool]. The 7-day SMA is $138.90 [tool] and the 20-day SMA is $144.67 [tool]. Daily RSI is 37.27 [tool]. Pivot is $132.57 [tool], with supports at $127.68 [tool] and $121.77 [tool]. That article's only volume data is for Binance perpetual futures, not NVDA shares.
+* **Market Sentiment:** Bearish to cautious in the short term. The drivers are the delayed filing, the control weaknesses, the CEO investigation and the possible export-control review. Sentiment toward fundamentals is still constructive, since most firms that cut targets kept Buy or Overweight ratings.
+
+**4. Recent Analyst Commentary & Outlook**
+* **Dec 7 (within window):** UBS cut its target to $170 from $220 [tool] and Citi cut to $190 from $240 [tool]. Both kept Buy ratings.
+* **November actions (outside the 7-day window, but they set the trend):**
+  * Evercore ISI (Mark Lipacis) downgraded to In Line on Nov 12 and cut its target from $465 to $186 [tool].
+  * Bernstein moved to Market Perform and cut its target from $400 to $200 [tool].
+  * HSBC moved to Hold with a $170 target [tool].
+  * Truist moved to Hold and cut its target from $346 to $174 [tool].
+  * Citi kept Buy and cut its target from $285 to $225 [tool].
+  * Morgan Stanley kept Overweight and trimmed its target from $300 to $267 [tool].
+  * UBS (Nov 16) cut its target from $300 to $240 [tool], and Mizuho (Nov 16) cut from $250 to $220 [tool]. Both kept bullish ratings.
+* **Outlook:** Targets have been cut repeatedly over about three weeks. Citi's and UBS's targets have each been cut twice. The Dec 7 targets of $170 and $190 are still above the Dec 7 close of $130.87 [tool], so those firms still see upside. The sources do not give the rationale for the December cuts beyond the governance news and the late filing.
+* **Data caveat:** The Yahoo Finance article I retrieved is dated Nov 17. I did not retrieve a consensus rating or consensus target.
+
+**5. Key Risks & Opportunities**
+* **Identified Risks:**
+  * An ongoing independent board investigation into the CEO's relationship with a former Megaspeed executive, and a review of possible export control violations.
+  * Disclosed material weaknesses in internal controls, including senior management's tone at the top, and the late 10-Q. The sources do not say what late-filing consequences might follow, and I did not research them.
+  * The derivative suit alleging a conflict of interest and a failure of board oversight.
+  * Leadership uncertainty. Huang's reinstatement was disclosed without reasons.
+  * Counterparty and concentration risk. NVIDIA's capped obligation of up to $105B [tool] on the SB Energy project depends on OpenAI's reimbursement, and the WSJ reported that OpenAI's revenue had stalled.
+  * China. The company assumes no Data Center compute revenue from China in Q4, and the 10-K describes it as effectively foreclosed from that market.
+  * The Hugging Face deal still needs regulatory approvals.
+  * The technical trend is negative: the stock is below its 7-day and 20-day averages, with a negative MACD.
+  * Significant insider selling in September, mostly by one director, though much of it was by plan.
+* **Identified Opportunities:**
+  * Strong demand. Q3 revenue was up 103% [tool] year over year, and Q4 guidance of about $130.0B [tool] implies further sequential growth.
+  * Gross margin guidance of 71.0% to 72.0% [tool] is healthy.
+  * Any China revenue would be upside, since guidance assumes none. The H200 license has not yet produced revenue.
+  * The Hugging Face acquisition and the Synopsys partnership broaden the software and ecosystem position.
+  * The multi-GW AI factory buildout (DSX platform with OpenAI) shows large infrastructure demand.
+  * Analysts keeping Buy ratings still see targets well above the current price.
+  * RSI near 37 [tool] suggests the stock is nearing oversold territory. This comes from a single source, and I haven't verified it.
+
+**6. Key Reference Articles (14 sources [computed])**
+
+1. **Title:** NVIDIA 8-K (Item 5.02, leadership)
+   **URL:** https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm
+   **Source:** SEC EDGAR | **Author:** N/A | **Date Published:** 2026-11-23
+   **Relevance:** Huang's reinstatement as CEO and board member, with no reasons given.
+2. **Title:** NVIDIA 8-K (Aug 17, SB Energy/OpenAI)
+   **URL:** https://www.sec.gov/Archives/edgar/data/1045810/000104581026000069/nvda-20260817.htm
+   **Source:** SEC EDGAR | **Author:** N/A | **Date Published:** 2026-08-17
+   **Relevance:** Source of the $105B capped guaranty exposure and the OpenAI indemnity.
+3. **Title:** NVDA insider trading table
+   **URL:** https://www.secform4.com/insider-trading/1045810.htm
+   **Source:** SECForm4.com | **Author:** N/A | **Date Published:** Undated (latest filing shown 2026-12-04)
+   **Relevance:** Recent Form 4 activity, including the Coxe gift and the Teter sale.
+4. **Title:** NVIDIA insider selling / Jensen Huang stock sales 2026
+   **URL:** https://trendandticker.com/markets/semiconductors/nvidia-insider-selling-jensen-huang-stock-sales-2026
+   **Source:** Trend & Ticker | **Author:** N/A | **Date Published:** 2026-09-28
+   **Relevance:** Aggregate insider selling and the 10b5-1 plans.
+5. **Title:** Nvidia (NVDA) stock news, December 8, 2026
+   **URL:** https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-8-2026/
+   **Source:** HeyGoTrade | **Author:** N/A | **Date Published:** 2026-12-08
+   **Relevance:** The Dec 7 drop, the control weaknesses and the ongoing investigation.
+6. **Title:** Nvidia (NVDA) stock news, December 7, 2026
+   **URL:** https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-7-2026/
+   **Source:** HeyGoTrade | **Author:** N/A | **Date Published:** 2026-12-07
+   **Relevance:** The Dec 4 late-filing notice, the investigation and the OpenAI report.
+7. **Title:** NVIDIA Announces Financial Results for Third Quarter Fiscal 2027
+   **URL:** https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027
+   **Source:** NVIDIA Newsroom | **Author:** N/A | **Date Published:** 2026-11-17
+   **Relevance:** Latest earnings and Q4 guidance.
+8. **Title:** Evercore just slashed NVDA price target
+   **URL:** https://finance.yahoo.com/markets/stocks/articles/evercore-just-slashed-nvda-price-072819592.html
+   **Source:** Yahoo Finance | **Author:** N/A | **Date Published:** 2026-11-17
+   **Relevance:** The November wave of downgrades and target cuts.
+9. **Title:** NVIDIA Form 10-K (FY ended Jan 25, 2026)
+   **URL:** https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm
+   **Source:** SEC | **Author:** N/A | **Date Published:** 2026 (exact date not stated)
+   **Relevance:** China market exclusion, the H20 charge and export license context.
+10. **Title:** D&O Diary article on the NVIDIA derivative suit
+    **URL:** https://www.insurancejournal.com/news/national/2026/11/19/893085.htm
+    **Source:** Insurance Journal | **Author:** Kevin LaCroix | **Date Published:** 2026-11-19
+    **Relevance:** Details of the derivative suit and the export-control enforcement comparison.
+11. **Title:** NVIDIA 8-K (Sep 2, Hugging Face acquisition)
+    **URL:** https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm
+    **Source:** SEC | **Author:** N/A | **Date Published:** 2026-09-02
+    **Relevance:** Terms and timing of the $11.9B [tool] acquisition.
+12. **Title:** NVIDIA and Synopsys Announce Strategic Partnership
+    **URL:** https://investor.synopsys.com/news/news-details/2025/NVIDIA-and-Synopsys-Announce-Strategic-Partnership-to-Revolutionize-Engineering-and-Design/default.aspx
+    **Source:** Synopsys Investor Relations | **Author:** N/A | **Date Published:** 2025-12-01
+    **Relevance:** Older strategic partnership context, included for completeness.
+13. **Title:** NVIDIA Corp historical data
+    **URL:** https://www.investing.com/equities/nvidia-corp-historical-data
+    **Source:** Investing.com | **Author:** N/A | **Date Published:** 2026-12-08
+    **Relevance:** Daily closes and volumes. The page warns its data may not be accurate.
+14. **Title:** NVDA price prediction / pivot support (Dec 8)
+    **URL:** https://blockchain.news/news/20261208-price-prediction-price-nvda-13358-tests-pivot-support-as-analysts
+    **Source:** Blockchain.News | **Author:** N/A | **Date Published:** 2026-12-08
+    **Relevance:** Technicals, the Dec 7 UBS and Citi target cuts, and the Semafor board report.
+
+**Data limitations:** Several sources are secondary or aggregator sites (HeyGoTrade, Blockchain.News, Investing.com), and the late-filing details come from them, not from the filing itself. The consensus rating, the sources' rationale for the December analyst cuts and the 10-Q itself were not retrieved.""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x65d5120d64237315> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/entity/0x6c6bf3b505eba829-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"NVIDIA announced on September 2, 2026 a definitive agreement to acquire Hugging Face for about $11.9 billion, plus an equity-based retention program of up to about $1.0 billion for employees who join NVIDIA. Closing is expected in the first half of 2027, subject to regulatory approvals. NVIDIA committed to keep the Hugging Face platform open.\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm\", \"publisher\": \"SEC (NVIDIA Form 8-K)\", \"published\": \"2026-09-02\"}, {\"statement\": \"NVIDIA and Synopsys announced an expanded, multi-year, non-exclusive strategic partnership. It covers GPU-accelerated simulation, agentic AI and digital twins. NVIDIA bought $2 billion of Synopsys common stock at $414.79 per share.\", \"url\": \"https://investor.synopsys.com/news/news-details/2025/NVIDIA-and-Synopsys-Announce-Strategic-Partnership-to-Revolutionize-Engineering-and-Design/default.aspx\", \"publisher\": \"Synopsys Investor Relations\", \"published\": \"2025-12-01\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x6c6bf3b505eba829> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/entity/0x720f7d9599d0ad19-result> a prov:Entity ;
+    rdfs:label "risk_analyst_agent result" ;
+    prov:value """> **Important Disclaimer: For Educational and Informational Purposes Only.**
+> The information and trading strategy outlines provided by this tool, including any analysis, commentary, or potential scenarios, are generated by an AI model and are for educational and informational purposes only. They do not constitute, and should not be interpreted as, financial advice, investment recommendations, endorsements, or offers to buy or sell any securities or other financial instruments.
+> Google and its affiliates make no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability, or availability with respect to the information provided. Any reliance you place on such information is therefore strictly at your own risk.
+> This is not an offer to buy or sell any security. Investment decisions should not be made based solely on the information provided here. Financial markets are subject to risks, and past performance is not indicative of future results. You should conduct your own thorough research and consult with a qualified independent financial advisor before making any investment decisions.
+> By using this tool and reviewing these strategies, you acknowledge that you understand this disclaimer and agree that Google and its affiliates are not liable for any losses or damages arising from your use of or reliance on this information.
+
+---
+
+# Risk Analysis Report: NVDA (NVIDIA Corporation)
+**Report date:** 2026-12-08 | **Profile:** moderate risk, medium-term | **Assumptions:** may hold shares, options available, no broker preference, limit and stop-limit orders, regular hours only
+
+No tool was run for this report. Figures tagged [report] come from the market, trading and execution reports. Figures tagged [computed] are my own arithmetic on those inputs. I did not independently verify any [report] figure against a primary source.
+
+---
+
+## Executive Summary of Risks
+
+**Overall assessment: Medium-High as the plan is currently framed. It falls to Medium if the F-then-B sequencing is followed strictly and the gating fixes below are adopted.**
+
+The sizing is moderate. The combined cap is 5% [report] of the portfolio and the planned stop loss is about 0.5% [report] per strategy. Those numbers suit a moderate investor. The problem is that the stop-loss figures are gap-free, and the main risk here is a gap.
+
+Most critical risks:
+
+1. **Binary governance and filing risk.** The board is investigating the CEO, there are material weaknesses, and the 10-Q is late. The filing date is unknown. A filed 10-Q does not resolve the investigation, so a "clean 10-Q" gate (Strategies A and B) can give a false all-clear.
+2. **Gap risk against the stop design.** The planned exits assume orderly trading. A 20% [report] gap down from $133.58 [report] opens at $106.86 [report], below the backstop limit of about $118.12 [report], so the stop-limit would not fill.
+3. **Triggers that are already live or move daily.**
+   - Strategy E enters above $132.57 [report], and the price is near $133.58 [report].
+   - Strategy A's first trigger needs closes above $127.68 [report], and the Dec 7 close of $130.87 [report] is already above it.
+   - Both would put money to work before the filing, which conflicts with the "F now" ranking.
+   - SMA-based levels shift daily.
+4. **Unverified options economics.** Implied volatility, open interest and quote widths were not retrieved. This affects Strategies C and D, which are the main defined-risk tools.
+5. **Counterparty and single-name concentration.** Up to $105B [report] of capped payment obligations tie to the SB Energy/OpenAI project, which is about 90.7% [computed] of last quarter's revenue of $115.8B [report]. Data Center is about 92.9% [computed] of revenue.
+6. **Data quality.** Technicals come from a single aggregator. Late-filing details come from news coverage. The 10-Q, the consensus rating and the rationale for the analyst cuts were not retrieved.
+
+**Recomputation check.** I recomputed the execution agent's risk and reward figures. They reproduce within rounding, assuming entries at $127.68, $138.90 and $144.67 (Strategy A) and at $138.90 and $144.67 (Strategy B). Those entry assumptions are my inference, not stated in the reports.
+
+| Item | Reported | Recomputed |
+|---|---|---|
+| Strategy A risk at stop | 0.33% [report] | 0.33% [computed] |
+| Strategy B risk at stop | 0.42% [report] | 0.42% [computed] |
+| Strategy E risk at stop | 0.081% [report] | 0.081% [computed] |
+| Strategy E reward-to-risk to first and second targets | 0.59 [report], 1.12 [report] | 0.59 [computed], 1.12 [computed] |
+
+The Strategy B reward-to-risk of 1.8 [report] applies only to the first tranche, entered at $138.90 [report]. Blending both tranches to $170 [report] gives about 1.4 [computed].
+
+---
+
+## Market Risks
+
+**Identification and assessment**
+
+- **Event and binary risk (highest).**
+  - Open items: the independent board investigation, the possible export-control violations, the tone-at-the-top weakness, the derivative suit filed Nov 11, and leadership uncertainty after Huang's Nov 22 reinstatement.
+  - Plausible outcomes range from a benign filing and relief rally to restatement, enforcement action, penalties or leadership change.
+  - Regulatory and legal processes usually run longer than a medium-term horizon, so a filed 10-Q may still leave the investigation open.
+- **Gap risk.** Recent moves were -7.81% [report] on Dec 4 and -5.72% [report] on Dec 7.
+  - For a 5% [report] position, a gap to $120.22 [report] (10% [report] down) loses 0.5% [report] of the portfolio. A gap to $106.86 [report] (20% [report] down) loses 1.0% [report]. Both are measured from $133.58 [report].
+  - Measured from actual entries, the loss is larger. Strategy B at 3% [report] total, with 1.5% [report] bought at $138.90 [report] and 1.5% [report] at $144.67 [report], loses about 0.74% [computed] in the 20% gap. That is about 1.75 times [computed] its planned 0.42% [report] stop loss.
+  - I judge a 1.0% [report] portfolio loss tolerable for a moderate investor. The risk is a gap larger than the scenarios shown, or a fill failure that leaves the position open.
+- **Negative momentum.**
+  - Price is below the short SMA ($138.90 [report]) and the 20-day SMA ($144.67 [report]). RSI is 37.27 [report] and MACD is negative.
+  - Dec 8 traded as low as $126.67 [report], which is below the first support at $127.68 [report]. That level is fragile.
+  - Selling volume was elevated: 345.83M [report] and 330.57M [report] against 265.50M [report] on Dec 3, or about 30.3% [computed] and 24.5% [computed] higher.
+- **Volatility and noise.** The Dec 8 intraday range of $126.67 [report] to $137.47 [report] is about 8.1% [computed] of the current price. The hard stop of $121.77 [report] is only about 3.9% [computed] below the intraday low. Whipsaw stop-outs are likely if the stop triggers on touch.
+- **Fundamentals and sector concentration.**
+  - Fundamentals are strong: revenue growth of 103% [report], and guidance of $130.0B [report] plus or minus 3% [report], or $126.1B [computed] to $133.9B [computed], with gross margin of 71.0% [report] to 72.0% [report].
+  - Guidance assumes zero China Data Center compute revenue, so China is optionality rather than a base-case driver.
+  - Data Center is $107.6B [report], about 92.9% [computed] of revenue. The business is tied to AI capex, so exposure is correlated with other AI and mega-cap holdings.
+  - Weak internal controls raise the question of whether reported figures are reliable. Whether the numbers are affected is unverified.
+- **Target-price anchoring.** The profit target of $170 [report] is about 27.3% [computed] above $133.58 [report]. It equals the UBS target after the cut and the HSBC target. The November targets ($186 [report] Evercore, $200 [report] Bernstein, $174 [report] Truist, $220 [report] Mizuho, $267 [report] Morgan Stanley) predate the Dec 4 disclosure. Further cuts are plausible. UBS cut from $220 [report] to $170 [report], about 22.7% [computed]. Citi cut from $240 [report] to $190 [report], about 20.8% [computed].
+- **Macro and rates.** No macro data was provided, so this is unverified.
+
+**Mitigation**
+
+- **Gate on the investigation, not only the filing.** Require all of the following before any post-filing deployment:
+  - the 10-Q is filed;
+  - there is no restatement or auditor disagreement;
+  - a remediation plan exists;
+  - the board investigation has a stated scope or timeline;
+  - there is no new export-control action.
+- **Use a fixed-price gap budget.** Size so that a 20% [report] gap loss, measured from actual entries, stays at or below about 1.0% [report] of the portfolio.
+- **Prefer defined-risk instruments for any pre-filing exposure** (Strategy D, once verified) over shares.
+- **Pre-define adverse triggers that cut exposure toward 2% [report] or lower, per Strategy F:**
+  - CEO departure;
+  - restatement;
+  - auditor resignation;
+  - an enforcement action;
+  - a listing-compliance notice;
+  - an OpenAI counterparty default or payment dispute.
+- **Do not anchor on $170 [report].** Re-derive targets after the filing and the fresh analyst revisions.
+
+---
+
+## Liquidity Risks
+
+**Identification and assessment**
+
+- NVDA shares are very liquid (330.57M [report] shares on Dec 7). A position capped at 5% [report] of a retail-scale portfolio is unlikely to move the price. Share-level liquidity is not a binding constraint.
+- The main liquidity risk is in stress. In a gap, bids can thin and a stop-limit may not execute. At $106.86 [report] the stop-limit's limit of about $118.12 [report] is not marketable.
+- **Options liquidity is unverified.** Open interest and quote widths for the 9 to 12 month [report] and 6 to 12 month [report] expiries were not retrieved. Far-dated strikes near $170 [report] and $121.77 [report] can have wide spreads. Wide quotes would erode the "near-zero net cost" collar and push the spread debit above the about 40% [report] of strike width guideline.
+- The "never chase with market orders" rule is sound but carries opportunity cost. Resting limits may miss fast rebounds.
+
+**Mitigation**
+
+- Check quotes, open interest and spread width before placing any options order. Place options orders at or near the mid and be patient.
+- Trade options only in the middle of the session, not at the open (consistent with the execution plan).
+- Pre-authorize one exception to the limit-only preference: if a catastrophic stop-limit fails to fill after a gap, exit with a marketable limit (limit set through the bid) rather than waiting.
+
+---
+
+## Counterparty and Platform Risks
+
+**Identification and assessment**
+
+- **Issuer counterparty concentration.**
+  - Up to $105B [report] of capped payment obligations are tied to the SB Energy/OpenAI project.
+  - A WSJ report says OpenAI revenue stalled. This is a news-sourced claim and unverified.
+  - Which party owes what, and how enforceable it is, was not retrieved. A failure of this counterparty is a plausible negative earnings or cash-flow event unrelated to the governance probe.
+- **Regulatory counterparties.** The Hugging Face deal, about $11.9B [report] or about 10.3% [computed] of last quarter's revenue, needs regulatory approval. Export-control scrutiny could complicate it. This is lower in magnitude.
+- **Broker and platform.** No broker was specified, so fees, order-type support and options approval levels are unverified. Items to confirm:
+  - stop-limit handling (trigger on last price versus bid or ask);
+  - good-till-cancelled expiry;
+  - OCO support;
+  - whether spreads and covered calls are permitted on the account;
+  - early-assignment handling for the short call in a collar.
+- **Data feed.** Technicals come from one aggregator. A wrong level (SMA, pivot, support) would mis-set triggers and stops.
+
+**Mitigation**
+
+- Choose a regulated broker with account-protection coverage appropriate to the jurisdiction. Enable two-factor authentication.
+- Cross-check key levels (closes, SMAs, supports) against a second data source before placing orders.
+- Retrieve the filing text and the late-filing notice from the SEC's EDGAR database rather than relying on news summaries.
+- Treat the OpenAI/SB Energy exposure as a named monitoring item with a specific exit trigger.
+
+---
+
+## Operational and Technological Risks
+
+**Identification and assessment**
+
+- **Closing-basis exits versus touch-triggered stops.**
+  - The strategies exit on closes, but a resting stop triggers on touch.
+  - The execution plan's backstop is a stop-limit with the limit about 3% [report] below the stop, near $118.12 [report]. It is ambiguous whether the trigger sits at $121.77 [report] or lower.
+  - If the trigger is $121.77 [report], intraday wicks can stop you out of a position the strategy meant to hold through the close.
+  - If the trigger is lower, the closing-basis rule must be run by hand every day.
+- **Moving triggers.** The short SMA ($138.90 [report]) and 20-day SMA ($144.67 [report]) change daily. As higher-priced days roll off, they may fall, so a "close above SMA" condition can be met without any price strength. The execution plan already flagged that the 20-day SMA trail is above the $138.90 [report] entry and cannot be the initial stop.
+- **Condition-based scheduling with an unknown filing date.** The filing can arrive after hours, producing an opening gap that regular-hours-only trading cannot address in advance. Avoiding the open conflicts with a stop-limit that triggers at the open.
+- **Cap breach through overlap.** Running A and B in sequence, or on top of existing shares, can exceed the 5% [report] cap. For example, A at 3% [report] plus B at 3% [report] would be 6% [computed]. Existing holdings were assumed, not quantified, and index funds add look-through NVDA weight that is not counted.
+- **Tax interactions** (wash sale, straddle, constructive sale) are flagged only at a high level. Stop-outs followed by quick re-entries, and collars on appreciated shares, can have tax consequences that are not modeled.
+
+**Mitigation**
+
+- Use fixed price levels frozen on the decision date, not rolling SMAs, as entry and exit triggers, or require both a fixed price and an SMA condition.
+- Choose one stop design and write it down. For a moderate investor, I suggest a closing-basis exit run from end-of-day alerts, plus a wide catastrophic stop-limit as a backstop.
+- Keep a single running ledger of NVDA exposure that includes existing shares and delta-adjusted options.
+- Set EDGAR alerts for the 10-Q and any 8-K. Use a pre-trade checklist and keep a trade log reviewed against the plan.
+- Consult a tax professional before executing collars or re-entries after a loss.
+
+---
+
+## Strategy-Specific and Model Risks
+
+| Strategy | Fit for moderate, medium-term | Risk level | Main concern |
+|---|---|---|---|
+| F: defensive hold-off | Best fit now | Low-Medium | Opportunity cost, and existing shares remain exposed until trimmed toward 2% [report] or lower |
+| B: post-filing confirmation | Good after filing | Medium | A filing does not equal resolution, blended reward-to-risk of about 1.4 [computed], the trail anchor flaw |
+| A: staged accumulation (reduced) | Acceptable only if tranche 1 is halved to 0.5% [report] | Medium | Tranche 1 trigger may fire before the filing; tranche 3 reward-to-risk only about 1.1 [report] |
+| D: bull call spread | Conditional | Medium | Elevated implied volatility, time decay, unverified liquidity; the 9 to 12 month [report] term is long for the stated horizon |
+| C: collar | Conditional (shares held) | Medium | Cost unverified, the put floor sits about 8.8% [computed] below $133.58 [report], tax rules |
+| E: tactical range trade | Poor fit | High | Shorter than the medium-term horizon; entry above $132.57 [report] is already met |
+
+- **Strategy A.** Tranche 1 needs closes above $127.68 [report], and the Dec 7 close of $130.87 [report] is already above it. The trigger could fire within days, before the filing. At the halved 0.5% [report] size, the cost is small: about 0.023% [computed] at the stop, and about 0.08% [computed] at the $106.86 [report] gap level. The real issue is process: A can deploy capital during the period in which F says to stay out. "Clean 10-Q" also needs a precise definition.
+- **Strategy B.** The post-filing gate covers only one of the two risks. Entry at $138.90 [report] and $144.67 [report] means buying after any relief rally, which cuts reward-to-risk.
+- **Strategy C.**
+  - A zero-cost collar is unverified. After a sharp selloff, put pricing can run above call pricing. That may force a lower call strike or a net debit.
+  - The call near $170 [report] caps upside about 27.3% [computed] above the current price.
+  - Early assignment on the short call is possible. The collar protects only existing shares and does not reduce the single-name exposure you already hold.
+- **Strategy D.**
+  - Maximum loss is the premium, capped at 0.75% [report] of the portfolio. Closing at 50% [report] premium loss limits the realized loss to about 0.375% [computed].
+  - Implied volatility is probably elevated, and it could collapse after the filing even if the stock rises. The spread structure reduces but does not remove this exposure.
+  - The 9 to 12 month [report] term overshoots a "weeks to months" horizon.
+- **Strategy E.** It is the weakest fit. Its stop risk is small at 0.081% [report], but reward-to-risk to the first target is only 0.59 [report], and it is a tactical trade in a medium-term mandate.
+- **Common stop.** Every strategy uses the same $121.77 [report] stop, so they fail together.
+
+**Mitigation**
+
+- Follow the execution agent's ranking (F now, B after the filing) and add the investigation-aware gating described above.
+- If A is used, gate all tranches on the filing, or explicitly accept the small pre-filing tranche.
+- Drop E.
+- Re-validate the strategy set when the 10-Q, analyst revisions and options data arrive.
+
+---
+
+## Psychological Risks for the Trader
+
+- **Anchoring and confirmation bias.** The $170 [report] target and a strong earnings story can lead you to dismiss governance warnings.
+- **FOMO and regret.** A relief rally before the filing may push you to chase. Limit orders and "never chase" guard against this, but only if you honor them.
+- **Averaging down.** Staged tranches can turn into rationalized buying while the price falls. Tranche conditions must stay mechanical.
+- **Loss aversion at the stop.** You may move or cancel the stop at the $121.77 [report] level. Whipsaws can also tempt a revenge re-entry.
+- **Headline fatigue.** Steady news flow (investigation, analyst cuts, legal filings) can trigger overtrading.
+
+**Mitigation:** keep a trading journal with your emotional state, write the exit rules before entry and do not edit them intraday, set a maximum weekly loss limit, and impose a cooling-off period after any stop-out before re-entry.
+
+---
+
+## Overall Alignment with User Profile and Concluding Remarks
+
+**Alignment**
+
+- **Risk attitude (moderate).** Position caps and per-strategy stop losses fit a moderate profile. The loss estimates are gap-free, and the main risk is a gap, so actual loss could be well above the planned 0.5% [report]. Strategy F, and B after the filing, fit best. Strategy E does not.
+- **Investment period (medium-term).** B (review after about 6 months [report]) and A fit. C and D at 6 to 12 months [report] and 9 to 12 months [report] stretch the horizon. E is too short.
+- **Execution preferences.** Limit and stop-limit orders suit NVDA's liquidity in normal conditions but do not guarantee exits in a gap. A pre-authorized marketable-limit exception is the main change I recommend.
+
+**Residual risks after mitigation**
+
+- Binary governance risk cannot be hedged away with shares. Only sizing, defined-risk structures and waiting reduce it.
+- A gap below the backstop limit can still leave the position unprotected.
+- The investigation may outlast the plan's review horizon.
+
+**Trade-offs if you proceed**
+
+- Waiting (F) gives up some upside if the stock rebounds before the filing.
+- Waiting for confirmation (B) means buying at higher prices, with reward-to-risk of about 1.4 [computed] blended.
+- Options give defined risk but add volatility and pricing risk that is currently unverified.
+
+**Unverified items (consolidated)**
+
+- The 10-Q, the late-filing notice and the investigation's scope and timeline.
+- The current consensus rating and the rationale for the Dec 7 analyst cuts.
+- Technical levels, which come from a single aggregator.
+- The Dec 8 intraday price, which is a snapshot rather than a close.
+- Implied volatility, open interest and quote widths for collar and spread legs.
+- Broker features, fees and options approval levels.
+- Existing share holdings and look-through NVDA exposure.
+- Direction and enforceability of the $105B [report] SB Energy/OpenAI obligations, and the WSJ report on OpenAI revenue.
+- Tax treatment of the options structures and stop-out re-entries.
+- Macro and sector conditions.""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x720f7d9599d0ad19> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/entity/0x96dc92191d61609d-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"Evercore ISI's Mark Lipacis downgraded NVDA to In Line on Nov. 12 and cut his price target from $465 to $186 (a 60% cut).\", \"url\": \"https://finance.yahoo.com/markets/stocks/articles/evercore-just-slashed-nvda-price-072819592.html\", \"publisher\": \"Yahoo Finance\", \"published\": \"2026-11-17\"}, {\"statement\": \"Bernstein downgraded NVDA to Market Perform and halved its target from $400 to $200. HSBC moved to Hold with a $170 target. Truist downgraded to Hold and cut its target from $346 to $174.\", \"url\": \"https://finance.yahoo.com/markets/stocks/articles/evercore-just-slashed-nvda-price-072819592.html\", \"publisher\": \"Yahoo Finance\", \"published\": \"2026-11-17\"}, {\"statement\": \"Citi kept its Buy rating and cut its target from $285 to $225. Morgan Stanley kept Overweight and trimmed its target from $300 to $267. UBS (Nov. 16) cut its target from $300 to $240 and Mizuho (Nov. 16) cut from $250 to $220. Both kept bullish ratings.\", \"url\": \"https://finance.yahoo.com/markets/stocks/articles/evercore-just-slashed-nvda-price-072819592.html\", \"publisher\": \"Yahoo Finance\", \"published\": \"2026-11-17\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x96dc92191d61609d> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/entity/0x9d120338300e2423-result> a prov:Entity ;
+    rdfs:label "data_analyst_agent result" ;
+    prov:value """**Market Analysis Report for: NVDA**
+
+**Report Date:** 2026-12-08
+**Information Freshness Target:** Data primarily from the last 7 days.
+**Number of Unique Primary Sources Consulted:** 0
+
+I could not produce the analysis. Every google_search call failed with the error "No such tool available". I made 8 attempts: 7 in parallel, then 1 retry. None returned data. This report may only use collected search results, so I have not filled it in from memory or assumptions.
+
+**1. Executive Summary:**
+* No data was collected, so I have no findings or outlook for NVDA.
+* The search tool was unavailable for the whole session.
+
+**2. Recent SEC Filings & Regulatory Information:**
+No SEC filings were retrieved, so I cannot say whether any significant recent filings exist. I planned to search for 8-K and Form 4 filings and for 10-Q and 10-K filings.
+
+**3. Recent News, Stock Performance Context & Market Sentiment:**
+No data was retrieved.
+
+**4. Recent Analyst Commentary & Outlook:**
+No data was retrieved.
+
+**5. Key Risks & Opportunities:**
+No data was retrieved, so I have listed no risks or opportunities.
+
+**6. Key Reference Articles (0 sources):**
+None.
+
+**Next step:** Once the google_search tool is working again, rerun this request. The planned searches cover SEC filings, insider transactions, news, analyst ratings, earnings, risks (export controls, China, competition) and material events.""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x9d120338300e2423> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/entity/0xa368e5a57869ea59-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"SECForm4.com's NVDA table lists the most recent common stock sale as Timothy S. Teter (EVP, General Counsel and Secretary). He sold 30,000 shares on 2026-11-19 at an average of $151.43, for $4,542,781. The page shows no open-market sale dated in December 2026.\", \"url\": \"https://www.secform4.com/insider-trading/1045810.htm\", \"publisher\": \"SECForm4.com\", \"published\": \"Undated page; latest filing date shown is 2026-12-04\"}, {\"statement\": \"The same page lists a gift of 500,000 shares by director Tench Coxe on 2026-12-02, reported 2026-12-04. It also lists a 2026-12-02 entry for CEO Jensen Huang showing 0 shares. Both are non-sale activity.\", \"url\": \"https://www.secform4.com/insider-trading/1045810.htm\", \"publisher\": \"SECForm4.com\", \"published\": \"Undated page; latest filing date shown is 2026-12-04\"}, {\"statement\": \"Director Mark Stevens's larger recent sales were 1,366,000 shares on 2026-09-18 at $219.73 (about $300M) and 1,022,239 shares on 2026-09-03 at $230.51 (about $236M). CFO Colette Kress sold 34,918 shares on 2026-09-17 at $219.05 (about $7.6M).\", \"url\": \"https://www.secform4.com/insider-trading/1045810.htm\", \"publisher\": \"SECForm4.com\", \"published\": \"Undated page; latest filing date shown is 2026-12-04\"}, {\"statement\": \"Directors and officers sold about $1.42B of NVIDIA stock between March 20 and September 21, 2026, according to SECForm4.com data. Mark Stevens accounted for about $1.39B, or 6.34M shares. Jensen Huang made no open-market sales in 2026. His filings show tax withholding and gifts.\", \"url\": \"https://trendandticker.com/markets/semiconductors/nvidia-insider-selling-jensen-huang-stock-sales-2026\", \"publisher\": \"Trend & Ticker\", \"published\": \"2026-09-28\"}, {\"statement\": \"NVIDIA's 10-Q for the quarter ended July 26, 2026 lists three new Rule 10b5-1 plans, for director Aarti Shah and officers Timothy Teter and Colette Kress. It lists none for Stevens or Huang.\", \"url\": \"https://trendandticker.com/markets/semiconductors/nvidia-insider-selling-jensen-huang-stock-sales-2026\", \"publisher\": \"Trend & Ticker\", \"published\": \"2026-09-28\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0xa368e5a57869ea59> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/entity/0xbda7dad39fd67804-result> a prov:Entity ;
+    rdfs:label "execution_analyst_agent result" ;
+    prov:value """# NVDA Execution Plan (Report Date: 2026-12-08)
+
+> **Important Disclaimer: For Educational and Informational Purposes Only.**
+> The information and trading strategy outlines provided by this tool, including any analysis, commentary, or potential scenarios, are generated by an AI model and are for educational and informational purposes only. They do not constitute, and should not be interpreted as, financial advice, investment recommendations, endorsements, or offers to buy or sell any securities or other financial instruments.
+> Google and its affiliates make no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability, or availability with respect to the information provided. Any reliance you place on such information is therefore strictly at your own risk.
+> This is not an offer to buy or sell any security. Investment decisions should not be made based solely on the information provided here. Financial markets are subject to risks, and past performance is not indicative of future results. You should conduct your own thorough research and consult with a qualified independent financial advisor before making any investment decisions.
+> By using this tool and reviewing these strategies, you acknowledge that you understand this disclaimer and agree that Google and its affiliates are not liable for any losses or damages arising from your use of or reliance on this information.
+
+**Source convention:** Prices, levels and percentages that come from the trading_analyst's strategies or market context are tagged [report]. Figures I derived from them are tagged [computed]. I ran no tools, so nothing here is tagged [tool]. Position sizes are illustrative percentages of portfolio, not tied to your actual account.
+
+---
+
+## I. Foundational Execution Philosophy
+
+**Core tension.** The setup is binary. The 10-Q is delayed by an independent board investigation and material weaknesses in internal controls [report]. A moderate risk attitude with a medium-term horizon calls for paying for confirmation rather than guessing the outcome. You accept a worse entry price in exchange for fewer unknowns.
+
+**Constraints that follow from your inputs:**
+1. **Regular hours only.** A filing that lands after the close, or any overnight news, can only be acted on at the next open. Stops cannot protect you in extended hours, so gap risk is structural, not incidental.
+2. **Limit and stop-limit preference.** This gives price control but creates non-fill risk in a gap. The plan includes a manual override for that case.
+3. **Risk budget.** The combined NVDA cap is 5% of portfolio [report]. As a moderate guideline, I suggest a loss at the hard stop of no more than about 0.5% of portfolio [computed] per adopted strategy. This is a gap-free calculation. Gap stress is shown separately below.
+4. **Strategies are alternatives.** Pick one primary strategy. Do not stack A, B and E, or you will quietly exceed the cap.
+
+**Gap stress (reference price is the Dec 8 intraday level of $133.58 [report]):**
+
+| Scenario | Price | Loss on a 3% position | Loss on a 5% position |
+|---|---|---|---|
+| Gap down 10% [computed] | $120.22 [computed] | 0.3% of portfolio [computed] | 0.5% of portfolio [computed] |
+| Gap down 20% [computed] | $106.86 [computed] | 0.6% of portfolio [computed] | 1.0% of portfolio [computed] |
+| Gap up 10% [computed] | $146.94 [computed] | n/a | n/a |
+
+The $121.77 [report] stop sits only 8.8% [computed] below the intraday price, so a negative filing outcome could plausibly gap through it.
+
+**Recommended ranking for a moderate, medium-term profile:**
+1. **Strategy F** now, as the default state until the filing.
+2. **Strategy B** as the primary deployment path after the filing.
+3. **Strategy A** in a reduced-risk form, if you want some exposure before the filing.
+4. **Strategy D** if you want defined risk and accept volatility-pricing risk.
+5. **Strategy C** only if you hold shares and the pricing is acceptable.
+6. **Strategy E** is the weakest fit, because it is shorter than your horizon and has poor reward-to-risk.
+
+---
+
+## II. Shared Execution Rules
+
+**Order handling**
+- **Entries:** Use limit orders. Place the limit at or marginally through the last trade for the first attempt. Re-price in small steps if unfilled. Never chase with a market order.
+- **Timing within the session:** Avoid the opening auction period and the first part of the session, when spreads and volatility are widest. Prefer the middle of the session, or a limit-on-close order if your broker supports it (unverified).
+- **Closing-basis versus intraday stops:** Every strategy's exit is written as a close below $121.77 [report], but a resting stop order triggers on touch, not on the close. Two ways to handle this:
+  - (a) Use an alert and a manual limit exit after the close or at the next open. This matches the rule but accepts overnight gap exposure.
+  - (b) Place a stop-limit as a catastrophic backstop, set modestly below $121.77 [report], and keep the closing-basis rule as the discipline.
+  
+  I recommend (b) for moderate risk, because you cannot always watch the tape.
+- **Stop-limit band:** For a stop at $121.77 [report], set the limit about 3% [computed] below, near $118.12 [computed]. That is wide enough to fill in a fast move but still bounded. If price opens below the limit, the order will not fill. In that case, cancel it and re-price manually once the opening volatility settles. This is the main weakness of stop-limits, and the trade-off you accepted by preferring them.
+
+**Sizing logic:** Risk at the stop equals position size multiplied by the percentage distance to the stop. Keep that product under the per-strategy guideline above.
+
+---
+
+## III. Strategy-by-Strategy Execution
+
+### Strategy A: Staged Core Accumulation (3% total, three tranches of 1% each [report])
+
+**Risk math at the $121.77 [report] stop:**
+- Tranche 1 near $127.68 [report]: stop distance $5.91 [computed], or 4.6% [computed]. Risk is about 0.046% of portfolio [computed].
+- Tranche 3 near $144.67 [report]: stop distance $22.90 [computed], or 15.8% [computed]. Risk is about 0.158% of portfolio [computed].
+- Tranche 2 depends on where it fills. If it fills near $138.90 [report], risk is about 0.123% [computed].
+- All three combined risk about 0.33% [computed] without gaps. That is inside the moderate guideline.
+
+**Reward-to-risk is uneven.** From tranche 1 to the $170 [report] trim, reward-to-risk is about 7.2 [computed]. From tranche 3 to $170 [report], it is only about 1.1 [computed]. Tranche 3 is the weakest-value tranche. Consider trimming its size or demanding the stop be raised after the filing.
+
+**Tranche scheduling:**
+- **Tranche 1:** Needs three consecutive closes above $127.68 [report]. The Dec 7 close of $130.87 [report] is above it, but Dec 8 is not yet a close, and its intraday low of $126.67 [report] pierced the level. Count conservatively from the Dec 8 close. The earliest completion is the Dec 10 close, with execution on the next session.
+- **Tranche 2:** The 10-Q is filed with no restatement and no new adverse findings. Wait at least one full session after the filing for the market's reaction and the filing's text to be read. Do not buy in the first minutes after the open.
+- **Tranche 3:** A close above $144.67 [report], with execution next session via limit.
+
+**Moderate-risk modification (my suggestion, not in the original strategy):** Halve tranche 1 to 0.5% [computed], because it is the only tranche taken before the binary event. This lowers the loss from a 20% [computed] gap on that tranche to about 0.1% of portfolio [computed].
+
+**Exits:** Trim half, which is 1.5% of portfolio [computed], near $170 [report]. This is about +33% [computed] from the tranche 1 trigger. Place a resting limit sell. Exit all tranches on a close below $121.77 [report]. Invalidation items (export control violations, restatement or auditor issue, unplanned CEO exit, or a cut to the $130.0B [report] Q4 guidance) override price levels. Exit at the next liquid session using limits.
+
+### Strategy B: Post-Filing Confirmation Entry (1.5% start, up to 3% [report])
+
+This is the best fit for your profile because it avoids the filing gap entirely.
+
+- **Entry conditions:** The filing is made, there are no new adverse disclosures, and the stock closes above $138.90 [report]. Wait for the full close, then place a limit order the next session.
+- **Add:** A close above $144.67 [report] takes the position to 3% [report].
+- **Risk math:** Starting at $138.90 [report] with a stop at $121.77 [report] is a $17.13 [computed] distance, or 12.3% [computed]. Risk on the first 1.5% is about 0.185% of portfolio [computed]. The add at $144.67 [report] has a 15.8% [computed] stop distance, adding about 0.237% [computed]. Combined risk at the stop is about 0.42% [computed], inside the 0.5% [computed] guideline.
+- **Trailing stop problem to flag:** The strategy says to trail below the 20-day SMA, which is currently $144.67 [report]. That is above the $138.90 [report] entry, so it cannot serve as the initial stop. Use the hard $121.77 [report] stop first. Switch to the SMA trail only after price has closed above the average and the average is below your entry. The SMA also moves daily, so the $138.90 [report] and $144.67 [report] trigger levels may not stay equal to the live averages. Decide whether to use fixed prices or the live averages, and apply that choice consistently.
+- **Partial profit:** Sell half near $170 [report]. That is about +22% [computed] from $138.90 [report], and reward-to-risk to that level is about 1.8 [computed]. After the partial sale, move the stop on the remainder to breakeven.
+- **Review:** After about 6 months [report], or earlier on any invalidation: further filing delay, auditor or regulatory action, or a close below $121.77 [report].
+- **Cost of this approach:** A gap up on a clean filing will be missed or bought at a higher price. That is the price paid for avoiding the binary outcome.
+
+### Strategy C: Protective Collar (only if you hold shares)
+
+- **Structure:** Buy a put near $121.77 [report] and sell a call near $170 [report], tenor roughly 6 to 12 months [report]. Place it as a single multi-leg order at a net-credit or net-zero limit. Do not leg in, because the legs can move apart while you wait.
+- **Moneyness:** The put is about 8.8% [computed] below the Dec 8 intraday price. The call is about 27.3% [computed] above it.
+- **Pricing expectation (unverified):** Implied volatility was not retrieved. I would expect puts to be priced richer than calls after a 16.5% [report] drop and with a binary event pending, so a zero-cost collar may not be available at these strikes. If it requires a meaningful net debit, follow the strategy's own rule and skip it.
+- **Strike matching:** Use the nearest listed strikes, and check that the put is not meaningfully above your stop logic.
+- **Liquidity checks before entry (all unverified):** Quote width on each leg, open interest, and the net spread of the combination. Work the order at or near the mid and step toward the natural side slowly.
+- **Assignment and caps:** The short call caps upside at the call strike and creates assignment risk, especially near ex-dividend dates if it is in the money. The put gives a floor only until expiry.
+- **Management:** Re-evaluate after the filing and investigation are clearer. Roll or unwind, preferably as a combination order.
+- **Tax (high level):** Collars can trigger straddle or constructive-sale rules, and can affect holding-period treatment. Get tax advice before using one on appreciated shares.
+
+### Strategy D: Bull Call Spread (premium cap 0.75% of portfolio [report])
+
+- **Structure:** Buy a call near the money, around $133.58 [report], and sell a call near $170 [report]. The strike width is about $36.42 [computed]. Tenor is about 9 to 12 months [report].
+- **Entry value test (my heuristic):** Require the net debit to be no more than about 40% [computed] of the strike width, which is about $14.57 [computed] per share. At that debit, maximum gain is about 1.5 [computed] times the maximum loss. If the market charges more, the spread is poor value and you should skip it.
+- **Sizing:** The premium is capped at 0.75% [report] of portfolio. The 50% [report] premium-loss exit then limits the planned loss to about 0.375% [computed] of portfolio. The worst case is total loss of premium at 0.75% [report], and a gap can carry the spread past the 50% [report] rule.
+- **Timing and volatility:** Implied volatility is probably elevated into a binary event (unverified). Buying before the filing risks a volatility collapse after it, even if the stock moves your way. The spread dampens this because the short call offsets some vega, but does not remove it. For a moderate profile, entering after the filing is cleaner than entering after only a price stabilization above $127.68 [report].
+- **Execution:** Submit as a single spread order at a net debit limit, starting near the mid. Check open interest and quote width on both legs. Do not leg in.
+- **Exit:** Close the whole spread as one order. Close it ahead of expiry to avoid pin risk, assignment and exercise handling. Exit on a close below $121.77 [report] or adverse board findings.
+
+### Strategy E: Tactical Range Trade (1% of portfolio [report])
+
+- **Trigger:** A bullish reversal close above $132.57 [report] after a test of support. The Dec 8 intraday price of $133.58 [report] is already above that level. If the day closes there, the trigger is met only after the fact, and entering next session means buying after the bounce.
+- **Reward-to-risk with the strategy's stop of $121.77 [report]:** The risk is $10.80 [computed], or 8.1% [computed], about 0.081% of portfolio [computed]. The first target of $138.90 [report] offers $6.33 [computed], a ratio of about 0.59 [computed]. The second target of $144.67 [report] offers $12.10 [computed], a ratio of about 1.12 [computed]. This is poor.
+- **Alternative stop (unconfirmed):** A stop just under the Dec 8 low of $126.67 [report] cuts risk to $5.90 [computed], and the ratios improve to about 1.07 [computed] and 2.05 [computed]. That low is intraday and may change before the close.
+- **Fit:** It is shorter than your medium-term horizon, whipsaw-prone and carries the same binary risk. I do not recommend it as your primary strategy.
+
+### Strategy F: Defensive Hold-Off
+
+- **Baseline:** Zero new exposure until the filing is made and the investigation is clarified. Then move to Strategy A or B.
+- **If you hold shares:** Trim toward 2% [report] of portfolio or less when a trigger hits.
+- **Triggers to automate as alerts:** A close below $121.77 [report] on volume above 265.50M [report] shares (the Dec 7 volume was 330.57M [report], so the volume bar is easy to meet, and the price condition does the real work). Also watch for new board findings, OpenAI counterparty stress, and the Hugging Face deal status.
+- **Execution:** Trim with limit orders at the next liquid session, in two or more slices if the position is large. Alerts on price, volume and news keywords are sufficient monitoring.
+
+---
+
+## IV. Event-Driven Timing Around the 10-Q
+
+| Phase | Action |
+|---|---|
+| Now to filing | Stay in F. If you adopt a pre-filing variant of A, use the halved tranche 1. Place alerts, not entries, for filing news. |
+| Filing day | Read the filing text for restatement, new adverse findings, auditor language, and any change to the $130.0B [report] guidance. Take no action in the first minutes after the open. |
+| First session after | Let spreads and volume normalize. Place limit orders only after a stable range forms. |
+| After the close below the trigger | Apply the Strategy B or A entry conditions on the closing basis. |
+| Follow-up | Weekly checks on regulatory and auditor news. Full review at about 6 months [report]. |
+
+The filing date is unknown, and my information on it comes from news coverage only (unverified). Do not schedule entries by date. Schedule them by condition.
+
+---
+
+## V. Holding, Accumulation and Exit Management
+
+- **Monitoring (medium-term):** A daily end-of-day check against the closing-basis rules is enough. Add event alerts for the filing, auditor news and regulator news. Review weekly for thesis drift.
+- **Drawdowns that have not hit a stop:** Do not average down before the filing. Add only on the strategy's pre-defined confirmation triggers, never on price weakness alone. If a position is below water and a thesis invalidation appears, exit regardless of the stop level.
+- **Scaling in:** Only on confirmation (the $144.67 [report] close), with each add smaller or equal in size. Recalculate total risk to the stop after every add.
+- **Scaling out:** Sell half near $170 [report]. Move the remainder's stop to breakeven, then trail it below the 20-day SMA once price is above it.
+- **Full exit at a profit:** A final target reached, a trend break below a rising trailing stop, or a counter-signal such as a regulatory action.
+- **Full exit at a loss:** A close below $121.77 [report] or any invalidation event. Exit in full and do not wait for a bounce.
+- **Slippage:** NVDA shares are very liquid, but the spread can widen sharply around the filing. Use limit orders, slice larger orders, and avoid the open.
+
+---
+
+## VI. Cost Implications
+
+- **Commissions:** No broker preference was given. Many brokers charge nothing on US stock trades but charge per options contract. A collar has four-leg-equivalent cost across open, roll and close, and a spread has two legs each way. These fees are unverified.
+- **Bid-ask spread:** Shares are tight in normal conditions. Options spreads are wider, and a multi-leg order pays the spread on each leg. Quote width was not retrieved, so the real cost is unknown.
+- **Slippage:** Highest at the open, on news and in gaps. Stop-limits trade slippage for non-fill risk.
+- **Taxes (high level, US assumed):** Gains on positions held past the long-term threshold are generally taxed at lower rates than short-term gains. Frequent trading in Strategy E pushes gains into short-term treatment. Selling at a loss and re-buying within the wash-sale window disallows the loss. Collars and spreads can interact with straddle and constructive-sale rules. Consult a tax professional.
+
+---
+
+## VII. Unverified Items and Data Limitations
+
+1. The technicals come from a single aggregator source [report].
+2. The late-filing details come from news coverage, and the filing date is unknown.
+3. Options prices, implied volatility, open interest and quote widths were not retrieved. All options viability judgments here (zero-cost collar, spread debit, liquidity) are unverified.
+4. The Dec 8 price of $133.58 [report] and the low of $126.67 [report] are intraday and may change by the close.
+5. The SMA levels ($138.90 [report] and $144.67 [report]) move daily, and the strategies use them as both fixed triggers and live indicators.
+6. Broker features such as limit-on-close orders, multi-leg routing and fee schedules are unverified.
+7. Position sizes are illustrative and not based on your actual portfolio. The stop-loss risk figures exclude gaps.
+
+**Bottom line:** For a moderate, medium-term profile, stay in Strategy F until the filing. Then deploy Strategy B on the closing-basis conditions with limit orders. Use a catastrophic stop-limit backstop, and treat gap risk as unavoidable rather than hedgeable by stops. Consider options only after real quotes show acceptable pricing and liquidity.""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0xbda7dad39fd67804> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/entity/0xbe36cebf3237f84e-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"NVIDIA's Q3 fiscal 2027 (quarter ended Oct 25, 2026) revenue was $115.8 billion, up 20% from the prior quarter and up 103% from a year ago.\", \"url\": \"https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027\", \"published\": \"2026-11-17\", \"publisher\": \"NVIDIA Newsroom\"}, {\"statement\": \"Q3 FY2027 Data Center revenue was $107.6 billion, up 21% from the prior quarter and up 110% from a year ago.\", \"url\": \"https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027\", \"published\": \"2026-11-17\", \"publisher\": \"NVIDIA Newsroom\"}, {\"statement\": \"NVIDIA's Q4 FY2027 revenue outlook is about $130.0 billion, plus or minus 3%. The quarter includes an extra week. The outlook assumes no Data Center compute revenue from China. Gross margin is guided to 71.0% to 72.0% on both a GAAP and a non-GAAP basis.\", \"url\": \"https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027\", \"published\": \"2026-11-17\", \"publisher\": \"NVIDIA Newsroom\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0xbe36cebf3237f84e> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/entity/0xf650c608ad22a088-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"NVDA closed at $130.87 on Dec 7, 2026, down 5.72%, on volume of about 330.57M shares. The previous session (Dec 4) closed at $138.81, down 7.81%, on 345.83M shares. The page warns its data may not be real-time or accurate.\", \"url\": \"https://www.investing.com/equities/nvidia-corp-historical-data\", \"publisher\": \"Investing.com\", \"published\": \"2026-12-08\"}, {\"statement\": \"Earlier closes in the same table: Dec 3 was $150.57 (-0.76%, 265.50M shares), Dec 2 was $151.72 (-3.16%) and Dec 1 was $156.67 (+2.70%). Volume was heavier in November: 782.59M shares on Nov 23 (+31.48%) and 633.42M on Nov 20 (-14.01%).\", \"url\": \"https://www.investing.com/equities/nvidia-corp-historical-data\", \"publisher\": \"Investing.com\", \"published\": \"2026-12-08\"}, {\"statement\": \"On Dec 8, 2026 NVDA traded at $133.58, down 2.44% over 24 hours, in a range of $126.67 to $137.47. It sat below its 7-day SMA ($138.90) and 20-day SMA ($144.67). Daily RSI was 37.27 and MACD was negative. The article gives pivot $132.57 and supports at $127.68 and $121.77.\", \"url\": \"https://blockchain.news/news/20261208-price-prediction-price-nvda-13358-tests-pivot-support-as-analysts\", \"publisher\": \"Blockchain.News\", \"published\": \"2026-12-08\"}, {\"statement\": \"On Dec 7, UBS cut its NVDA target to $170 from $220 and Citi cut its target to $190 from $240. Both kept Buy ratings. A Semafor report said some board members were wary of rushing a delayed quarterly filing to meet a regulatory deadline.\", \"url\": \"https://blockchain.news/news/20261208-price-prediction-price-nvda-13358-tests-pivot-support-as-analysts\", \"publisher\": \"Blockchain.News\", \"published\": \"2026-12-08\"}, {\"statement\": \"The article gives no NVDA share volume. It reports only Binance perpetual futures data: 1-hour buy volume of 123,280 against sell volume of 222,680, and open interest down 7.15% over 24 hours. Funding was positive at 0.0125%.\", \"url\": \"https://blockchain.news/news/20261208-price-prediction-price-nvda-13358-tests-pivot-support-as-analysts\", \"publisher\": \"Blockchain.News\", \"published\": \"2026-12-08\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0xf650c608ad22a088> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x0fc62480b6fe75ff> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:29:59.131658+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:28:01.166865+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/execution_analyst_agent> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 5649 ;
+    provvoc:outputTokens 13409 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x2482a9523163c21d> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x38e99e328fcb80ba> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:22:42.963380+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:22:33.499331+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/data_analyst_agent> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 12903 ;
+    provvoc:outputTokens 1187 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x6ca6c36ca82695b8> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x77ba416c55877fba> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:22:33.468944+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:21:56.410218+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 4232 ;
+    provvoc:outputTokens 138 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x0239ab05683f3d33> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x7b3ad521f4c24a6c> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:33:49.081556+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:33:14.936779+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 77709 ;
+    provvoc:outputTokens 4178 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x327f9a45aef3b940> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x98d1f5dbe421fc5e> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:26:29.129935+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:25:49.516907+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 25952 ;
+    provvoc:outputTokens 2769 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x42d416ea2a92dfb6> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0xb67eb2cbf4e4dc97> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:23:00.333435+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:22:49.746019+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 5349 ;
+    provvoc:outputTokens 408 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x42d416ea2a92dfb6> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0xbc5edfbb2a3043a8> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:27:27.186419+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:26:29.149291+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/trading_analyst_agent> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 4456 ;
+    provvoc:outputTokens 7678 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x4309ed87bd412784> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0xbd74259b6ac8e86c> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:33:14.930225+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:30:13.980156+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/risk_analyst_agent> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 6557 ;
+    provvoc:outputTokens 20300 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x8c9a2860778de197> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0xdb26a29847db4de3> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:23:08.099003+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:23:00.353603+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/data_analyst_agent> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 3790 ;
+    provvoc:outputTokens 379 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0xfc4f5209ecffc8a7> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0xe29622ce6a59bb3c> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:28:01.129390+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:27:49.435472+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 19191 ;
+    provvoc:outputTokens 1749 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x327f9a45aef3b940> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0xe9d0c1219fe497dc> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:22:49.729848+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:22:42.970908+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 4891 ;
+    provvoc:outputTokens 501 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x0239ab05683f3d33> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0xee2a5a625a98bcb3> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:27:49.425864+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:27:27.192739+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 37173 ;
+    provvoc:outputTokens 3414 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x42d416ea2a92dfb6> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0xee2fcd9d445ffa4d> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:30:13.972513+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:29:59.140300+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 28067 ;
+    provvoc:outputTokens 2375 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x327f9a45aef3b940> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0xf24eef4203fb76d8> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:25:49.510534+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:24:32.302119+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/data_analyst_agent> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 26963 ;
+    provvoc:outputTokens 14045 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0xfc4f5209ecffc8a7> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0xf705b7d236b3d958> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:21:56.397698+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:21:20.177330+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 3608 ;
+    provvoc:outputTokens 678 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x56a41dab02113631> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/requester-lab> a prov:Person ;
+    rdfs:label "lab" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/entity/0x0c339e49741e5b0a-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"NVIDIA stock news this week\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/entity/0x3344066c0b70378b-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"NVIDIA risks export controls China regulatory\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/entity/0x5a2e9dfe0218e81f-arguments> a prov:Entity ;
+    rdfs:label "trading_analyst_agent arguments" ;
+    prov:value "{\"request\": \"Please develop one or more trading strategies for NVDA (NVIDIA Corporation). User risk attitude: moderate. User investment period: medium-term. Report date: 2026-12-08.\\n\\nmarket_data_analysis_output (summary of the data_analyst report):\\n\\nExecutive summary: NVDA is under acute governance and compliance stress. On Dec 4 the company said it could not file its 10-Q on time and disclosed material weaknesses in internal controls, including senior management's tone at the top. The notice cited an independent board investigation into CEO Jensen Huang's relationship with a former Megaspeed International executive, and the board is reviewing possible export control violations. Fundamentals remain very strong.\\n\\nPrice action: closes were Dec 1 $156.67, Dec 2 $151.72, Dec 3 $150.57, Dec 4 $138.81 (-7.81%), Dec 7 $130.87 (-5.72%). That is about a 16.5% decline from Dec 1 to Dec 7 and four straight losing sessions. On Dec 8 it traded near $133.58 with an intraday range of $126.67 to $137.47. Volume was about 345.83M shares on Dec 4 and 330.57M on Dec 7, against 265.50M on Dec 3. Technicals: 7-day SMA $138.90, 20-day SMA $144.67, daily RSI 37.27, pivot $132.57, supports $127.68 and $121.77, negative MACD. The stock is below both moving averages. The technical data comes from a single aggregator source.\\n\\nFundamentals: Q3 FY2027 revenue was $115.8B, up 103% year over year. Data Center revenue was $107.6B. Q4 guidance is about $130.0B plus or minus 3%, with no China Data Center compute revenue assumed. Gross margin guidance is 71.0% to 72.0%.\\n\\nAnalysts: on Dec 7 UBS cut its target to $170 from $220 and Citi cut to $190 from $240, both keeping Buy ratings. In November, Evercore downgraded to In Line (target $186), Bernstein to Market Perform ($200), HSBC to Hold ($170) and Truist to Hold ($174). Morgan Stanley kept Overweight (target $267) and Mizuho kept a bullish rating (target $220). No consensus rating or target was retrieved.\\n\\nRisks: ongoing board investigation of the CEO; material weaknesses and the late 10-Q (consequences not researched); a shareholder derivative suit filed Nov 11; leadership uncertainty after Huang's reinstatement on Nov 22 with no reasons given; counterparty concentration risk from up to $105B in capped payment obligations tied to the SB Energy/OpenAI project, with OpenAI as tenant and indemnitor, and a WSJ report that OpenAI revenue stalled; China exclusion; the Hugging Face acquisition (about $11.9B) needing regulatory approval; a negative technical trend; heavy September insider selling, mostly by one director.\\n\\nOpportunities: strong demand and sequential growth guidance; healthy margins; possible China upside (H200 license, no revenue yet); ecosystem expansion; analyst targets still above the current price; RSI near oversold (single source, unverified).\\n\\nData limitations: several sources are secondary aggregators, the late-filing details come from news coverage rather than the filing, and the 10-Q, the consensus rating and the rationale for the December analyst cuts were not retrieved.\\n\\nPlease tailor the strategies to a moderate risk attitude and a medium-term horizon. Account for the event risk from the investigation and the delayed 10-Q. Include entry, exit, position sizing and invalidation conditions, and flag where the data is unverified.\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/entity/0x5ebc4af09d91ee52-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"NVIDIA NVDA SEC filing 8-K\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/entity/0x65d5120d64237315-arguments> a prov:Entity ;
+    rdfs:label "data_analyst_agent arguments" ;
+    prov:value "{\"request\": \"Please provide a comprehensive market data analysis for the ticker NVDA (NVIDIA Corporation). This is a retry: the previous attempt failed because the search tool was unavailable. Cover recent SEC filings, news and stock performance context, analyst commentary, and key risks and opportunities. Only use data you actually retrieve, and state clearly if any tool is unavailable.\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/entity/0x6c6bf3b505eba829-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"NVIDIA partnership acquisition announcement\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/entity/0x720f7d9599d0ad19-arguments> a prov:Entity ;
+    rdfs:label "risk_analyst_agent arguments" ;
+    prov:value "{\"request\": \"Please evaluate the overall risk of the proposed financial plan for NVDA (NVIDIA Corporation). Report date: 2026-12-08. User risk attitude: moderate. User investment period: medium-term. Default assumptions used: the user may hold NVDA shares, options trading is available, no broker preference, limit and stop-limit orders preferred, regular market hours only.\\n\\nmarket_data_analysis_output (summary): NVDA is under acute governance and compliance stress. On Dec 4 the company said it could not file its 10-Q on time and disclosed material weaknesses in internal controls, including senior management's tone at the top. The notice cited an independent board investigation into CEO Jensen Huang's relationship with a former Megaspeed International executive, and the board is reviewing possible export control violations. Closes: Dec 1 $156.67, Dec 2 $151.72, Dec 3 $150.57, Dec 4 $138.81 (-7.81%), Dec 7 $130.87 (-5.72%), about 16.5% down from Dec 1. Dec 8 intraday near $133.58, range $126.67 to $137.47. Volume about 345.83M on Dec 4 and 330.57M on Dec 7 versus 265.50M on Dec 3. Technicals (single aggregator source): 7-day SMA $138.90, 20-day SMA $144.67, daily RSI 37.27, pivot $132.57, supports $127.68 and $121.77, negative MACD. Fundamentals: Q3 FY2027 revenue $115.8B, up 103% year over year; Data Center revenue $107.6B; Q4 guidance about $130.0B plus or minus 3% with no China Data Center compute revenue; gross margin guidance 71.0% to 72.0%. Analysts: Dec 7 UBS cut target to $170 from $220 and Citi to $190 from $240, both Buy; in November Evercore In Line ($186), Bernstein Market Perform ($200), HSBC Hold ($170), Truist Hold ($174); Morgan Stanley Overweight ($267); Mizuho bullish ($220). Risks: board investigation of the CEO; material weaknesses and late 10-Q; shareholder derivative suit filed Nov 11; leadership uncertainty after Huang's reinstatement on Nov 22; counterparty concentration from up to $105B in capped payment obligations tied to the SB Energy/OpenAI project with a WSJ report that OpenAI revenue stalled; China exclusion; Hugging Face acquisition (about $11.9B) needing regulatory approval; negative technical trend; heavy September insider selling mostly by one director. Data limitations: several sources are secondary aggregators; late-filing details come from news coverage; the 10-Q, consensus rating and rationale for December analyst cuts were not retrieved.\\n\\nproposed_trading_strategies_output (from the trading_analyst): Six alternative strategies, not a package; combined NVDA exposure should stay at or below 5% of portfolio; sizes are illustrative. A) Staged core accumulation, 3% in three 1% tranches (three closes above $127.68; clean 10-Q; close above $144.67), trim half near $170, exit on a close below $121.77. B) Post-filing confirmation entry, 1.5% after filing and a close above $138.90, up to 3% above $144.67, trail below 20-day SMA, partial profits near $170, review after about 6 months. C) Protective collar on existing holdings, put near $121.77 and call near $170, 6 to 12 months, near-zero net cost. D) Bull call spread, premium capped at 0.75% of portfolio, 9 to 12 months, close at 50% premium loss. E) Tactical range trade, 1% of portfolio, enter above $132.57, targets $138.90 and $144.67, stop below $121.77 (shorter than medium-term horizon). F) Defensive hold-off, 0% new exposure until filing and investigation are clarified, trim existing exposure toward 2% or lower on triggers.\\n\\nexecution_plan_output (from the execution_analyst): Ranking for a moderate, medium-term profile: F now as the default until the filing, B as the primary deployment path after the filing, A in reduced-risk form (halve tranche 1 to 0.5%) if some pre-filing exposure is wanted, D if defined risk is wanted and volatility pricing is acceptable, C only if shares are held and pricing is acceptable, E weakest fit. Use limit orders, avoid the open, never chase with market orders. A resting stop triggers on touch while the strategies use closing-basis exits, so use a stop-limit backstop with the limit about 3% below the $121.77 stop (near $118.12); a stop-limit may not fill in a gap. Suggested loss at the hard stop of about 0.5% of portfolio per strategy (gap-free). Gap stress: a 10% gap down from $133.58 gives $120.22 and a 20% gap down gives $106.86, with a loss on a 5% position of 0.5% and 1.0% of portfolio respectively. Risk at stops: Strategy A about 0.33% combined, Strategy B about 0.42% combined, Strategy E about 0.081%. Reward-to-risk: Strategy A tranche 3 to $170 only about 1.1; Strategy B to $170 about 1.8; Strategy E to first target about 0.59 and to second about 1.12. Flagged issue: the 20-day SMA trail ($144.67) is above the $138.90 entry so it cannot be the initial stop; the SMA triggers move daily. Options viability (zero-cost collar, spread debit no more than about 40% of strike width, liquidity) is unverified because implied volatility, open interest and quote widths were not retrieved. Entries scheduled by condition, not date; the filing date is unknown. Tax interactions (wash sale, straddle and constructive-sale rules) flagged at a high level. Other unverified items: broker features and fees, and the intraday price.\\n\\nPlease provide a comprehensive evaluation of the overall risk of the plan (data, strategies and execution). Highlight consistency with the user's moderate risk attitude and medium-term horizon, point out any misalignments or concentrated risks (event or binary risk, gap risk, counterparty concentration, single-name concentration, options and volatility risk, data quality), and suggest mitigations. Flag anything that is unverified.\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/entity/0x96dc92191d61609d-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"NVDA analyst price target upgrade downgrade\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/entity/0x9d120338300e2423-arguments> a prov:Entity ;
+    rdfs:label "data_analyst_agent arguments" ;
+    prov:value "{\"request\": \"Please provide a comprehensive market data analysis for the ticker NVDA (NVIDIA Corporation).\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/entity/0xa368e5a57869ea59-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"NVIDIA NVDA Form 4 insider selling December 2026\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/entity/0xbda7dad39fd67804-arguments> a prov:Entity ;
+    rdfs:label "execution_analyst_agent arguments" ;
+    prov:value "{\"request\": \"Please develop a detailed execution plan for NVDA (NVIDIA Corporation). Report date: 2026-12-08. User risk attitude: moderate. User investment period: medium-term. Default assumptions used because the user did not specify: build the plan for all six strategies (A to F); assume the user may hold NVDA shares now, so Strategy C applies only if they do; assume options trading is available for Strategies C and D; no broker preference; prefer limit and stop-limit orders over market orders; trade in regular market hours only.\\n\\nproposed_trading_strategies_output (from the trading_analyst):\\nCombined NVDA exposure across any adopted strategies should stay at or below 5% of the portfolio. Position sizes are illustrative, not based on the user's actual portfolio. The strategies are alternatives, not a package.\\n\\nStrategy A, Staged Core Accumulation Around the Event: total target 3% of portfolio in three tranches of 1% each. Tranche 1: three consecutive closes above $127.68. Tranche 2: the 10-Q is filed with no restatement and no new adverse findings. Tranche 3: a close above $144.67. Trim half near $170. Exit all tranches on a close below $121.77. Invalidation: export control violations found, restatement or auditor issue, unplanned CEO exit, or a cut to the $130.0B Q4 guidance. Risks: gap risk through stops, and early tranches may catch a falling knife.\\n\\nStrategy B, Post-Filing Confirmation Entry: stay out until the 10-Q is filed. Start with 1.5% of portfolio after the filing, with no new adverse disclosures and a close above $138.90. Add up to 3% in total on a close above $144.67. Trail the stop below the 20-day SMA. Take partial profits near $170. Review after about 6 months. Invalidation: further filing delay, auditor or regulatory action, or a close below $121.77. Risks: a sharp gap up that is missed, and a worse risk/reward on late entry.\\n\\nStrategy C, Protective Collar on Existing Holdings: buy a put near $121.77 and sell a call near $170, tenor roughly 6 to 12 months, only if net cost is near zero. Roll or unwind after the 10-Q and investigation are clearer. Skip it if implied volatility makes the put too expensive. Risks: capped upside, unverified options liquidity and pricing, assignment risk.\\n\\nStrategy D, Defined-Risk Bull Call Spread: buy a call near the money and sell one near $170, tenor about 9 to 12 months, total premium capped at 0.75% of portfolio, enter after stabilization above $127.68. Close if the spread loses 50% of its premium. Close before expiry. Invalid on a close below $121.77 or adverse board findings. Risks: time decay, a volatility collapse, and total loss of premium.\\n\\nStrategy E, Tactical Range Trade: 1% of portfolio. Enter on a bullish reversal close above $132.57 after a test of the support zone. Targets $138.90 and $144.67. Stop on a close below $121.77. Invalid on a volume-backed breakdown below $121.77. Risks: whipsaw. This is shorter than the medium-term horizon. The Dec 8 intraday low of $126.67 already pierced the $127.68 support.\\n\\nStrategy F, Defensive Hold-Off with Trigger Watchlist: 0% new exposure until the filing is made and the investigation is clarified, then move to Strategy A or B. If a trigger hits, trim existing exposure toward 2% of the portfolio or lower. Triggers: closes below $121.77 on volume above 265.50M shares, new board findings, OpenAI counterparty stress, and the Hugging Face deal status.\\n\\nMarket context from the data analysis: NVDA traded near $133.58 intraday on Dec 8. The Dec 7 close was $130.87. The stock fell about 16.5% from Dec 1 to Dec 7. Volume was about 330.57M shares on Dec 7. The 7-day SMA is $138.90 and the 20-day SMA is $144.67. The 10-Q is delayed because of an independent board investigation and material weaknesses in internal controls. The key event risk is binary and may produce large gaps.\\n\\nData limitations to flag: the technicals come from a single aggregator source. The late-filing details come from news coverage. Options pricing and implied volatility were not retrieved. The Dec 8 price is intraday.\\n\\nPlease cover order types, timing, limit and stop placement given gap risk, tranche scheduling, options execution (legs, spreads, liquidity), cost implications (commissions, bid-ask spread, slippage, taxes at a high level), and event-driven timing around the 10-Q filing. Align the plan with a moderate risk attitude and a medium-term horizon. Flag anything that is unverified.\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/entity/0xbe36cebf3237f84e-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"NVIDIA earnings results revenue data center latest quarter\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/entity/0xf650c608ad22a088-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"NVDA stock price movement trading volume\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/session/adk-adk-20261208T142119-nvda> a provvoc:Session ;
+    rdfs:label "adk-adk-20261208T142119-nvda" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x067561d2ecf4d65e> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T14:29:59.135715+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:28:01.140966+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0xbda7dad39fd67804> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x0c339e49741e5b0a> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T14:23:41.422108+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:23:08.113405+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/entity/0x0c339e49741e5b0a-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0xfc4f5209ecffc8a7> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x12701781776aad55> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T14:21:56.402157+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:21:20.105131+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/run> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x2482a9523163c21d> a provvoc:AgentInvocation ;
+    rdfs:label "execution_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T14:29:59.135042+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:28:01.158261+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/execution_analyst_agent> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x067561d2ecf4d65e> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x3344066c0b70378b> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T14:24:13.849338+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:23:08.132672+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/entity/0x3344066c0b70378b-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0xfc4f5209ecffc8a7> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x4309ed87bd412784> a provvoc:AgentInvocation ;
+    rdfs:label "trading_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T14:27:27.188242+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:26:29.147324+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/trading_analyst_agent> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x8376f045a07191a4> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x56a41dab02113631> a provvoc:AgentInvocation,
+        provvoc:Routing ;
+    rdfs:label "financial_coordinator" ;
+    prov:endedAtTime "2026-12-08T14:21:56.401611+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:21:20.114830+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/financial_coordinator> ;
+    provvoc:candidate <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/data_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/execution_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/risk_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/trading_analyst_agent> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x12701781776aad55> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x5ebc4af09d91ee52> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T14:23:33.523514+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:23:08.100423+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/entity/0x5ebc4af09d91ee52-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0xfc4f5209ecffc8a7> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x6c6bf3b505eba829> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T14:24:20.753245+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:23:08.139596+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/entity/0x6c6bf3b505eba829-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0xfc4f5209ecffc8a7> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x6ca6c36ca82695b8> a provvoc:AgentInvocation ;
+    rdfs:label "data_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T14:22:42.965034+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:22:33.494637+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/data_analyst_agent> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0xd4c7d906d0291b92> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x8376f045a07191a4> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T14:27:27.188844+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:26:29.132143+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x5a2e9dfe0218e81f> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x8c9a2860778de197> a provvoc:AgentInvocation ;
+    rdfs:label "risk_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T14:33:14.932170+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:30:13.979120+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/risk_analyst_agent> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0xbe002cd89916bfa3> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x96abb5b55992d2bd> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T14:25:49.513453+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:23:00.335208+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x65d5120d64237315> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x96dc92191d61609d> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T14:24:06.509748+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:23:08.126059+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/entity/0x96dc92191d61609d-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0xfc4f5209ecffc8a7> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0xa368e5a57869ea59> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T14:23:42.269413+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:23:08.107390+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/entity/0xa368e5a57869ea59-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0xfc4f5209ecffc8a7> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0xb018f5a4727cc0c5> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T14:33:49.083802+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:27:49.429502+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/run> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0xbe002cd89916bfa3> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T14:33:14.932756+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:30:13.974847+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x720f7d9599d0ad19> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0xbe36cebf3237f84e> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T14:23:50.835341+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:23:08.120209+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/entity/0xbe36cebf3237f84e-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0xfc4f5209ecffc8a7> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0xd4c7d906d0291b92> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T14:22:42.965658+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:22:33.473149+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x9d120338300e2423> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0xdc41d6179676d31b> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T14:22:49.732944+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:21:56.402850+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/run> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0xf650c608ad22a088> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T14:24:32.297532+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:23:08.146313+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/entity/0xf650c608ad22a088-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0xfc4f5209ecffc8a7> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0xf9ea7c833e74af07> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T14:27:49.428130+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:22:49.734170+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/run> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/tool/execution_analyst_agent> a provvoc:Tool ;
+    rdfs:label "execution_analyst_agent" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/tool/risk_analyst_agent> a provvoc:Tool ;
+    rdfs:label "risk_analyst_agent" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/tool/trading_analyst_agent> a provvoc:Tool ;
+    rdfs:label "trading_analyst_agent" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/user> a prov:Person ;
+    rdfs:label "user" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x5a2e9dfe0218e81f> a provvoc:ToolCall ;
+    rdfs:label "trading_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T14:27:27.189590+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:26:29.131465+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/entity/0x5a2e9dfe0218e81f-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/financial_coordinator> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x42d416ea2a92dfb6> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/tool/trading_analyst_agent> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x65d5120d64237315> a provvoc:ToolCall ;
+    rdfs:label "data_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T14:25:49.514301+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:23:00.334656+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/entity/0x65d5120d64237315-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/financial_coordinator> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x42d416ea2a92dfb6> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/tool/data_analyst_agent> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x720f7d9599d0ad19> a provvoc:ToolCall ;
+    rdfs:label "risk_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T14:33:14.933512+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:30:13.974221+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/entity/0x720f7d9599d0ad19-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/financial_coordinator> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x327f9a45aef3b940> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/tool/risk_analyst_agent> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x9d120338300e2423> a provvoc:ToolCall ;
+    rdfs:label "data_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T14:22:42.968589+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:22:33.472403+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/entity/0x9d120338300e2423-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/financial_coordinator> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x0239ab05683f3d33> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/tool/data_analyst_agent> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0xbda7dad39fd67804> a provvoc:ToolCall ;
+    rdfs:label "execution_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T14:29:59.137017+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:28:01.137543+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/entity/0xbda7dad39fd67804-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/financial_coordinator> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x327f9a45aef3b940> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/tool/execution_analyst_agent> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/tool/data_analyst_agent> a provvoc:Tool ;
+    rdfs:label "data_analyst_agent" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x0239ab05683f3d33> a provvoc:AgentInvocation,
+        provvoc:Routing ;
+    rdfs:label "financial_coordinator" ;
+    prov:endedAtTime "2026-12-08T14:22:49.732105+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:21:56.408708+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/financial_coordinator> ;
+    provvoc:candidate <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/data_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/execution_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/risk_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/trading_analyst_agent> ;
+    provvoc:iteration 2 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0xdc41d6179676d31b> ;
+    provvoc:selected <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/data_analyst_agent> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/run> a provvoc:Run ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/user> ;
+    provvoc:contentCaptured true ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/session/adk-adk-20261208T142119-nvda> ;
+    provvoc:source "google-adk 2.13.0 with litellm none" ;
+    ns1:requestedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/requester-lab> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x327f9a45aef3b940> a provvoc:AgentInvocation,
+        provvoc:Routing ;
+    rdfs:label "financial_coordinator" ;
+    prov:endedAtTime "2026-12-08T14:33:49.083186+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:27:49.431461+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/financial_coordinator> ;
+    provvoc:candidate <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/data_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/execution_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/risk_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/trading_analyst_agent> ;
+    provvoc:iteration 4 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0xb018f5a4727cc0c5> ;
+    provvoc:selected <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/execution_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/risk_analyst_agent> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x42d416ea2a92dfb6> a provvoc:AgentInvocation,
+        provvoc:Routing ;
+    rdfs:label "financial_coordinator" ;
+    prov:endedAtTime "2026-12-08T14:27:49.427479+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:22:49.736594+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/financial_coordinator> ;
+    provvoc:candidate <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/data_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/execution_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/risk_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/trading_analyst_agent> ;
+    provvoc:iteration 3 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0xf9ea7c833e74af07> ;
+    provvoc:selected <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/data_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/trading_analyst_agent> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/execution_analyst_agent> a provvoc:Agent ;
+    rdfs:label "execution_analyst_agent" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/financial_coordinator> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/risk_analyst_agent> a provvoc:Agent ;
+    rdfs:label "risk_analyst_agent" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/financial_coordinator> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/trading_analyst_agent> a provvoc:Agent ;
+    rdfs:label "trading_analyst_agent" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/financial_coordinator> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/tool/google_search> a provvoc:Tool ;
+    rdfs:label "google_search" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0xfc4f5209ecffc8a7> a provvoc:AgentInvocation ;
+    rdfs:label "data_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T14:25:49.512372+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:23:00.348742+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/data_analyst_agent> ;
+    provvoc:iteration 2 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/step/0x96abb5b55992d2bd> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/model/gcp.vertex_ai%2Fsonnet> a provvoc:Model ;
+    rdfs:label "sonnet" ;
+    provvoc:provider "gcp.vertex_ai" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/data_analyst_agent> a provvoc:Agent ;
+    rdfs:label "data_analyst_agent" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/financial_coordinator> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/financial_coordinator> a provvoc:Agent ;
+    rdfs:label "financial_coordinator" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T142119-nvda/agent/user> .
+

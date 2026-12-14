@@ -1,0 +1,1446 @@
+@prefix ns1: <https://w3id.org/prov-voc-collab#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix provvoc: <https://w3id.org/prov-voc#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/approver> a prov:Person ;
+    rdfs:label "approver" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/entity/0x0172173323672899-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"AMZN traded around $256.64, roughly flat on the session, with volume about 0.14x of its 5-day average (a low-volume regime). TD Cowen raised its price target to $360 from $340 on Dec 7, 2026, and kept its Buy rating.\", \"url\": \"https://blockchain.news/news/20261208-price-prediction-target-amzn-td-cowen-lifts-to-360-as\", \"publisher\": \"Blockchain.News\", \"published\": \"2026-12-08\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x0172173323672899> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/entity/0x0cf8a52ccfaac5cb-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"Benzinga's analyst ratings page shows a Buy consensus from 31 analysts and an average price target of $331.09.\", \"url\": \"https://www.benzinga.com/quote/AMZN/analyst-ratings\", \"publisher\": \"Benzinga\"}, {\"statement\": \"MarketBeat lists an average AMZN price target of $320.73, against a share price of about $254.52.\", \"url\": \"https://www.marketbeat.com/stocks/NASDAQ/AMZN/forecast/\", \"publisher\": \"MarketBeat\"}, {\"statement\": \"StockAnalysis lists an average AMZN price target of $326.67.\", \"url\": \"https://stockanalysis.com/stocks/amzn/\", \"publisher\": \"StockAnalysis\"}, {\"statement\": \"Across 62 analysts the average rating is Strong Buy. The median target is $328, and individual targets range from $230 to $405.\", \"url\": \"https://finance.yahoo.com/research/stock-forecast/AMZN/\", \"publisher\": \"Yahoo Finance\"}, {\"statement\": \"RBC Capital maintained Outperform with a $330 target on Dec 2, 2026. Oppenheimer raised its target from $285 to $310 on Nov 20. UBS cut its target from $352 to $340 (Buy) on Nov 17. DA Davidson kept a Neutral rating with a $250 target on Oct 30.\", \"url\": \"https://www.benzinga.com/quote/AMZN/price-targets?nid=46551942\", \"publisher\": \"Benzinga\", \"published\": \"2026-12-02\"}, {\"statement\": \"Stifel initiated Amazon coverage with a Buy rating, citing AWS growth and AI exposure.\", \"url\": \"https://www.investing.com/news/analyst-ratings/amazon-stock-initiated-with-buy-rating-by-stifel-on-aws-growth-ai-exposure-93CH-5071882\", \"publisher\": \"Investing.com\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x0cf8a52ccfaac5cb> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/entity/0x44ab7e974e7c3947-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"TD Cowen analyst John Blackledge reiterated a Buy on Amazon, named it the 'Top Mega-Cap Internet Pick' for 2027, and raised his price target to $360 from $340.\", \"url\": \"https://tipranks.com/news/td-cowen-names-amazon-stock-amzn-top-mega-cap-internet-pick-for-2027-raises-price-target-to-360\", \"published\": \"2026-12-07\", \"publisher\": \"TipRanks\"}, {\"statement\": \"TD Cowen expects AWS revenue growth to accelerate to 42.6% in 2027 from an estimated 36.9% in 2026. It also expects operating margin of 16.1% in 2027, up from 13.8% in 2026.\", \"url\": \"https://tipranks.com/news/td-cowen-names-amazon-stock-amzn-top-mega-cap-internet-pick-for-2027-raises-price-target-to-360\", \"published\": \"2026-12-07\", \"publisher\": \"TipRanks\"}, {\"statement\": \"TD Cowen estimates Amazon capex of $343 billion in 2027 and $377 billion in 2028. It forecasts free cash flow losses of $94 billion and $57 billion in those years.\", \"url\": \"https://tipranks.com/news/td-cowen-names-amazon-stock-amzn-top-mega-cap-internet-pick-for-2027-raises-price-target-to-360\", \"published\": \"2026-12-07\", \"publisher\": \"TipRanks\"}, {\"statement\": \"Wall Street has a Strong Buy consensus on AMZN, with 45 Buys and 2 Holds. The average price target is $324.91, which implies about 27.3% upside.\", \"url\": \"https://tipranks.com/news/td-cowen-names-amazon-stock-amzn-top-mega-cap-internet-pick-for-2027-raises-price-target-to-360\", \"published\": \"2026-12-07\", \"publisher\": \"TipRanks\"}, {\"statement\": \"Stifel initiated coverage of Amazon with a Buy rating and a $325 price target. It called Amazon a 'Top pick' and cited accelerating AWS growth, demand visibility into 2028, and diversified AI exposure from model and chip flexibility.\", \"url\": \"https://www.investing.com/news/analyst-ratings/amazon-stock-initiated-with-buy-rating-by-stifel-on-aws-growth-ai-exposure-93CH-5071882\", \"published\": \"2026-12-07\", \"publisher\": \"Investing.com\"}, {\"statement\": \"Stifel noted a fourth-quarter re-acceleration in Amazon's stores and advertising businesses. The article puts revenue growth at about 15% year over year, to nearly $800 billion, with gross margin above 51%.\", \"url\": \"https://www.investing.com/news/analyst-ratings/amazon-stock-initiated-with-buy-rating-by-stifel-on-aws-growth-ai-exposure-93CH-5071882\", \"published\": \"2026-12-07\", \"publisher\": \"Investing.com\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x44ab7e974e7c3947> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/entity/0x47375a39e3e5071c-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"AWS Q3 2026 revenue grew 39.3% year over year, accelerating for a sixth straight quarter. Operating income was $17.8B, a 38.7% margin. Annualized run rate was $184B and backlog was $578B.\", \"url\": \"https://www.tradingkey.com/news/transcripts/262256105-tradingkey\", \"published\": \"2026-10-29\", \"publisher\": \"TradingKey\"}, {\"statement\": \"Amazon guided 2026 cash capex to about $220B, mostly for AWS. Q3 cash capex was $75.9B. 2027 capex is expected to be meaningfully higher than 2026.\", \"url\": \"https://www.tradingkey.com/news/transcripts/262256105-tradingkey\", \"published\": \"2026-10-29\", \"publisher\": \"TradingKey\"}, {\"statement\": \"Amazon guided Q4 2026 net sales to $240B\\u2013$247B and operating income to $28.5B\\u2013$33.5B. It also flagged about a 60 bp FX headwind.\", \"url\": \"https://www.tradingkey.com/news/transcripts/262256105-tradingkey\", \"published\": \"2026-10-29\", \"publisher\": \"TradingKey\"}, {\"statement\": \"Risks cited on the Q3 call: faster AI growth dilutes AWS margins because AI margins are currently below core cloud margins. Higher memory and component costs and depreciation from heavy capex could pressure profitability. Fuel and linehaul inflation is expected to rise in Q4.\", \"url\": \"https://www.tradingkey.com/news/transcripts/262256105-tradingkey\", \"published\": \"2026-10-29\", \"publisher\": \"TradingKey\"}, {\"statement\": \"Results are sensitive to FX, energy prices, tariffs, trade policy, supply volatility, customer spending and the broader economy. Amazon also expects to expense most Leo-related costs in Q4 because capitalization begins in Q1 2027.\", \"url\": \"https://www.tradingkey.com/news/transcripts/262256105-tradingkey\", \"published\": \"2026-10-29\", \"publisher\": \"TradingKey\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x47375a39e3e5071c> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/entity/0x4ffcebc90ddfe74e-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"On Feb 27, 2026 Amazon and OpenAI announced a multi-year strategic partnership. Amazon will invest $50 billion in OpenAI, starting with $15 billion and followed by $35 billion in the coming months once certain conditions are met.\", \"url\": \"https://press.aboutamazon.com/2026/2/openai-and-amazon-announce-strategic-partnership\", \"publisher\": \"Amazon US Press Center\", \"published\": \"2026-02-27\"}, {\"statement\": \"Under the OpenAI deal, AWS will be the exclusive third-party cloud distributor for OpenAI Frontier. OpenAI will use about 2 gigawatts of Trainium capacity as part of a $100 billion, 8-year expansion of its existing $38 billion AWS agreement. The two companies are also co-developing a Stateful Runtime Environment for Amazon Bedrock.\", \"url\": \"https://press.aboutamazon.com/2026/2/openai-and-amazon-announce-strategic-partnership\", \"publisher\": \"Amazon US Press Center\", \"published\": \"2026-02-27\"}, {\"statement\": \"Amazon and Anthropic expanded their partnership. Amazon is making a new $5 billion investment on top of the $8 billion it had already invested. Up to $20 billion more is possible if Anthropic meets milestones.\", \"url\": \"https://cryptobriefing.com/amazon-anthropic-extend-ai-partnership/\", \"publisher\": \"Crypto Briefing\", \"published\": \"2026-12-02\"}, {\"statement\": \"Anthropic pledged $100\\u2013110 billion of AWS spending from mid-2026 through 2036. The deal secures up to 5 gigawatts of compute for Claude, mostly on Trainium.\", \"url\": \"https://cryptobriefing.com/amazon-anthropic-extend-ai-partnership/\", \"publisher\": \"Crypto Briefing\", \"published\": \"2026-12-02\"}, {\"statement\": \"Claude became available for on-premises deployment through AWS AI Factories and Amazon Bedrock from Dec 1, 2026. Claude Managed Agents is in public preview.\", \"url\": \"https://cryptobriefing.com/amazon-anthropic-extend-ai-partnership/\", \"publisher\": \"Crypto Briefing\", \"published\": \"2026-12-02\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x4ffcebc90ddfe74e> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/entity/0x59622911f9b33a5b-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"The FTC sued Amazon in August 2026, accusing it of misleading advertisers. The search summary says 22 state attorneys general joined and that Amazon may have reaped more than $20 billion through hidden surcharges. It also says Amazon called the suit misguided. I only saw this in search-result summaries, not on the page itself.\", \"url\": \"https://www.cnbc.com/2026/08/31/amazon-ftc-lawsuit-advertisers.html\", \"publisher\": \"CNBC\", \"published\": \"2026-08-31\"}, {\"statement\": \"The FTC and 17 states filed an antitrust suit against Amazon on September 26, 2023. They allege it illegally maintains monopoly power in online retail. (Taken from the search summary, not read on the page.)\", \"url\": \"https://news.justia.com/ftc-and-17-states-file-antitrust-lawsuit-against-amazon\", \"publisher\": \"Justia News\", \"published\": \"2023-09-26\"}, {\"statement\": \"Amazon and the FTC put economists before the judge on December 4, 2026, ahead of the bench trial. The experts clashed over market definition and over the effects of the challenged pricing policies. (Taken from the search summary, not read on the page.)\", \"url\": \"https://mlex.com/mlex/antitrust/articles/2563323\", \"publisher\": \"MLex\", \"published\": \"2026-12-04\"}, {\"statement\": \"A Law360 article reports that an Amazon hearing put the economics of the FTC's antitrust suit in the spotlight. I only saw the title, not the article text.\", \"url\": \"https://www.law360.com/articles/2563144/amazon-hearing-spotlights-economics-of-ftc-s-antitrust-suit\", \"publisher\": \"Law360\"}, {\"statement\": \"The FTC antitrust case is reported to go to trial in March 2027 in the Western District of Washington. On October 9, 2026, Judge Chun denied Amazon's request to delay the trial to June 2027. As of November 2026, no court had ruled on liability. (Taken from the search summary, not read on the page.)\", \"url\": \"https://lawfold.com/ftc-tech-lawsuit-news-today/\", \"publisher\": \"Lawfold\", \"published\": \"2026-12\"}, {\"statement\": \"In September 2024, Judge Chun let the federal antitrust claims proceed. He dismissed state-law claims from New Jersey, Pennsylvania, Oklahoma and Maryland, and the other state claims went forward. California's separate state antitrust case is set for trial in January 2027. (Taken from the search summary, not read on the page.)\", \"url\": \"https://businesslawdigest.com/amazon-antitrust-lawsuit/\", \"publisher\": \"Business Law Digest\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x59622911f9b33a5b> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/entity/0x6248db9985abb1c2-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"Six Amazon executives (CEO Andy Jassy, CFO Brian Olsavsky, AWS chief Matt Garman, David Zapolsky, Doug Herrington, Shelley Reynolds) sold a combined 64,848 AMZN shares worth about $16.6 million, at an average of about $256 per share. The sales were disclosed in Form 4 filings published Nov 24, 2026.\", \"url\": \"https://www.fxleaders.com/news/2026/11/25/amzn-stock-recovers-well-after-dive-on-insider-sales-from-amazon-ceo-cfo-aws-chief/\", \"published\": \"2026-11-25\", \"publisher\": \"FX Leaders\"}, {\"statement\": \"Restricted stock units vested on Nov 21, 2026, before the sales. The article says all of the transactions were made under Rule 10b5-1 trading plans.\", \"url\": \"https://www.fxleaders.com/news/2026/11/25/amzn-stock-recovers-well-after-dive-on-insider-sales-from-amazon-ceo-cfo-aws-chief/\", \"published\": \"2026-11-25\", \"publisher\": \"FX Leaders\"}, {\"statement\": \"Jassy exchanged 50,000 units and sold 20,000 shares in nine transactions, at prices from about $251.54 to $260.03, for about $5.13 million.\", \"url\": \"https://www.fxleaders.com/news/2026/11/25/amzn-stock-recovers-well-after-dive-on-insider-sales-from-amazon-ceo-cfo-aws-chief/\", \"published\": \"2026-11-25\", \"publisher\": \"FX Leaders\"}, {\"statement\": \"Director Daniel P. Huttenlocher's Form 4 reports a sale of 783 AMZN shares on Nov 18, 2026, at $259.63 (about $203,290). He held 26,930 shares directly afterward. The sale was made under a Rule 10b5-1 plan adopted May 4, 2026. The form was signed Nov 20, 2026.\", \"url\": \"https://www.sec.gov/Archives/edgar/data/0001018724/000101872426000056/wk-form4_1795209411.xml\", \"published\": \"2026-11-20\", \"publisher\": \"SEC EDGAR\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x6248db9985abb1c2> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/entity/0x7c85dbda2231cce9-result> a prov:Entity ;
+    rdfs:label "trading_analyst_agent result" ;
+    prov:value """# AMZN Trading Strategies: Moderate Risk, Medium-Term
+
+Based on the market analysis and your preferences, I have formulated six [computed] potential trading strategy outlines for your consideration.
+
+**Prerequisite check:** The market analysis (report dated 2026-12-08) was supplied in this conversation, so I treated `market_data_analysis_output` as available. I have no state-write tool in this session, so the collection below is formatted for storage under `proposed_trading_strategies` but has not been written there.
+
+## Inputs and Assumptions
+
+| Item | Value |
+|---|---|
+| Risk attitude | Moderate |
+| Horizon | Medium-term |
+| Reference price | $256.64 [report] (MarketBeat cites $254.52 [report]) |
+| Assumed portfolio | $100,000 [computed], an illustrative default |
+| Existing AMZN position | None |
+| Maximum total AMZN exposure | 8% [computed] of portfolio, i.e. $8,000 [computed] |
+| Taxes, fees, slippage | Ignored |
+
+**Data limits that shape these strategies:**
+- There is no technical price data (no moving averages, support/resistance or volatility), so all price levels below are percentage-based approximations from the reference price and analyst targets. Verify them against a live chart.
+- Conversion terms for the convertible notes are unavailable.
+- Market cap is not given.
+- The AWS margin figures are unreconciled.
+- The legal dates come from unverified search summaries.
+- No options pricing is available, so I cannot quote premiums or credits.
+- Strategies 1 to 3 are alternative or complementary building blocks for the same equity sleeve. Do not stack them beyond the 8% [computed] cap.
+
+**Valuation context:**
+- Consensus average targets of $320.73 [report] to $331.09 [report] imply upside of about 25.0% [computed] to 29.0% [computed].
+- The Yahoo median target of $328 [report] implies about 27.8% [computed].
+- The target range of $230 [report] to $405 [report] spans about -10.4% [computed] to +57.8% [computed].
+- Targets are not forecasts. They cluster optimistically, and the dissenting view (DA Davidson Neutral at $250 [report]) sits close to the current price.
+
+---
+
+## Strategy 1: Staged Core Accumulation
+
+**description_rationale:** Build a core position in three tranches rather than all at once. The price is flat on thin volume (about 0.14x [report] of the 5-day average), so the move carries little conviction either way. The fundamental case is strong: AWS growth of 39.3% [report] YoY, a backlog of $578B [report], and a Strong Buy consensus. Capex, free cash flow and legal risks argue against buying everything at one price.
+
+**alignment_with_user_profile:** Staged entries and a defined stop suit a moderate investor. A multi-quarter hold lets the AWS and AI-backlog thesis play out.
+
+**key_market_indicators_to_watch:**
+- AWS growth holding near 39.3% [report]
+- AWS backlog growth from $578B [report]
+- Q4 results versus guidance of $240B [report] to $247B [report] in net sales and $28.5B [report] to $33.5B [report] in operating income
+- Revisions to analyst targets
+
+**potential_entry_conditions:**
+
+| Tranche | Level | Size (% of portfolio / dollars) |
+|---|---|---|
+| 1 | About $256 [computed] (now) | 1.7% [computed] / $1,700 [computed] |
+| 2 | About $240 [computed] (about -6.5% [computed]) | 1.7% [computed] / $1,700 [computed] |
+| 3 | About $225 [computed] (about -12.3% [computed]) | 1.6% [computed] / $1,600 [computed] |
+
+Tranches 2 and 3 apply only if the thesis is intact. If the price rises without pulling back, do not chase more than about 5% [computed] above the tranche 1 price.
+
+**potential_exit_conditions_or_targets:**
+- Trim a third at about $300 [computed], roughly +24.7% [computed] versus an average cost of about $240.50 [computed] if all tranches fill.
+- Trim another third at about $330 [computed], near the consensus range.
+- Hold the remainder with a trailing review.
+- Review or exit on a weekly close below about $215 [computed], roughly -10.6% [computed] from the average cost.
+- Exit if AWS growth decelerates sharply without a backlog explanation.
+
+**position_sizing:** Up to 5% [computed] of portfolio ($5,000 [computed]). If the stop is hit after all tranches fill, the portfolio loss is about 0.53% [computed]. The reward-to-risk ratio to the first target is about 2.3 [computed].
+
+**catalysts:** Q4 earnings, AWS capacity coming online, AI partner spending (Anthropic's $100-110B [report] AWS pledge, OpenAI's $100B [report] expansion), and target upgrades such as TD Cowen's $360 [report].
+
+**primary_risks_specific_to_this_strategy:**
+- Averaging down into a real fundamental break.
+- Tranches that never fill in a rising market.
+- Capex-driven free cash flow pressure.
+
+---
+
+## Strategy 2: Post-Earnings Confirmation Entry
+
+**description_rationale:** Instead of anticipating Q4, wait for the report and enter only if the numbers confirm the thesis. Guidance midpoints imply net sales of about $243.5B [computed] and operating income of about $31.0B [computed], an implied margin of about 12.7% [computed]. The main uncertainty is how much AI-related capex and AWS margin dilution offset the growth.
+
+**alignment_with_user_profile:** This avoids binary event risk, which suits a moderate investor. A confirmed trend can then be held over the medium term.
+
+**key_market_indicators_to_watch:**
+- AWS growth versus 39.3% [report]
+- AWS margin versus the reported 38.7% [report] (reconcile the figures first)
+- Full-year capex guidance versus about $220B [report] in 2026
+- Q1 guidance
+- Backlog change
+
+**potential_entry_conditions:**
+- Results at or above the guidance midpoints.
+- AWS growth stable or accelerating.
+- Capex guidance that does not outrun revenue visibility.
+- The post-report price holding above about $240 [computed] for several sessions.
+
+**potential_exit_conditions_or_targets:**
+- First target is about $300 [computed].
+- Exit on a close back below the pre-report price, or if AWS growth falls clearly below 39.3% [report] with margin compression.
+
+**position_sizing:** Up to 3% [computed] ($3,000 [computed]), entered in two halves: one on confirmation and one after the price holds.
+
+**catalysts:** Q4 print, Q1 guidance, and capex commentary.
+
+**primary_risks_specific_to_this_strategy:**
+- Paying a higher price after a gap up.
+- Whipsaw after the event.
+- Missing the best entry.
+
+---
+
+## Strategy 3: AWS Backlog Conversion Thematic (Milestone Scaling)
+
+**description_rationale:** The AWS backlog of $578B [report] and the Anthropic ($5B [report] new investment) and OpenAI ($50B [report] investment) relationships support a multi-year revenue thesis. Add exposure only as evidence shows the backlog converting to revenue at acceptable margins.
+
+**alignment_with_user_profile:** Fundamentals-driven and paced by milestones, so it fits a moderate risk appetite and a medium-term horizon.
+
+**key_market_indicators_to_watch:**
+- Backlog growth
+- AWS operating income, from $17.8B [report] in Q3
+- Reconciled AWS margin
+- Partner concentration disclosures
+
+**potential_entry_conditions:** Add 1% [computed] ($1,000 [computed]) at each of two milestones. These are consecutive quarters of AWS growth at or above the high-30s percent range [computed] and a reconciled AWS margin that stays stable.
+
+**potential_exit_conditions_or_targets:**
+- Stop adding if margins dilute materially.
+- Trim if partner commitments are reduced or delayed.
+- Reassess near the $330 [computed] to $360 [report] range.
+
+**position_sizing:** Up to 2% [computed] ($2,000 [computed]) of additions, inside the overall cap.
+
+**catalysts:** Quarterly AWS disclosures and new partner announcements.
+
+**primary_risks_specific_to_this_strategy:**
+- Dependence on a few AI partners.
+- Circularity, since Amazon invests in partners that then spend on AWS.
+- Capacity constraints.
+
+---
+
+## Strategy 4: Defined-Risk Bull Put Spread at Support
+
+**description_rationale:** Use options for income and a lower effective entry. Sell a put near $240 [computed] and buy a put near $220 [computed], with a 3-to-6-month [computed] expiry. You profit if AMZN stays above the short strike, and the maximum loss is capped. I have no options pricing, so check the credit and implied volatility before trading.
+
+**alignment_with_user_profile:** The defined risk fits a moderate profile, and the multi-month expiry fits the medium-term horizon. It suits a neutral-to-bullish view.
+
+**key_market_indicators_to_watch:** Implied volatility around earnings and legal dates, the credit received versus the $20 [computed] width, and price behavior near the short strike.
+
+**potential_entry_conditions:**
+- Open after earnings, when implied volatility typically falls.
+- Require a credit of at least about 25% [computed] of the width.
+- Confirm that the strikes sit below a level the market has respected.
+
+**potential_exit_conditions_or_targets:**
+- Close at about 50% [computed] of the maximum profit.
+- Close or roll if the price breaks below the short strike with a deteriorating thesis.
+
+**position_sizing:** One contract is a $20 [computed] width × 100 [computed] shares, so maximum loss is under $2,000 [computed] (2% [computed] of portfolio), reduced by the credit received. Do not scale up without recalculating.
+
+**catalysts:** Time decay and a stable or rising price.
+
+**primary_risks_specific_to_this_strategy:**
+- A gap down through both strikes, which produces the full capped loss.
+- Early assignment risk.
+- Assignment of 100 [computed] shares worth about $24,000 [computed] if the long put is not managed, which would be 24% [computed] of the assumed portfolio.
+
+---
+
+## Strategy 5: Legal-Event Risk Overlay
+
+**description_rationale:** Antitrust headlines are a concentrated, dated risk. A California state case is reportedly set for January 2027, the FTC trial for March 2027, and the FTC advertiser suit is pending with reportedly 22 [report] state AGs joined. These dates are unverified. This overlay manages exposure around them without abandoning the long thesis.
+
+**alignment_with_user_profile:** It limits event drawdown for a moderate investor and uses the medium-term horizon to re-enter after clarity.
+
+**key_market_indicators_to_watch:** Confirmed trial dates, court rulings, any remedy proposals (structural versus behavioral), and the price reaction to legal headlines.
+
+**potential_entry_conditions (to re-add):** After a ruling or settlement that removes the structural-breakup tail, or after the dates are verified and the price absorbs the news calmly.
+
+**potential_exit_conditions_or_targets:**
+- Before the confirmed trial window, consider trimming the position by about 50% [computed] of the Strategy 1 holding.
+- Alternatively, hold a cash reserve equal to the intended tranche 2 and 3 amounts.
+- Resume the plan after a favorable outcome.
+
+**position_sizing:** The overlay operates inside the 8% [computed] cap. Raising cash reduces exposure rather than adding any.
+
+**catalysts:** Court calendars, rulings, and settlements.
+
+**primary_risks_specific_to_this_strategy:**
+- Selling before a non-event and missing upside.
+- The dates themselves may be wrong.
+- A ruling could still surprise in either direction.
+
+---
+
+## Strategy 6: Capex and Free Cash Flow Stress Defense
+
+**description_rationale:** This is the bearish-to-neutral scenario. Capex is about $220B [report] in 2026. TD Cowen forecasts $343B [report] in 2027 and $377B [report] in 2028, with free cash flow losses of $94B [report] and $57B [report]. Financing includes $13.0B [report] of 0.75% [report] convertible notes due 2030, with unknown conversion terms, which raises dilution and leverage questions. If returns on this spending disappoint, the stock could de-rate even with strong revenue.
+
+**alignment_with_user_profile:** It protects capital for a moderate investor and encodes explicit trigger rules for the medium-term holding period.
+
+**key_market_indicators_to_watch:** Capex guidance versus AWS revenue growth, free cash flow trend, new debt or convertible issuance, convertible conversion terms once disclosed, and AWS margin.
+
+**potential_entry_conditions (to resume buying):** Only if free cash flow stabilizes and capex growth slows relative to revenue. Alternatively, buy near the low end of the analyst range, about $230 [report], roughly -10.4% [computed] from the reference price, if fundamentals are intact.
+
+**potential_exit_conditions_or_targets:**
+- Cut exposure to 2% [computed] or less if AWS margin falls below about 35% [computed] (from the reported 38.7% [report]) while capex guidance rises.
+- Cut the same way on further large financing that implies material dilution.
+
+**position_sizing:** The cap falls from 8% [computed] to 2% [computed] when triggers fire.
+
+**catalysts:** Earnings capex commentary, financing filings, and credit rating actions.
+
+**primary_risks_specific_to_this_strategy:**
+- Exiting too early while AI-driven growth keeps compounding.
+- Trigger thresholds are my own estimates and are not derived from the data.
+- The unreconciled AWS margin figures could produce a false signal.
+
+---
+
+## Cross-Strategy Notes
+
+- **Insider selling:** Six executives sold about $16.6M [report] under 10b5-1 plans, and the stock reportedly dipped and recovered. Pre-scheduled sales are weak signals, so I treat this as background only.
+- **Other risks:** Tariffs, FX, and cost inflation could affect all strategies.
+- **Suggested starting point:** Strategy 1 as the core, with Strategy 5 as an overlay and Strategy 6 as the exit discipline. Strategies 2, 3, and 4 are optional additions.
+- **Next steps to firm up levels:** Supply price history (moving averages, support/resistance), options chain data, the convertible terms, and the reconciled AWS margin.
+
+---
+
+**Important Disclaimer: For Educational and Informational Purposes Only.**
+
+The information and trading strategy outlines provided by this tool, including any analysis, commentary, or potential scenarios, are generated by an AI model and are for educational and informational purposes only. They do not constitute, and should not be interpreted as, financial advice, investment recommendations, endorsements, or offers to buy or sell any securities or other financial instruments.
+
+Google and its affiliates make no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability, or availability with respect to the information provided. Any reliance you place on such information is therefore strictly at your own risk.
+
+This is not an offer to buy or sell any security. Investment decisions should not be made based solely on the information provided here. Financial markets are subject to risks, and past performance is not indicative of future results. You should conduct your own thorough research and consult with a qualified independent financial advisor before making any investment decisions.
+
+By using this tool and reviewing these strategies, you acknowledge that you understand this disclaimer and agree that Google and its affiliates are not liable for any losses or damages arising from your use of or reliance on this information.""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x7c85dbda2231cce9> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/entity/0xd4269895e5fed864-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"Amazon filed an 8-K (Items 8.01 and 9.01) on Dec 4, 2026. It reports that Amazon completed a private, unregistered offering of $13.0 billion aggregate principal amount of 0.75% convertible senior notes due 2030 on Dec 4, 2026.\", \"url\": \"https://www.sec.gov/Archives/edgar/data/0001018724/000110465926134848/tm2631152d1_8k.htm\", \"published\": \"2026-12-04\", \"publisher\": \"SEC EDGAR\"}, {\"statement\": \"The Dec 4 8-K gives estimated net proceeds of about $12.960 billion, after initial purchasers' discounts and before offering expenses. The notes were issued under an indenture dated Dec 4, 2026 with Computershare Trust Company, N.A. as trustee.\", \"url\": \"https://www.sec.gov/Archives/edgar/data/0001018724/000110465926134848/tm2631152d1_8k.htm\", \"published\": \"2026-12-04\", \"publisher\": \"SEC EDGAR\"}, {\"statement\": \"The Dec 4 8-K exhibits are the indenture (4.1), the form of note (4.2), and press releases dated Dec 1, 2026 announcing the launch (99.1) and the pricing (99.2) of the offering. It was signed by Antonio Masone, VP and Treasurer.\", \"url\": \"https://www.sec.gov/Archives/edgar/data/0001018724/000110465926134848/tm2631152d1_8k.htm\", \"published\": \"2026-12-04\", \"publisher\": \"SEC EDGAR\"}, {\"statement\": \"The EDGAR filing list for Amazon (CIK 0001018724) shows the Dec 4, 2026 8-K (accession 0001104659-26-134848) as the most recent 8-K. The one before it was filed Oct 29, 2026 (Items 2.02, 9.01), which is the usual earnings-results item.\", \"url\": \"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001018724&type=8-K&dateb=&owner=include&count=40\", \"published\": \"2026-12-04\", \"publisher\": \"SEC EDGAR\"}, {\"statement\": \"CapEdge lists the Amazon 8-K dated Dec 4, 2026 as 'Other Events' and gives the accession number 0001104659-26-134848.\", \"url\": \"https://capedge.com/filing/1018724/0001104659-26-134848/8-K\", \"published\": \"2026-12-04\", \"publisher\": \"CapEdge\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xd4269895e5fed864> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/entity/0xe4552a711e4fbe0f-result> a prov:Entity ;
+    rdfs:label "execution_analyst_agent result" ;
+    prov:value """# AMZN Execution Plan: Moderate Risk, Medium-Term
+
+> **Important Disclaimer: For Educational and Informational Purposes Only.**
+> The information and trading strategy outlines provided by this tool, including any analysis, commentary, or potential scenarios, are generated by an AI model and are for educational and informational purposes only. They do not constitute, and should not be interpreted as, financial advice, investment recommendations, endorsements, or offers to buy or sell any securities or other financial instruments.
+> Google and its affiliates make no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability, or availability with respect to the information provided. Any reliance you place on such information is therefore strictly at your own risk.
+> This is not an offer to buy or sell any security. Investment decisions should not be made based solely on the information provided here. Financial markets are subject to risks, and past performance is not indicative of future results. You should conduct your own thorough research and consult with a qualified independent financial advisor before making any investment decisions.
+> By using this tool and reviewing these strategies, you acknowledge that you understand this disclaimer and agree that Google and its affiliates are not liable for any losses or damages arising from your use of or reliance on this information.
+
+---
+
+## 0. Inputs, Default Assumptions and Data Gaps
+
+**Market inputs (report dated 2026-12-08):**
+- AMZN is about $256.64 [report] on volume about 0.14x [report] of its 5-day average. MarketBeat cites about $254.52 [report], a gap of $2.12 [computed].
+- Q4 guidance: net sales $240B-$247B [report] (midpoint $243.5B [computed]) and operating income $28.5B-$33.5B [report] (midpoint $31.0B [computed]).
+- Legal dates (FTC trial March 2027, California case January 2027) are unverified.
+- There is no technical price data and no options pricing. Every level below is therefore the strategy's own approximate level, not a chart-validated one. Options credits in particular must be checked live.
+
+**Default assumptions (you stated none):**
+| Item | Assumption |
+|---|---|
+| Broker | Generic US retail broker, options approved for defined-risk spreads |
+| Order preference | Limit orders; market orders only for emergencies |
+| Share units | Whole shares (no fractional) |
+| Stock commission | $0 [computed] |
+| Options commission | $0.65 [computed] per contract per leg |
+| Taxes | None considered |
+| Portfolio | $100,000 [report], no existing AMZN, cap 8% [report] / $8,000 [report] |
+| Review cadence | Weekly, plus event-driven checks |
+
+**Portfolio-level conflict to resolve first:** Strategies 1-3 have stated maximums of 5% [report], 3% [report] and 2% [report], which sum to 10% [computed] against an 8% [report] cap. Use this priority rule:
+1. Strategy 1 gets up to 5% [report].
+2. Strategies 2 and 3 share the remaining 3% [computed] ($3,000 [computed]).
+3. Strategy 2's two halves are $1,500 [computed] each, so Strategy 3's 2 × $1,000 [report] only fits if Strategy 2 is skipped or reduced.
+4. Strategy 4's max loss should count toward risk budgeting, but it is not share exposure, so track it separately (see §4).
+
+---
+
+## I. Execution Philosophy
+
+- **Moderate risk** means patient limit-order entries, a hard cap on total exposure, and no adding to losers beyond the planned ladder.
+- **Medium-term** (weeks to months) means weekly-close decisions rather than intraday ones. Intraday wicks should not trigger exits.
+- **No stated preferences** means cost is dominated by bid-ask spread and slippage, not commissions. Thin volume (0.14x [report]) argues against market orders and against trusting today's print as a fair-value anchor.
+- **Core design:** Strategy 1 is the core, Strategy 5 is the event overlay, and Strategy 6 is the exit discipline. Strategies 2, 3 and 4 are optional and only used if the cap and your conviction allow.
+
+---
+
+## II. Strategy 1: Staged Core Accumulation (Core)
+
+### Tranche schedule
+| Tranche | Target | Budget | Whole shares | Cost | Order |
+|---|---|---|---|---|---|
+| T1 | about $256 [report] | $1,700 [report] | 6 [computed] | $1,536 [computed] | Day or GTC limit at $256 [report], placed after the first 15 minutes [computed] of the session |
+| T2 | about $240 [report] | $1,700 [report] | 7 [computed] | $1,680 [computed] | GTC limit at $240 [report] |
+| T3 | about $225 [report] | $1,600 [report] | 7 [computed] | $1,575 [computed] | GTC limit at $225 [report] |
+
+- **Total if all fill:** 20 shares [computed], $4,791 [computed] cost, average $239.55 [computed]. This is 4.8% [computed] of the portfolio, within the 5% [report] allocation. Rounding leaves about $209 [computed] unused.
+- **T1 note:** $256 [report] is $0.64 [computed] below the $256.64 [report] reference, so it may not fill immediately. That is acceptable. Do not convert to a market order on a thin-volume day.
+- **Chase limit:** Do not pay above $268.80 [computed] (5% [report] over $256 [report]). If price runs past it, leave T1 unfilled and let T2 and T3 work.
+- **Timing:** Avoid the opening and closing auctions and the first 15 minutes [computed] of the session, when spreads are widest. Prefer mid-session liquidity.
+- **Scheduling:** T2 and T3 can rest as GTC orders. Re-confirm them at each weekly review, and set a calendar reminder to cancel and reassess any unfilled tranche after a period you choose (suggested 8 weeks [computed]), so stale orders do not fill under a changed thesis.
+
+### Earnings handling
+Q4 report date is not provided, so verify it. Keeping T1 through earnings is acceptable because it is small: a 10% [computed] adverse gap on T1's $1,536 [computed] costs about $153.60 [computed]. Resting T2 and T3 orders can fill on a gap-down at the open at or below your limit, which is favorable on price but may land before you can reassess. If you want to avoid that, cancel them the session before earnings and re-enter them afterward.
+
+### Stop handling
+- The rule is a **weekly close below about $215** [report], so a review or exit decision, not a resting stop order. A resting stop would trigger on intraday wicks and contradict the rule.
+- **Protocol:** Check Friday's close. If it is below $215 [report], exit or reassess on the next session with a marketable limit (a few cents through the bid) during mid-session.
+- **Optional catastrophic stop:** A wide GTC stop-limit around $193.50 [computed] (10% [computed] below $215 [report]) protects against a gap while you are away. Choose the level yourself.
+- **Loss if the rule triggers at $215 [report]:**
+  - Only T1 filled: (256 − 215) × 6 = $246 [computed].
+  - All tranches filled: $4,791 [computed] − $4,300 [computed] = $491 [computed], or 0.49% [computed] of the portfolio.
+  - Gap stress (exit at $200 [computed], hypothetical): $4,791 [computed] − $4,000 [computed] = $791 [computed].
+
+### Profit-taking
+- **Trim 1:** Sell a third at about $300 [report], which is 7 shares [computed] on a full fill. Use a GTC limit sell, placed only after the shares are held. Proceeds are $2,100 [computed].
+- **Trim 2:** Sell another third at about $330 [report], 7 shares [computed] for $2,310 [computed].
+- **Remainder:** 6 shares [computed]. Apply the $215 [report] weekly-close rule, or tighten it to breakeven (about $239.55 [computed]) once Trim 1 fills, if you prefer to lock in the gain (more conservative, but more whipsaw risk).
+- **Partial fills:** If only T1 is held (6 shares [computed]), a third is 2 shares [computed], so trim in whole shares and keep the ladder proportional.
+
+---
+
+## III. Strategy 2: Post-Earnings Confirmation Entry (Optional)
+
+- **Gates (all required):**
+  - Results at or above guidance midpoints: sales $243.5B [computed], operating income $31.0B [computed].
+  - AWS growth stable.
+  - Price holds above about $240 [report] for several sessions. I suggest 3 [computed] consecutive closes.
+- **Execution:** Two halves of $1,500 [computed] each. Place the first half as a limit order on the session after the third confirming close. Place the second half either on a pullback toward the first fill or after a further confirmation you define in advance, so the halves are meaningfully different.
+- **Target:** About $300 [report], with a limit sell for the position at or near that level.
+- **Stop:** A close below $240 [report] invalidates the "price holds" condition, so exit on the next session.
+- **Cap interaction:** If Strategy 1 is fully filled (4.8% [computed]), only $3,000 [computed] remains for Strategy 2 and 3 combined. Full Strategy 2 uses all of it.
+- **Overlap:** If T1 and Strategy 2 both trigger near $256 [report], you are doubling up on one thesis. Treat them as one position with one stop.
+
+---
+
+## IV. Strategy 4: Bull Put Spread (Optional)
+
+**Structure:** Sell the put near $240 [report], buy the put near $220 [report], 3-6 months [report] to expiry, opened after earnings. Width is $20 [report].
+
+| Metric | Per contract |
+|---|---|
+| Max gross risk (width × 100) | $2,000 [report] |
+| Minimum credit (25% [report] of width) | $5.00 [computed] = $500 [computed] |
+| Max loss at minimum credit | $1,500 [computed] (1.5% [computed] of portfolio) |
+| Breakeven at minimum credit | $235 [computed] |
+| Close target (50% [report] of max profit) | Buy back at $2.50 [computed], profit $250 [computed] |
+| Commission, open and close (4 legs) | $2.60 [computed] |
+
+**Execution:**
+- Enter as a single multi-leg order at a net credit limit, never leg by leg. Start near the mid price and concede in small steps (for example $0.05 [computed]) every few minutes, but never accept less than $5.00 [computed].
+- Trade mid-session, not near the open or close, and not on the earnings day itself.
+- Because no options pricing exists today, the minimum-credit rule is a live gate. If the market will not pay $5.00 [computed], do not open the spread. Options pricing for this structure is unknown until you see a live chain.
+- After opening, place a GTC limit order to buy the spread back at $2.50 [computed].
+
+**Risks and controls:**
+- **Assignment:** Early assignment on the short put would put 100 shares [computed] at $240 [report], a $24,000 [computed] notional (24% [computed] of the portfolio), far above the 8% [report] cap. The long $220 [report] put limits the loss, but the stock position can appear overnight. Close or roll the spread well before expiry (suggested at 21 days [computed] to expiry) and when the short put is in the money.
+- **Correlation with T2:** The short strike ($240 [report]) equals T2's price, so both lose together if AMZN falls. Size Strategy 4 as if it were additional exposure.
+- **Skew of payoff:** At the minimum credit, max profit is $500 [computed] against max loss $1,500 [computed], a 1:3 [computed] ratio. This needs a high win rate to pay off, so it suits only a moderately bullish view.
+- **Limit:** One contract only, given the 1.5% [computed] max loss on a $100,000 [report] portfolio.
+
+---
+
+## V. Strategy 3: AWS Backlog Conversion (Optional, Event-Driven)
+
+- **Trigger 1:** Consecutive quarters of AWS growth in the high-30s percent [report] range.
+- **Trigger 2:** Stable reconciled AWS margin.
+- **Action:** Add $1,000 [report] at each milestone, up to $2,000 [report], using a limit order the session after the report and a confirmation close (not the earnings-day spike).
+- **Cap check:** Only add if total AMZN exposure stays at or below $8,000 [report] after the add. If Strategy 1 is full ($4,791 [computed]) and Strategy 2 is not used, $3,209 [computed] remains, so both $1,000 [report] adds fit.
+- **Exit:** Share Strategy 1's trims and its $215 [report] review rule, plus Strategy 6.
+
+---
+
+## VI. Strategy 5: Legal-Event Overlay
+
+- **Dates:** California case January 2027 and FTC trial March 2027 are both unverified. Confirm them against court dockets before acting.
+- **Option A, trim:** Sell about 50% [report] of the Strategy 1 holding (10 shares [computed] on a full fill) with limit orders over 2-3 sessions [computed] before a confirmed window. This reduces exposure by about $2,400 [computed] at the average cost. Re-buy only if your own re-entry rule triggers.
+- **Option B, cash reserve:** Keep T2 and T3 as unfilled cash ($3,300 [computed] combined) so the legal risk is bought only at lower prices.
+- **Which to pick:** With a moderate profile, use Option B for a window that arrives before T1 fills (nothing to trim), and Option A once the position is built. The January 2027 date may fall before most tranches fill, so Option B is likely the practical choice first.
+- **Cost:** Trimming and re-buying crosses the spread twice and may realize gains earlier than planned. Tax effects are ignored by assumption.
+
+---
+
+## VII. Strategy 6: Capex and FCF Stress Defense (Exit Discipline)
+
+- **Triggers:** AWS margin below about 35% [report] while capex guidance rises, or a large dilutive financing.
+- **Action:** Cut the cap from 8% [report] to 2% [report] or less ($2,000 [computed]).
+- **Example:** On a full Strategy 1 position ($4,791 [computed]), that means selling about $2,791 [computed] (about 58% [computed]), around 12 shares [computed] depending on price.
+- **Execution:** Use limit orders over 1-3 sessions, working near the bid-ask midpoint to the bid. Escalate to a marketable limit if the stock is gapping down. Stop adding (cancel resting T2/T3 and any Strategy 3 adds) immediately on a trigger.
+- **Order of precedence:** Strategy 6 overrides every add rule. When Strategy 6 and the $215 [report] rule both fire, take the larger reduction.
+
+---
+
+## VIII. Monitoring, Calendar and KPIs
+
+| When | Action |
+|---|---|
+| Now | Place T1 limit. Place T2 and T3 GTC limits. Verify legal dates and the Q4 report date. |
+| Weekly (Friday close) | Check the $215 [report] rule, the fill status and open orders |
+| Before earnings | Decide on resting T2/T3 orders. No new options. |
+| After earnings | Evaluate the Strategy 2 gates, Strategy 3 milestones, Strategy 4 credit and Strategy 6 triggers |
+| Before legal windows | Apply Strategy 5 |
+| On fills | Place trim orders for held shares |
+
+**KPIs:** AWS growth rate, AWS margin, capex guidance, Q4 sales and operating income versus $243.5B [computed] and $31.0B [computed] midpoints, average cost versus price, total exposure versus $8,000 [report], and volume relative to normal (0.14x [report] today).
+
+---
+
+## IX. Cost Implications
+
+- **Commissions:** None for stock by assumption. Options cost about $2.60 [computed] per spread round trip.
+- **Spread and slippage:** The main cost. Thin volume (0.14x [report]) widens spreads, so use limits and avoid the open and close.
+- **Position size:** These sizes are small relative to AMZN liquidity, so market impact should be negligible, but fills at stale quotes are the practical risk.
+- **Opportunity cost:** Resting limits may never fill if AMZN rallies. The 5% [report] chase cap deliberately accepts this.
+- **Churn:** Strategy 5 trims and re-buys add spread costs and may realize gains earlier.
+
+---
+
+## X. Recommended Starting Configuration
+
+1. Run Strategy 1 as the core with its three limit tranches and the $215 [report] weekly-close review.
+2. Add Strategy 5 (Option B first) and Strategy 6 as discipline.
+3. Treat Strategies 2, 3 and 4 as optional, enabling them only after Q4 results and within the shared cap. Skip Strategy 4 unless a live chain pays at least $5.00 [computed].
+4. Keep all numbers above as starting points to be re-validated against live prices, a real technical chart and verified event dates before any order is placed.""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xe4552a711e4fbe0f> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/entity/0xf1e34782fcc02db8-result> a prov:Entity ;
+    rdfs:label "data_analyst_agent result" ;
+    prov:value """I can't produce the AMZN market analysis report because the search tool failed. I sent eight parallel google_search queries (news and stock performance, SEC 8-K and Form 4 filings, analyst ratings, AWS and re:Invent, regulatory and legal risks, holiday sales, AI capex and partnerships). Every one returned "Error: No such tool available: google_search".
+
+Your instructions say to base the report only on collected search results. I collected none, so I have no current data on AMZN's SEC filings, news, stock moves, analyst views, risks or opportunities. I haven't filled the gap with remembered or invented figures, because that would break the source-exclusivity rule and could mislead you.
+
+Next steps: once google_search works in this environment, I can rerun the searches with the defaults (7-day freshness window, 10 target sources) and write the full report. If the error persists, the tool may not be registered for this session.""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xf1e34782fcc02db8> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/entity/0xf240dd1d61b4470e-result> a prov:Entity ;
+    rdfs:label "data_analyst_agent result" ;
+    prov:value """**Market Analysis Report for: AMZN (Amazon.com, Inc.)**
+
+**Report Date:** 2026-12-08
+**Information Freshness Target:** Data primarily from the last 7 days (2026-12-01 to 2026-12-08). Older items are labeled with their dates.
+**Number of Unique Primary Sources Consulted:** 22 [computed]. This is above the target of 10. The search tool was available on this retry. Several items come from search-result summaries and not from full page reads, and they are flagged below.
+
+**1. Executive Summary**
+* Amazon completed a $13.0B [tool] private offering of 0.75% [tool] convertible senior notes due 2030. The 8-K was filed Dec 4, 2026. Estimated net proceeds were about $12.96B [tool].
+* Analyst sentiment is strongly positive. TD Cowen raised its target to $360 [tool] from $340 [tool] and named Amazon its top mega-cap internet pick for 2027. Stifel initiated at Buy with a $325 [tool] target. Consensus targets in the sources range from $320.73 [tool] to $331.09 [tool].
+* AWS is the main growth driver. Q3 2026 AWS revenue grew 39.3% [tool] year over year, with a backlog of $578B [tool]. AI partnerships expanded with OpenAI and Anthropic.
+* Spending is very heavy. Amazon guided 2026 cash capex to about $220B [tool], and TD Cowen forecasts free cash flow losses in 2027 and 2028.
+* The FTC antitrust trial is set for March 2027, and a separate FTC advertiser suit is pending. Both remain unresolved. The stock was about $256.64 [tool] on low volume.
+
+**2. Recent SEC Filings & Regulatory Information**
+* **8-K filed Dec 4, 2026 (Items 8.01, 9.01):**
+  * The notes are $13.0B [tool] of 0.75% [tool] convertible senior notes due 2030, issued in a private, unregistered offering.
+  * Estimated net proceeds are about $12.960B [tool], after initial purchasers' discounts and before offering expenses.
+  * The indenture is dated Dec 4, 2026, with Computershare Trust Company, N.A. as trustee.
+  * The exhibits are the indenture, the form of note, and the launch and pricing press releases dated Dec 1, 2026. Antonio Masone, VP and Treasurer, signed it.
+  * It is the most recent 8-K on EDGAR. The one before it was filed Oct 29, 2026 (Items 2.02, 9.01, the earnings item).
+* **Form 4 insider activity (slightly older than the 7-day window):**
+  * Six executives disclosed sales in Form 4s published Nov 24, 2026. They were CEO Andy Jassy, CFO Brian Olsavsky, AWS chief Matt Garman, David Zapolsky, Doug Herrington and Shelley Reynolds. The sales totaled 64,848 [tool] shares, worth about $16.6M [tool], at an average of about $256 [tool] per share.
+  * RSUs vested Nov 21, 2026, and the article says all sales were under Rule 10b5-1 plans. Jassy exchanged 50,000 [tool] units and sold 20,000 [tool] shares for about $5.13M [tool].
+  * Director Huttenlocher sold 783 [tool] shares on Nov 18 at $259.63 [tool] (about $203,290 [tool]). He held 26,930 [tool] shares afterward. His 10b5-1 plan was adopted May 4, 2026.
+* No 10-Q or 10-K was found within the window.
+
+**3. Recent News, Stock Performance Context & Market Sentiment**
+* **Significant News:**
+  * **Anthropic (reported Dec 2):** Amazon is making a new $5B [tool] investment on top of $8B [tool] already invested, with up to $20B [tool] more tied to milestones. Anthropic pledged $100–110B [tool] of AWS spending from mid-2026 through 2036. The deal secures up to 5 GW [tool] of compute, mostly on Trainium. Claude became available on-premises through AWS AI Factories and Bedrock from Dec 1. The source is Crypto Briefing, a lower-tier outlet, and I did not corroborate it.
+  * **OpenAI (older, Feb 27, 2026):** Amazon will invest $50B [tool] in OpenAI, starting with $15B [tool] and followed by $35B [tool] once conditions are met. AWS becomes the exclusive third-party cloud distributor for OpenAI Frontier. OpenAI will use about 2 GW [tool] of Trainium capacity under a $100B [tool], 8-year expansion of its existing $38B [tool] AWS agreement.
+  * **Q3 2026 results (Oct 29, older):**
+    * AWS revenue grew 39.3% [tool] year over year, accelerating for a sixth straight quarter.
+    * AWS operating income was $17.8B [tool], a 38.7% [tool] margin. The annualized run rate was $184B [tool].
+    * Q3 cash capex was $75.9B [tool].
+    * Q4 guidance is net sales of $240B–$247B [tool] and operating income of $28.5B–$33.5B [tool], with about a 60 bp [tool] FX headwind.
+  * **Stifel (Dec 7):** It cited a Q4 re-acceleration in stores and advertising. The article puts revenue growth at about 15% [tool] to nearly $800B [tool], with gross margin above 51% [tool]. The source wording is ambiguous on the period that revenue figure covers.
+* **Stock Performance Context:**
+  * AMZN traded around $256.64 [tool], roughly flat on the session, with volume about 0.14x [tool] of its 5-day average. That is a low-volume regime.
+  * MarketBeat cites a share price of about $254.52 [tool].
+  * A Nov 25 article described a recovery after a dive on the insider-sales news. I have no price detail on the dive.
+* **Market Sentiment:** Bullish. Analysts are raising or initiating at Buy, consensus is Strong Buy, and AI and AWS demand visibility is the main theme. The light trading volume suggests no strong conviction move yet.
+
+**4. Recent Analyst Commentary & Outlook**
+* **TD Cowen (Dec 7):**
+  * John Blackledge reiterated Buy and raised his target to $360 [tool] from $340 [tool].
+  * He expects AWS growth of 42.6% [tool] in 2027, up from 36.9% [tool] estimated for 2026. He expects AWS operating margin of 16.1% [tool] in 2027, up from 13.8% [tool]. These margin figures are as reported and differ from the Q3 AWS margin of 38.7% [tool] cited above. I could not reconcile them from the data.
+  * He estimates capex of $343B [tool] in 2027 and $377B [tool] in 2028. He forecasts free cash flow losses of $94B [tool] and $57B [tool] in those years.
+* **Stifel (Dec 7):** Initiated at Buy with a $325 [tool] target and called Amazon a "Top pick". It cited accelerating AWS growth, demand visibility into 2028, and diversified AI exposure through model and chip flexibility.
+* **Other recent actions:**
+  * RBC maintained Outperform with a $330 [tool] target on Dec 2.
+  * Oppenheimer raised its target to $310 [tool] from $285 [tool] on Nov 20.
+  * UBS cut its target to $340 [tool] from $352 [tool] (Buy) on Nov 17.
+  * DA Davidson kept Neutral with a $250 [tool] target on Oct 30.
+* **Consensus (aggregators differ):**
+  * TipRanks: Strong Buy, with 45 [tool] Buys and 2 [tool] Holds. The average target is $324.91 [tool], about 27.3% [tool] upside.
+  * Benzinga: Buy, 31 [tool] analysts, average target $331.09 [tool].
+  * MarketBeat: average target $320.73 [tool].
+  * StockAnalysis: average target $326.67 [tool].
+  * Yahoo Finance: Strong Buy across 62 [tool] analysts, median target $328 [tool], range $230–$405 [tool].
+
+**5. Key Risks & Opportunities**
+* **Identified Risks:**
+  * **Capex and free cash flow:** Heavy spending, with 2026 capex of about $220B [tool], 2027 expected to be meaningfully higher, and TD Cowen's projected free cash flow losses.
+  * **AWS margins:** Faster AI growth dilutes AWS margins because AI margins are currently below core cloud margins. Higher memory and component costs and depreciation could also pressure profitability.
+  * **Costs and macro:** Fuel and linehaul inflation is expected to rise in Q4. Results are sensitive to FX, energy prices, tariffs, trade policy, supply volatility and customer spending. Most Leo-related costs will be expensed in Q4 because capitalization begins in Q1 2027.
+  * **Antitrust:** The FTC antitrust case is reported to go to trial in March 2027 in the Western District of Washington. The judge denied Amazon's request on Oct 9, 2026 to delay it to June 2027. Experts clashed over market definition on Dec 4. California's separate state case is reportedly set for trial in January 2027. These details come from search summaries and were not verified on the pages.
+  * **FTC advertiser suit:** An August 2026 FTC suit alleges Amazon misled advertisers, and 22 [tool] state attorneys general reportedly joined. The summary says Amazon may have reaped more than $20B [tool] through hidden surcharges. Amazon called the suit misguided. I saw this only in a search summary.
+  * **Dilution and leverage:** The new convertible notes add debt and potential dilution. The data do not give the conversion terms.
+  * **Insider selling:** The sales were under 10b5-1 plans, but they drew a negative market reaction.
+* **Identified Opportunities:**
+  * AWS acceleration and a $578B [tool] backlog.
+  * Large committed AI demand from Anthropic ($100–110B [tool] pledged) and OpenAI ($100B [tool] expansion), plus Trainium adoption.
+  * A reported Q4 re-acceleration in stores and advertising.
+  * Broad analyst support, with consensus targets roughly 25–30% above the current price.
+  * Low-cost financing: the 0.75% [tool] coupon on the new convertible notes.
+
+**6. Key Reference Articles (22 sources)**
+Author names were not provided in any search result.
+
+1. **Title:** TD Cowen Names Amazon Top Mega-Cap Internet Pick for 2027, Raises PT to $360 | **URL:** https://tipranks.com/news/td-cowen-names-amazon-stock-amzn-top-mega-cap-internet-pick-for-2027-raises-price-target-to-360 | **Source:** TipRanks | **Date:** 2026-12-07 | **Relevance:** It has the latest target change, AWS and capex forecasts, and the consensus data.
+2. **Title:** Amazon stock initiated with Buy rating by Stifel on AWS growth, AI exposure | **URL:** https://www.investing.com/news/analyst-ratings/amazon-stock-initiated-with-buy-rating-by-stifel-on-aws-growth-ai-exposure-93CH-5071882 | **Source:** Investing.com | **Date:** 2026-12-07 | **Relevance:** It gives the new Buy initiation and the growth thesis.
+3. **Title:** Amazon 8-K (Dec 4, 2026) | **URL:** https://www.sec.gov/Archives/edgar/data/0001018724/000110465926134848/tm2631152d1_8k.htm | **Source:** SEC EDGAR | **Date:** 2026-12-04 | **Relevance:** It is the primary document for the $13B convertible notes.
+4. **Title:** EDGAR 8-K filing list for Amazon | **URL:** https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001018724&type=8-K&dateb=&owner=include&count=40 | **Source:** SEC EDGAR | **Date:** 2026-12-04 | **Relevance:** It confirms the filing sequence.
+5. **Title:** Amazon 8-K, Other Events | **URL:** https://capedge.com/filing/1018724/0001104659-26-134848/8-K | **Source:** CapEdge | **Date:** 2026-12-04 | **Relevance:** It corroborates the 8-K accession number.
+6. **Title:** AMZN analyst ratings | **URL:** https://www.benzinga.com/quote/AMZN/analyst-ratings | **Source:** Benzinga | **Date:** undated | **Relevance:** It gives a consensus rating and average target.
+7. **Title:** AMZN forecast | **URL:** https://www.marketbeat.com/stocks/NASDAQ/AMZN/forecast/ | **Source:** MarketBeat | **Date:** undated | **Relevance:** It gives an average target and a share price reference.
+8. **Title:** AMZN stock page | **URL:** https://stockanalysis.com/stocks/amzn/ | **Source:** StockAnalysis | **Date:** undated | **Relevance:** It gives another average target.
+9. **Title:** AMZN stock forecast | **URL:** https://finance.yahoo.com/research/stock-forecast/AMZN/ | **Source:** Yahoo Finance | **Date:** undated | **Relevance:** It gives the median target and range across 62 analysts.
+10. **Title:** AMZN price targets | **URL:** https://www.benzinga.com/quote/AMZN/price-targets?nid=46551942 | **Source:** Benzinga | **Date:** 2026-12-02 | **Relevance:** It lists the recent RBC, Oppenheimer, UBS and DA Davidson actions.
+11. **Title:** AMZN stock recovers after dive on insider sales from Amazon CEO, CFO, AWS chief | **URL:** https://www.fxleaders.com/news/2026/11/25/amzn-stock-recovers-well-after-dive-on-insider-sales-from-amazon-ceo-cfo-aws-chief/ | **Source:** FX Leaders | **Date:** 2026-11-25 | **Relevance:** It covers the executive Form 4 sales.
+12. **Title:** Form 4, Daniel P. Huttenlocher | **URL:** https://www.sec.gov/Archives/edgar/data/0001018724/000101872426000056/wk-form4_1795209411.xml | **Source:** SEC EDGAR | **Date:** 2026-11-20 | **Relevance:** It is the primary document for the director's sale.
+13. **Title:** Amazon Q3 2026 earnings call transcript | **URL:** https://www.tradingkey.com/news/transcripts/262256105-tradingkey | **Source:** TradingKey | **Date:** 2026-10-29 | **Relevance:** It has AWS results, capex, guidance and risks.
+14. **Title:** Amazon FTC lawsuit (advertisers) | **URL:** https://www.cnbc.com/2026/08/31/amazon-ftc-lawsuit-advertisers.html | **Source:** CNBC | **Date:** 2026-08-31 | **Relevance:** It covers the advertiser suit. I saw only the summary.
+15. **Title:** FTC and 17 States File Antitrust Lawsuit Against Amazon | **URL:** https://news.justia.com/ftc-and-17-states-file-antitrust-lawsuit-against-amazon | **Source:** Justia News | **Date:** 2023-09-26 | **Relevance:** It gives the background on the antitrust case. It is old and I saw only the summary.
+16. **Title:** MLex antitrust article | **URL:** https://mlex.com/mlex/antitrust/articles/2563323 | **Source:** MLex | **Date:** 2026-12-04 | **Relevance:** It covers the expert clash ahead of trial. I saw only the summary.
+17. **Title:** Amazon hearing spotlights economics of FTC's antitrust suit | **URL:** https://www.law360.com/articles/2563144/amazon-hearing-spotlights-economics-of-ftc-s-antitrust-suit | **Source:** Law360 | **Date:** undated | **Relevance:** It corroborates the hearing. I saw only the title.
+18. **Title:** FTC tech lawsuit news | **URL:** https://lawfold.com/ftc-tech-lawsuit-news-today/ | **Source:** Lawfold | **Date:** 2026-12 | **Relevance:** It gives the trial timing. I saw only the summary.
+19. **Title:** Amazon antitrust lawsuit | **URL:** https://businesslawdigest.com/amazon-antitrust-lawsuit/ | **Source:** Business Law Digest | **Date:** undated | **Relevance:** It gives case history and the California trial date. I saw only the summary.
+20. **Title:** Price prediction: AMZN, TD Cowen lifts to $360 | **URL:** https://blockchain.news/news/20261208-price-prediction-target-amzn-td-cowen-lifts-to-360-as | **Source:** Blockchain.News | **Date:** 2026-12-08 | **Relevance:** It gives the latest price and volume context.
+21. **Title:** OpenAI and Amazon announce strategic partnership | **URL:** https://press.aboutamazon.com/2026/2/openai-and-amazon-announce-strategic-partnership | **Source:** Amazon US Press Center | **Date:** 2026-02-27 | **Relevance:** It is the company release on the OpenAI deal. It is older but material.
+22. **Title:** Amazon, Anthropic extend AI partnership | **URL:** https://cryptobriefing.com/amazon-anthropic-extend-ai-partnership/ | **Source:** Crypto Briefing | **Date:** 2026-12-02 | **Relevance:** It covers the expanded Anthropic investment and compute commitment.
+
+**Caveats:**
+* Several legal items come from search summaries and not from full pages.
+* The aggregator pages have no publication dates.
+* No data on conversion price, market capitalization, or exact price moves around the 8-K was found, so none is stated.""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xf240dd1d61b4470e> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/entity/0xf3e388accc32b422-result> a prov:Entity ;
+    rdfs:label "risk_analyst_agent result" ;
+    prov:value """# AMZN Plan Risk Analysis: Moderate Risk Attitude, Medium-Term Horizon
+
+> **Important Disclaimer: For Educational and Informational Purposes Only.**
+> The information and trading strategy outlines provided by this tool, including any analysis, commentary, or potential scenarios, are generated by an AI model and are for educational and informational purposes only. They do not constitute, and should not be interpreted as, financial advice, investment recommendations, endorsements, or offers to buy or sell any securities or other financial instruments.
+> Google and its affiliates make no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability, or availability with respect to the information provided. Any reliance you place on such information is therefore strictly at your own risk.
+> This is not an offer to buy or sell any security. Investment decisions should not be made based solely on the information provided here. Financial markets are subject to risks, and past performance is not indicative of future results. You should conduct your own thorough research and consult with a qualified independent financial advisor before making any investment decisions.
+> By using this tool and reviewing these strategies, you acknowledge that you understand this disclaimer and agree that Google and its affiliates are not liable for any losses or damages arising from your use of or reliance on this information.
+
+**Source tags used below:** [report] = stated in the market data report or the strategy/execution plan you supplied. [computed] = my own arithmetic. No tool outputs were used; all inputs are as provided and mostly unverified.
+
+---
+
+## Executive Summary of Risks
+
+**Overall assessment: Medium on dollar risk, Medium-High on process and data risk until the fixes below are made.**
+
+The sizing is consistent with a moderate profile. The core position (Strategy 1, full fill 20 shares [report], cost $4,791 [report], 4.8% [report] of a $100,000 [report] portfolio) loses $491 [report] (0.49% [report]) if it is exited at the $215 [report] review level. The plan's weak points are internal consistency and inputs, not loss size.
+
+**Most critical risks**
+
+1. **The plan breaches its own cap.** Maximums for Strategies 1-3 sum to 10% [report] against an 8% [report] cap. The stated priority rule does not fully resolve this (see Misalignments).
+2. **Clustered levels around $240 [report].** Tranche 2, the Strategy 2 exit, and the Strategy 4 short put all sit at that price. At that level the plan buys, sells and rolls at once.
+3. **Event stacking.** The Q4 earnings date is not provided [report]. The legal dates are unverified [report]. Earnings, the California case (reportedly January 2027) and the FTC trial (reportedly March 2027) are expected to cluster in one quarter. Together they can trigger whipsaw trims and cancellations.
+4. **Key data is unreconciled or unverified.** The AWS margin (38.7% [report] reported vs TD Cowen's 13.8% [report] for 2026 and 16.1% [report] for 2027), the Anthropic pledge (single lower-tier source), the legal dates, and the convertible terms are all in question. The Strategy 6 trigger depends on the margin figure.
+5. **Partner circularity and AI-capex dependence.** Backlog and growth lean on a few AI counterparties that Amazon also funds.
+6. **Options untested.** There is no options pricing, so Strategy 4's minimum credit gate (about $5.00 [report]) may never be met, or may be relaxed under pressure.
+
+**Alignment snapshot**
+
+| Dimension | Verdict |
+|---|---|
+| Moderate risk attitude | Aligned on loss size; misaligned on clustering and optional options layers |
+| Medium-term horizon | Mostly aligned; weekly review conflicts with daily-close rules |
+| Concentration | Elevated: single stock, one thematic driver |
+
+---
+
+## Market Risks
+
+### Identification and assessment
+
+**Directional and valuation risk.** The price is about $256.64 [report] (MarketBeat cites about $254.52 [report], a gap of 0.8% [computed]) on volume only about 0.14x [report] of the 5-day average. A low-volume quote is a weak anchor for tranche prices.
+- Consensus is "Strong Buy" with average targets of $320.73 [report] to $331.09 [report]. That implies upside of 25.0% [computed] to 29.0% [computed].
+- Targets are dispersed. The Yahoo range runs $230 [report] to $405 [report], which is -10.4% [computed] to +57.8% [computed] from the current price. DA Davidson's Neutral at $250 [report] sits 2.6% [computed] below the price.
+- UBS cut its target from $352 [report] to $340 [report], while TD Cowen raised its target from $340 [report] to $360 [report].
+- Crowded bullish consensus raises the risk of sharp drawdowns on any disappointment. Analyst targets are not a risk control.
+
+**Event/gap risk.** Q4 guidance is net sales of $240B [report] to $247B [report] and operating income of $28.5B [report] to $33.5B [report]. The midpoints are $243.5B [computed] and $31.0B [computed], an implied operating margin of 12.7% [computed]. The operating income range alone spans $5.0B [computed], or 16.1% [computed] of its midpoint, so earnings outcomes can vary widely. Resting GTC limits for T2 ($240 [report]) and T3 ($225 [report]) can fill into an earnings gap-down. That is when conviction is weakest and the review level is close.
+
+**Margin/capex risk.** AWS Q3 growth was 39.3% [report] with operating income of $17.8B [report] at a 38.7% [report] margin, implying AWS revenue of about $46.0B [computed]. Capex is about $220B [report] for 2026. TD Cowen forecasts $343B [report] for 2027 (+55.9% [computed]) and $377B [report] for 2028 (+9.9% [computed]), with free cash flow losses of $94B [report] and $57B [report]. Heavy spend with AI-driven margin dilution creates multiple-compression risk if growth slows even modestly.
+
+**Macro/other.** Fuel and linehaul inflation, tariffs, FX, and interest-rate sensitivity of a long-duration growth multiple (all [report]-listed risks, unquantified) mostly affect the retail segment and valuation.
+
+**Financing/dilution.** A $13.0B [report] 0.75% [report] convertible due 2030 was announced in the Dec 4 8-K. The conversion terms and market cap are unavailable [report], so dilution cannot be sized. The issue equals 13.8% [computed] of the forecast 2027 free cash flow loss, which suggests more financing may follow. Convertible issuance can also bring hedging-related selling pressure (a general market mechanic; verify for this deal).
+
+**Insider selling.** Six executives sold about $16.6M [report] under 10b5-1 plans. These are pre-scheduled sales and a weak signal. I would not weight them.
+
+### Mitigation
+- Anchor entries to verified volume and a full-session price. Re-quote before placing T1, since the $256 [report] limit is only 0.25% [computed] below the quoted price.
+- Count any hedged or optional exposure explicitly (see Concentration).
+- Pair the weekly review with an event calendar: earnings, the legal dates once verified, and any new financing.
+
+---
+
+## Concentration Risks (Priority Area)
+
+1. **Single stock.** The plan caps AMZN at 8% [report], about $8,000 [report]. That is acceptable for a moderate investor if the rest of the portfolio is diversified. The $100,000 [report] portfolio is an assumption. If the user already holds mega-cap tech or index funds, true AMZN-linked exposure is higher.
+2. **Single thesis.** Strategies 1, 2, 3, 4 and 5 all express the same view: AWS-led AI growth with manageable legal risk. Their diversification is nominal.
+3. **Partner circularity.** Anthropic ($5B [report] new investment, a $100-110B [report] AWS spend pledge, source uncorroborated) and OpenAI ($50B [report] investment, $100B [report] AWS expansion) are partners Amazon funds. Their spending flows back as AWS revenue and backlog. Pledges are 20x [computed] to 22x [computed] Anthropic's investment, and 2x [computed] OpenAI's. If these pledges were fully inside the $578B [report] backlog, they would be 34.6% [computed] to 36.3% [computed] of it. The report does not say whether they are included, so verify. If partner funding tightens, backlog quality and growth could both be affected.
+4. **Correlated strategies.**
+   - Strategy 1 (long shares), Strategy 2 (long shares, which the plan says "overlaps with T1 thesis; treat as one position") and Strategy 4 (short put spread) all lose together if AMZN falls through $240 [report].
+   - Strategy 4's short strike equals the T2 price [report]. A drop to $240 [report] fills T2, may trigger the Strategy 2 exit, and puts the spread in the money.
+   - Strategy 3 adds on milestones, not price, so it can add to a falling position.
+
+**Combined worst-case budget (illustrative)**
+
+| Scenario | Loss |
+|---|---|
+| Strategy 1 full fill, exit at $215 [report] | $491 [report] (0.49% [report]) |
+| Strategy 1 gap exit at $200 [report] | $791 [report] |
+| Strategy 4 max loss at minimum credit | $1,500 [report] (1.5% [report]) |
+| Strategy 1 at $215 plus Strategy 4 max loss | $1,991 [computed] (2.0% [computed]) |
+| Full $8,000 [report] deployed at about $250 [computed] average, falling to $200 [report], plus Strategy 4 max loss | $1,600 [computed] + $1,500 [report] = $3,100 [computed] (3.1% [computed]) |
+
+These losses are tolerable for a moderate profile, but they are stacked on one correlated view. Adopt a stated combined loss budget before adding Strategies 2-4.
+
+---
+
+## Event Risks
+
+**Earnings (Q4).** The report date is not provided [report]. Many rules depend on it: Strategy 2 entry, Strategy 4 opening, the optional pre-earnings cancel of T2/T3, and the "cancel unfilled tranches after about 8 weeks [report]" rule. Eight weeks from today lands around early February 2027, so the cancel rule may expire the tranches right around earnings. Fix the date and align the rules to it.
+
+**Legal.** The FTC trial (reportedly March 2027), the California case (reportedly January 2027), and the FTC advertiser suit with 22 [report] state AGs reportedly joined all come from unverified search summaries.
+- Strategy 5 trims about 50% [report] (10 shares [report]) before "confirmed" trial windows. Until the dates are verified, nothing is confirmed.
+- A trial start is not a verdict. Trimming at the start may sell before any price-relevant outcome and then force a rebuy (see wash-sale note below).
+- Option B (a cash reserve of $3,300 [report], against $3,255 [computed] needed for T2 and T3) is reasonable, but it leaves cash idle.
+
+**Financing/capex news.** Strategy 6 is triggered by AWS margin or large dilutive financing. Both are undefined or unreconciled (see Strategy risks).
+
+---
+
+## Data Quality Gaps and Unverified Inputs
+
+| Item | Problem | Consequence |
+|---|---|---|
+| AWS margin: 38.7% [report] vs TD Cowen's 13.8% [report] / 16.1% [report] | Unreconciled. May reflect different definitions, but that is unconfirmed. | The Strategy 6 trigger cannot be trusted |
+| 35% [report] Strategy 6 threshold | Analyst's own estimate, not derived from data. Buffer to reported margin is 3.7 points [computed]. | Could trip on noise or never trip |
+| Anthropic pledge | Lower-tier source, uncorroborated | Backlog and thematic thesis weaker than they look |
+| Legal dates | Unverified search summaries | Strategy 5 timing unreliable |
+| Convertible terms, market cap | Unavailable | Dilution unquantifiable |
+| Technical data, options pricing | Missing | Levels ($240, $225, $215) not tied to volatility or support; Strategy 4 gate untested |
+| Q4 date | Not provided | Several rules can't be scheduled |
+| Price | About 0.14x [report] volume; two quotes | Entry reference weak |
+
+---
+
+## Liquidity Risks
+
+- AMZN is a deep, liquid stock and the position is small (20 shares [report]), so market-impact risk is negligible. The risk is quote quality: on low-volume sessions, spreads widen and displayed prices may mislead.
+- **Options** are the real liquidity issue. A four-leg round trip costs about $2.60 [report] in commissions, 1.0% [computed] of the $250 [report] target profit. The larger cost is the bid-ask spread on two options legs, which is unknown without pricing data.
+- **Mitigation:** avoid the open, close and first 15 minutes [report] as planned. Use a net-credit limit order for the spread and don't chase it. Check the option bid-ask width before entering, and skip the trade if the width consumes much of the expected credit.
+
+## Counterparty and Platform Risks
+
+- The broker is a generic US retail broker [report], not a named one, so account protection, margin policy and assignment handling are unknown.
+- **Mitigation:** confirm SIPC coverage and that the broker permits spreads with the long leg exercisable on assignment. Enable two-factor authentication, and check the status page before event days. Avoid relying on one broker's GTC handling across earnings.
+
+## Operational and Technological Risks
+
+- **Review cadence mismatch.** The plan uses a weekly review [report], but Strategy 2 requires three consecutive closes and an exit on a daily close below $240 [report]. Strategy 4 needs an in-the-money check and a close or roll about 21 days [report] before expiry. These need daily or alerted monitoring, so either add alerts or drop those strategies.
+- **Stale orders.** Resting GTC orders (T2, T3, the optional stop-limit) can fill after the thesis has changed. Maintain an order log and review it at each event.
+- **Stop-limit weakness.** The optional catastrophic stop-limit near $193.50 [report] (10% [computed] below $215 [report]) may not fill in a gap through the limit. Decide whether a stop-market (accepting slippage) suits the purpose.
+- **Human error.** Whole-share rounding means T1 is $1,536 [report] (1.5% [computed] of the portfolio) rather than the 1.7% [report] targeted. This is minor, but record actual exposure.
+- **Taxes.** Taxes and fees are ignored [report], but trims and re-entries within the medium-term horizon create short-term gains and can trigger wash-sale rules. Check these before the Strategy 5 and 6 cut-and-rebuy cycles.
+
+---
+
+## Strategy-Specific and Model Risks
+
+**Strategy 1 (core accumulation).** Sound in structure, but:
+- T3 at $225 [report] is only 4.4% [computed] above the $215 [report] review level. Averaging down adds shares just before a possible exit and can convert a modest dip into a realized loss.
+- The review level is 16.2% [computed] below the current price but 10.2% [computed] below the full-fill average of $239.55 [report]. Clarify which reference counts.
+- The upside is small in portfolio terms. Selling 7 shares [report] at $300 [report] and 7 [report] at $330 [report] yields about $423 [computed] and $633 [computed] of profit. The loss and gain scales are similar, so the edge depends entirely on the thesis.
+
+**Strategy 2 (post-earnings confirmation).**
+- "Meets guidance midpoints" is a low bar if the company usually guides conservatively. "AWS growth is stable" has no number. Define a floor relative to the 39.3% [report] growth.
+- It has no upper entry limit, which contradicts Strategy 1's "do not chase more than about 5% [report] above tranche 1" ($268.80 [report]). Adopt the same limit.
+- Its $240 [report] exit conflicts with a T2 buy at $240 [report]. The plan would buy and sell at the same level.
+- The plan says Strategy 2 "overlaps with T1 thesis; treat as one position", yet counts it separately against the cap. Pick one treatment.
+
+**Strategy 3 (AWS backlog thematic).** Milestones are undefined. The thesis relies on backlog ($578B [report]), which is exposed to the circularity above. Adds are price-insensitive and may add into weakness. Define milestones in measurable terms and add a price condition.
+
+**Strategy 4 (bull put spread).** The riskiest layer for a moderate profile.
+- The credit gate (about 25% [report] of the $20 [report] width, so $5.00 [report]) is untested. At 3-6 months [report] on a short strike roughly 6% [computed] below the current price, I cannot tell whether $5.00 [report] is available. Pressure to loosen the gate is likely.
+- Maximum loss at the minimum credit is $1,500 [report], a 1:3 [report] profit-to-loss ratio, with breakeven at $235 [report]. Close at $2.50 [report] to lock in a $250 [computed] gain.
+- Early assignment or expiry between the strikes means 100 shares [report] at $240 [report], a $24,000 [report] notional (24% [report] of the portfolio), 3.0x [computed] the 8% [report] cap. Economic loss remains capped by the long put, but buying-power needs, overnight risk and the optics of breaching the cap are real. If Strategy 1 is fully filled, gross AMZN notional would reach about $28,791 [computed] (28.8% [computed]).
+- The long put at $220 [report] leaves the spread at max loss below $220 [report], while Strategy 1 holds to $215 [report]. The exit levels aren't aligned.
+
+**Strategy 5 (legal overlay).** Depends on unverified dates and may sell low and rebuy higher. Use cash reserve (Option B) as the default, as the plan proposes.
+
+**Strategy 6 (capex/FCF defense).**
+- The trigger is "AWS margin below about 35% [report] while capex guidance rises". Rising capex is already the base case (+55.9% [computed] in 2027 per TD Cowen), so the test reduces to the margin figure, which is unreconciled.
+- "Large dilutive financing" is undefined. Set a numeric trigger once the convertible terms are known.
+- Cut to $2,000 [report] or less, about $2,791 [report] (about 12 shares [report]), over 1-3 sessions [report]. That is a sensible mechanism but needs a trustworthy trigger.
+
+---
+
+## Psychological Risks
+
+- **Anchoring and confirmation bias.** The "Strong Buy" consensus and the $320.73 [report] to $331.09 [report] targets can make weak evidence look strong, especially for a first-time position in a popular name.
+- **Averaging-down temptation.** T2/T3, Strategy 3 and the rebuy of trimmed shares can all feel like "buying the dip" regardless of signals.
+- **Rule override.** With so many overlapping rules at $240 [report], the user may improvise. Improvised exits are the most common source of moderate-risk plans drifting into aggressive outcomes.
+- **FOMO after earnings.** Strategy 2 lets the user buy above the chase limit.
+- **Mitigation:** keep a trade journal with each decision's rule reference. Set a combined loss limit (see the budget table above). Pre-write the response for each of three scenarios: gap down, gap up, flat.
+
+---
+
+## Misalignments and Conflicts to Resolve
+
+1. **Cap conflict.** Strategy 1 at full fill is $4,791 [report]. That leaves $3,209 [computed] under the $8,000 [report] cap. Strategies 2 and 3 maximums total $5,000 [computed] ($3,000 [report] plus $2,000 [report]), a shortfall of $1,791 [computed]. Even the stated priority rule (Strategy 1 up to 5% [report], Strategies 2 and 3 sharing 3% [report]) leaves the combined maximum above the cap: $9,791 [computed], 9.8% [computed]. Decide explicitly which strategies yield and write a hard rule.
+2. **Options and the cap.** Strategy 4's assignment notional (24% [report]) is not counted anywhere. Choose a measure (max loss, delta-adjusted, or notional) and apply it consistently.
+3. **Cadence.** Weekly review versus daily-close rules (above).
+4. **Chase rule.** Strategy 1's limit versus Strategy 2's open-ended entry.
+5. **$240 cluster.** T2, Strategy 2 exit and Strategy 4 short put.
+6. **Exit ladder.** $225 [report] (T3), $220 [report] (long put), $215 [report] (review) are close together and inconsistent.
+7. **Moderate vs optional layers.** For a moderate investor, Strategies 1, 5 and 6 are in character. Strategy 4 adds assignment and margin complexity that is not necessary for the thesis.
+
+---
+
+## What to Verify or Change Before Acting
+
+**Verify**
+- The Q4 earnings date, the legal dates (from court dockets or filings, not search summaries), and the Anthropic pledge.
+- AWS margin definitions: why 38.7% [report] differs from TD Cowen's 13.8% [report] and 16.1% [report].
+- The convertible conversion terms in the 8-K, plus market cap.
+- Options chain prices and implied volatility for the proposed strikes and expiries.
+- Broker margin treatment, assignment procedure and order-type behavior in gaps.
+- Your actual portfolio composition and existing AMZN-linked exposure.
+
+**Change**
+- Replace the 10% [report] maximum with a single hard 8% [report] cap, and rank Strategies 2-4 behind Strategy 1.
+- Align or merge the levels at $240 [report], $225 [report], $220 [report] and $215 [report]. Give Strategy 2 an upper entry limit.
+- Quantify "stable AWS growth", "milestones" and "large dilutive financing".
+- Make Strategy 6's trigger rely on a reconciled margin figure, and treat 35% [report] as a provisional value to re-derive.
+- Add daily alerts, or drop Strategies 2 and 4.
+- Defer Strategy 4 until pricing shows the credit gate can be met, and count its exposure toward the combined loss budget.
+- Consider whether T2/T3 should be cancelled before earnings by default rather than optionally.
+
+---
+
+## Overall Alignment with User Profile and Concluding Remarks
+
+**Moderate risk attitude.** Strategies 1, 5 and 6 are aligned. Position size, stop discipline and the cash-reserve option keep worst-case loss near 2% [computed] to 3% [computed] of the portfolio in the stacked scenarios above. Strategy 4 and the uncapped overlap of Strategies 2 and 3 push the plan toward the upper edge of moderate.
+
+**Medium-term horizon.** The 3-6 month [report] options window, the 8-week [report] order lifetime and the weekly review fit the horizon. The daily-close rules and clustering around event dates do not.
+
+**Residual risks even after mitigation**
+- A single-stock, single-thesis position exposed to AI-capex cycle risk and partner circularity.
+- Gap risk through earnings and legal events that no resting rule fully removes.
+- Data uncertainty (margin, pledges, dates, dilution) that cannot be mitigated until verified.
+
+**Trade-offs to accept if proceeding**
+- Small, capped losses in exchange for modest portfolio-level upside (a full build reaching $330 [report] would gain about $1,809 [computed], 1.8% [computed] of the portfolio).
+- Idle cash or cancelled orders as a cost of event avoidance, and possible missed upside if tranches never fill.
+- Added complexity if optional strategies are used. A simpler plan of Strategy 1 plus Strategies 5 and 6, with verified inputs, best fits a moderate, medium-term profile.
+
+*This analysis is educational and not financial advice. See the disclaimer above.*""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xf3e388accc32b422> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x1006bd5ab677d28b> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:40:42.883761+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:40:35.567062+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 20522 ;
+    provvoc:outputTokens 1061 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x83c73fd0d75d1fd6> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x11d1e091bc6c496f> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:38:51.669125+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:38:34.245521+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 25392 ;
+    provvoc:outputTokens 2612 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x3733077340e43161> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x12450204cd2fd5d1> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:44:52.309599+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:44:28.871883+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 38146 ;
+    provvoc:outputTokens 3852 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x83c73fd0d75d1fd6> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x2ecd2ac979385c65> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:35:28.985161+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:34:44.716930+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 3608 ;
+    provvoc:outputTokens 678 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x5c700dd3299f37d3> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x3aa67b859c201d50> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:42:13.028433+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:41:55.793283+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 27749 ;
+    provvoc:outputTokens 2802 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x83c73fd0d75d1fd6> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x4a845d2bfe39f140> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:35:56.670526+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:35:52.472011+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 5012 ;
+    provvoc:outputTokens 377 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x3733077340e43161> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x56f34656058623c3> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:35:47.068068+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:35:33.137996+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/data_analyst_agent> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 13568 ;
+    provvoc:outputTokens 1387 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x081da2c34239ba01> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x5a068865c541ab5e> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:38:34.239408+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:37:23.118311+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/data_analyst_agent> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 27575 ;
+    provvoc:outputTokens 13528 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xa72a1c880697b911> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x7687d5ee36cee368> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:35:52.460556+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:35:47.076134+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 4636 ;
+    provvoc:outputTokens 419 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x99f8e235dc27e64c> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x78a91861d44b65f4> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:41:55.787287+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:40:42.889750+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/execution_analyst_agent> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 4978 ;
+    provvoc:outputTokens 9520 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x935602cfb882d262> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x823a6fc43bbf63ba> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:35:33.130425+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:35:28.994054+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 4232 ;
+    provvoc:outputTokens 139 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x99f8e235dc27e64c> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xa798c463aa318220> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:38:58.847553+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:38:51.690253+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 12378 ;
+    provvoc:outputTokens 976 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xe8ffb30d53bdbe18> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xab58d72d112ffbae> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:40:06.660318+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:38:58.855394+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/trading_analyst_agent> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 4066 ;
+    provvoc:outputTokens 8889 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x4e5e7a55576f6eb3> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xbf28a89a2b200f96> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:44:28.865835+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:42:13.035193+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/risk_analyst_agent> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 6998 ;
+    provvoc:outputTokens 17680 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xd344890486221267> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xfbf571a47e417535> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:36:02.667293+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:35:56.686708+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/data_analyst_agent> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 3753 ;
+    provvoc:outputTokens 373 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xa72a1c880697b911> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xfdbb232ebc38a71a> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:40:35.556171+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:40:06.670183+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 40026 ;
+    provvoc:outputTokens 4800 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xe8ffb30d53bdbe18> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/requester-lab> a prov:Person ;
+    rdfs:label "lab" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/entity/0x0172173323672899-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"AMZN shares move trading volume this week\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/entity/0x0cf8a52ccfaac5cb-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"Amazon AMZN analyst price target rating\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/entity/0x44ab7e974e7c3947-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"Amazon AMZN stock news\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/entity/0x47375a39e3e5071c-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"Amazon AWS earnings revenue outlook risks\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/entity/0x4ffcebc90ddfe74e-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"Amazon announces partnership acquisition investment\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/entity/0x59622911f9b33a5b-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"Amazon lawsuit regulatory FTC antitrust news\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/entity/0x6248db9985abb1c2-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"Amazon Form 4 insider selling AMZN\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/entity/0x7c85dbda2231cce9-arguments> a prov:Entity ;
+    rdfs:label "trading_analyst_agent arguments" ;
+    prov:value "{\"request\": \"Develop trading strategies for AMZN (Amazon.com, Inc.) based on the market data analysis below. User risk attitude: moderate. Investment period: medium-term. Please provide one or more strategies in extended form (rationale, entry/exit levels, position sizing guidance, catalysts, and risks), formatted as markdown.\\n\\nMarket data analysis summary (report dated 2026-12-08):\\n- Price about $256.64, roughly flat, on low volume (about 0.14x of 5-day average). MarketBeat cites about $254.52.\\n- Analyst consensus: Strong Buy. Average targets $320.73 to $331.09; Yahoo median $328 with range $230 to $405. TD Cowen raised target to $360 from $340 (Dec 7). Stifel initiated Buy at $325. RBC Outperform $330. Oppenheimer $310. UBS $340 (cut from $352). DA Davidson Neutral $250.\\n- AWS: Q3 2026 revenue growth 39.3% YoY, operating income $17.8B (38.7% margin as reported), backlog $578B. Anthropic ($5B new investment, $100-110B AWS spend pledge) and OpenAI ($50B investment, $100B AWS expansion) partnerships.\\n- Q4 guidance: net sales $240B-$247B, operating income $28.5B-$33.5B.\\n- Capex: 2026 cash capex about $220B; TD Cowen forecasts capex of $343B in 2027 and $377B in 2028 with free cash flow losses of $94B and $57B.\\n- Financing: $13.0B of 0.75% convertible senior notes due 2030 (8-K Dec 4, 2026); conversion terms not available.\\n- Legal: FTC antitrust trial set for March 2027 (from unverified search summaries); California state case reportedly January 2027; FTC advertiser suit pending with 22 state AGs reportedly joined.\\n- Insider activity: six executives sold about $16.6M of stock under 10b5-1 plans (Form 4s Nov 24, 2026); the stock reportedly dipped and recovered.\\n- Risks: capex and free cash flow, AWS margin dilution from AI, cost inflation, tariffs/FX, antitrust, dilution/leverage.\\n- Gaps: no technical price data, no conversion terms, no market cap, and unreconciled AWS margin figures.\\n\\nUser has asked to use default assumptions for anything not specified (e.g., no existing position, standard portfolio size assumptions that should be stated explicitly, no tax considerations).\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/entity/0xd4269895e5fed864-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"Amazon.com 8-K SEC filing December 2026\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/entity/0xe4552a711e4fbe0f-arguments> a prov:Entity ;
+    rdfs:label "execution_analyst_agent arguments" ;
+    prov:value "{\"request\": \"Create a detailed execution plan for the AMZN trading strategies below. User risk attitude: moderate. Investment period: medium-term. User has no stated execution preferences, so use default assumptions (state them explicitly, e.g. a generic retail broker, limit orders preferred, no tax considerations). Please cover order types, timing, tranche scheduling, stop handling, options spread execution, and cost implications, formatted as markdown.\\n\\nMarket context (report dated 2026-12-08): AMZN price about $256.64 on low volume (about 0.14x of 5-day average); MarketBeat cites about $254.52. Q4 guidance: net sales $240B-$247B, operating income $28.5B-$33.5B. FTC antitrust trial reportedly March 2027 and California case January 2027 (unverified). No technical price data and no options pricing are available.\\n\\nProposed trading strategies (assumed portfolio $100,000, no existing position, max AMZN exposure 8% / $8,000):\\n1. Staged Core Accumulation: three tranches at about $256 (1.7% / $1,700), about $240 (1.7% / $1,700) and about $225 (1.6% / $1,600). Do not chase more than about 5% above tranche 1 price. Trim a third at about $300 and another third at about $330. Review or exit on a weekly close below about $215. Up to 5% of portfolio.\\n2. Post-Earnings Confirmation Entry: wait for Q4 report; enter only if results meet guidance midpoints, AWS growth is stable and the price holds above about $240 for several sessions. First target about $300. Up to 3% of portfolio in two halves.\\n3. AWS Backlog Conversion Thematic: add 1% ($1,000) at each of two milestones (consecutive quarters of AWS growth in the high-30s percent range and stable reconciled AWS margin). Up to 2% total.\\n4. Defined-Risk Bull Put Spread: sell put near $240, buy put near $220, 3-to-6-month expiry, open after earnings, require credit of at least about 25% of the $20 width, close at about 50% of max profit. Max loss under $2,000 per contract less credit.\\n5. Legal-Event Risk Overlay: consider trimming about 50% of the Strategy 1 holding before confirmed trial windows, or hold cash reserve for tranches 2 and 3. Dates unverified.\\n6. Capex and FCF Stress Defense: cut exposure cap from 8% to 2% or less if AWS margin falls below about 35% while capex guidance rises, or on large dilutive financing.\\n\\nTrading analyst suggested starting point: Strategy 1 as core, Strategy 5 as overlay, Strategy 6 as exit discipline; Strategies 2, 3, 4 optional. Strategies 1 to 3 share the same 8% cap.\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/entity/0xf1e34782fcc02db8-arguments> a prov:Entity ;
+    rdfs:label "data_analyst_agent arguments" ;
+    prov:value "{\"request\": \"Please provide a comprehensive market data analysis for the ticker AMZN (Amazon.com, Inc.).\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/entity/0xf240dd1d61b4470e-arguments> a prov:Entity ;
+    rdfs:label "data_analyst_agent arguments" ;
+    prov:value "{\"request\": \"Please provide a comprehensive market data analysis for the ticker AMZN (Amazon.com, Inc.). This is a retry of an earlier attempt where the google_search tool was unavailable. If search tools are still unavailable, please state that clearly and do not invent data.\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/entity/0xf3e388accc32b422-arguments> a prov:Entity ;
+    rdfs:label "risk_analyst_agent arguments" ;
+    prov:value "{\"request\": \"Evaluate the overall risk of the proposed AMZN financial plan (data, strategies, execution). User risk attitude: moderate. Investment period: medium-term. Highlight consistency with the user's risk attitude and horizon, misalignments, and concentrated risks. Format the result as extended markdown.\\n\\nMARKET DATA ANALYSIS (report dated 2026-12-08):\\n- Price about $256.64 on low volume (about 0.14x of 5-day average); MarketBeat cites about $254.52.\\n- Consensus Strong Buy; average targets $320.73 to $331.09; Yahoo median $328, range $230 to $405. TD Cowen target $360 (from $340), Stifel Buy $325, RBC $330, Oppenheimer $310, UBS $340 (cut from $352), DA Davidson Neutral $250.\\n- AWS Q3 2026 revenue growth 39.3% YoY, operating income $17.8B (38.7% margin as reported), backlog $578B. TD Cowen's AWS operating margin figures (13.8% for 2026, 16.1% for 2027) could not be reconciled with the 38.7% figure. Anthropic ($5B new investment, $100-110B AWS spend pledge; source is a lower-tier outlet, uncorroborated) and OpenAI ($50B investment, $100B AWS expansion).\\n- Q4 guidance: net sales $240B-$247B, operating income $28.5B-$33.5B.\\n- Capex: 2026 cash capex about $220B; TD Cowen forecasts $343B in 2027 and $377B in 2028, with free cash flow losses of $94B and $57B.\\n- Financing: $13.0B of 0.75% convertible senior notes due 2030 (8-K Dec 4, 2026); conversion terms unavailable.\\n- Legal: FTC antitrust trial reportedly March 2027, California case reportedly January 2027, FTC advertiser suit pending with 22 state AGs reportedly joined. All from unverified search summaries.\\n- Insider activity: six executives sold about $16.6M under 10b5-1 plans (Form 4s Nov 24, 2026); stock dipped and recovered.\\n- Other risks: AWS margin dilution from AI, fuel/linehaul inflation, tariffs, FX, dilution and leverage.\\n- Gaps: no technical price data, no options pricing, no conversion terms, no market cap, unreconciled AWS margin, unverified legal dates, Q4 report date not provided.\\n\\nPROPOSED TRADING STRATEGIES (assumptions: $100,000 portfolio, no existing AMZN position, max AMZN exposure 8% / $8,000, taxes/fees/slippage ignored):\\n1. Staged Core Accumulation: three tranches at about $256, $240, $225 (1.7%, 1.7%, 1.6%). Do not chase more than about 5% above tranche 1. Trim a third at about $300 and a third at about $330. Review or exit on a weekly close below about $215. Up to 5% of portfolio.\\n2. Post-Earnings Confirmation Entry: enter after Q4 only if results meet guidance midpoints, AWS growth is stable and price holds above about $240. Target about $300. Up to 3% in two halves.\\n3. AWS Backlog Conversion Thematic: add 1% at each of two milestones. Up to 2% total.\\n4. Defined-Risk Bull Put Spread: sell put near $240, buy put near $220, 3-to-6-month expiry, open after earnings, minimum credit about 25% of the $20 width, close at about 50% of max profit. Max loss under $2,000 per contract less credit.\\n5. Legal-Event Risk Overlay: trim about 50% of the Strategy 1 holding before confirmed trial windows, or hold cash reserve for tranches 2 and 3.\\n6. Capex and FCF Stress Defense: cut exposure cap from 8% to 2% or less if AWS margin falls below about 35% while capex guidance rises, or on large dilutive financing. The 35% threshold is the analyst's own estimate, not derived from data.\\nSuggested starting point: Strategy 1 core, Strategy 5 overlay, Strategy 6 exit discipline; Strategies 2, 3, 4 optional.\\n\\nEXECUTION PLAN (default assumptions: generic US retail broker, options approved for defined-risk spreads, limit orders preferred, whole shares, $0 stock commission, $0.65 per options contract per leg, no taxes, weekly review):\\n- Priority rule for the cap conflict: Strategies 1-3 maximums (5%, 3%, 2%) sum to 10% against the 8% cap. Strategy 1 gets up to 5%, Strategies 2 and 3 share the remaining 3%.\\n- Strategy 1: T1 6 shares limit at $256 (cost $1,536), T2 7 shares GTC limit at $240 ($1,680), T3 7 shares GTC limit at $225 ($1,575). Full fill is 20 shares, $4,791 cost, average $239.55, 4.8% of portfolio. Chase limit $268.80. Avoid open, close and the first 15 minutes. Cancel unfilled tranches after about 8 weeks. Resting T2/T3 can fill on an earnings gap-down; option to cancel them the session before earnings.\\n- Stop handling: weekly-close review below $215, not a resting stop. Optional catastrophic GTC stop-limit around $193.50. Loss at $215 with all tranches filled is $491 (0.49% of portfolio); gap stress exit at $200 loses $791.\\n- Profit-taking: sell 7 shares at about $300 and 7 shares at about $330; remainder 6 shares under the $215 rule or tightened to breakeven.\\n- Strategy 2: two halves of $1,500, entered after three consecutive confirming closes above $240; exit on a close below $240. Overlaps with T1 thesis; treat as one position.\\n- Strategy 4: single multi-leg net credit order, never less than $5.00 credit; max loss at minimum credit $1,500 (1.5% of portfolio); breakeven $235; 1:3 profit-to-loss ratio at minimum credit; buy back at $2.50; close or roll about 21 days before expiry or when the short put is in the money. Early assignment would mean 100 shares at $240, a $24,000 notional (24% of portfolio), far above the 8% cap. Short strike equals T2 price, so the exposures are correlated. One contract only. No options pricing exists, so the credit gate is untested.\\n- Strategy 3: add $1,000 at each milestone, only if total exposure stays at or below $8,000.\\n- Strategy 5: Option B (cash reserve of $3,300 for T2/T3) first, Option A (trim 10 shares) once the position is built. Dates unverified.\\n- Strategy 6: cut to $2,000 or less (sell about $2,791, about 12 shares, on a full Strategy 1 position) with limit orders over 1-3 sessions; overrides all add rules.\\n- Costs: spread and slippage dominate; thin volume widens spreads; options round trip about $2.60 per spread; opportunity cost if resting limits never fill.\\n\\nPlease assess: consistency with moderate risk and medium-term horizon; concentration (single stock, AI/AWS thesis, partner circularity, correlation of Strategy 1, 2 and 4 exposures); event risks (earnings, legal dates); data quality gaps and unverified inputs; execution risks (gap risk, assignment, stale orders, thin volume); misalignments such as the cap conflict; and what should be verified or changed before acting.\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/session/adk-adk-20261208T143444-amzn> a provvoc:Session ;
+    rdfs:label "adk-adk-20261208T143444-amzn" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x0172173323672899> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T14:37:23.114902+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:36:02.717616+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/entity/0x0172173323672899-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xa72a1c880697b911> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x081da2c34239ba01> a provvoc:AgentInvocation ;
+    rdfs:label "data_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T14:35:47.069717+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:35:33.134215+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/data_analyst_agent> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x1f158d7285183c80> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x0cf8a52ccfaac5cb> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T14:36:19.027067+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:36:02.689135+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/entity/0x0cf8a52ccfaac5cb-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xa72a1c880697b911> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x1a591c98db7dd6ca> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T14:35:28.988471+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:34:44.660063+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/run> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x1f158d7285183c80> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T14:35:47.070464+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:35:33.132271+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xf1e34782fcc02db8> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x38ffbd7f62247f11> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T14:44:28.868069+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:42:13.030394+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xf3e388accc32b422> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x44ab7e974e7c3947> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T14:36:25.873437+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:36:02.669566+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/entity/0x44ab7e974e7c3947-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xa72a1c880697b911> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x47375a39e3e5071c> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T14:37:10.459729+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:36:02.703460+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/entity/0x47375a39e3e5071c-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xa72a1c880697b911> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x4964d0373f2f2f7e> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T14:35:52.463095+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:35:28.989266+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/run> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x4e5e7a55576f6eb3> a provvoc:AgentInvocation ;
+    rdfs:label "trading_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T14:40:06.663322+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:38:58.854088+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/trading_analyst_agent> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x73e396378c5c8f9c> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x4ffcebc90ddfe74e> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T14:37:09.829615+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:36:02.724449+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/entity/0x4ffcebc90ddfe74e-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xa72a1c880697b911> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x59622911f9b33a5b> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T14:37:00.927163+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:36:02.710443+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/entity/0x59622911f9b33a5b-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xa72a1c880697b911> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x5c700dd3299f37d3> a provvoc:AgentInvocation,
+        provvoc:Routing ;
+    rdfs:label "financial_coordinator" ;
+    prov:endedAtTime "2026-12-08T14:35:28.987154+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:34:44.669822+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/financial_coordinator> ;
+    provvoc:candidate <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/data_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/execution_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/risk_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/trading_analyst_agent> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x1a591c98db7dd6ca> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x6248db9985abb1c2> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T14:36:46.260617+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:36:02.696164+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/entity/0x6248db9985abb1c2-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xa72a1c880697b911> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x73e396378c5c8f9c> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T14:40:06.664318+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:38:58.850116+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x7c85dbda2231cce9> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x935602cfb882d262> a provvoc:AgentInvocation ;
+    rdfs:label "execution_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T14:41:55.788906+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:40:42.888927+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/execution_analyst_agent> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xc6727eb486a614f9> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xaa51f77f41448382> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T14:44:52.311728+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:40:35.561292+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/run> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xc495c9fc78ece02f> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T14:38:34.242139+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:35:56.676532+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xf240dd1d61b4470e> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xc6727eb486a614f9> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T14:41:55.789523+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:40:42.885725+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xe4552a711e4fbe0f> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xd344890486221267> a provvoc:AgentInvocation ;
+    rdfs:label "risk_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T14:44:28.867433+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:42:13.034250+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/risk_analyst_agent> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x38ffbd7f62247f11> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xd4269895e5fed864> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T14:36:48.625227+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:36:02.678807+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/entity/0xd4269895e5fed864-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xa72a1c880697b911> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xd63c9ac52cb8acc6> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T14:40:35.558834+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:38:51.672681+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/run> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xfa4dd3a21b99799c> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T14:38:51.671318+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:35:52.464410+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/run> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/tool/execution_analyst_agent> a provvoc:Tool ;
+    rdfs:label "execution_analyst_agent" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/tool/risk_analyst_agent> a provvoc:Tool ;
+    rdfs:label "risk_analyst_agent" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/tool/trading_analyst_agent> a provvoc:Tool ;
+    rdfs:label "trading_analyst_agent" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/user> a prov:Person ;
+    rdfs:label "user" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x7c85dbda2231cce9> a provvoc:ToolCall ;
+    rdfs:label "trading_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T14:40:06.666096+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:38:58.848922+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/entity/0x7c85dbda2231cce9-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/financial_coordinator> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xe8ffb30d53bdbe18> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/tool/trading_analyst_agent> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xe4552a711e4fbe0f> a provvoc:ToolCall ;
+    rdfs:label "execution_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T14:41:55.790168+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:40:42.885175+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/entity/0xe4552a711e4fbe0f-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/financial_coordinator> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x83c73fd0d75d1fd6> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/tool/execution_analyst_agent> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xf1e34782fcc02db8> a provvoc:ToolCall ;
+    rdfs:label "data_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T14:35:47.073382+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:35:33.131634+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/entity/0xf1e34782fcc02db8-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/financial_coordinator> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x99f8e235dc27e64c> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/tool/data_analyst_agent> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xf240dd1d61b4470e> a provvoc:ToolCall ;
+    rdfs:label "data_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T14:38:34.242972+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:35:56.674312+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/entity/0xf240dd1d61b4470e-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/financial_coordinator> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x3733077340e43161> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/tool/data_analyst_agent> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xf3e388accc32b422> a provvoc:ToolCall ;
+    rdfs:label "risk_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T14:44:28.868737+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:42:13.029852+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/entity/0xf3e388accc32b422-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/financial_coordinator> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x83c73fd0d75d1fd6> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/tool/risk_analyst_agent> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/tool/data_analyst_agent> a provvoc:Tool ;
+    rdfs:label "data_analyst_agent" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x3733077340e43161> a provvoc:AgentInvocation,
+        provvoc:Routing ;
+    rdfs:label "financial_coordinator" ;
+    prov:endedAtTime "2026-12-08T14:38:51.670740+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:35:52.466479+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/financial_coordinator> ;
+    provvoc:candidate <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/data_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/execution_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/risk_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/trading_analyst_agent> ;
+    provvoc:iteration 3 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xfa4dd3a21b99799c> ;
+    provvoc:selected <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/data_analyst_agent> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x99f8e235dc27e64c> a provvoc:AgentInvocation,
+        provvoc:Routing ;
+    rdfs:label "financial_coordinator" ;
+    prov:endedAtTime "2026-12-08T14:35:52.462528+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:35:28.991596+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/financial_coordinator> ;
+    provvoc:candidate <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/data_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/execution_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/risk_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/trading_analyst_agent> ;
+    provvoc:iteration 2 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x4964d0373f2f2f7e> ;
+    provvoc:selected <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/data_analyst_agent> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xe8ffb30d53bdbe18> a provvoc:AgentInvocation,
+        provvoc:Routing ;
+    rdfs:label "financial_coordinator" ;
+    prov:endedAtTime "2026-12-08T14:40:35.557973+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:38:51.674875+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/financial_coordinator> ;
+    provvoc:candidate <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/data_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/execution_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/risk_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/trading_analyst_agent> ;
+    provvoc:iteration 4 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xd63c9ac52cb8acc6> ;
+    provvoc:selected <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/trading_analyst_agent> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/run> a provvoc:Run ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/user> ;
+    provvoc:contentCaptured true ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/session/adk-adk-20261208T143444-amzn> ;
+    provvoc:source "google-adk 2.13.0 with litellm none" ;
+    ns1:requestedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/requester-lab> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0x83c73fd0d75d1fd6> a provvoc:AgentInvocation,
+        provvoc:Routing ;
+    rdfs:label "financial_coordinator" ;
+    prov:endedAtTime "2026-12-08T14:44:52.311113+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:40:35.563556+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/financial_coordinator> ;
+    provvoc:candidate <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/data_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/execution_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/risk_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/trading_analyst_agent> ;
+    provvoc:iteration 5 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xaa51f77f41448382> ;
+    provvoc:selected <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/execution_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/risk_analyst_agent> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/execution_analyst_agent> a provvoc:Agent ;
+    rdfs:label "execution_analyst_agent" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/financial_coordinator> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/risk_analyst_agent> a provvoc:Agent ;
+    rdfs:label "risk_analyst_agent" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/financial_coordinator> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/trading_analyst_agent> a provvoc:Agent ;
+    rdfs:label "trading_analyst_agent" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/financial_coordinator> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/tool/google_search> a provvoc:Tool ;
+    rdfs:label "google_search" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xa72a1c880697b911> a provvoc:AgentInvocation ;
+    rdfs:label "data_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T14:38:34.241532+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:35:56.682315+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/data_analyst_agent> ;
+    provvoc:iteration 2 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/step/0xc495c9fc78ece02f> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/model/gcp.vertex_ai%2Fsonnet> a provvoc:Model ;
+    rdfs:label "sonnet" ;
+    provvoc:provider "gcp.vertex_ai" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/data_analyst_agent> a provvoc:Agent ;
+    rdfs:label "data_analyst_agent" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/financial_coordinator> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/financial_coordinator> a provvoc:Agent ;
+    rdfs:label "financial_coordinator" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T143444-amzn/agent/user> .
+

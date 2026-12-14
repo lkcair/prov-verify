@@ -1,0 +1,1535 @@
+@prefix ns1: <https://w3id.org/prov-voc-collab#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix provvoc: <https://w3id.org/prov-voc#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/approver> a prov:Person ;
+    rdfs:label "approver" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/entity/0x16931a6908111357-result> a prov:Entity ;
+    rdfs:label "trading_analyst_agent result" ;
+    prov:value """# BTC-USD: Proposed Trading Strategies (Moderate Risk, Medium-Term)
+
+**Report date:** 2026-12-08 | **Output key:** `proposed_trading_strategies` (I have no state-write tool here, so this is formatted for you or the orchestrator to store)
+
+**Prerequisite check:** The `market_data_analysis_output` was provided and is non-empty. Both user inputs are set: risk attitude is moderate and investment period is medium-term, which I treat as 1 to 3 years.
+
+Based on the market analysis and your preferences, I have formulated five [computed] potential trading strategy outlines for your consideration.
+
+---
+
+## 1. Market Read
+
+| Item | Value |
+|---|---|
+| Price (Yahoo / Fortune / Coinbase) | $47,578.56 [report] / $47,441.64 [report] / $47,913.54 [report] |
+| Distance from all-time high of $126,080 [report] | about 62% below [report] |
+| Recent low | $40,832 [report], about 14.2% [computed] below the Yahoo price |
+| RSI (14-day) | 25.98 [report], oversold |
+| MACD | -943.06 [report], negative |
+| 50 / 100 / 200-day EMA | $64,998 [report] / $69,709 [report] / $72,528 [report] |
+| Fear & Greed | 7 [report] (6 [report] the day before, 12 [report] a week earlier) |
+| 24-hour volume | $34.47B [report], down 24.55% [report] |
+| US spot BTC ETF flows, week to Dec 4 | $1.799B [report] net outflows |
+
+- **Support:** $46,066 [report] (about 3.2% [computed] below spot), $44,587 [report] (about 6.3% [computed] below), $43,282 [report] (about 9.0% [computed] below), then the low at $40,832 [report].
+- **Resistance:** $48,850 [report], $50,154 [report] (about 5.4% [computed] above spot), $51,633 [report] (about 8.5% [computed] above), then $58,115 [report] (about 22.1% [computed] above) and the moving averages.
+- **Interpretation:** Price is deeply oversold with extreme fear, which is historically a better backdrop for accumulating than for selling. Momentum has not turned, though, and the bounce is on falling volume, so it lacks conviction. Every long entry below is therefore staged or confirmation-based.
+- **Event risk:** The Fed decision is on Dec 9 (a 25bp hike is expected, taking the top of the range to 4.25% [report] from 4% [report]). November CPI is due Dec 10 (consensus -0.1% [report] month on month, core 0.2% [report]). I would avoid committing the full position before both events pass.
+- **Data gaps:** There is no futures, options or funding data, no 7-day or 30-day price series, and only one day of volume history. The 30-day implied volatility above 140 [report] and the six-week ETF outflow total of $7.8B [report] are unconfirmed, so no strategy below depends on them.
+
+**Sizing convention used throughout** (my assumptions, not from the data):
+- Total BTC exposure is capped at about 10% [computed] of the investable portfolio.
+- Risk per idea is about 0.5% [computed] of the portfolio.
+- The worked examples use a hypothetical $100,000 [computed] portfolio.
+- Scale all figures to your own portfolio.
+
+---
+
+## Strategy 1: Staged Accumulation Core ("Fear-Phase Scale-In")
+
+**Description and rationale:** This is the core medium-term position. Fear & Greed of 7 [report] and RSI of 25.98 [report] point to capitulation-type conditions. But price sits below every cited moving average and MACD is negative, so buying all at once risks catching a further leg down. Splitting the buy into three equal tranches at progressively lower support levels lowers the average cost and removes the need to call the bottom.
+
+**Alignment with user profile:**
+- *Moderate risk:* The staged entry limits timing risk.
+- *Medium-term:* The targets are the moving-average zone, which needs months to reach, not days.
+
+**Key indicators to watch:**
+- RSI recovering above 30 [computed].
+- MACD histogram narrowing.
+- ETF flows turning from outflows to inflows.
+- Fear & Greed rising out of single digits.
+- Daily volume expanding on up days.
+
+**Potential entry conditions:**
+- Tranche 1 (one third [computed]): around $47,500 [computed], ideally after the Dec 10 CPI release.
+- Tranche 2 (one third [computed]): on a retest of $44,587 [report].
+- Tranche 3 (one third [computed]): on a retest of $43,282 [report].
+- Unfilled tranches stay in cash. Do not chase if price rallies.
+
+**Potential exit conditions or targets:**
+- If all three tranches fill, the average entry is about $45,123 [computed].
+- Trim a quarter [computed] at $58,115 [report], about 28.8% [computed] above that average.
+- Trim another quarter [computed] near $64,998 [report], the 50-day EMA.
+- Hold the remainder toward $72,528 [report], the 200-day EMA, about 60.7% [computed] above the average.
+- Stop: a weekly close below $40,832 [report] cuts the position by half [computed]. If the thesis is still intact after the reduction, reassess rather than automatically exit.
+
+**Sizing example:** Allocate about 6% [computed] of the portfolio in total ($6,000 [computed] on $100,000 [computed]), or $2,000 [computed] per tranche.
+
+**Strategy-specific risks:**
+- Averaging down into a persistent downtrend.
+- The Dec 9 and Dec 10 events can gap price through the tranche levels.
+- ETF outflows could keep pressure on for weeks.
+- Capital is tied up in cash waiting for fills.
+
+---
+
+## Strategy 2: Confirmed Reversal Breakout
+
+**Description and rationale:** The oversold bounce has not been confirmed. This strategy waits for evidence instead of buying weakness. It enters only after price clears the first resistance cluster on better volume, which would suggest the sellers are exhausted. It pays a higher entry price for a higher-probability setup.
+
+**Alignment with user profile:**
+- *Moderate risk:* Capital stays out until the market proves strength.
+- *Medium-term:* The trade targets a move back to the $58,115 [report] zone and the 50-day EMA.
+
+**Key indicators to watch:**
+- Daily close above $50,154 [report], then $51,633 [report].
+- 24-hour volume rising above the recent $34.47B [report].
+- MACD crossing toward positive.
+- Positive weekly ETF flows.
+
+**Potential entry conditions:**
+- Enter about half [computed] of the planned size on a daily close above $50,154 [report], around $50,300 [computed].
+- Add the other half [computed] on a close above $51,633 [report] with volume expansion.
+
+**Potential exit conditions or targets:**
+- Stop: a daily close below $46,066 [report], about 8.4% [computed] below a $50,300 [computed] entry.
+- Target 1: $58,115 [report], about 15.5% [computed] gain, reward/risk about 1.8 [computed].
+- Target 2: $64,998 [report], about 29.2% [computed] gain, reward/risk about 3.5 [computed].
+- Move the stop to breakeven after Target 1.
+
+**Sizing example:** Risking 0.5% [computed] ($500 [computed]) against an 8.4% [computed] stop distance gives a position of about $5,950 [computed], or about 6% [computed] of the portfolio.
+
+**Strategy-specific risks:**
+- False breakouts: a bounce on falling volume can reverse, as the 24.55% [report] volume drop suggests.
+- Whipsaw around $48,850 [report] to $51,633 [report].
+- A wide stop relative to the first target.
+- Missing the low if the reversal is sharp.
+
+---
+
+## Strategy 3: Support-Zone Range Trade (Tactical Sleeve)
+
+**Description and rationale:** The YouHodler model's central Dec 31 scenario is $47,185 [report], with a range of $41,475 [report] to $53,682 [report]. That range roughly matches the support and resistance map. If price stays range-bound while volatility is high and volume is thin, buying the lower support band and selling into the $50,154 [report] to $51,633 [report] resistance band offers a defined-risk setup.
+
+**Alignment with user profile:**
+- *Moderate risk:* The stop is tight and structural.
+- *Medium-term:* This is a tactical sleeve, not the core holding. Profits can be rotated into the core or held.
+
+**Key indicators to watch:**
+- Price reaction (wicks, closes) at $43,282 [report] to $44,587 [report].
+- Declining selling volume on tests of support.
+- RSI holding in the 20s [computed] without making new lows.
+
+**Potential entry conditions:**
+- Limit buys in the $43,282 [report] to $44,587 [report] band (midpoint about $43,935 [computed]).
+- Enter only if price reaches the band without a disorderly, high-volume breakdown.
+
+**Potential exit conditions or targets:**
+- Stop: a daily close below $40,832 [report], about 7.1% [computed] below the midpoint entry.
+- Target 1: $50,154 [report], about 14.2% [computed] gain, reward/risk about 2.0 [computed].
+- Target 2: $51,633 [report], about 17.5% [computed] gain, reward/risk about 2.5 [computed].
+- Exit on a time basis if there is no move after about 8 weeks [computed].
+
+**Sizing example:** Risking 0.5% [computed] ($500 [computed]) against a 7.1% [computed] stop gives about $7,050 [computed]. Cap this at about 4% [computed] of the portfolio, since it overlaps with Strategy 1's tranches.
+
+**Strategy-specific risks:**
+- Range failure if the macro shock is large.
+- Overlap with Strategy 1: combined exposure must respect the 10% [computed] cap.
+- The levels come from a single report with no futures or options data.
+- Gap risk through the stop around Fed or CPI events.
+
+---
+
+## Strategy 4: Capital-Preservation Barbell
+
+**Description and rationale:** This is the lowest-risk way to hold a view. Keep most of the BTC allocation in cash or short-term Treasuries (rates are rising, so cash earns something) and hold a small BTC core. Convert more cash into BTC only when predefined improvement signals appear. It suits a moderate investor who wants exposure but is wary of a 62% [report] drawdown and unresolved ETF outflows.
+
+**Alignment with user profile:**
+- *Moderate risk:* The weighting leans conservative inside the moderate range.
+- *Medium-term:* The deployment triggers can take months to appear.
+
+**Key indicators to watch:**
+- Weekly ETF net flows turning positive after the $1.799B [report] outflow week.
+- Fear & Greed sustained above 25 [computed].
+- Price reclaiming $58,115 [report].
+- BTC dominance, currently 55.41% [report].
+
+**Potential entry conditions:**
+- Start with about 25% [computed] of the intended BTC allocation.
+- Deploy a further 25% [computed] when two of the three improvement signals above occur, and the last 50% [computed] when price holds above $58,115 [report] on a weekly close.
+
+**Potential exit conditions or targets:**
+- Trim at $64,998 [report] and $72,528 [report] as in Strategy 1.
+- Stop: a weekly close below $40,832 [report] means no more deployment and a review of the core position.
+
+**Sizing example:** For an intended 8% [computed] BTC allocation, start with 2% [computed] ($2,000 [computed]).
+
+**Strategy-specific risks:**
+- Under-participation if a sharp V-shaped recovery happens before the triggers fire.
+- The triggers may fire late, after much of the move.
+- Cash or Treasury drag if the wait is long.
+
+---
+
+## Strategy 5: Breakdown and Capitulation Contingency
+
+**Description and rationale:** Price is already about 14.2% [computed] above the recent low, and there is no data on levels below $40,832 [report]. Bitfinex's $53,200 [report] realized-price target has already been breached, which indicates a weak structure. This is a plan for the bearish scenario: stay disciplined when support fails, do not average down blindly, and re-enter only after stabilization.
+
+**Alignment with user profile:**
+- *Moderate risk:* The strategy limits losses by defining when to stop buying.
+- *Medium-term:* It positions for a re-entry at a lower level instead of defending a failing one.
+
+**Key indicators to watch:**
+- A daily close below $40,832 [report] on high volume.
+- Extended ETF outflows (IBIT's $1.54B [report] week was its largest since launch).
+- Fear & Greed falling back toward or below 6 [report].
+- A hawkish Fed surprise or hot CPI (consensus -0.1% [report]).
+
+**Potential entry conditions:**
+- No new buys on a break below $40,832 [report].
+- Re-enter only after price stabilizes: a base of several weeks, a higher low, and RSI forming a bullish divergence.
+- Use half [computed] of the normal tranche size on the first re-entry.
+
+**Potential exit conditions or targets:**
+- Exit existing positions (Strategies 1 to 3) on stop triggers as defined.
+- Re-entry targets mirror Strategy 2: a recovery of $46,066 [report] and then $50,154 [report].
+
+**Sizing example:** After a stop-out, the total loss on the Strategy 1 core is limited to roughly 0.5% [computed] to 1% [computed] of the portfolio at the sizes above. Remaining capital stays in cash.
+
+**Strategy-specific risks:**
+- Selling near the low if the break reverses (a bear trap).
+- Cannot be calibrated below $40,832 [report] because the data has no lower reference levels.
+- Emotional difficulty of re-entering after a loss.
+
+---
+
+## Scenario Analysis
+
+| Scenario | Trigger | Price path (levels from the report) | Strategies favored |
+|---|---|---|---|
+| **Bullish recovery** | Dovish read of Fed or CPI, ETF inflows return, close above $51,633 [report] | $58,115 [report], then $64,998 [report] | 2, 1 (trim levels), 4 (deployment) |
+| **Base: range-bound** | Mixed data, thin volume persists | $40,832 [report] to $53,682 [report], with the YouHodler central case at $47,185 [report] | 3, 1 |
+| **Bearish breakdown** | Hot CPI, hawkish Fed, a close below $40,832 [report] | No reference levels in the data below this | 5, 4 |
+
+I am not assigning numeric probabilities. The data has no futures, options or funding information to support them.
+
+---
+
+## Key Catalysts and Risks
+
+**Catalysts**
+- Fed decision on Dec 9, and the tone of its guidance.
+- November CPI on Dec 10.
+- ETF flow reversal.
+- SEC's proposed broker-dealer crypto custody changes (Dec 8), a modest positive.
+- Fear & Greed mean reversion from extreme fear.
+
+**Risks**
+- Continued ETF outflows (including 10 [report] straight weeks of ether ETF outflows).
+- Rate-hike pressure.
+- Thin volume, which makes moves unreliable in both directions.
+- Unconfirmed volatility and flow data.
+- Old analyst views (Nov 14 to 25) that predate the recent decline.
+
+---
+
+## Suggested Combined Playbook
+
+A moderate investor could combine these as follows. The numbers are my assumptions:
+- **Core:** Strategy 1 at about 6% [computed] of the portfolio.
+- **Tactical overlay:** Strategy 3 at up to 4% [computed], or Strategy 2 as a confirmation add.
+- **Hard cap:** Total BTC exposure of about 10% [computed].
+- **Defense:** Strategies 4 and 5 supply the rules for staying out or de-risking.
+
+---
+
+## Important Disclaimer: For Educational and Informational Purposes Only
+
+The information and trading strategy outlines provided by this tool, including any analysis, commentary, or potential scenarios, are generated by an AI model and are for educational and informational purposes only. They do not constitute, and should not be interpreted as, financial advice, investment recommendations, endorsements, or offers to buy or sell any securities or other financial instruments.
+
+Google and its affiliates make no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability, or availability with respect to the information provided. Any reliance you place on such information is therefore strictly at your own risk.
+
+This is not an offer to buy or sell any security. Investment decisions should not be made based solely on the information provided here. Financial markets are subject to risks, and past performance is not indicative of future results. You should conduct your own thorough research and consult with a qualified independent financial advisor before making any investment decisions.
+
+By using this tool and reviewing these strategies, you acknowledge that you understand this disclaimer and agree that Google and its affiliates are not liable for any losses or damages arising from your use of or reliance on this information.""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x16931a6908111357> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/entity/0x1c415154f89a649d-result> a prov:Entity ;
+    rdfs:label "execution_analyst_agent result" ;
+    prov:value """# BTC-USD Execution Plan: Combined Five-Strategy Playbook
+**Moderate risk | Medium-term (1 to 3 years [report]) | Default execution (generic regulated spot venue, optional spot BTC ETF) | Report date 2026-12-08**
+
+> **Important Disclaimer: For Educational and Informational Purposes Only.**
+> The information and trading strategy outlines provided by this tool, including any analysis, commentary, or potential scenarios, are generated by an AI model and are for educational and informational purposes only. They do not constitute, and should not be interpreted as, financial advice, investment recommendations, endorsements, or offers to buy or sell any securities or other financial instruments.
+> Google and its affiliates make no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability, or availability with respect to the information provided. Any reliance you place on such information is therefore strictly at your own risk.
+> This is not an offer to buy or sell any security. Investment decisions should not be made based solely on the information provided here. Financial markets are subject to risks, and past performance is not indicative of future results. You should conduct your own thorough research and consult with a qualified independent financial advisor before making any investment decisions.
+> By using this tool and reviewing these strategies, you acknowledge that you understand this disclaimer and agree that Google and its affiliates are not liable for any losses or damages arising from your use of or reliance on this information.
+
+---
+
+## 0. Source conventions and data caveats
+
+- Market figures come from the supplied market-data and strategy reports and are tagged [report].
+- Figures I derived (distances, dollar amounts, risk/reward) are tagged [computed].
+- Fee and slippage figures are **illustrative assumptions, not quotes**. They are tagged [computed] only because I set them. Replace them with your venue's schedule.
+- No live tool was queried for this plan. Nothing here has been verified against a live order book.
+
+**Data gaps that limit this plan** (stated in the report):
+- There is no futures, options or funding data, so leverage and liquidation risk cannot be gauged.
+- There is only one day of volume history, so "volume expansion" has no baseline yet. Pull at least a 20-day average from your venue before relying on any volume rule.
+- The implied volatility above 140 [report] is unconfirmed. I use it only as a stress assumption.
+
+**Items to verify before acting:**
+- A 25bp [report] hike alongside a consensus CPI of -0.1% [report] m/m (core 0.2% [report]) is an unusual pairing. Confirm both against the official calendars and release times.
+- The report's average entry of $45,123 [report] is the simple average of the three tranche prices. With equal **dollar** tranches, the true average is the harmonic mean, about $45,055 [computed]. The difference is small, but use the harmonic figure for P&L and stops.
+
+---
+
+## I. Foundational execution philosophy
+
+**How the inputs combine**
+- **Moderate risk** means no leverage, no market orders into event volatility, and a hard exposure cap of about 10% [report] of portfolio ($10,000 [computed] on the hypothetical $100,000 [report]). Risk per idea is about 0.5% [report] ($500 [computed]).
+- **Medium-term (1 to 3 years [report])** means weekly closes and the daily close drive decisions. Intraday noise is mostly ignored, except at the Dec 9 and Dec 10 events.
+- **No execution preferences** means these defaults:
+  - Limit orders for entries and profit targets.
+  - Stop-limit orders with a fallback for protective exits.
+  - Market orders only as a last-resort exit.
+  - The ETF is an optional vehicle, not a requirement.
+
+**Conditions that shape everything**
+
+| Condition | Value | Execution implication |
+|---|---|---|
+| Price reference | $47,578.56 [report] (Yahoo) | Treat as a reference only. Use your venue's own book. |
+| Cross-venue range | $47,441.64 to $47,913.54 [report] | Dispersion is $471.90 [computed], about 1.0% [computed] of price. This is wide for BTC and signals uneven quoting. |
+| 24h range | $46,065 to $48,720 [report] | About 5.6% [computed] of price. A single day can touch two levels. |
+| 24h volume | $34.47B [report], down 24.55% [report] | Thin. Expect wicks and air pockets around news. |
+| Fear & Greed | 7 [report] | Extreme fear. Prices can fall further even when oversold. |
+| RSI(14) / MACD | 25.98 [report] / -943.06 [report] | Oversold, but momentum is still negative. Oversold alone is not an entry trigger. |
+| ETF flows | -$1.799B [report] net, week to Dec 4 | Institutional demand is not yet supportive. |
+| Stress assumption | Implied vol above 140 [report] (unconfirmed) | If real, one standard deviation is about 7.3% [computed] a day, roughly $3,490 [computed]. This is wide enough to hit several levels in one session. |
+
+**Key priorities**
+1. Survive the event window. Do not chase.
+2. Stay inside the shared exposure cap (Section III).
+3. Execute every level on a defined close basis, with alerts first and orders second.
+4. Prefer being late and right-sized over being early and oversized.
+
+---
+
+## II. Price-level map (used by name throughout)
+
+Distances are from the $47,578.56 [report] reference.
+
+| Label | Price | Distance | Role |
+|---|---|---|---|
+| Floor | $40,832 [report] | -14.2% [computed] | Recent low. Stop reference for S1 and S3. S5 trigger. |
+| Sup-C | $43,282 [report] | -9.0% [computed] | S1 T3. Bottom of the S3 band. |
+| Sup-B | $44,587 [report] | -6.3% [computed] | S1 T2. Top of the S3 band. |
+| Sup-A | $46,066 [report] | -3.2% [computed] | S2 stop. Coincides with the 24h low ($46,065 [report]). |
+| Res-A | $48,850 [report] | +2.7% [computed] | First resistance. |
+| Res-B | $50,154 [report] | +5.4% [computed] | S2 first trigger. S3 target 1. |
+| Res-C | $51,633 [report] | +8.5% [computed] | S2 second trigger. S3 target 2. |
+| Res-D | $58,115 [report] | +22.1% [computed] | S1 trim. S2 target 1. S4 gate. |
+| EMA-50 | $64,998 [report] | +36.6% [computed] | S1, S2 and S4 target. |
+| EMA-100 | $69,709 [report] | +46.5% [computed] | Reference only. |
+| EMA-200 | $72,528 [report] | +52.4% [computed] | S1 and S4 final target. |
+
+**Dynamic levels.** The three EMAs move every day. If price stays depressed they drift down, so the targets drift with them. Do not park long-dated resting sell orders at EMA levels. Use alerts and re-read the EMA values weekly. Res-D is a fixed horizontal level and can carry a resting order.
+
+---
+
+## III. Combined playbook: capital budget and conflict rules
+
+### A. Budget table (hypothetical $100,000 [report] portfolio)
+
+| Strategy | Role | Stated size | Plan size |
+|---|---|---|---|
+| S1 Staged Accumulation | Core | about 6% [report], $2,000 [report] per tranche | $6,000 [computed] max |
+| S3 Support-Zone Range | Tactical, overlaps S1 | up to 4% [report] | $4,000 [computed] max |
+| S2 Confirmed Breakout | Tactical or confirmation add | about $5,950 [report], 6% [report] | **$5,200 [computed]** (see B), only from unused budget |
+| S4 Barbell | Defensive rule-set | example 8% [report], start 2% [report] | No separate capital. Governs adds above S1. |
+| S5 Breakdown contingency | Defensive rule-set | half tranche on re-entry | $1,000 [computed] first re-entry |
+| **Hard cap** | | about 10% [report] | **$10,000 [computed]** |
+
+### B. Why S2 is resized to $5,200 [computed]
+- The report's $5,950 [report] sizing matches a 0.5% risk budget only if the whole position enters at $50,300 [report] with a stop at Sup-A. That gives a loss of about $501 [computed].
+- The playbook enters half at about $50,300 [report] and half at Res-C. The blended entry is about $50,967 [computed], and the stop distance is about 9.6% [computed].
+- At $5,950 [report] that loses about $572 [computed], or 0.57% [computed] of portfolio. This exceeds the 0.5% [report] budget.
+- Sizing to $5,200 [computed] restores about $500 [computed] of risk at the blended entry. Each half is $2,600 [computed].
+
+### C. Rules that stop the strategies from stacking
+
+1. **S1 and S3 are one buy zone with two exit books.** Both buy the Sup-C to Sup-B band. If both fill fully, S1 ($6,000 [computed]) plus S3 ($4,000 [computed]) already equals the cap. Keep a ledger tagging each lot "S1" or "S3" so exits stay separate: S3 sells at Res-B and Res-C, S1 holds.
+2. **S2 is not additive to a full S1 plus S3.** S2 may only use budget left unfilled by S1 or S3. If the cap is already reached, skip S2. The risk figures support this:
+   - Full S1 at its stop is about $281 [computed] realized, or about $562 [computed] marked to market, for 0.56% [computed].
+   - Full S3 at its stop is about $283 [computed], or 0.28% [computed].
+   - Combined that is 0.84% [computed], against my suggested open-risk ceiling of 1.0% [computed] of portfolio. Adding S2 at 0.5% [report] would breach it.
+3. **The cap is measured at cost.** Review and trim if market value exceeds about 12% [computed] of portfolio after a rally. For the core, trimming at targets handles this.
+4. **S4 is not extra money.** S4's start tranche (2% [report], $2,000 [report]) is the same dollars as S1's T1 ($2,000 [report]). S4's add rules decide whether exposure may rise above S1's level toward the cap.
+5. **Conflict at Res-D.** S1 trims at Res-D while S4 wants to add on a weekly close above it. Resolution:
+   - Take the S1 trim.
+   - Defer the S4 final add to a retest of Res-D after a weekly close above it, and only if exposure after the trim is below the S1 level.
+   - This avoids selling and rebuying within the same week, which doubles costs.
+6. **S5 overrides everything.** A confirmed break below Floor cancels all unfilled buy orders, and no new buys follow.
+
+---
+
+## IV. Event-window timeline (Dec 8 to Dec 10)
+
+**Verify exact release times on official calendars.** Note that spot BTC trades continuously, while ETFs only trade in regular US hours. An ETF can open gapped relative to where BTC traded while the ETF was closed.
+
+| Date | Action | Reason |
+|---|---|---|
+| **Dec 8 (today)** | No entries. Fund the account (settled cash only). Set price alerts at every level in Section II. Pull the 20-day volume baseline. Pull funding and open-interest data from a reputable source. | Fills the data gaps. Avoids buying into the event with thin liquidity. |
+| **Dec 9 (Fed decision, 25bp hike expected [report])** | **No new orders and no entries.** Cancel any discretionary working orders before the announcement. Review the daily close in UTC. | Spreads widen, books thin out, and the statement and press conference can reverse direction. |
+| **Dec 10 (CPI, consensus -0.1% [report] m/m, core 0.2% [report])** | No entries until the initial reaction has settled, meaning the first hourly candle after release has closed and spreads have normalized. Then apply the matrix below. | CPI comes before the US cash open, so ETF buyers face the gap at the open. |
+| **After CPI** | Arm the T2 and T3 resting limits (Section VII). | The strategies say "retest", so arming after the event avoids first-touch fills in an air pocket. |
+
+### CPI/Fed decision matrix (applied after the reaction settles)
+
+| Outcome | Condition | Action |
+|---|---|---|
+| **A: Benign, price holds** | Trades above Sup-A, below Res-A | T1 limit becomes eligible near $47,500 [report]. |
+| **B: Relief rally** | Reclaims Res-A and runs toward Res-B | **Do not chase T1.** Keep the cash. S2 logic takes over (close above Res-B). Alternatively wait for a pullback to Res-A. |
+| **C: Hawkish, loses Sup-A** | Daily close below Sup-A | Skip T1. Wait for T2 and T3 and apply the S3 "no disorderly breakdown" filter. |
+| **D: Disorderly flush** | Volume spike, spreads blow out, Sup-B and Sup-C break fast | No buys. Cancel all resting bids. Watch Floor (S5). |
+| **E: Chop and no clean reaction** | Stays between Sup-A and Res-A | Place T1 as a limit at $47,500 [report] and accept possible non-fill. Do not move it up. |
+
+The cost of waiting is that T1 may never fill. The three-tranche design accepts this: unfilled tranches stay in cash.
+
+---
+
+## V. Order types and placement
+
+### A. Defaults
+
+| Purpose | Order type | Reason |
+|---|---|---|
+| Entries (S1, S3) | **Limit, GTC, post-only where available** | Price precision. Maker fee. A small position makes non-fill the only cost. |
+| Breakout entries (S2) | **Marketable limit after the daily close** (not an intraday stop) | S2 triggers on a confirmed daily close, so no resting stop-buy is needed. A marketable limit caps chasing. |
+| Profit targets | **Limit sells** at fixed levels (Res-B, Res-C, Res-D). Alerts for EMA targets. | Maker fee. No timing pressure. |
+| Protective stops | **Stop-limit with a wide limit offset, plus a fallback** | See Section X. A plain stop-market can slip badly in thin books. A tight stop-limit may not fill. |
+| Emergency exit | **Market order** only after a stop-limit fails to fill | Guarantees exit. Accepts slippage. |
+
+### B. Placement guidelines
+- **T1:** limit at $47,500 [report]. This is $78.56 [computed], or about 0.17% [computed], below the reference price. It fills only on a small dip or a flat session.
+- **T2 and T3 (post-CPI):** place the limits a small buffer above the level so a near-miss still fills. I use $44,700 [computed] for T2 (about 0.25% [computed] above Sup-B) and $43,400 [computed] for T3 (about 0.27% [computed] above Sup-C). These are my own choices, not report figures.
+- **S3 ladder:** three rungs, one at the top of the band (Sup-B), one at the midpoint ($43,935 [report]) and one at the base (Sup-C), each a third of the S3 budget.
+- **S2 chase limit:** the first-half entry should not exceed about $50,886 [computed]. At that price the first-half reward/risk to Res-D falls to 1.5 [computed]. Above that, skip.
+- **Do not place a daily-close stop as a resting order.** Daily-close rules are alerts. When the close prints, act on the next candle.
+
+### C. Spot venue versus ETF
+
+| Factor | Spot venue | Spot BTC ETF |
+|---|---|---|
+| Hours | Continuous | US regular hours only |
+| Stop behavior | Triggers any time | Stops only trigger when the market is open. Gap risk at the open. |
+| Fees | Maker/taker plus spread | Commission (often none at major brokers), spread, and an expense ratio |
+| Custody | Exchange or self-custody | Brokerage account |
+| Best use here | Tactical S2 and S3 (24/7 stops, precise limits) | Core S1 (simple, no wallet management) |
+
+**Recommended default split:**
+- Hold core S1 in the ETF if you want operational simplicity.
+- Hold tactical S2 and S3 on spot.
+- If you prefer one venue, spot works for everything.
+- For ETF orders, translate each BTC level into an ETF price using the current ETF-to-BTC ratio. Recalculate the ratio weekly because fees and tracking error cause drift.
+- Always use limit orders on ETFs. Avoid the opening and closing minutes of the session, and avoid extended hours.
+
+---
+
+## VI. Strategy 1: Staged Accumulation Core
+
+**Entry**
+- T1 $2,000 [report] near $47,500 [report], only after CPI settles and only per the matrix.
+- T2 $2,000 [report] at Sup-B. T3 $2,000 [report] at Sup-C. Both are armed after CPI.
+- Unfilled tranches stay in cash and are never rolled into a higher price.
+
+**Stop**
+- A weekly close below Floor cuts the position by half. Using the harmonic average of $45,055 [computed], the half cut realizes about $281 [computed] and leaves about $281 [computed] unrealized. Combined, that is 0.56% [computed] of portfolio, slightly above the 0.5% [report] budget. This is acceptable for the core, but note it.
+- The weekly close is a Sunday-UTC concept. For an ETF holder, act on the next ETF session, which adds gap risk.
+
+**Exits (all positions at full size)**
+- Trim a quarter at Res-D, a limit sell.
+- Trim another quarter near EMA-50, using an alert and a manual limit.
+- Hold the rest toward EMA-200. On arrival, sell about half the remainder and trail the rest with a weekly-close stop. The exact trailing rule is my suggestion, not in the report.
+
+---
+
+## VII. Strategy 3: Support-Zone Range Trade
+
+**Entry conditions** (all must hold)
+- Price enters the Sup-C to Sup-B band.
+- No disorderly high-volume breakdown. I define "disorderly" as either of:
+  - a candle closing below Sup-C on volume at least twice [computed] its trailing 20-candle average, or
+  - a spread blowout beyond about 0.5% [computed] of price.
+- The volume baseline must be collected first (data gap).
+
+**Orders**
+- Three equal limit buys across the band, as in Section V.
+- If the disorderly condition appears, cancel the remaining rungs.
+
+**Risk check**
+- At the midpoint entry of $43,935 [report], the stop distance to Floor is $3,103 [computed], about 7.1% [computed]. A $4,000 [computed] position loses about $283 [computed], or 0.28% [computed], well inside the 0.5% [report] budget.
+- Reward/risk is about 2.0 [computed] to Res-B and 2.5 [computed] to Res-C.
+
+**Exits**
+- Sell half at Res-B and half at Res-C, as limit orders.
+- Stop on a daily close below Floor, executed the next session as in Section X.
+- Time exit after about 8 weeks [report] if there is no move. My definition of "no move": no daily close above Res-A in that time. Exit with limit orders, walking the price down only if needed.
+
+---
+
+## VIII. Strategy 2: Confirmed Reversal Breakout
+
+**Entry**
+- Half ($2,600 [computed]) after a daily close above Res-B, entering near $50,300 [report].
+- Half ($2,600 [computed]) after a daily close above Res-C with volume expansion (at least 1.5× [computed] the trailing 20-day average, once that baseline exists).
+- Use marketable limits capped at the chase price. Do not enter if price has already run well beyond the plan.
+
+**Stop**
+- A daily close below Sup-A exits the whole position.
+
+**Targets and the corrected risk/reward**
+- The report's 1.8 [report] and 3.5 [report] assume a $50,300 [report] entry for the full size.
+- Once both halves fill, the blended entry is about $50,967 [computed]. Reward/risk drops to about 1.46 [computed] to Res-D and about 2.86 [computed] to EMA-50.
+- Plan for the lower numbers, and consider skipping the second half if the first half has already stalled.
+
+**Management**
+- Sell half at Res-D and half at EMA-50.
+- After the first target, move the stop to breakeven plus costs (about $51,100 [computed] blended), on a close basis. A tighter stop inside normal daily noise (about 7.3% [computed] a day under the stress assumption) risks being shaken out. Consider a close below Res-B as an alternative trailing stop.
+
+---
+
+## IX. Strategies 4 and 5: Defensive rules
+
+### S4 Capital-Preservation Barbell
+- **Start:** 25% [report] of intended allocation. For the 8% [report] example, that is 2% [report] ($2,000 [report]).
+- **Add 25% [report]** when two of three [report] signals occur:
+  - weekly ETF inflows,
+  - Fear & Greed sustained above 25 [report], and
+  - a reclaim of Res-D.
+- **Final 50% [report]** on a weekly close above Res-D, subject to the Res-D conflict rule in Section III.
+- **Trims:** EMA-50 and EMA-200.
+- Treat the signals as a checklist. Today none are met: ETF flows are negative, Fear & Greed is 7 [report], and price is far below Res-D.
+
+### S5 Breakdown and Capitulation Contingency
+- **Trigger:** a confirmed break below Floor.
+- **Actions:** no new buys, cancel all resting buy orders, and run the S1 half-cut and the S3 stop per their rules.
+- **Re-entry requires all three:**
+  - a base of several weeks (I suggest at least four weeks [computed]),
+  - a higher low, and
+  - bullish RSI divergence on the weekly chart.
+- **First re-entry:** half a normal tranche, $1,000 [computed].
+- RSI at 25.98 [report] is already oversold, so oversold readings alone are not a re-entry signal.
+
+---
+
+## X. Stops, exits and gap risk
+
+### A. How to execute a "close-based" stop
+1. Define the close time (UTC) and use one venue's data consistently.
+2. When the close prints beyond the level, enter a **stop-limit sell** at the next session, with the limit set below the trigger by a buffer. A buffer of about 1% [computed] is a reasonable starting point for liquid spot, wider for the ETF.
+3. If the order does not fill within a short, pre-set window (for example one hour), cancel it and send a marketable limit. If that fails, use a market order.
+4. Accept that the realized exit will usually be worse than the stop level. Size positions with that in mind (Section III).
+
+### B. Gap risk
+- **Spot:** trades continuously, so "gaps" appear as wicks and thin-book jumps. Stop-limit orders can be skipped entirely in a fast move.
+- **ETF:** an ETF can open well below the last close if BTC fell overnight or over a weekend. A stop-limit could sit unfilled while the price gaps through the limit.
+- **S1's weekly close rule** fires on a Sunday-UTC close. An ETF holder cannot act until the next session.
+- **Mitigation:** hold tactical positions on spot, keep stop-limit offsets wider for ETFs, and never rely on a single order.
+
+### C. Exit summary
+
+| Situation | Action |
+|---|---|
+| S2 stop | Daily close below Sup-A. Full exit. |
+| S3 stop | Daily close below Floor. Full exit. |
+| S1 stop | Weekly close below Floor. Cut half. |
+| S3 time stop | About 8 weeks [report] without a move. Exit. |
+| Profit targets | Limit sells at Res-B, Res-C, Res-D. Alerts for EMA levels. |
+| Post-breakdown | S5. Cancel bids, no buys. |
+
+---
+
+## XI. Slippage and liquidity
+
+- **Size is not the problem.** A $2,000 [report] tranche is tiny relative to global spot liquidity, so ordinary market impact is negligible.
+- **The risk is conditions.** Volume is $34.47B [report] and falling, and venue prices differ by about 1.0% [computed]. Around Fed and CPI the book can thin sharply.
+- **Practical rules:**
+  - Trade only on your own venue's order book, not the Yahoo reference.
+  - Check the spread before each order. Skip or widen limits if it is unusually wide.
+  - Avoid market orders for entries.
+  - Split any single order larger than a tranche into smaller child orders.
+  - For ETFs, avoid the open and close, and use limits near the midpoint.
+
+---
+
+## XII. Fees and cost implications
+
+Cost per side is roughly: fee + half the spread + slippage. All figures below are illustrative assumptions, not quotes.
+
+| Item | Illustration |
+|---|---|
+| Assumed all-in cost per side (fee plus slippage) | 0.30% [computed] |
+| One $2,000 [report] tranche, one side | $6 [computed] |
+| Full $10,000 [computed] round trip | about $60 [computed] (0.60% [computed]) |
+| Share of the $500 [computed] idea risk budget | about 12% [computed] |
+
+**Cost-saving rules**
+- Prefer post-only limit orders for the maker fee.
+- Stop-limit orders that become marketable pay taker fees.
+- Every extra rotation adds a round trip. This is why the S4 final add is deferred rather than traded back and forth at Res-D.
+- ETFs add an annual expense ratio, which matters on a 1 to 3 year [report] hold. Compare it with spot trading and custody costs.
+- Fiat deposits and withdrawals, and on-chain withdrawal fees, are additional costs.
+
+---
+
+## XIII. Order sequencing and tranche management
+
+**Sequence**
+1. **Dec 8:** alerts and funding only.
+2. **Dec 9:** no orders.
+3. **Dec 10 after settle:** apply the matrix. Either place T1 or hold cash.
+4. **Post-CPI:** arm T2 and the S3 ladder. Arm T3.
+5. **On any fill:** immediately place the paired stop alert and the target limits.
+6. **Weekly:** re-read the EMAs, ETF flows and Fear & Greed. Update the ledger.
+
+**Rules**
+- One master ledger lists each lot with strategy tag, date, price, quantity, stop, targets and cost.
+- After every fill, recompute total exposure against the cap and total open risk against the ceiling.
+- Use OCO (one-cancels-other) orders where the venue supports them, so a filled target cancels its stop and vice versa.
+- Do not add orders at the same price in two strategies without checking the cap.
+- **Priority when cash is limited:** S1 first, then S3 (shared band), then S2 only from leftover budget.
+
+---
+
+## XIV. Custody and settlement
+
+- **Counterparty risk:** exchange custody means you hold a claim, not coins. Keep only the tactical stack there.
+- **Core holding options:**
+  - ETF in a brokerage account (simplest, no wallet).
+  - Self-custody in a hardware wallet (no counterparty, but you carry operational risk).
+- **Withdrawals:** do not withdraw per tranche. Sweep after the tranches are done or at a set threshold, to limit network fees and errors.
+- **Security:** enable two-factor authentication, use withdrawal allowlists and use a unique password.
+- **Settlement:**
+  - Exchange spot trades update your balance immediately, but fiat deposits and on-chain withdrawals can take time.
+  - ETF trades settle on a business-day schedule, so cash is not immediately reusable.
+  - Pre-fund the account so a limit order is not rejected for insufficient settled cash.
+- **Cash parking:** hold unfilled tranche cash in fiat or a money-market sweep, not in a stablecoin, to avoid adding depeg risk to a risk-off reserve.
+- **Records:** keep a trade log and statements for tax reporting. Consult a tax professional about lot-identification methods.
+
+---
+
+## XV. Monitoring checklist
+
+### Daily (after the UTC close)
+- [ ] Daily close versus Floor, Sup-C, Sup-B, Sup-A, Res-A, Res-B, Res-C.
+- [ ] Volume versus the 20-day baseline (build it if missing).
+- [ ] Spread and cross-venue dispersion.
+- [ ] Any resting orders still valid after the close.
+- [ ] Total exposure against the cap and open risk against the ceiling.
+
+### Event days (Dec 9 and Dec 10)
+- [ ] Confirm release times on official calendars.
+- [ ] Cancel discretionary working orders beforehand.
+- [ ] Wait for the first hourly close after each release and for spreads to normalize.
+- [ ] Apply the matrix and log the outcome.
+
+### Weekly
+- [ ] Weekly close versus Floor and Res-D.
+- [ ] Weekly ETF net flows (S4 signal).
+- [ ] Fear & Greed versus 25 [report] (S4 signal).
+- [ ] Weekly RSI (divergence check for S5).
+- [ ] EMA-50, EMA-100 and EMA-200 values (they drift).
+- [ ] ETF-to-BTC ratio if holding the ETF.
+- [ ] Ledger reconciliation.
+
+### Monthly
+- [ ] Review fees paid against the assumptions above.
+- [ ] Confirm the data gaps are closed: futures, options, funding and open interest, and a confirmed implied volatility.
+- [ ] Review the 8-week S3 clock.
+- [ ] Re-confirm the medium-term thesis and the cap.
+
+### Alert list
+Floor, Sup-C, Sup-B, Sup-A, Res-A, Res-B, Res-C, Res-D, EMA-50, EMA-200. Set both daily-close and weekly-close alerts where relevant.
+
+---
+
+## XVI. Trade-offs and flags
+
+1. **T1 versus waiting.** T1 sits at roughly the current price, so waiting for CPI may mean a missed fill or a worse price. The cost of the event risk is judged higher for a moderate profile.
+2. **Overlap of S1 and S3.** Together they equal the full cap, so no room remains for S2 or S4 adds. If you want S2 available, reduce S3 or the S1 tranche count.
+3. **S2 reward/risk.** The blended figures (about 1.46 [computed] and 2.86 [computed]) are weaker than the report's 1.8 [report] and 3.5 [report]. Consider taking only the first half.
+4. **The 62% [report] drawdown from the all-time high of $126,080 [report] and Fear & Greed of 7 [report]** can mark either a bottom or a continuing decline. The Floor stops are the guard against the latter.
+5. **Unconfirmed implied volatility.** If it is lower than 140 [report], the event risk is smaller than I assumed, but the plan is still safe at the lower figure.
+6. **Data gaps.** Without funding and open-interest data, a liquidation cascade cannot be anticipated. Treat the first few weeks as a data-building period.
+
+---
+
+## XVII. One-page summary
+
+- **Today and Dec 9:** nothing to execute. Set alerts, fund, collect data.
+- **Dec 10:** after CPI settles, place T1 at $47,500 [report] only in a benign or flat outcome. Do not chase a rally.
+- **After CPI:** arm T2, T3 and the S3 ladder in the Sup-C to Sup-B band.
+- **Cap:** about 10% [report] ($10,000 [computed]) total, open risk about 1.0% [computed] at most.
+- **S2:** only from unused budget, sized $5,200 [computed], using the corrected risk/reward.
+- **Stops:** act on closes, execute next session, always with a fallback.
+- **S5:** a confirmed break below Floor cancels all bids.
+
+*This plan is educational only. See the disclaimer at the top. Verify all levels, fees and release times against live sources before acting.*""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x1c415154f89a649d> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/entity/0x2240b7bb40f87b30-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"Yahoo Finance showed BTC-USD at $47,578.56, down $55.07 (-0.12%), as of 7:48 PM UTC on Dec 8, 2026. A ticker bar on the same page showed $47,570.94.\", \"url\": \"https://finance.yahoo.com/quote/BTC-USD/\", \"publisher\": \"Yahoo Finance\", \"published\": \"2026-12-08\"}, {\"statement\": \"Fortune put Bitcoin at $47,441.64 at 8:30 a.m. ET on Dec 8, 2026.\", \"url\": \"https://fortune.com/article/price-of-bitcoin-12-08-2026\", \"publisher\": \"Fortune\", \"published\": \"2026-12-08\"}, {\"statement\": \"Binance's price page showed Bitcoin at $47,431.82, and its search listing showed a 24-hour gain of 1.67%.\", \"url\": \"https://www.binance.com/en/price/bitcoin\", \"publisher\": \"Binance\", \"published\": \"2026-12-08\"}, {\"statement\": \"Coinbase's price page showed Bitcoin at $47,913.54. Its converter page showed $47,458.79 as of 1:08 PM on Dec 8.\", \"url\": \"https://www.coinbase.com/price/bitcoin\", \"publisher\": \"Coinbase\", \"published\": \"2026-12-08\"}, {\"statement\": \"Admiral Markets said BTC steadied ahead of the Fed meeting on Dec 9. It reported a 24-hour range of about $46,065 to $48,720 and US CPI due on Dec 10.\", \"url\": \"https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-8-december-2026\", \"publisher\": \"Admiral Markets\", \"published\": \"2026-12-08\"}, {\"statement\": \"CoinGecko's listing showed a lower price of $46,282.78, which looks like an earlier snapshot.\", \"url\": \"https://www.coingecko.com/en/coins/bitcoin\", \"publisher\": \"CoinGecko\", \"published\": \"2026-12-08\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x2240b7bb40f87b30> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/entity/0x2fea7153e86040b1-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"24/7 Wall St. said BTC traded at $58,071 on Nov 25, 2026, down 53.9% from its $126,080 all-time high. It expects BTC to finish 2026 between $53,000 and $65,000 and calls $90,000 unlikely. It cites ETF outflows, a possible Fed rate hike and weak December seasonality. Its earlier Nov 14 range was $65,000\\u2013$73,000.\", \"url\": \"https://247wallst.com/investing/cryptocurrency/2026/11/25/bitcoin-price-prediction-for-december-2026-what-the-forecasts-say/\", \"publisher\": \"24/7 Wall St.\", \"published\": \"2026-11-25\"}, {\"statement\": \"Bitfinex Research (Nov 24) cited a downside target near the $53,200 realized price. Glassnode (Nov 17) said a close below $62,000 could push BTC toward $58,500 or the $53,700 realized price. Mike Novogratz of Galaxy Digital (Nov 17) said a $90,000 year-end price is less likely because of rising interest rates.\", \"url\": \"https://247wallst.com/investing/cryptocurrency/2026/11/25/bitcoin-price-prediction-for-december-2026-what-the-forecasts-say/\", \"publisher\": \"24/7 Wall St.\", \"published\": \"2026-11-25\"}, {\"statement\": \"YouHodler's model gives a central scenario of $47,185 for Dec 31, 2026, with a range of $41,475\\u2013$53,682, against a reference price of $47,393. The page says this is a model scenario, not a prediction or investment advice.\", \"url\": \"https://www.youhodler.com/blog/bitcoin-price-prediction-2026-2030\", \"publisher\": \"YouHodler\", \"published\": \"2026-12-08\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x2fea7153e86040b1> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/entity/0x3849bcd20aa6e5f5-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"Bitcoin rose 1.45% to $47,832.62 on Dec. 8, 2026, while 24-hour trading volume fell 24.55% to $34.47 billion. The Fear and Greed Index read 7 (extreme fear), up from 6 the day before and 12 a week earlier. Bitcoin's market share rose 0.39% to 55.41%.\", \"url\": \"https://wisevoter.com/world/2026/12/08/bitcoin-rises-trading-volume-falls-december-2026\", \"publisher\": \"Wisevoter\", \"published\": \"2026-12-08\"}, {\"statement\": \"CNBC reported on Dec. 7, 2026 that bitcoin volatility surpassed the turmoil seen during the FTX collapse. I could not open the article (HTTP 403), so this comes from the search result title only. The search summary said the Volmex 30-day implied volatility index passed 140, but I did not confirm that on the page.\", \"url\": \"https://www.cnbc.com/2026/12/07/bitcoin-volatility-surpasses-ftx-collapse-turmoil.html\", \"publisher\": \"CNBC\", \"published\": \"2026-12-07\"}, {\"statement\": \"Wisevoter published an article on Dec. 7, 2026 titled \\\"Bitcoin Volatility Tops 140, Exceeding FTX Collapse Levels\\\". I only read the title in the search results and did not open the page.\", \"url\": \"https://wisevoter.com/world/2026/12/07/bitcoin-volatility-surges-past-140\", \"publisher\": \"Wisevoter\", \"published\": \"2026-12-07\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x3849bcd20aa6e5f5> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/entity/0x38d70eaed48a0b87-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"The Fed announces its rate decision Wednesday, Dec. 9 at 2 p.m. ET. A quarter-point hike is expected, which would lift the top of the target range to 4.25% from 4%. The November CPI report is due Dec. 10 at 8:30 a.m. ET, with a month-over-month estimate of -0.1% (previous 0.4%) and core CPI estimated at 0.2% (previous 0.3%).\", \"url\": \"https://www.coindesk.com/markets/2026/12/07/fed-and-bank-of-canada-rate-decisions-u-s-inflation-data-crypto-week-ahead\", \"publisher\": \"CoinDesk\", \"published\": \"2026-12-07\"}, {\"statement\": \"The SEC proposed rule changes on Dec. 8 that would let broker-dealers hold customers' non-security crypto assets under new custody standards. They would also clarify how firms can hold tokenized securities. Eligible payment stablecoins that meet GENIUS Act rules would carry a 2% net capital haircut. The proposal amends Rules 15c3-1 and 15c3-3. Public comments will be taken for 60 days after the proposal appears in the Federal Register.\", \"url\": \"https://thecoinrepublic.com/2026/12/08/crypto-regulation-us-sec-proposes-new-crypto-custody-rules-for-broker-dealers\", \"publisher\": \"The Coin Republic\", \"published\": \"2026-12-08\"}, {\"statement\": \"Bloomberg reported that the SEC proposed tweaks to let brokers custody more cryptoassets for clients. I only read the headline and URL in search results, not the article body.\", \"url\": \"https://www.bloomberg.com/news/articles/2026-12-08/sec-proposes-tweaks-for-brokers-to-custody-more-cryptoassets\", \"publisher\": \"Bloomberg\", \"published\": \"2026-12-08\"}, {\"statement\": \"The CoinDesk page ticker showed Bitcoin at about $47,619. The page doesn't say when that snapshot was taken.\", \"url\": \"https://www.coindesk.com/markets/2026/12/07/fed-and-bank-of-canada-rate-decisions-u-s-inflation-data-crypto-week-ahead\", \"publisher\": \"CoinDesk\", \"published\": \"2026-12-07\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x38d70eaed48a0b87> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/entity/0x38eaa50ebe534d58-result> a prov:Entity ;
+    rdfs:label "data_analyst_agent result" ;
+    prov:value """**Market Analysis Report for: BTC-USD**
+
+**Report Date:** 2026-12-08
+**Information Freshness Target:** Data primarily from the last 7 days. The Nov 14–25 forecasts are older and are flagged where used.
+**Number of Unique Primary Sources Consulted:** 18 distinct URLs. Only 14 gave usable content. The OKX page was empty, the CNBC page returned HTTP 403, and the Wisevoter Dec 7 and Bloomberg pages were seen by title or headline only. The target of 10 was met.
+
+**Data limitations:** My follow-up searches failed because the search tool was unavailable. This report therefore rests only on the first round of results. Several items are not independently confirmed, including the volatility reading, the six-week ETF outflow total and the intraday price snapshots. There is no volume history beyond one day. There are no Form 4 or 8-K filings, because BTC is not an SEC registrant. No 7-day or 30-day price series was retrieved, and no futures, options or funding data.
+
+**1. Executive Summary**
+* BTC trades around $47.4k–$47.9k across venues on Dec 8 (Yahoo $47,578.56 [tool], Fortune $47,441.64 [tool], Coinbase $47,913.54 [tool]). That is about 62% below the $126,080 all-time high [computed from tool figures].
+* Technicals are oversold but not confirmed as reversing. CoinCodex gives a 14-day RSI of 25.98 [tool], and Tradingpedia puts RSI near 24 [tool]. MACD is negative at -943.06 [tool].
+* Sentiment is extreme fear, with a Fear & Greed reading of 7 [tool]. US spot BTC ETFs had $1.799B of net outflows in the week ending Dec 4 [tool].
+* Event risk is concentrated in the next 48 hours. The Fed decision is on Dec 9, with a 25bp hike expected to take the top of the range to 4.25% from 4% [tool]. November CPI is due Dec 10 [tool].
+* The SEC proposed broker-dealer crypto custody changes on Dec 8, a modest regulatory positive.
+
+**2. Recent SEC Filings & Regulatory Information**
+* No company filings (8-K, 10-Q, 10-K, Form 4) were found. BTC has no issuer, and I did not retrieve filings for crypto-exposed companies.
+* On Dec 8 the SEC proposed amendments to Rules 15c3-1 and 15c3-3. They would let broker-dealers hold customers' non-security crypto assets under new custody standards and would clarify how firms can hold tokenized securities. Eligible payment stablecoins that meet GENIUS Act rules would carry a 2% net capital haircut [tool]. Comments run 60 days after Federal Register publication [tool]. Bloomberg also reported the proposal, but I saw only the headline.
+* The ETF flow data in section 3 covers the SEC-registered spot bitcoin ETF products.
+
+**3. Recent News, Stock Performance Context & Market Sentiment**
+* **Price trends:**
+  * Prices differ by venue and snapshot time. Yahoo showed $47,578.56, down 0.12% [tool], and Binance showed $47,431.82 with a 24-hour gain of 1.67% [tool]. Wisevoter reported a 1.45% rise to $47,832.62 [tool]. CoinGecko ($46,282.78) and CoinCodex ($46,329, down 3.23% in 24 hours) look like earlier snapshots [tool].
+  * The 24-hour range was about $46,065 to $48,720 [tool]. Tradingpedia cites a recent low of $40,832 [tool], so price is about 16.5% above that low [computed].
+  * On Nov 25, BTC was $58,071 [tool], so it is down about 18% since then [computed]. That is the only point in the 11 days between Nov 25 and Dec 7 that I have, so the path between them is unknown.
+  * Tradingpedia described a rebound on Dec 7 after a steep slide.
+* **Volume:** 24-hour trading volume fell 24.55% to $34.47B [tool]. Falling volume on a rise suggests the bounce lacks strong conviction. This is my inference from one day of data. BTC dominance rose 0.39% to 55.41% [tool].
+* **Volatility:** CNBC and Wisevoter headlines on Dec 7 say bitcoin volatility surpassed FTX-collapse levels. A search summary put Volmex 30-day implied volatility above 140 [tool]. I could not open either article, so treat this as unconfirmed.
+* **ETF flows:**
+  * Net outflows were $1.799B over the five trading days ending Dec 4 [tool].
+  * IBIT had $1.54B of outflows, about 85% of the total [tool]. That was its largest weekly outflow since launch [tool].
+  * Dec 3 was the worst day, with $715.6M of net outflows [tool], including $204M from FBTC [tool].
+  * Spot ether ETFs had $364.6M of outflows, their 10th straight week [tool].
+  * A search snippet cites $7.8B of net withdrawals over six weeks [tool], which I did not confirm on the page.
+* **Technical indicators and levels:**
+  * CoinCodex lists support at $46,066, $44,587 and $43,282 [tool]. It lists resistance at $48,850, $50,154 and $51,633 [tool].
+  * Tradingpedia names no clear nearby support beyond the $40,832 low [tool]. Its resistance is $58,115, then the 50-day EMA at $64,998, the 100-day at $69,709 and the 200-day at $72,528 [tool].
+  * RSI is oversold (about 24–26) [tool].
+  * MACD is negative, with CoinCodex labelling it neutral [tool]. Tradingpedia says downward momentum has not clearly reversed [tool].
+  * Price sits well below all the cited moving averages, which confirms a downtrend [computed].
+  * The two sources use different timeframes and pairs, so their levels are not directly comparable.
+* **Market sentiment:** Bearish to extreme fear. The Fear & Greed Index read 7 on Dec 8, up from 6 the day before and 12 a week earlier [tool]. The bounce and the oversold readings give some contrarian potential.
+
+**4. Recent Analyst Commentary & Outlook**
+* No analyst notes from the last 7 days were found. The commentary below is older (Nov 14–25) and predates the further drop.
+  * 24/7 Wall St. (Nov 25) expected BTC to finish 2026 between $53,000 and $65,000 and called $90,000 unlikely [tool]. It cited ETF outflows, a possible Fed hike and weak December seasonality [tool]. Price is now below that range.
+  * Bitfinex Research (Nov 24) saw a downside target near the $53,200 realized price [tool].
+  * Glassnode (Nov 17) said a close below $62,000 could push BTC toward $58,500 or the $53,700 realized price [tool].
+  * Mike Novogratz (Nov 17) said a $90,000 year-end price is less likely because of rising interest rates [tool].
+* YouHodler's model (Dec 8) gives a central scenario of $47,185 for Dec 31, with a range of $41,475–$53,682 [tool]. The page says it is a model scenario, not advice.
+* The realized-price targets ($53,200–$53,700) were not reached before price fell below them, so the downside calls proved too mild.
+
+**5. Key Risks & Opportunities**
+* **Identified Risks:**
+  * A Fed hike on Dec 9 would tighten policy further [tool].
+  * CPI on Dec 10 could add rate volatility. The consensus is -0.1% month on month, with core at 0.2% [tool].
+  * Heavy ETF outflows, with a record weekly outflow from IBIT [tool].
+  * Reported volatility at crisis levels (unconfirmed) [tool].
+  * A weak technical structure. A break below $46,066 exposes $44,587 and $43,282 [tool], and the $40,832 low is the last reference point [tool].
+  * Falling volume on the bounce [tool].
+  * Extreme fear, and ether ETF outflows for 10 straight weeks [tool].
+* **Identified Opportunities:**
+  * Oversold RSI (about 24–26) could support a relief rally [tool].
+  * Fear and Greed ticked up from 6 to 7 [tool], and BTC dominance is rising [tool].
+  * CPI is expected to be soft at -0.1% [tool], which could ease rate pressure.
+  * The SEC custody proposal could widen broker-dealer access to crypto [tool].
+  * Near-term upside levels are $48,850, $50,154 and $51,633 [tool].
+
+**6. Key Reference Articles**
+1. **Title:** BTC-USD quote | **URL:** https://finance.yahoo.com/quote/BTC-USD/ | **Source:** Yahoo Finance | **Author:** n/a | **Date:** 2026-12-08 | **Relevance:** Primary spot price of $47,578.56.
+2. **Title:** Price of Bitcoin 12-08-2026 | **URL:** https://fortune.com/article/price-of-bitcoin-12-08-2026 | **Source:** Fortune | **Author:** n/a | **Date:** 2026-12-08 | **Relevance:** Cross-check of price at 8:30 a.m. ET.
+3. **Title:** Bitcoin price | **URL:** https://www.binance.com/en/price/bitcoin | **Source:** Binance | **Author:** n/a | **Date:** 2026-12-08 | **Relevance:** Price and 24-hour change.
+4. **Title:** Bitcoin price | **URL:** https://www.coinbase.com/price/bitcoin | **Source:** Coinbase | **Author:** n/a | **Date:** 2026-12-08 | **Relevance:** Shows cross-venue price dispersion.
+5. **Title:** Bitcoin Price Today 8 December 2026 | **URL:** https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-8-december-2026 | **Source:** Admiral Markets | **Author:** n/a | **Date:** 2026-12-08 | **Relevance:** 24-hour range and the Fed and CPI calendar.
+6. **Title:** Bitcoin (CoinGecko listing) | **URL:** https://www.coingecko.com/en/coins/bitcoin | **Source:** CoinGecko | **Author:** n/a | **Date:** 2026-12-08 | **Relevance:** Low-end price snapshot of $46,282.78.
+7. **Title:** Bitcoin Prediction December 08 2026 | **URL:** https://coincodex.com/article/96663/bitcoin-prediction-december-08-2026/ | **Source:** CoinCodex | **Author:** n/a | **Date:** 2026-12-08 | **Relevance:** RSI, MACD, support and resistance.
+8. **Title:** BTC, ETH and XRP rebound after steep crypto slide | **URL:** https://www.tradingpedia.com/2026/12/07/btc-eth-and-xrp-rebound-after-steep-crypto-slide/ | **Source:** Tradingpedia | **Author:** n/a | **Date:** 2026-12-07 | **Relevance:** Recent low, moving-average resistance and momentum.
+9. **Title:** BTC Market Analysis 2026.12.07 | **URL:** https://www.okx.com/en-us/orbit/insight/btc-market-analysis-2026-12-07-94811224859360 | **Source:** OKX | **Author:** n/a | **Date:** 2026-12-07 | **Relevance:** Empty body, so it was not used for analysis. Listed for transparency.
+10. **Title:** Bitcoin rises, trading volume falls (Dec 2026) | **URL:** https://wisevoter.com/world/2026/12/08/bitcoin-rises-trading-volume-falls-december-2026 | **Source:** Wisevoter | **Author:** n/a | **Date:** 2026-12-08 | **Relevance:** Volume, Fear and Greed, and dominance.
+11. **Title:** Bitcoin volatility surpasses FTX collapse turmoil | **URL:** https://www.cnbc.com/2026/12/07/bitcoin-volatility-surpasses-ftx-collapse-turmoil.html | **Source:** CNBC | **Author:** n/a | **Date:** 2026-12-07 | **Relevance:** Title only (HTTP 403), so the volatility claim is unconfirmed.
+12. **Title:** Bitcoin Volatility Tops 140, Exceeding FTX Collapse Levels | **URL:** https://wisevoter.com/world/2026/12/07/bitcoin-volatility-surges-past-140 | **Source:** Wisevoter | **Author:** n/a | **Date:** 2026-12-07 | **Relevance:** Title only. Supports the volatility context.
+13. **Title:** Bitcoin ETF outflows, first week of December 2026 | **URL:** https://stockanalysis.com/news/bitcoin-etf-outflows-first-week-december-2026/ | **Source:** StockAnalysis | **Author:** n/a | **Date:** 2026-12-07 | **Relevance:** Weekly and daily ETF flow detail.
+14. **Title:** Bitcoin price prediction for December 2026 | **URL:** https://247wallst.com/investing/cryptocurrency/2026/11/25/bitcoin-price-prediction-for-december-2026-what-the-forecasts-say/ | **Source:** 24/7 Wall St. | **Author:** n/a | **Date:** 2026-11-25 | **Relevance:** Older analyst targets from Bitfinex, Glassnode and Novogratz, used for context.
+15. **Title:** Bitcoin price prediction 2026–2030 | **URL:** https://www.youhodler.com/blog/bitcoin-price-prediction-2026-2030 | **Source:** YouHodler | **Author:** n/a | **Date:** 2026-12-08 | **Relevance:** Model scenario range for year-end.
+16. **Title:** Fed and Bank of Canada rate decisions, US inflation data: crypto week ahead | **URL:** https://www.coindesk.com/markets/2026/12/07/fed-and-bank-of-canada-rate-decisions-u-s-inflation-data-crypto-week-ahead | **Source:** CoinDesk | **Author:** n/a | **Date:** 2026-12-07 | **Relevance:** Fed and CPI catalysts.
+17. **Title:** SEC proposes new crypto custody rules for broker-dealers | **URL:** https://thecoinrepublic.com/2026/12/08/crypto-regulation-us-sec-proposes-new-crypto-custody-rules-for-broker-dealers | **Source:** The Coin Republic | **Author:** n/a | **Date:** 2026-12-08 | **Relevance:** Details of the regulatory proposal.
+18. **Title:** SEC proposes tweaks for brokers to custody more cryptoassets | **URL:** https://www.bloomberg.com/news/articles/2026-12-08/sec-proposes-tweaks-for-brokers-to-custody-more-cryptoassets | **Source:** Bloomberg | **Author:** n/a | **Date:** 2026-12-08 | **Relevance:** Headline only. It corroborates the SEC proposal.""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x38eaa50ebe534d58> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/entity/0xb247b37553451cc8-result> a prov:Entity ;
+    rdfs:label "risk_analyst_agent result" ;
+    prov:value """# BTC-USD Overall Risk Evaluation (Report Date 2026-12-08)
+
+> **Important Disclaimer: For Educational and Informational Purposes Only.**
+> The information and trading strategy outlines provided by this tool, including any analysis, commentary, or potential scenarios, are generated by an AI model and are for educational and informational purposes only. They do not constitute, and should not be interpreted as, financial advice, investment recommendations, endorsements, or offers to buy or sell any securities or other financial instruments.
+> Google and its affiliates make no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability, or availability with respect to the information provided. Any reliance you place on such information is therefore strictly at your own risk.
+> This is not an offer to buy or sell any security. Investment decisions should not be made based solely on the information provided here. Financial markets are subject to risks, and past performance is not indicative of future results. You should conduct your own thorough research and consult with a qualified independent financial advisor before making any investment decisions.
+> By using this tool and reviewing these strategies, you acknowledge that you understand this disclaimer and agree that Google and its affiliates are not liable for any losses or damages arising from your use of or reliance on this information.
+
+**Basis of this analysis:** I used no external tools. Every figure comes from the three reports you supplied, tagged [report], or from my own arithmetic on them, tagged [computed]. I have not independently verified any market data. Dollar figures assume the hypothetical $100,000 [report] portfolio.
+
+---
+
+## 1. Executive Summary of Risks
+
+**Profile:** moderate risk attitude, medium-term horizon (treated as one to three years).
+
+**Overall assessment**
+- **Asset-level risk: Very High.** BTC trades about $47,578.56 [report], roughly 62% [report] below its all-time high of $126,080 [report]. It sits in a downtrend below all three EMAs, in extreme fear (Fear & Greed 7 [report]), with record-scale ETF outflows and a Fed decision and CPI print within two days.
+- **Plan-level risk as sized: Medium-High.** The total BTC cap of about 10% [report] of the portfolio and the per-idea risk budget of about 0.5% [report] fit a moderate profile. The loss figures depend on stop rules that can slip badly in a market whose reported (unconfirmed) implied volatility is above 140 [report].
+
+**Most critical risks**
+1. **Overlapping exposure.** S1 tranches T2/T3 and S3 buy in the same price band ($43,282 to $44,587 [report]). A single decline can fill both, taking the plan to its full cap at once.
+2. **Gap and slippage past stops.** One standard deviation under the stress assumption is about 7.3% [report] per day (about $3,490 [report]). The final S1/S3 stop level of $40,832 [report] is only $6,746.56 [computed] (14.2% [computed]) below spot, about 1.9 [computed] such daily moves.
+3. **Event risk.** The Fed decision (Dec 9) and November CPI (Dec 10) arrive immediately, with an unusual pairing of a 25bp [report] hike and a -0.1% [report] CPI consensus that needs verification.
+4. **Data-quality gaps.** There is no futures, options or funding data, only one day of volume history, and unconfirmed volatility and ETF-outflow figures. The execution plan's returned text was truncated, so its stop-handling and gap-risk section, cost estimates and monitoring checklist were never received.
+5. **Internal rule conflicts.** S1 trims at $58,115 [report] while S4 adds its final tranche at the same level, and S1 plus S3 plus S2 can exceed the cap.
+6. **Horizon mismatch.** S2 and S3 are weeks-long tactical trades inside a plan for a one-to-three-year horizon.
+
+---
+
+## 2. Market Risks
+
+### Identification
+- **Directional/trend risk.** Price is below the 50/100/200-day EMAs ($64,998 / $69,709 / $72,528 [report]), MACD is negative (-943.06 [report]), and price fell from $58,071 [report] on Nov 25. Oversold RSI (25.98 [report]) is not a reversal signal in a downtrend.
+- **Support failure.** The supports are $46,066, $44,587 and $43,282 [report], with the "recent low" at $40,832 [report]. Price is only about 3.3% [computed] above the first support. Several levels can fail in one session.
+- **Volatility risk.** The implied-volatility reading above 140 [report] is unconfirmed. If real, it makes stop distances small relative to daily noise.
+- **Macro/rate risk.** A 25bp [report] hike to 4.25% [report] from 4% [report] is a headwind for risk assets. A CPI surprise in either direction could cause a violent move.
+- **Flow risk.** US spot BTC ETFs had net outflows of $1.799B [report] in the week ending Dec 4 (IBIT $1.54B [report], its largest weekly outflow since launch). Spot ether ETFs have had ten [report] straight weeks of outflows, which points to broad crypto de-risking.
+- **Sentiment regime.** Extreme fear can mark bottoms, but it can also persist. Daily volume fell 24.55% [report] to $34.47B [report], so the selling may not be exhausted.
+- **Correlation risk.** Your other holdings are unknown. If they are equities or growth assets, BTC will probably fall with them in a stress event, so the 10% [report] cap does not diversify as much as it appears.
+- **Stale views.** The analyst views from Nov 14-25 predate the latest drop. The Bitfinex $53,200 [report] realized-price target is already breached. The YouHodler Dec 31 central scenario of $47,185 [report] (range $41,475 to $53,682 [report]) is essentially today's price, so it offers no directional edge.
+
+### Assessment
+| Scenario | Computation | Result |
+|---|---|---|
+| Planned stop-out, S1 full plus S3 full (about $10,000 [report] total) | Plan estimate | about 0.84% [report] of portfolio |
+| S1 alone, full fill (average entry about $45,123 [report]) to $40,832 | $6,000 [report] × 9.5% [computed] | about $571 [computed], 0.57% [computed], above the 0.5% [report] per-idea budget |
+| Same $10,000 [report] position, exit 15% [computed] below the trigger (about $34,707 [computed]), assuming S3 fills at the band midpoint | Blended cost about $44,640 [computed] | about $2,225 [computed], 2.2% [computed] of portfolio, about 2.6 times [computed] the planned figure |
+| Unmanaged: price halves from spot to about $23,789 [computed] | Same position | about $4,671 [computed], 4.7% [computed] of portfolio |
+
+For a moderate investor, a loss of roughly 2% to 5% [computed] of the portfolio is tolerable. The concern is that the planned figure (0.84% [report]) understates realistic outcomes. The 10% cap is the true backstop, not the stops.
+
+On the horizon, a medium-term investor can tolerate the short-term volatility. But a stop-driven plan (weekly-close cut, daily-close stops) converts that volatility into realized losses, which a pure buy-and-hold would not do.
+
+### Mitigation
+- Treat the 10% [report] cap, not the stops, as the primary risk control, and enforce it as a hard rule.
+- Reduce or skip S2 while implied volatility is unconfirmed. The breakout entries near $50,300 [report] and $51,633 [report] sit just above resistance in a downtrend.
+- Confirm the volatility and funding/open-interest data before arming T2/T3, and cut tranche size by half if the volatility reading is confirmed above 140 [report].
+- Check BTC's correlation with your existing portfolio before sizing. If the portfolio is already risk-heavy, lower the cap.
+
+---
+
+## 3. Event Risk
+
+### Identification
+- **Dec 9 Fed decision** (25bp [report] hike expected) and **Dec 10 November CPI** (consensus -0.1% [report] m/m, core 0.2% [report]).
+- A hike alongside a negative CPI consensus is unusual. The execution plan flagged this itself, and it should be verified before any action depends on it.
+- The SEC's proposed broker-dealer crypto custody changes (Dec 8) are a modest positive, but a proposal is not a rule. Reversal or delay is possible.
+- Thin, falling volume ahead of the events can worsen the price move.
+
+### Assessment
+The execution plan's calendar is sensible: no entries Dec 8-9, no entries on CPI until the first hourly candle has closed and spreads have normalized, and T2/T3 armed only after CPI. Residual risks:
+- **Stale GTC limits.** Resting limit orders can fill in the first seconds of a flush, before any human sees it.
+- **Outcome-matrix subjectivity.** Classifying the result as "relief rally" versus "chop" is discretionary and prone to bias.
+- **Delayed second-order effects.** Fed commentary can move markets after the decision, not only at the release.
+
+### Mitigation
+- Keep all resting buy orders cancelled until the post-CPI window completes. This includes T2/T3 and S3.
+- Pre-write the action for each outcome in the plan's matrix, with numeric triggers rather than judgement calls.
+- Reconfirm the Fed and CPI figures from an official calendar before acting.
+
+---
+
+## 4. Gap and Liquidity Risks
+
+### Identification
+- **Venue dispersion.** Quoted venues range from $47,441.64 to $47,913.54 [report], a spread of $471.90 [computed] or about 1.0% [computed]. A stop or limit on one venue can trigger or miss while another venue trades differently.
+- **Market depth.** BTC volume is large ($34.47B [report] daily), so a $10,000 [report] position is trivially small relative to depth. The risk is not position size. It is spread widening and air pockets during a flush, which hit stop-limit orders hardest.
+- **Stop-limit non-fill.** A stop-limit with a limit offset that is too tight may not fill in a fast drop, leaving the position open past the stop. The plan's fallback and last-resort market order address this but add slippage.
+- **ETF gap.** If the ETF is used for S1, stops trigger only in US market hours. A weekend or overnight crypto move creates an opening gap, and the ETF-to-BTC ratio drifts.
+- **Close-based rules.** Daily/weekly close triggers are handled as alerts with action on the next candle. That is deliberate noise filtering, but it adds a lag in which the price can travel far. The definition of "weekly close" (time zone, venue) must be fixed in advance.
+- **Unreceived section.** The truncated execution text means the stop handling, gap-risk and cost sections were not seen. Any claim that gaps are controlled is unverified.
+
+### Assessment
+The stress case in Section 2 (exit 15% [computed] beyond the trigger) is the realistic gap outcome. Fee and slippage figures in the plan are illustrative assumptions, not quotes [report], so the true cost of a stressed exit is unknown.
+
+### Mitigation
+- Pick one reference price source and venue for all triggers, and document it.
+- Use a wide stop-limit offset plus an explicit time-based fallback to a market exit, and test the order type on a minimal-size order first.
+- Keep the core on spot if round-the-clock stops matter. If using the ETF, accept the open gap and size it accordingly.
+- Obtain the missing execution sections (stop handling, gap risk, cost estimates, monitoring checklist) before going live.
+
+---
+
+## 5. Overlapping and Concentrated Exposures
+
+1. **S1 and S3 share one price band.** S1 T2 ($44,587 [report]) and T3 ($43,282 [report]) coincide with S3's limit band ($43,282 to $44,587 [report]). The cap would be fully used ($6,000 [report] plus $4,000 [report] equals $10,000 [report]) in a single decline, with no budget left for S2 or S5. The correlation is effectively 1: they are the same bet. S3's "no disorderly breakdown" condition is the only differentiator, and it is discretionary.
+2. **S2 can breach the cap.** If S1 T1 ($2,000 [report]) and S2 ($5,200 [report]) are filled, then a pullback that fills T2/T3 ($4,000 [computed]) takes the total to $11,200 [computed], which is $1,200 [computed] over the cap of $10,000 [report]. The plan says S2 may use only unused budget, but this sequence shows the rule needs to be explicit at fill time.
+3. **Whipsaw loop.** S2's stop (daily close below $46,066 [report]) sits just below S1 T1's price (about $47,500 [report]). A failed breakout can stop S2 out, then fill S1 T2 on the retest, then fill S3. You would be buying and stopping out the same structure repeatedly, paying costs each time.
+4. **S1 and S4 conflict at $58,115.** S1 trims a quarter at $58,115 [report], while S4 adds its final 50% [report] on a weekly close above $58,115 [report]. The same level triggers opposite actions. S4's example allocation (8% [report]) also differs from S1's 6% [report].
+5. **S2 and S3 meet at the same levels.** S3 targets $50,154 and $51,633 [report], which are exactly S2's entries. S3 sells where S2 buys.
+6. **Single-asset, single-factor concentration.** All exposure is BTC. Even a 10% [report] cap leaves the portfolio exposed to one risk factor and to any correlated holdings.
+7. **Stop-risk budgets.** S1's full-stop loss (0.57% [computed]) exceeds the 0.5% [report] per-idea budget. The combined planned ceiling is 0.84% [report] against a suggested open-risk ceiling of 1.0% [report], which leaves little room for slippage.
+
+**Mitigation:** Merge S1 T2/T3 and S3 into one ladder with one cap, or make S3 a fraction of S1's remaining tranches. Define one trim or add rule per price level. Apply the cap check before every fill, counting pending orders as if filled.
+
+---
+
+## 6. Counterparty and Platform Risks
+
+- **Unspecified venue.** The plan defaults to a "generic regulated spot venue" with an optional ETF, and you gave no execution preferences. Counterparty quality, custody model, insurance and withdrawal terms are therefore unknown.
+- **Exchange risks.** Insolvency, withdrawal freezes, outages during volatile events, stop-engine failures and cybersecurity breaches all apply to a spot venue. Outages tend to cluster during the exact events (Fed, CPI) the plan is built around.
+- **ETF route.** This removes custody risk but adds a market-hours limit, premium/discount and tracking drift, and issuer/fund-flow risk, given the record outflows.
+- **Data feeds.** Venue prices differ (about 1.0% [computed] dispersion), and Yahoo is a single reference. Funding, open-interest and volume baselines are not yet pulled.
+- **API/automation.** If orders are managed by API, key permissions, rate limits and failure modes are untested.
+
+**Mitigation:** Choose a venue with clear regulation, proof of reserves and segregated custody. Enable two-factor authentication and withdrawal whitelisting. Use API keys without withdrawal rights. Keep only the capital needed on the venue. Know the account protection scheme in your jurisdiction (it generally does not cover crypto price losses). Consider a backup venue or the ETF route for the core position.
+
+---
+
+## 7. Operational and Technological Risks
+
+- **Rule complexity.** The plan has five strategies, an override hierarchy (S5 overrides everything), event windows, an outcome matrix and close-based triggers. A manual process invites missed alerts and misapplied rules.
+- **Alert dependence.** Daily/weekly close rules rely on alerts and next-candle action. A missed alert, sleep, travel or an internet outage can delay a risk-reducing action.
+- **Order hygiene.** GTC limits can remain live after conditions change. S5 requires cancelling unfilled buys on a confirmed break below $40,832 [report], which is a manual step that can be forgotten. Post-only orders can be rejected or sit unfilled.
+- **Sizing errors.** The S2 resize ($5,950 to $5,200 [report]) shows how small errors in risk math change outcomes. The original sizing risked about 0.57% [report] instead of 0.5% [report].
+- **Target drift.** EMA-based targets move over time. The plan correctly makes them alerts, not resting orders.
+- **Incomplete documentation.** The monitoring checklist was not received.
+
+**Mitigation:** Write a one-page rule sheet with a single decision per price level. Use a pre-trade checklist (cap check, event window, venue price, open orders). Set redundant alerts (phone and email). Log every order and compare weekly against the plan. Test order types with minimal size. Prepare a backup internet connection.
+
+---
+
+## 8. Strategy-Specific and Model Risks
+
+- **S1 (staged accumulation).** This suits the horizon best. Risks: averaging into a falling trend ("catching a falling knife"), unfilled tranches (price may never retest), and a weekly-close cut that can trigger near a local low. Average entry only improves to about $45,055 [report] (harmonic mean) rather than $45,123 [report] if all fill, so the fill-all outcome already means being deep in a decline.
+- **S2 (confirmed reversal).** Entries are above resistance after a long downtrend, a classic bull-trap zone. After both halves fill, reward/risk is about 1.46 [report] to $58,115 [report] and 2.86 [report] to $64,998 [report]. The first target is below the 1.5 [computed] often wanted, and the stop (about 9.6% [computed] below blended entry) is only about 1.4 [computed] daily standard deviations under the stress assumption. Whipsaw probability is high.
+- **S3 (range trade).** It assumes a range holds when the market is in a breakdown regime. It has an eight-week [report] time exit. The "no disorderly high-volume breakdown" filter needs volume data that is currently limited to one day.
+- **S4 (barbell).** Signals (weekly ETF inflows, Fear & Greed above 25 [report], reclaim of $58,115 [report]) are lagging. Entries come late, and the rules conflict with S1 (see Section 5).
+- **S5 (contingency).** This is the best risk control in the set. Re-entry needs at least a four-week [report] base, a higher low and weekly bullish RSI divergence. The risk is that it relies on a close-based trigger and manual cancellation.
+- **Technical-analysis risk.** All levels are discretionary technical levels, not tested systematically. There is no backtest, no out-of-sample validation, and no futures or options data.
+- **Regime risk.** The plan assumes a bounded drawdown near prior lows. A move through $40,832 [report] has no further structural support in the supplied data.
+
+**Mitigation:** Make S1 plus S5 the core, treat S3 as an optional, smaller satellite, and use S2 only if budget remains and data quality improves. Add a volatility-based position scaler. Set a maximum-drawdown review trigger (for example, pause and re-evaluate at a combined realized loss near the 1.0% [report] ceiling). Review the whole plan monthly and after any break of $40,832 [report].
+
+---
+
+## 9. Data-Quality Risks
+
+| Item | Issue | Effect |
+|---|---|---|
+| Implied volatility above 140 [report] | Unconfirmed | Sets the stress model (7.3% [report] daily); sizing may be wrong in either direction |
+| Six-week ETF outflow $7.8B [report] | Unconfirmed | May overstate or understate flow pressure |
+| Volume history | Only one day | No baseline for "volume expansion" (S2) or "high-volume breakdown" (S3) |
+| Futures/options/funding | Absent | Leverage, liquidation-cascade and positioning risk invisible |
+| Price series | No 7- or 30-day series | Trend and volatility rely on single snapshots |
+| Analyst views | Predate the latest drop | Stale; one target already breached |
+| Execution report | Truncated | Stop/gap handling, costs and monitoring checklist unseen |
+| Venue prices | About 1.0% [computed] dispersion | Trigger ambiguity |
+| Macro pairing | Hike with negative CPI consensus | Possible data error; verify |
+
+**Mitigation:** Pull the 20-day [report] volume baseline and funding/open-interest data as the plan itself advises. Verify the volatility and ETF figures from a second source. Obtain the complete execution report. Do not rely on any single unconfirmed figure for sizing.
+
+---
+
+## 10. Psychological Risks
+
+- **Falling-knife conviction:** extreme fear (Fear & Greed 7 [report]) and a 62% [report] drawdown tempt "it can't go lower" thinking and oversized buying.
+- **Averaging-down bias:** staged tranches make adding feel disciplined even when the thesis is failing.
+- **FOMO on a relief rally:** a sharp bounce after CPI may tempt chasing above the planned S2 levels.
+- **Stop avoidance:** moving or ignoring the weekly-close cut after a loss, particularly when the close-based rules allow a delay.
+- **Revenge trading** after an S2 whipsaw, and **overconfidence** after a first winning trade.
+- **Overload:** five strategies create decision fatigue and rule drift.
+
+**Mitigation:** Keep a trading journal that records emotional state. Pre-commit to the cap and the S5 override in writing. Set a maximum loss limit per week and per month, and pause trading when it is hit. Do not place orders during event windows. Review the plan at fixed intervals rather than reacting to every candle.
+
+---
+
+## 11. Alignment with User Profile
+
+| Dimension | Assessment |
+|---|---|
+| Risk attitude (moderate) | **Mostly aligned on sizing:** about 10% [report] cap, no leverage, about 0.5% [report] per-idea risk, S5 override. **Misaligned in practice:** the asset is in a high-volatility downtrend, the risk figures are slippage-sensitive, and the overlapping orders can fill together. |
+| Investment period (medium-term) | **S1 and S4 fit.** **S2 and S3 do not fit well:** they are weeks-long tactical trades (S3 time exit eight weeks [report]) that add turnover, costs and decision load against a long horizon. |
+| Execution preferences | None were given, so the plan uses generic defaults. Venue, order types and costs are not tailored to you. |
+
+**Residual risks even with mitigation**
+- Realistic stressed losses of roughly 2% [computed] of the portfolio, not 0.84% [report].
+- A sustained downtrend in which S1 accumulates and S5 eventually cuts, producing realized losses.
+- Unverified data and an incomplete execution report.
+- Single-asset concentration with an unknown correlation to your other holdings.
+
+**Trade-offs you must accept if you proceed**
+1. You take a small, capped loss in exchange for participation in a possible recovery, and you accept that the downside can exceed the planned figure when gaps occur.
+2. You accept lag from close-based rules in exchange for fewer false triggers.
+3. Simplicity versus tactical upside: a simpler plan (S1 plus S5) is more consistent with your horizon, and S2/S3 add complexity for modest expected gain.
+4. Patience: unfilled tranches may never fill, and the plan accepts missing a V-shaped recovery.
+
+**Suggested priorities (not advice):** (1) obtain the complete execution report and confirm the volatility, ETF and macro figures; (2) resolve the S1/S3/S4 overlaps and cap rules; (3) decide whether S2 and S3 belong in a medium-term plan; (4) choose and document the venue and order types; (5) set explicit loss limits and review dates.
+
+---
+
+*Reminder: this analysis is educational and informational only and is not financial advice. See the disclaimer at the top.*""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0xb247b37553451cc8> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/entity/0xd65d2be4ea310938-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"CoinCodex puts BTC at $46,329, down 3.23% in 24 hours. Its 14-day RSI is 25.98, which it calls oversold and labels BUY. MACD (12, 26) is -943.06, labeled NEUTRAL. Support is listed at $46,066, $44,587 and $43,282. Resistance is listed at $48,850, $50,154 and $51,633.\", \"url\": \"https://coincodex.com/article/96663/bitcoin-prediction-december-08-2026/\", \"publisher\": \"CoinCodex\", \"published\": \"2026-12-08\"}, {\"statement\": \"Tradingpedia says BTC/USDT RSI is about 24 (oversold) and MACD is negative and subdued, so downward momentum has not clearly reversed. It names no clear nearby support beyond the recent low of $40,832. Resistance is $58,115 first, then the 50-day EMA at $64,998, the 100-day at $69,709 and the 200-day at $72,528.\", \"url\": \"https://www.tradingpedia.com/2026/12/07/btc-eth-and-xrp-rebound-after-steep-crypto-slide/\", \"publisher\": \"Tradingpedia\", \"published\": \"2026-12-07\"}, {\"statement\": \"The OKX Orbit page \\\"BTC Market Analysis 2026.12.07\\\" has an empty article body when fetched. The only BTC figure on it is a trending-widget quote of $47,608.4, and it has no technical levels. I could not confirm the support, resistance, RSI or MACD figures that a search summary attributed to OKX.\", \"url\": \"https://www.okx.com/en-us/orbit/insight/btc-market-analysis-2026-12-07-94811224859360\", \"publisher\": \"OKX\", \"published\": \"2026-12-07\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0xd65d2be4ea310938> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/entity/0xe84545f61c247955-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"US spot bitcoin ETFs had net outflows of $1.799B (about $1.8B) over the five trading days ending December 4.\", \"url\": \"https://stockanalysis.com/news/bitcoin-etf-outflows-first-week-december-2026/\", \"publisher\": \"StockAnalysis\", \"published\": \"2026-12-07\"}, {\"statement\": \"BlackRock's IBIT had $1.54B of outflows, about 85% of the weekly total. This was its largest weekly outflow since launch.\", \"url\": \"https://stockanalysis.com/news/bitcoin-etf-outflows-first-week-december-2026/\", \"publisher\": \"StockAnalysis\", \"published\": \"2026-12-07\"}, {\"statement\": \"Fidelity's FBTC had $204M of outflows on December 3. December 3 was the worst day of the week, with $715.6M of net outflows across the funds.\", \"url\": \"https://stockanalysis.com/news/bitcoin-etf-outflows-first-week-december-2026/\", \"publisher\": \"StockAnalysis\", \"published\": \"2026-12-07\"}, {\"statement\": \"Spot ether ETFs had $364.6M of outflows, their 10th straight week of outflows.\", \"url\": \"https://stockanalysis.com/news/bitcoin-etf-outflows-first-week-december-2026/\", \"publisher\": \"StockAnalysis\", \"published\": \"2026-12-07\"}, {\"statement\": \"The search-result snippet for this page says the outflows brought net withdrawals to $7.8B over six weeks. I did not open the page to confirm this.\", \"url\": \"https://stockanalysis.com/news/bitcoin-etf-outflows-first-week-december-2026/\", \"publisher\": \"StockAnalysis\", \"published\": \"2026-12-07\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0xe84545f61c247955> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x2159d424ba5c99c6> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T19:58:26.267435+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:57:48.084751+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 40275 ;
+    provvoc:outputTokens 4980 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x5c857fb235030c24> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x2c4988cb3e905c55> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T19:57:48.078491+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:56:03.581049+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/risk_analyst_agent> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 6904 ;
+    provvoc:outputTokens 13550 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x5dec335c3a215e45> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x309b8e41b1b8b2bb> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T19:56:03.573622+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:55:39.050235+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 30149 ;
+    provvoc:outputTokens 2947 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x5c857fb235030c24> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x37694bcb5959e476> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T19:52:06.238010+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:51:36.837780+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 38920 ;
+    provvoc:outputTokens 5520 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0xc784b8fd4b657434> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x3c98380cab39bab8> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T19:48:20.685882+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:48:16.828576+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 3608 ;
+    provvoc:outputTokens 679 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x46c7afd614c31656> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x73f38c3cf96bde54> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T19:48:22.554261+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:48:20.694041+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 4235 ;
+    provvoc:outputTokens 174 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x6d34f365cec5d9c3> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0xaea1c846c0384599> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T19:55:39.045007+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:52:16.514958+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/execution_analyst_agent> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 5512 ;
+    provvoc:outputTokens 26143 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x2d0958aa81247778> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0xb72d7a57d6089b1a> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T19:50:21.413934+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:49:17.429731+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/data_analyst_agent> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 31742 ;
+    provvoc:outputTokens 12077 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x590d8949bca2f1fa> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0xbe04dab6632d3d6c> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T19:51:36.832045+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:50:33.708967+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/trading_analyst_agent> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 4211 ;
+    provvoc:outputTokens 8493 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x918bdfe9fe344d80> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0xc1c54301de3cb761> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T19:48:24.881051+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:48:22.561170+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/data_analyst_agent> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 3739 ;
+    provvoc:outputTokens 310 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x590d8949bca2f1fa> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0xcc3fe7ddee2f2437> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T19:52:16.507445+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:52:06.249468+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 20543 ;
+    provvoc:outputTokens 1599 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x5c857fb235030c24> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0xe41370b758287dcf> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T19:50:26.625461+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:50:21.419292+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 9875 ;
+    provvoc:outputTokens 810 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x6d34f365cec5d9c3> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0xe4f860055832484c> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T19:50:33.701996+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:50:26.641719+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 10642 ;
+    provvoc:outputTokens 1120 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0xc784b8fd4b657434> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/requester-lab> a prov:Person ;
+    rdfs:label "lab" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/entity/0x16931a6908111357-arguments> a prov:Entity ;
+    rdfs:label "trading_analyst_agent arguments" ;
+    prov:value "{\"request\": \"Develop one or more trading strategies for BTC-USD based on the market_data_analysis_output below, tailored to a MODERATE risk attitude and a MEDIUM-TERM investment period. Provide an extended, detailed version suitable for markdown display, including entry zones, targets, stop-loss levels, position sizing guidance, scenario analysis, and key catalysts and risks.\\n\\nmarket_data_analysis_output (report date 2026-12-08):\\n- Price: BTC trades around $47.4k-$47.9k across venues (Yahoo $47,578.56, Fortune $47,441.64, Coinbase $47,913.54). About 62% below the all-time high of $126,080. On Nov 25 BTC was $58,071. Recent low $40,832. 24-hour range about $46,065 to $48,720.\\n- Technicals: 14-day RSI 25.98 (Tradingpedia near 24), oversold. MACD -943.06 (negative). Downward momentum not clearly reversed. Price well below all cited moving averages (50-day EMA $64,998, 100-day $69,709, 200-day $72,528).\\n- Support: $46,066, $44,587, $43,282; last reference low $40,832. Resistance: $48,850, $50,154, $51,633; then $58,115 and the moving averages above.\\n- Volume and sentiment: 24-hour volume fell 24.55% to $34.47B, so the bounce lacks conviction. BTC dominance 55.41%. Fear & Greed 7 (extreme fear), up from 6 the day before and 12 a week earlier.\\n- ETF flows: US spot BTC ETFs had $1.799B of net outflows in the week ending Dec 4. IBIT had $1.54B of outflows, its largest weekly outflow since launch. Spot ether ETFs had 10 straight weeks of outflows. A six-week outflow total of $7.8B is unconfirmed.\\n- Volatility: reported 30-day implied volatility above 140 (Volmex), exceeding FTX-collapse levels. Unconfirmed.\\n- Event risk: Fed decision on Dec 9 with a 25bp hike expected (top of range to 4.25% from 4%). November CPI due Dec 10 (consensus -0.1% month on month, core 0.2%). SEC proposed broker-dealer crypto custody changes on Dec 8, a modest positive.\\n- Analyst views (older, Nov 14-25): 24/7 Wall St. expected 2026 close of $53,000-$65,000. Bitfinex downside target near the $53,200 realized price, already breached. Glassnode flagged $58,500 and $53,700. YouHodler model central scenario $47,185 for Dec 31, range $41,475-$53,682.\\n- Data limitations: no 7-day or 30-day price series, no futures, options or funding data, and only one day of volume history. The volatility and six-week ETF figures are unconfirmed.\\n\\nUser inputs: risk attitude = moderate; investment period = medium-term.\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/entity/0x1c415154f89a649d-arguments> a prov:Entity ;
+    rdfs:label "execution_analyst_agent arguments" ;
+    prov:value "{\"request\": \"Create a detailed, extended execution plan (formatted as markdown) for the BTC-USD trading strategies below, aligned with a MODERATE risk attitude and a MEDIUM-TERM investment period. The user has no execution preferences, so use sensible defaults: plan for ALL five strategies as the combined playbook, and assume a generic regulated spot exchange or broker with an option of spot BTC ETFs. Cover order types (limit, stop-limit, market), timing around the Dec 9 Fed decision and Dec 10 CPI release, slippage and liquidity considerations, fees and cost implications, order sequencing and tranche management, stop and exit handling including gap risk, custody and settlement considerations, and a monitoring checklist.\\n\\nmarket_data_analysis_output summary (report date 2026-12-08): BTC-USD about $47,578.56 (Yahoo), range $47,441.64 to $47,913.54 across venues, 24-hour range about $46,065 to $48,720. About 62% below the all-time high of $126,080. Recent low $40,832. RSI 14-day 25.98 (oversold), MACD -943.06. Support $46,066, $44,587, $43,282. Resistance $48,850, $50,154, $51,633, then $58,115. 50/100/200-day EMA $64,998, $69,709, $72,528. 24-hour volume fell 24.55% to $34.47B (thin). Fear & Greed 7. US spot BTC ETF net outflows $1.799B in the week ending Dec 4. Reported implied volatility above 140 (unconfirmed). Fed decision Dec 9 (25bp hike expected), CPI Dec 10 (consensus -0.1% m/m, core 0.2%). Data gaps: no futures, options or funding data, one day of volume history.\\n\\nproposed_trading_strategies_output:\\nSizing assumptions: total BTC exposure capped at about 10% of portfolio, risk per idea about 0.5% of portfolio, hypothetical $100,000 portfolio.\\nStrategy 1 Staged Accumulation Core: three equal tranches. T1 about $47,500 ideally after Dec 10 CPI; T2 on retest of $44,587; T3 on retest of $43,282. Unfilled tranches stay in cash. Average entry if all fill about $45,123. Trim a quarter at $58,115, another quarter near $64,998, hold the rest toward $72,528. Stop: weekly close below $40,832 cuts position by half. Size about 6% of portfolio ($2,000 per tranche).\\nStrategy 2 Confirmed Reversal Breakout: half on daily close above $50,154 (about $50,300 entry), other half on close above $51,633 with volume expansion. Stop: daily close below $46,066. Targets $58,115 (reward/risk about 1.8) and $64,998 (about 3.5). Move stop to breakeven after Target 1. Size about $5,950, about 6% of portfolio.\\nStrategy 3 Support-Zone Range Trade: limit buys in the $43,282 to $44,587 band (midpoint about $43,935), only if no disorderly high-volume breakdown. Stop: daily close below $40,832. Targets $50,154 and $51,633. Time exit after about 8 weeks with no move. Size capped at about 4% (overlaps Strategy 1).\\nStrategy 4 Capital-Preservation Barbell: start with 25% of intended allocation; add 25% when two of three signals occur (weekly ETF inflows, Fear & Greed sustained above 25, reclaim of $58,115); final 50% on weekly close above $58,115. Example 8% intended allocation, start at 2% ($2,000). Trim at $64,998 and $72,528.\\nStrategy 5 Breakdown and Capitulation Contingency: no new buys on a break below $40,832; re-enter only after a base of several weeks, higher low and bullish RSI divergence; first re-entry at half normal tranche size.\\nSuggested combined playbook: Core Strategy 1 at about 6%; tactical overlay Strategy 3 up to 4% or Strategy 2 as a confirmation add; hard cap about 10% total BTC exposure; Strategies 4 and 5 provide defensive rules.\\n\\nUser inputs: risk attitude = moderate; investment period = medium-term (treated as 1 to 3 years); execution preferences = none (use defaults).\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/entity/0x2240b7bb40f87b30-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"Bitcoin price today BTC-USD\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/entity/0x2fea7153e86040b1-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"Bitcoin analyst price target forecast December 2026\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/entity/0x3849bcd20aa6e5f5-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"Bitcoin trading volume volatility December 2026\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/entity/0x38d70eaed48a0b87-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"crypto market news Fed SEC regulation bitcoin this week\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/entity/0x38eaa50ebe534d58-arguments> a prov:Entity ;
+    rdfs:label "data_analyst_agent arguments" ;
+    prov:value "{\"request\": \"Provide a comprehensive market data analysis for the ticker BTC-USD (Bitcoin in US dollars). Include price trends, volatility, volume, key support and resistance levels, technical indicators, and relevant market context.\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/entity/0xb247b37553451cc8-arguments> a prov:Entity ;
+    rdfs:label "risk_analyst_agent arguments" ;
+    prov:value "{\"request\": \"Provide a comprehensive, extended overall risk evaluation (formatted as markdown) of the proposed BTC-USD financial plan, covering market data, strategies and execution. Highlight consistency with the user's stated risk attitude (MODERATE) and investment period (MEDIUM-TERM, treated as 1 to 3 years), and point out any misalignments, concentrated risks, overlapping exposures, gap and liquidity risks, event risk and data-quality risks.\\n\\n=== market_data_analysis_output (report date 2026-12-08) ===\\nBTC-USD about $47,578.56 (Yahoo); venues range $47,441.64 to $47,913.54. About 62% below the all-time high of $126,080. Recent low $40,832. 24-hour range about $46,065 to $48,720. On Nov 25 price was $58,071. RSI(14) 25.98 (oversold), MACD -943.06 (negative), price below the 50/100/200-day EMAs ($64,998 / $69,709 / $72,528). Support $46,066, $44,587, $43,282. Resistance $48,850, $50,154, $51,633, then $58,115. 24-hour volume fell 24.55% to $34.47B. BTC dominance 55.41%. Fear & Greed 7 (extreme fear). US spot BTC ETFs net outflows $1.799B in week ending Dec 4 (IBIT $1.54B, largest weekly outflow since launch). Spot ether ETFs 10 straight weeks of outflows. Reported 30-day implied volatility above 140 (unconfirmed). Fed decision Dec 9 (25bp hike expected, top of range to 4.25% from 4%). November CPI Dec 10 (consensus -0.1% m/m, core 0.2%). SEC proposed broker-dealer crypto custody changes Dec 8 (modest positive). Older analyst views (Nov 14-25) predate the latest drop; the Bitfinex $53,200 realized-price downside target was already breached. YouHodler model Dec 31 central scenario $47,185, range $41,475 to $53,682. Data limitations: no 7-day or 30-day price series, no futures/options/funding data, only one day of volume history, volatility and six-week ETF outflow ($7.8B) figures unconfirmed.\\n\\n=== proposed_trading_strategies_output ===\\nSizing assumptions: total BTC exposure capped at about 10% of portfolio, risk per idea about 0.5% of portfolio, hypothetical $100,000 portfolio.\\nS1 Staged Accumulation Core: three equal tranches, T1 about $47,500 (ideally after Dec 10 CPI), T2 on retest of $44,587, T3 on retest of $43,282; unfilled tranches stay in cash; average entry if all fill about $45,123; trim a quarter at $58,115, another quarter near $64,998, hold rest toward $72,528; weekly close below $40,832 cuts position by half; about 6% of portfolio ($2,000 per tranche).\\nS2 Confirmed Reversal Breakout: half on daily close above $50,154 (about $50,300), half on close above $51,633 with volume expansion; stop on daily close below $46,066; targets $58,115 and $64,998; about $5,950 / 6% of portfolio in the original strategy.\\nS3 Support-Zone Range Trade: limit buys in $43,282 to $44,587 band (only if no disorderly high-volume breakdown); stop on daily close below $40,832; targets $50,154 and $51,633; time exit after about 8 weeks; capped at about 4% (overlaps S1).\\nS4 Capital-Preservation Barbell: start 25% of intended allocation, add 25% when two of three signals occur (weekly ETF inflows, Fear & Greed sustained above 25, reclaim of $58,115), final 50% on weekly close above $58,115; example 8% intended allocation, start at 2%.\\nS5 Breakdown and Capitulation Contingency: no new buys below $40,832; re-enter only after a base of several weeks, a higher low and bullish RSI divergence; first re-entry at half a normal tranche.\\nSuggested combined playbook: core S1 about 6%, tactical overlay S3 up to 4% or S2 as a confirmation add, hard cap about 10% total, S4 and S5 as defensive rules.\\n\\n=== execution_plan_output (summary; the returned text was cut off partway through Section IX, so Section X on stop handling and gap risk, cost estimates and the monitoring checklist were not received) ===\\nDefaults: moderate risk, no leverage, generic regulated spot venue with optional spot BTC ETF, no execution preferences given. Limit orders (GTC, post-only where available) for entries and profit targets; marketable limit after the daily close for S2 breakout entries; stop-limit orders with a wide limit offset plus a fallback for protective exits; market order only as a last-resort exit. Daily-close and weekly-close rules are handled as alerts, with action on the next candle.\\nEvent window: Dec 8 no entries (fund account, set alerts, pull a 20-day volume baseline and funding/open-interest data); Dec 9 Fed day no new orders and no entries; Dec 10 CPI no entries until the first hourly candle after release has closed and spreads have normalized; arm T2 and T3 limits after CPI. A CPI/Fed outcome matrix (benign, relief rally, hawkish, disorderly flush, chop) sets the action for each case.\\nCapital budget: S1 max $6,000, S3 max $4,000, S2 resized from $5,950 to $5,200 (blended entry about $50,967; the original sizing would have risked about 0.57% rather than 0.5%), S5 first re-entry $1,000, hard cap $10,000 measured at cost, with review and trim if market value exceeds about 12% after a rally. S1 plus S3 fully filled already equals the cap, so S2 may only use unused budget. S4 is not extra capital (its start tranche equals S1 T1). S5 overrides everything and cancels unfilled buys on a confirmed break below $40,832. Combined stop-out risk of full S1 plus full S3 is about 0.84% of portfolio against a suggested open-risk ceiling of 1.0%. Harmonic-mean average entry for equal-dollar tranches is about $45,055 rather than $45,123. Corrected S2 reward/risk after both halves fill is about 1.46 to $58,115 and about 2.86 to $64,998. Execution flagged items to verify: a 25bp hike alongside a -0.1% CPI consensus is an unusual pairing, and EMA-based targets drift over time so they should be alerts, not resting orders. Spot venue suggested for tactical S2/S3 (24/7 stops); ETF suggested for core S1 (but ETF stops only trigger in US market hours, giving gap risk at the open, and the ETF-to-BTC ratio drifts). Under the unconfirmed implied-volatility stress assumption, one standard deviation is about 7.3% a day (about $3,490), which could hit several levels in one session. Fee and slippage figures in the plan are illustrative assumptions, not quotes. S5 re-entry needs at least a four-week base, a higher low and weekly bullish RSI divergence.\\n\\nUser inputs: risk attitude = moderate; investment period = medium-term (1 to 3 years).\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/entity/0xd65d2be4ea310938-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"Bitcoin technical analysis support resistance RSI MACD this week\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/entity/0xe84545f61c247955-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"Bitcoin spot ETF flows this week\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/session/adk-adk-20261208T194816-btc-usd> a provvoc:Session ;
+    rdfs:label "adk-adk-20261208T194816-btc-usd" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x0d07d9d2f0658e4b> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T19:50:21.416171+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:48:22.556081+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x38eaa50ebe534d58> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x2240b7bb40f87b30> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T19:48:57.897788+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:48:24.885193+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/entity/0x2240b7bb40f87b30-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x590d8949bca2f1fa> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x2a153bd6f846d1f8> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T19:55:39.047103+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:52:16.509999+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x1c415154f89a649d> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x2d0958aa81247778> a provvoc:AgentInvocation ;
+    rdfs:label "execution_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T19:55:39.046547+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:52:16.513507+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/execution_analyst_agent> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x2a153bd6f846d1f8> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x2fea7153e86040b1> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T19:48:46.453882+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:48:24.908684+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/entity/0x2fea7153e86040b1-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x590d8949bca2f1fa> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x3849bcd20aa6e5f5> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T19:49:17.424573+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:48:24.896857+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/entity/0x3849bcd20aa6e5f5-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x590d8949bca2f1fa> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x38d70eaed48a0b87> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T19:49:17.108768+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:48:24.914328+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/entity/0x38d70eaed48a0b87-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x590d8949bca2f1fa> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x46c7afd614c31656> a provvoc:AgentInvocation,
+        provvoc:Routing ;
+    rdfs:label "financial_coordinator" ;
+    prov:endedAtTime "2026-12-08T19:48:20.687802+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:48:16.785109+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/financial_coordinator> ;
+    provvoc:candidate <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/data_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/execution_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/risk_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/trading_analyst_agent> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0xe46b068e2e03f12f> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x55d17e238985af95> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T19:57:48.080811+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:56:03.575621+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0xb247b37553451cc8> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x5dec335c3a215e45> a provvoc:AgentInvocation ;
+    rdfs:label "risk_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T19:57:48.080286+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:56:03.580072+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/risk_analyst_agent> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x55d17e238985af95> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x6afa5d87d1852e9f> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T19:51:36.834411+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:50:33.704292+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x16931a6908111357> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x7af49f467eca8651> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T19:58:26.274371+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:52:06.242347+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/run> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x918bdfe9fe344d80> a provvoc:AgentInvocation ;
+    rdfs:label "trading_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T19:51:36.833782+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:50:33.706371+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/trading_analyst_agent> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x6afa5d87d1852e9f> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x91c0f7066ea89cd7> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T19:50:26.627983+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:48:20.689306+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/run> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0xcce0bf84939aed8b> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T19:52:06.241046+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:50:26.628940+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/run> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0xd65d2be4ea310938> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T19:48:47.873700+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:48:24.891122+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/entity/0xd65d2be4ea310938-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x590d8949bca2f1fa> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0xe46b068e2e03f12f> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T19:48:20.688485+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:48:16.777104+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/run> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0xe84545f61c247955> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T19:49:14.276492+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:48:24.902586+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/entity/0xe84545f61c247955-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x590d8949bca2f1fa> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/tool/data_analyst_agent> a provvoc:Tool ;
+    rdfs:label "data_analyst_agent" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/tool/execution_analyst_agent> a provvoc:Tool ;
+    rdfs:label "execution_analyst_agent" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/tool/risk_analyst_agent> a provvoc:Tool ;
+    rdfs:label "risk_analyst_agent" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/tool/trading_analyst_agent> a provvoc:Tool ;
+    rdfs:label "trading_analyst_agent" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/user> a prov:Person ;
+    rdfs:label "user" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x16931a6908111357> a provvoc:ToolCall ;
+    rdfs:label "trading_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T19:51:36.835115+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:50:33.703519+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/entity/0x16931a6908111357-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/financial_coordinator> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0xc784b8fd4b657434> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/tool/trading_analyst_agent> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x1c415154f89a649d> a provvoc:ToolCall ;
+    rdfs:label "execution_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T19:55:39.047794+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:52:16.509407+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/entity/0x1c415154f89a649d-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/financial_coordinator> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x5c857fb235030c24> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/tool/execution_analyst_agent> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x38eaa50ebe534d58> a provvoc:ToolCall ;
+    rdfs:label "data_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T19:50:21.417304+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:48:22.555504+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/entity/0x38eaa50ebe534d58-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/financial_coordinator> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x6d34f365cec5d9c3> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/tool/data_analyst_agent> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0xb247b37553451cc8> a provvoc:ToolCall ;
+    rdfs:label "risk_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T19:57:48.081485+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:56:03.575019+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/entity/0xb247b37553451cc8-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/financial_coordinator> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x5c857fb235030c24> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/tool/risk_analyst_agent> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x6d34f365cec5d9c3> a provvoc:AgentInvocation,
+        provvoc:Routing ;
+    rdfs:label "financial_coordinator" ;
+    prov:endedAtTime "2026-12-08T19:50:26.627298+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:48:20.691520+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/financial_coordinator> ;
+    provvoc:candidate <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/data_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/execution_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/risk_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/trading_analyst_agent> ;
+    provvoc:iteration 2 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x91c0f7066ea89cd7> ;
+    provvoc:selected <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/data_analyst_agent> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0xc784b8fd4b657434> a provvoc:AgentInvocation,
+        provvoc:Routing ;
+    rdfs:label "financial_coordinator" ;
+    prov:endedAtTime "2026-12-08T19:52:06.239587+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:50:26.630983+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/financial_coordinator> ;
+    provvoc:candidate <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/data_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/execution_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/risk_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/trading_analyst_agent> ;
+    provvoc:iteration 3 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0xcce0bf84939aed8b> ;
+    provvoc:selected <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/trading_analyst_agent> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/run> a provvoc:Run ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/user> ;
+    provvoc:contentCaptured true ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/session/adk-adk-20261208T194816-btc-usd> ;
+    provvoc:source "google-adk 2.13.0 with litellm none" ;
+    ns1:requestedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/requester-lab> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x5c857fb235030c24> a provvoc:AgentInvocation,
+        provvoc:Routing ;
+    rdfs:label "financial_coordinator" ;
+    prov:endedAtTime "2026-12-08T19:58:26.273634+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:52:06.244875+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/financial_coordinator> ;
+    provvoc:candidate <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/data_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/execution_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/risk_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/trading_analyst_agent> ;
+    provvoc:iteration 4 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x7af49f467eca8651> ;
+    provvoc:selected <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/execution_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/risk_analyst_agent> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/tool/google_search> a provvoc:Tool ;
+    rdfs:label "google_search" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/execution_analyst_agent> a provvoc:Agent ;
+    rdfs:label "execution_analyst_agent" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/financial_coordinator> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/risk_analyst_agent> a provvoc:Agent ;
+    rdfs:label "risk_analyst_agent" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/financial_coordinator> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/trading_analyst_agent> a provvoc:Agent ;
+    rdfs:label "trading_analyst_agent" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/financial_coordinator> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x590d8949bca2f1fa> a provvoc:AgentInvocation ;
+    rdfs:label "data_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T19:50:21.415550+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:48:22.557817+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/data_analyst_agent> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/step/0x0d07d9d2f0658e4b> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/model/gcp.vertex_ai%2Fsonnet> a provvoc:Model ;
+    rdfs:label "sonnet" ;
+    provvoc:provider "gcp.vertex_ai" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/data_analyst_agent> a provvoc:Agent ;
+    rdfs:label "data_analyst_agent" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/financial_coordinator> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/financial_coordinator> a provvoc:Agent ;
+    rdfs:label "financial_coordinator" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T194816-btc-usd/agent/user> .
+

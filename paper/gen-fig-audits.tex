@@ -1,0 +1,49 @@
+\begin{minipage}[t]{0.32\textwidth}
+{\scriptsize\textbf{(a) Which published numbers does only the statement of an agent support, and who wrote it?}}\\[2pt]
+\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule}{{\ttfamily\tiny\raggedright SELECT~?sentence~?agent~WHERE~\{\\
+~?check~a~\vp{}:Check~;\\
+~~rdfs:label~?label~;\\
+~~\vp{}:outcome~"pass"~;\\
+~~\vp{}:checked~?sentence~;\\
+~~prov:used~?evidence~.\\
+~FILTER(STRSTARTS(?label,\\
+~~"statement~match"))\\
+~?approval~collab:approved~?sentence~.\\
+~?evidence~prov:wasAttributedTo~?agent~\}\par}}}\\[3pt]
+{\scriptsize\setlength{\tabcolsep}{2pt}\begin{tabular}{@{}lr@{}}\toprule agent who wrote the statement & numbers \\ \midrule
+research\_team & 40 \\
+solvency\_analyst & 29 \\
+filings\_analyst & 14 \\
+market\_analyst & 5 \\ \midrule all, in 16 runs & 88 \\ \bottomrule\end{tabular}}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.32\textwidth}
+{\scriptsize\textbf{(b) Which published sentences may depend on the June-quarter 10-Q of Apple?}}\\[2pt]
+\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule}{{\ttfamily\tiny\raggedright SELECT~DISTINCT~?sentence~WHERE~\{\\
+~?sentence~\vp{}:dependsOn~?item~.\\
+~?item~rdfs:seeAlso~?filing~.\\
+~FILTER(CONTAINS(STR(?filing),\\
+~~"aapl-20260627"))~\}\par}}}\\[3pt]
+{\scriptsize\setlength{\tabcolsep}{2pt}\begin{tabular}{@{}lr@{}}\toprule sentences & count \\ \midrule
+citing the filing & 44 \\
+reached by a traversal of the links & 109 \\
+that may depend on it, with the rules & 113 \\
+runs reached & 9 \\ \bottomrule\end{tabular}}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.32\textwidth}
+{\scriptsize\textbf{(c) What stood between sentence C1 of an Apple report and its publication, and who is accountable for it?}}\\[2pt]
+\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule}{{\ttfamily\tiny\raggedright SELECT~?label~?outcome~?by~WHERE~\{\\
+~?check~a~\vp{}:Check~;\\
+~~\vp{}:checked~<C1>~;\\
+~~rdfs:label~?label~;\\
+~~\vp{}:outcome~?outcome~;\\
+~~prov:wasAssociatedWith~?by~\}\\
+SELECT~DISTINCT~?agent~WHERE~\{\\
+~<C1>~\vp{}:accountableAgent~?agent~\}\par}}}\\[3pt]
+{\scriptsize\setlength{\tabcolsep}{2pt}\begin{tabular}{@{}lll@{}}\toprule check & outcome & by \\ \midrule
+approval & approve & requester \\
+model judgment of C1 & pass & verifier \\
+value match of 16.4\% in C1 & pass & application \\
+value match of 27.1\% in C1 & pass & application \\
+verification of draft 1 & pass & verifier \\ \bottomrule\end{tabular}\\[2pt]
+{\scriptsize\raggedright accountable: deployer, filings\_analyst, filings\_desk, research\_director, \vagent{}, user\par}}
+\end{minipage}

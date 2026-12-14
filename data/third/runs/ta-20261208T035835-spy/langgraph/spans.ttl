@@ -1,0 +1,436 @@
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix provvoc: <https://w3id.org/prov-voc#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x0566feb013192ba0> a provvoc:ModelCall ;
+    rdfs:label "chat sonnet" ;
+    prov:endedAtTime "2026-12-08T04:01:49.900321+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T04:01:41.623755+00:00"^^xsd:dateTime ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 8473 ;
+    provvoc:outputTokens 1045 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x19c7b8854168d0c1> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/otel-genai/langgraph/model/anthropic%2Fclaude-sonnet-5-5> .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x0d9bc996a98b2366> a provvoc:ModelCall ;
+    rdfs:label "chat sonnet" ;
+    prov:endedAtTime "2026-12-08T03:59:45.059287+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:58:48.839135+00:00"^^xsd:dateTime ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 5446 ;
+    provvoc:outputTokens 1122 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x19c7b8854168d0c1> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/otel-genai/langgraph/model/anthropic%2Fclaude-sonnet-5-5> .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x11425528026b9792> a provvoc:ToolCall ;
+    rdfs:label "execute_tool get_news" ;
+    prov:endedAtTime "2026-12-08T03:58:47.903670+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:58:47.172469+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x19c7b8854168d0c1> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/otel-genai/langgraph/tool/get_news> .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x179dbcf4990c7e48> a provvoc:ToolCall ;
+    rdfs:label "execute_tool get_income_statement" ;
+    prov:endedAtTime "2026-12-08T03:58:43.595947+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:58:43.206259+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x19c7b8854168d0c1> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/otel-genai/langgraph/tool/get_income_statement> .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x1be1e2fc7b2c870e> a provvoc:ToolCall ;
+    rdfs:label "execute_tool get_indicators" ;
+    prov:endedAtTime "2026-12-08T03:58:40.682551+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:58:40.422832+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x19c7b8854168d0c1> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/otel-genai/langgraph/tool/get_indicators> .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x1c14ce79d7146f11> a provvoc:ModelCall ;
+    rdfs:label "chat sonnet" ;
+    prov:endedAtTime "2026-12-08T04:00:40.403333+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T04:00:36.296914+00:00"^^xsd:dateTime ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 6137 ;
+    provvoc:outputTokens 464 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x19c7b8854168d0c1> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/otel-genai/langgraph/model/anthropic%2Fclaude-sonnet-5-5> .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x1e88ac896b907242> a provvoc:ModelCall ;
+    rdfs:label "chat sonnet" ;
+    prov:endedAtTime "2026-12-08T03:59:28.259637+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:58:40.917535+00:00"^^xsd:dateTime ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 36300 ;
+    provvoc:outputTokens 5989 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x19c7b8854168d0c1> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/otel-genai/langgraph/model/anthropic%2Fclaude-sonnet-5-5> .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x1f98fa7fe2275472> a provvoc:ToolCall ;
+    rdfs:label "execute_tool get_insider_transactions" ;
+    prov:endedAtTime "2026-12-08T03:58:43.226613+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:58:43.225659+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x19c7b8854168d0c1> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/otel-genai/langgraph/tool/get_insider_transactions> .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x239b5ec71e4071a2> a provvoc:ToolCall ;
+    rdfs:label "execute_tool get_prediction_markets" ;
+    prov:endedAtTime "2026-12-08T03:58:47.232174+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:58:47.231584+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x19c7b8854168d0c1> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/otel-genai/langgraph/tool/get_prediction_markets> .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x2508da848904b3a0> a provvoc:ModelCall ;
+    rdfs:label "chat sonnet" ;
+    prov:endedAtTime "2026-12-08T04:01:41.620703+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T04:01:20.128875+00:00"^^xsd:dateTime ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 11152 ;
+    provvoc:outputTokens 2229 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x19c7b8854168d0c1> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/otel-genai/langgraph/model/anthropic%2Fclaude-sonnet-5-5> .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x39589f3cb880f10d> a provvoc:ModelCall ;
+    rdfs:label "chat sonnet" ;
+    prov:endedAtTime "2026-12-08T03:59:35.861357+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:58:43.601035+00:00"^^xsd:dateTime ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 3980 ;
+    provvoc:outputTokens 886 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x19c7b8854168d0c1> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/otel-genai/langgraph/model/anthropic%2Fclaude-sonnet-5-5> .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x3c6a14d22e151c60> a provvoc:ToolCall ;
+    rdfs:label "execute_tool get_indicators" ;
+    prov:endedAtTime "2026-12-08T03:58:40.900883+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:58:40.625601+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x19c7b8854168d0c1> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/otel-genai/langgraph/tool/get_indicators> .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x4505ea35673a3054> a provvoc:ToolCall ;
+    rdfs:label "execute_tool get_verified_market_snapshot" ;
+    prov:endedAtTime "2026-12-08T03:58:40.567571+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:58:40.328999+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x19c7b8854168d0c1> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/otel-genai/langgraph/tool/get_verified_market_snapshot> .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x46eab437834746d9> a provvoc:ToolCall ;
+    rdfs:label "execute_tool get_macro_indicators" ;
+    prov:endedAtTime "2026-12-08T03:58:47.227305+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:58:47.208521+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x19c7b8854168d0c1> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/otel-genai/langgraph/tool/get_macro_indicators> .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x4e0e6e2aeaecd2c1> a provvoc:ToolCall ;
+    rdfs:label "execute_tool get_fundamentals" ;
+    prov:endedAtTime "2026-12-08T03:58:43.172868+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:58:43.172094+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x19c7b8854168d0c1> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/otel-genai/langgraph/tool/get_fundamentals> .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x52ef69e7e0259cd3> a provvoc:ToolCall ;
+    rdfs:label "execute_tool get_macro_indicators" ;
+    prov:endedAtTime "2026-12-08T03:58:47.222852+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:58:47.201405+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x19c7b8854168d0c1> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/otel-genai/langgraph/tool/get_macro_indicators> .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x5a571ef1e8a83b89> a provvoc:ModelCall ;
+    rdfs:label "chat sonnet" ;
+    prov:endedAtTime "2026-12-08T03:59:59.794140+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:59:45.067101+00:00"^^xsd:dateTime ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 5766 ;
+    provvoc:outputTokens 1640 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x19c7b8854168d0c1> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/otel-genai/langgraph/model/anthropic%2Fclaude-sonnet-5-5> .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x6688dbba467127dd> a provvoc:ToolCall ;
+    rdfs:label "execute_tool get_macro_indicators" ;
+    prov:endedAtTime "2026-12-08T03:58:47.226938+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:58:47.203181+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x19c7b8854168d0c1> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/otel-genai/langgraph/tool/get_macro_indicators> .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x68ce9b22e88587f9> a provvoc:ToolCall ;
+    rdfs:label "execute_tool get_indicators" ;
+    prov:endedAtTime "2026-12-08T03:58:40.900256+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:58:40.683470+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x19c7b8854168d0c1> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/otel-genai/langgraph/tool/get_indicators> .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x6a120302a0d14175> a provvoc:ToolCall ;
+    rdfs:label "execute_tool get_indicators" ;
+    prov:endedAtTime "2026-12-08T03:58:40.913297+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:58:40.675446+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x19c7b8854168d0c1> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/otel-genai/langgraph/tool/get_indicators> .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x6fcc232ea66cd44c> a provvoc:ModelCall ;
+    rdfs:label "chat sonnet" ;
+    prov:endedAtTime "2026-12-08T03:58:43.168478+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:58:36.417349+00:00"^^xsd:dateTime ;
+    provvoc:finishReason "tool_calls" ;
+    provvoc:inputTokens 3011 ;
+    provvoc:outputTokens 259 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x19c7b8854168d0c1> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/otel-genai/langgraph/model/anthropic%2Fclaude-sonnet-5-5> .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x8587772b912039aa> a provvoc:ToolCall ;
+    rdfs:label "execute_tool get_macro_indicators" ;
+    prov:endedAtTime "2026-12-08T03:58:47.196372+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:58:47.186607+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x19c7b8854168d0c1> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/otel-genai/langgraph/tool/get_macro_indicators> .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x8664df6052f80d3a> a provvoc:ModelCall ;
+    rdfs:label "chat sonnet" ;
+    prov:endedAtTime "2026-12-08T04:01:20.125909+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T04:00:57.988321+00:00"^^xsd:dateTime ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 8738 ;
+    provvoc:outputTokens 2318 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x19c7b8854168d0c1> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/otel-genai/langgraph/model/anthropic%2Fclaude-sonnet-5-5> .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x87594b966321e704> a provvoc:ToolCall ;
+    rdfs:label "execute_tool get_indicators" ;
+    prov:endedAtTime "2026-12-08T03:58:40.685155+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:58:40.440464+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x19c7b8854168d0c1> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/otel-genai/langgraph/tool/get_indicators> .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x92cd13bcf04715b2> a provvoc:ToolCall ;
+    rdfs:label "execute_tool get_macro_indicators" ;
+    prov:endedAtTime "2026-12-08T03:58:47.200182+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:58:47.195468+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x19c7b8854168d0c1> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/otel-genai/langgraph/tool/get_macro_indicators> .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x9c33c77897adba50> a provvoc:ModelCall ;
+    rdfs:label "chat sonnet" ;
+    prov:endedAtTime "2026-12-08T03:58:50.764584+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:58:36.788460+00:00"^^xsd:dateTime ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 2245 ;
+    provvoc:outputTokens 264 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x19c7b8854168d0c1> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/otel-genai/langgraph/model/anthropic%2Fclaude-sonnet-5-5> .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x9e559462ac7265a8> a provvoc:ToolCall ;
+    rdfs:label "execute_tool get_macro_indicators" ;
+    prov:endedAtTime "2026-12-08T03:58:47.198184+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:58:47.194201+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x19c7b8854168d0c1> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/otel-genai/langgraph/tool/get_macro_indicators> .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0xa5d89c536e258a18> a provvoc:ToolCall ;
+    rdfs:label "execute_tool get_stock_data" ;
+    prov:endedAtTime "2026-12-08T03:58:40.831463+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:58:40.327554+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x19c7b8854168d0c1> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/otel-genai/langgraph/tool/get_stock_data> .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0xaf294a705fb1956b> a provvoc:ToolCall ;
+    rdfs:label "execute_tool get_cashflow" ;
+    prov:endedAtTime "2026-12-08T03:58:43.534051+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:58:43.188727+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x19c7b8854168d0c1> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/otel-genai/langgraph/tool/get_cashflow> .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0xb39b729f5574ae29> a provvoc:ModelCall ;
+    rdfs:label "chat sonnet" ;
+    prov:endedAtTime "2026-12-08T04:00:36.294178+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T04:00:25.301489+00:00"^^xsd:dateTime ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 5991 ;
+    provvoc:outputTokens 1074 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x19c7b8854168d0c1> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/otel-genai/langgraph/model/anthropic%2Fclaude-sonnet-5-5> .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0xb4b038f0084b08fc> a provvoc:ModelCall ;
+    rdfs:label "chat sonnet" ;
+    prov:endedAtTime "2026-12-08T03:58:47.163218+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:58:36.428782+00:00"^^xsd:dateTime ;
+    provvoc:finishReason "tool_calls" ;
+    provvoc:inputTokens 3588 ;
+    provvoc:outputTokens 604 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x19c7b8854168d0c1> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/otel-genai/langgraph/model/anthropic%2Fclaude-sonnet-5-5> .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0xb5c11969ce1e6adc> a provvoc:ToolCall ;
+    rdfs:label "execute_tool get_balance_sheet" ;
+    prov:endedAtTime "2026-12-08T03:58:43.530883+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:58:43.173330+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x19c7b8854168d0c1> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/otel-genai/langgraph/tool/get_balance_sheet> .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0xb994ad69f98368e6> a provvoc:ToolCall ;
+    rdfs:label "execute_tool get_indicators" ;
+    prov:endedAtTime "2026-12-08T03:58:40.858542+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:58:40.621184+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x19c7b8854168d0c1> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/otel-genai/langgraph/tool/get_indicators> .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0xbb8bc23f309f93fa> a provvoc:ModelCall ;
+    rdfs:label "chat sonnet" ;
+    prov:endedAtTime "2026-12-08T04:00:57.986034+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T04:00:40.406505+00:00"^^xsd:dateTime ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 6394 ;
+    provvoc:outputTokens 1778 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x19c7b8854168d0c1> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/otel-genai/langgraph/model/anthropic%2Fclaude-sonnet-5-5> .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0xcaea2ee9661984c0> a provvoc:ToolCall ;
+    rdfs:label "execute_tool get_prediction_markets" ;
+    prov:endedAtTime "2026-12-08T03:58:47.229613+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:58:47.227587+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x19c7b8854168d0c1> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/otel-genai/langgraph/tool/get_prediction_markets> .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0xd0116eb50b8207d9> a provvoc:ModelCall ;
+    rdfs:label "chat sonnet" ;
+    prov:endedAtTime "2026-12-08T03:58:40.324144+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:58:36.430888+00:00"^^xsd:dateTime ;
+    provvoc:finishReason "tool_calls" ;
+    provvoc:inputTokens 4047 ;
+    provvoc:outputTokens 558 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x19c7b8854168d0c1> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/otel-genai/langgraph/model/anthropic%2Fclaude-sonnet-5-5> .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0xd360cf52479d5ef1> a provvoc:ToolCall ;
+    rdfs:label "execute_tool get_global_news" ;
+    prov:endedAtTime "2026-12-08T03:58:48.833231+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:58:47.176852+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x19c7b8854168d0c1> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/otel-genai/langgraph/tool/get_global_news> .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0xd3656e0cbf9a7c99> a provvoc:ToolCall ;
+    rdfs:label "execute_tool get_indicators" ;
+    prov:endedAtTime "2026-12-08T03:58:40.674567+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:58:40.338542+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x19c7b8854168d0c1> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/otel-genai/langgraph/tool/get_indicators> .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0xe392ada692cb9a5f> a provvoc:ToolCall ;
+    rdfs:label "execute_tool get_indicators" ;
+    prov:endedAtTime "2026-12-08T03:58:40.624776+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:58:40.340528+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x19c7b8854168d0c1> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/otel-genai/langgraph/tool/get_indicators> .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0xf45f16a569d787d7> a provvoc:ModelCall ;
+    rdfs:label "chat sonnet" ;
+    prov:endedAtTime "2026-12-08T04:00:25.298688+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:59:59.796302+00:00"^^xsd:dateTime ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 8887 ;
+    provvoc:outputTokens 2931 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x19c7b8854168d0c1> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/otel-genai/langgraph/model/anthropic%2Fclaude-sonnet-5-5> .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0xf5393502b8bc13f4> a provvoc:ToolCall ;
+    rdfs:label "execute_tool get_macro_indicators" ;
+    prov:endedAtTime "2026-12-08T03:58:47.197698+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:58:47.188450+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x19c7b8854168d0c1> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/otel-genai/langgraph/tool/get_macro_indicators> .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/run> a provvoc:Run ;
+    provvoc:contentCaptured false ;
+    provvoc:source "otel-genai spans" .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x5b9f3d593b5ac120> a provvoc:Step ;
+    rdfs:label "run" ;
+    prov:endedAtTime "2026-12-08T04:01:49.911536+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:58:35.738014+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/langgraph/run> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/tool/get_balance_sheet> a provvoc:Tool ;
+    rdfs:label "get_balance_sheet" .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/tool/get_cashflow> a provvoc:Tool ;
+    rdfs:label "get_cashflow" .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/tool/get_fundamentals> a provvoc:Tool ;
+    rdfs:label "get_fundamentals" .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/tool/get_global_news> a provvoc:Tool ;
+    rdfs:label "get_global_news" .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/tool/get_income_statement> a provvoc:Tool ;
+    rdfs:label "get_income_statement" .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/tool/get_insider_transactions> a provvoc:Tool ;
+    rdfs:label "get_insider_transactions" .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/tool/get_news> a provvoc:Tool ;
+    rdfs:label "get_news" .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/tool/get_stock_data> a provvoc:Tool ;
+    rdfs:label "get_stock_data" .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/tool/get_verified_market_snapshot> a provvoc:Tool ;
+    rdfs:label "get_verified_market_snapshot" .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/tool/get_prediction_markets> a provvoc:Tool ;
+    rdfs:label "get_prediction_markets" .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/tool/get_macro_indicators> a provvoc:Tool ;
+    rdfs:label "get_macro_indicators" .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/tool/get_indicators> a provvoc:Tool ;
+    rdfs:label "get_indicators" .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/model/anthropic%2Fclaude-sonnet-5-5> a provvoc:Model ;
+    rdfs:label "claude-sonnet-5-5" ;
+    provvoc:provider "anthropic" .
+
+<https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x19c7b8854168d0c1> a provvoc:Step ;
+    rdfs:label "invoke_workflow LangGraph" ;
+    prov:endedAtTime "2026-12-08T04:01:49.906570+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:58:36.378828+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/langgraph/step/0x5b9f3d593b5ac120> ;
+    provvoc:status "completed" .
+

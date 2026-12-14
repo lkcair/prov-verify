@@ -1,0 +1,2036 @@
+@prefix ns1: <https://w3id.org/prov-voc-collab#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix provvoc: <https://w3id.org/prov-voc#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/approver> a prov:Person ;
+    rdfs:label "approver" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0x0db16257abccbd84-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"Apple introduced Siri AI, which it calls its most significant AI release to date. It is powered by a partnership with Google Gemini and built into the core of Apple's software. Features include finding information in a user's inbox or text history, onscreen awareness, up-to-date web information via Gemini, and stored chat histories across Apple devices.\", \"url\": \"https://www.indexbox.io/blog/apple-launches-siri-ai-with-google-gemini-partnership-aiming-to-redefine-its-ai-strategy/\", \"publisher\": \"IndexBox\", \"published\": \"2026-06-09\"}, {\"statement\": \"The same article says Craig Federighi criticized companies that pursue AI without considering the people it serves. It also says that, because Siri is built into the OS, it could weaken the App Store distribution advantage of competing AI apps. It is unclear whether the launch will end claims that Apple is losing the AI race.\", \"url\": \"https://www.indexbox.io/blog/apple-launches-siri-ai-with-google-gemini-partnership-aiming-to-redefine-its-ai-strategy/\", \"publisher\": \"IndexBox\", \"published\": \"2026-06-09\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x0db16257abccbd84> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0x17e6ce05d39ee8f5-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"As of 12:42 p.m. New York time on Dec 7, 2026, Apple (AAPL) traded at $346.55, down 0.20% from the previous day. It was trading in a narrow range even though Morgan Stanley raised its price target. The article does not mention volume.\", \"url\": \"https://en.edaily.co.kr/news/eda202612085033/\", \"publisher\": \"EDAILY\", \"published\": \"2026-12-08\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x17e6ce05d39ee8f5> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0x24221c343cea5adc-result> a prov:Entity ;
+    rdfs:label "trading_analyst_agent result" ;
+    prov:value """**Error: The foundational market analysis data (from `market_data_analysis_output`) is missing or incomplete.** This data is essential for generating trading strategies. Please ensure the 'Market Data Analysis' step, typically handled by the `data_analyst` agent, has been successfully run before proceeding. You may need to execute that step first.
+
+## What happened
+
+- **Prerequisite check failed:** `market_data_analysis_output` is empty, so I halted strategy generation.
+- **Likely root cause:** You reported that the `data_analyst` run failed with `No such tool available` from its search tool. That points to a tool configuration or registration problem, not a lack of AAPL data.
+- **No strategies were produced:** My workflow requires the analysis data before any strategy is built, and I can't bypass that check, even for a general, conditional framework. Nothing was written to `proposed_trading_strategies`.
+
+## Inputs captured for when the data is available
+
+| Input | Value |
+|---|---|
+| Ticker | AAPL (Apple Inc.) |
+| `user_risk_attitude` | Moderate |
+| `user_investment_period` | Medium-term (1 to 3 years) |
+
+## How to unblock
+
+1. **Fix the search tool** used by `data_analyst`. Check that the tool is registered with that agent and that its name matches what the agent calls.
+2. **Re-run the Market Data Analysis step** for AAPL and confirm it writes a non-empty `market_data_analysis_output`.
+3. **Re-invoke me.** I'll use your saved profile (moderate, medium-term) to produce at least five strategies. Each will include the rationale, profile alignment, indicators to watch, entry and exit conditions, and strategy-specific risks, followed by the required disclaimer.
+
+If you'd like a generic, non-data-driven overview of medium-term approaches for a moderate investor, that would need to happen outside this workflow, or the workflow's prerequisite would need to be changed by whoever configures it.""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x24221c343cea5adc> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0x26dd9bb518edcd9c-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"The U.S. Department of Justice and 15 states sued Apple, alleging it illegally monopolized the smartphone market by imposing contractual restrictions on developers and withholding critical access from them. Apple shares fell 2.4% in trading. Apple said the suit threatens its ability to build the technology people expect.\", \"url\": \"https://gulfnews.com/business/us-takes-on-apple-in-antitrust-lawsuit-1.1711033188091\", \"publisher\": \"Gulf News\", \"published\": \"2024-03-21 (page's 'last updated' timestamp)\"}, {\"statement\": \"Apple unsuccessfully tried to dismiss the DOJ antitrust suit in June 2025. In May 2025, a federal judge referred Apple for a criminal contempt investigation over allegedly continuing anticompetitive practices, including a 27% commission on external sales, despite an injunction from the Epic Games lawsuit.\", \"url\": \"https://www.financialcontent.com/article/marketminute-2025-9-9-the-road-ahead-for-apple-navigating-regulatory-challenges-and-anticipating-q4-earnings\", \"publisher\": \"FinancialContent (MarketMinute)\", \"published\": \"2025-09-09\"}, {\"statement\": \"The European Commission is investigating Apple's App Store policies under the Digital Markets Act and has issued preliminary findings of potential violations. Apple was previously fined \\u20ac500 million for breaching anti-steering provisions. The article says regulatory changes could erode Apple's services revenue and its control over app distribution and payments.\", \"url\": \"https://www.financialcontent.com/article/marketminute-2025-9-9-the-road-ahead-for-apple-navigating-regulatory-challenges-and-anticipating-q4-earnings\", \"publisher\": \"FinancialContent (MarketMinute)\", \"published\": \"2025-09-09\"}, {\"statement\": \"The same article does not discuss tariffs. It refers only generally to 'trade tensions' and urges Apple to diversify manufacturing away from regions such as China.\", \"url\": \"https://www.financialcontent.com/article/marketminute-2025-9-9-the-road-ahead-for-apple-navigating-regulatory-challenges-and-anticipating-q4-earnings\", \"publisher\": \"FinancialContent (MarketMinute)\", \"published\": \"2025-09-09\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x26dd9bb518edcd9c> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0x2ab6e0e50e241f38-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"Morgan Stanley analyst Erik Woodring raised his Apple (AAPL) price target to $373 from $350 and maintained an Overweight rating.\", \"url\": \"https://macdailynews.com/2026/12/07/morgan-stanley-raises-apple-price-target-to-373-from-350/\", \"publisher\": \"MacDailyNews\", \"published\": \"2026-12-07\"}, {\"statement\": \"The note cites confidence in multi-year hardware upgrade cycles. It names the iPhone 18 lineup, the foldable iPhone Duo and Apple Intelligence rollouts as drivers. It also points to an installed base above 1.5 billion iPhones, Services expansion and growing free cash flow.\", \"url\": \"https://macdailynews.com/2026/12/07/morgan-stanley-raises-apple-price-target-to-373-from-350/\", \"publisher\": \"MacDailyNews\", \"published\": \"2026-12-07\"}, {\"statement\": \"The $373 target implies about 7.8% upside from Apple's recent price near $346.\", \"url\": \"https://macdailynews.com/2026/12/07/morgan-stanley-raises-apple-price-target-to-373-from-350/\", \"publisher\": \"MacDailyNews\", \"published\": \"2026-12-07\"}, {\"statement\": \"TheFly, via TipRanks, reported that Morgan Stanley raised its Apple target to $373 from $350 and kept an Overweight rating. The page does not name the analyst. It ties the call to Morgan Stanley's 2027 positioning in IT hardware, including a 'Hardware 5' list of core Overweights.\", \"url\": \"https://www.tipranks.com/news/the-fly/apple-price-target-raised-to-373-from-350-at-morgan-stanley-thefly-news\", \"publisher\": \"TipRanks / TheFly\", \"published\": \"2026-12-07\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x2ab6e0e50e241f38> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0x51c18ce9bd0ebfa7-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"Apple (AAPL) closed at $351.19 on December 1, 2026, down 0.79% from $354.00 at the end of November. The Nov 27 record close was $358.54, so the stock sat about 2% below it. It was Apple's fifth straight monthly gain. It trades at 39x trailing earnings (forward P/E 37x), near its tracked high of 42, with a market value of about $5.10 trillion.\", \"url\": \"https://247wallst.com/investing/2026/12/02/apple-stock-is-up-5-months-straight-time-to-take-profits/\", \"publisher\": \"24/7 Wall St.\", \"published\": \"2026-12-02\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x51c18ce9bd0ebfa7> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0x617b60293376dfaf-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"On Apple's earnings call, CEO John Ternus called current memory price movement \\\"unprecedented\\\". Apple expects higher memory costs this quarter and continued increases beyond December. Manufacturing purchase obligations rose $33 billion from the June quarter to the September quarter.\", \"url\": \"https://en.sedaily.com/international/2026/11/03/apple-warns-memory-cost-pressure-will-persist-past-year-end\", \"publisher\": \"Seoul Economic Daily\", \"published\": \"2026-11-03\"}, {\"statement\": \"Apple's December-quarter guidance is 7% to 10% revenue growth and a 45% to 46% gross margin. The margin guidance is below the 46.3% analyst average. The September-quarter gross margin was 47.9%, and Greater China revenue of $17.54 billion missed estimates.\", \"url\": \"https://en.sedaily.com/international/2026/11/03/apple-warns-memory-cost-pressure-will-persist-past-year-end\", \"publisher\": \"Seoul Economic Daily\", \"published\": \"2026-11-03\"}, {\"statement\": \"The US administration proposed new Section 301 tariffs on 14 trading partners. China would face up to an additional 20% on most goods, on top of existing 25% duties. The tariffs are proposed, not yet in effect. The article says the earlier tariff mechanism was struck down by the Supreme Court in February. Smartphones and laptops made in India and Vietnam would be exempt.\", \"url\": \"https://www.gsmarena.com/the_us_will_hit_china_and_13_other_trading_partners_with_fresh_tariffs_affecting_apple-news-75659.php\", \"publisher\": \"GSMArena\", \"published\": \"2026-11-26\"}, {\"statement\": \"Apple's management said September-quarter gross margin included a benefit from tariff refunds of roughly 1 percentage point. It said it has received \\\"the vast majority of the refunds\\\". The refunds added about 2 points to June-quarter margin.\", \"url\": \"https://www.trefis.com/stock/aapl/articles/629737/what-has-apple-stopped-talking-about/2026-11-30\", \"publisher\": \"Trefis\", \"published\": \"2026-11-30\"}, {\"statement\": \"Without tariff refunds, management said margin would have dropped about 1 point from the June quarter, mainly because of higher memory costs. The December-quarter margin guidance cites memory costs and early Siri AI costs. Management expects memory purchase prices to keep rising past the December quarter.\", \"url\": \"https://www.trefis.com/stock/aapl/articles/629737/what-has-apple-stopped-talking-about/2026-11-30\", \"publisher\": \"Trefis\", \"published\": \"2026-11-30\"}, {\"statement\": \"Apple raised prices on Macs and iPads in June and on iPhones in September. Management said the increases \\\"provided some offset\\\" to costs, but it is too early to judge how buyers will respond. Apple's \\\"supply chain diversification\\\" language has not appeared on its earnings calls since July 2025.\", \"url\": \"https://www.trefis.com/stock/aapl/articles/629737/what-has-apple-stopped-talking-about/2026-11-30\", \"publisher\": \"Trefis\", \"published\": \"2026-11-30\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x617b60293376dfaf> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0x71df14e7542c226c-result> a prov:Entity ;
+    rdfs:label "trading_analyst_agent result" ;
+    prov:value """# AAPL Medium-Term Trading Strategies (Moderate Risk)
+
+**Report date:** 2026-12-08 | **Reference price:** $349.46 (Dec 7 close) | **Profile:** Moderate risk, medium-term (1-3 years)
+
+**Prerequisite check:** `market_data_analysis_output` was provided and is complete enough to proceed. Your risk attitude and investment period were also supplied.
+
+Based on the market analysis and your preferences, I have formulated **6** potential trading strategy outlines for your consideration.
+
+---
+
+## 1. Situation Summary
+
+| Factor | Reading | Implication for a moderate, medium-term investor |
+|---|---|---|
+| Price vs. record | $349.46 is about 2.5% below the $358.54 record (Nov 27) | The stock is near highs, so chasing is less attractive than staged entries. |
+| Support | $347 was tested on Dec 7 (intraday about $346.55) | A key near-term line. A hold supports accumulation, and a close below it signals caution. |
+| Valuation | Trailing P/E is about 39x, against a tracked high of 42 | There is limited multiple expansion left. Returns must come mostly from earnings and FCF growth. |
+| Analyst view | Consensus Buy (44 analysts). Average target is $348.62, median $360, range $250-$425 | The price is at the average target, and the median implies about +3%. Upside is moderate, and the target spread is wide. |
+| Recent target changes | Morgan Stanley $373, Bernstein $380, Evercore $380, BofA $370, Baird $340, Needham Hold | The high-end cluster implies about +6% to +9%. Not all analysts see large upside. |
+| Fundamentals | Fiscal Q4 revenue was a record $114.5B (+12%), and EPS was $2.10 (+14%) | Execution is strong. |
+| Near-term guide | December quarter: +7-10% revenue, 45-46% gross margin (street was 46.3%) | Growth is decelerating and margins are pressured by memory and early Siri AI costs. |
+| Margin quality | Tariff refunds that flattered margins are largely received | Don't extrapolate recent margin strength. |
+| Risks | Memory costs, proposed Section 301 China tariffs (not in effect), Greater China miss ($17.54B), DOJ/EU DMA scrutiny, November insider selling | Several of these are event-driven and could cause sudden drawdowns. |
+| Opportunities | iPhone 18 and foldable cycle, Apple Intelligence/Siri (Gemini partnership), record Services, 1.5B+ iPhone base, growing FCF, new CEO John Ternus | These provide medium-term catalysts. |
+
+**Overall read:** AAPL is high quality but fully valued, with a balanced near-term setup. For a moderate, medium-term investor, that favors disciplined entry pricing, hedging or income overlays, and valuation-aware position management over aggressive momentum bets.
+
+**Data caveats:**
+- No volume data was reported, so any "breakout on volume" condition must be verified independently.
+- Several sources are older context, so refresh prices, targets, and news before acting.
+- All price levels below are illustrative reference points derived from the supplied data, not precise signals.
+
+---
+
+## 2. Strategy Collection
+
+*(Content for `proposed_trading_strategies`)*
+
+### Strategy 1: Staged Core Accumulation on Pullbacks
+
+**description_rationale:** Build a core AAPL position in three tranches instead of buying all at once. The stock trades near its record, at the average analyst target, and at the upper part of its P/E range. Meanwhile, the business is executing well and the medium-term catalysts (iPhone 18/foldable, Siri AI, Services) are intact. Staging entries reduces the risk of buying a short-term top and lets the $347 support test and the margin-guidance debate play out.
+
+**alignment_with_user_profile:**
+- *Risk (moderate):* Limits timing risk and avoids a full commitment at a valuation peak, while keeping exposure to a quality compounder.
+- *Period (medium-term):* A 1-3 year hold lets the product and AI cycle show up in earnings.
+
+**key_market_indicators_to_watch:**
+- Behavior at the $347 support level
+- Trailing P/E relative to the 42x high
+- Gross margin trend against the 45-46% guide
+- Services revenue and iPhone cycle commentary
+- Consensus target drift (average about $349, median $360)
+
+**potential_entry_conditions:**
+- *Tranche 1 (about 1/3):* Near current levels if $347 holds on a closing basis.
+- *Tranche 2 (about 1/3):* On a pullback of roughly 4-6% (about $328-$336), or after the December-quarter earnings report if margins land within guidance.
+- *Tranche 3 (about 1/3):* On a deeper pullback of roughly 10% (about $315), or on a confirmed move above $358.54 if fundamentals keep improving (verify volume independently).
+
+**potential_exit_conditions_or_targets:**
+- *Partial profit-taking:* Consider trimming 25-33% near $373-$380 (the high-end analyst cluster, about +7% to +9%).
+- *Risk control:* Re-evaluate the thesis if price closes about 10-12% below your average cost, or if gross margin falls clearly below guidance without a credible recovery path.
+- *Thesis exit:* Material deterioration in Services growth, a major adverse antitrust remedy, or a sustained iPhone demand miss.
+
+**primary_risks_specific_to_this_strategy:**
+- Waiting for pullbacks may mean a partial or missed position if the stock rallies.
+- Averaging into a falling stock can compound losses if fundamentals deteriorate.
+- Valuation compression (P/E falling from 39x) could outweigh earnings growth.
+
+---
+
+### Strategy 2: Core Position with Protective Collar
+
+**description_rationale:** Hold AAPL and add a collar: buy a protective put and finance part or all of it by selling an out-of-the-money call. The analysis shows asymmetric event risk (tariffs, antitrust, China, margins) alongside modest consensus upside (average target about equal to price). A collar caps the upside beyond roughly the analyst-target zone in exchange for defined downside protection.
+
+**alignment_with_user_profile:**
+- *Risk (moderate):* Defines the maximum loss over the option's life. Suitable if you value capital protection and are comfortable giving up some upside.
+- *Period (medium-term):* Roll 6-12 month options and re-set strikes around events, repeating across the 1-3 year horizon.
+
+**key_market_indicators_to_watch:**
+- Implied volatility, which affects hedge cost. Check it directly, as it isn't in the analysis.
+- Proximity to the $347 support and the $358.54 record
+- Scheduled catalysts: earnings, tariff decisions, DOJ/EU rulings
+- Analyst target dispersion ($250-$425)
+
+**potential_entry_conditions:**
+- Initiate or add the collar when you hold (or are about to establish) a full position and event risk is elevated.
+- Consider a put strike about 8-12% below spot (roughly $310-$320) and a call strike about 8-12% above (roughly $375-$390), aligned with the high-end target cluster.
+- Prefer entry when implied volatility is not unusually elevated, so protection stays affordable.
+
+**potential_exit_conditions_or_targets:**
+- Let the structure run to expiry or roll it 1-2 months before expiry.
+- Remove or re-strike the collar if the thesis strengthens (for example, margins recover and a new catalyst emerges) and you want more upside.
+- If the call is threatened, decide in advance whether to roll up or accept assignment.
+
+**primary_risks_specific_to_this_strategy:**
+- Upside is capped, so you may miss a strong rally (for example, a foldable or Siri AI re-rating toward $425).
+- Hedge costs and bid/ask spreads reduce returns.
+- Options complexity, assignment risk, and tax treatment need careful handling.
+- The put protects only below its strike, so a moderate drawdown is still absorbed.
+
+---
+
+### Strategy 3: Cash-Secured Put Entry Program (Get Paid to Wait)
+
+**description_rationale:** Sell cash-secured puts at strikes below the market to collect premium while waiting for a better entry. The stock is at support but valued near its upper range, so a discounted entry is attractive. If assigned, you own AAPL at an effective cost below today's price, which fits your willingness to hold a quality name for the medium term.
+
+**alignment_with_user_profile:**
+- *Risk (moderate):* The risk is similar to owning the stock at a lower price, with premium income as a cushion. It is more conservative than buying outright now, but you must be willing to own the shares.
+- *Period (medium-term):* Run it over the next several months as the entry mechanism for a position you plan to hold 1-3 years.
+
+**key_market_indicators_to_watch:**
+- $347 support, plus secondary levels around $330 and $315
+- Implied volatility (higher means richer premiums)
+- Earnings date and guidance reaction
+- Whether the 45-46% margin guide proves conservative or accurate
+
+**potential_entry_conditions:**
+- Sell puts with 30-60 days to expiry at strikes around $325-$335 (about 4-7% below spot), where you would be happy to own the stock.
+- Hold enough cash to cover assignment (strike x 100 per contract).
+- Avoid selling puts immediately before binary events unless you accept the gap risk.
+
+**potential_exit_conditions_or_targets:**
+- Buy back the put at roughly 50-75% of maximum profit, or let it expire worthless and repeat.
+- If assigned, transition into Strategy 1 (holding) or Strategy 2 (collar), and consider selling covered calls.
+- Roll down and out only if the thesis is intact. Do not roll mechanically into a deteriorating situation.
+
+**primary_risks_specific_to_this_strategy:**
+- A sharp drop (tariffs, antitrust shock, guidance disappointment) could assign you at a loss well beyond the premium.
+- You may never be assigned and miss a rally, as premium income is small compared to upside.
+- Capital is tied up as collateral.
+
+---
+
+### Strategy 4: Valuation-Band Compounder with Rebalancing Discipline
+
+**description_rationale:** Treat AAPL as a long-term compounder (Services at an all-time high, 1.5B+ iPhone installed base, growing FCF) but manage position size by valuation. At about 39x trailing earnings and near the 42x high, the strategy holds a base weight and systematically trims into valuation extremes and adds on compression, rather than relying on a single price target.
+
+**alignment_with_user_profile:**
+- *Risk (moderate):* Rules-based sizing curbs overconcentration and emotional decisions.
+- *Period (medium-term):* Rebalancing quarterly or semiannually fits a 1-3 year plan.
+
+**key_market_indicators_to_watch:**
+- Trailing and forward P/E against the 42x tracked high
+- Free cash flow growth and buyback pace
+- Services revenue growth and mix
+- Position weight within your overall portfolio
+
+**potential_entry_conditions:**
+- Establish a base weight (for example, a moderate share of your equity allocation, sized to your own limits) at or below about 39x.
+- Add toward target weight if P/E compresses toward the mid-30s without a deterioration in earnings.
+
+**potential_exit_conditions_or_targets:**
+- Trim back to base weight when P/E approaches or exceeds 42x, or when price reaches the $373-$380 target cluster without matching earnings upgrades.
+- Cut further if the position exceeds your maximum concentration limit.
+- Reassess entirely if FCF growth or Services growth stalls for multiple quarters.
+
+**primary_risks_specific_to_this_strategy:**
+- Trimming early may forfeit gains if the multiple keeps expanding on AI optimism.
+- The 42x "tracked high" is a historical reference, not a ceiling. Valuation bands can shift.
+- Trailing P/E can mislead if earnings are temporarily inflated, for example by tariff refunds.
+
+---
+
+### Strategy 5: Product and AI Catalyst Overlay (Event-Driven Adds)
+
+**description_rationale:** Use the iPhone 18/foldable cycle, Apple Intelligence/Siri AI (with the Gemini partnership), and the new CEO's early execution as evidence checkpoints. Instead of betting on these narratives upfront, add to a core position only when concrete data confirms the thesis (for example, upgrade-cycle signals, AI feature adoption, Services acceleration). This also guards against near-term costs, since the guidance already flags early Siri AI costs and memory costs weighing on margins.
+
+**alignment_with_user_profile:**
+- *Risk (moderate):* Evidence-based adds avoid paying up for hype. This is a moderately active approach.
+- *Period (medium-term):* Product cycles and AI monetization play out over 12-36 months.
+
+**key_market_indicators_to_watch:**
+- Quarterly iPhone revenue growth and commentary on iPhone 18/foldable demand
+- Gross margin versus the 45-46% guide, and whether memory costs ease
+- Services growth and any AI-related monetization
+- Management messaging under CEO John Ternus
+- Greater China revenue (the $17.54B miss) for stabilization
+
+**potential_entry_conditions:**
+- Add on earnings or product events where revenue growth meets or exceeds the 7-10% guide and gross margin lands at or above 46%.
+- Add on stabilization in Greater China revenue.
+- Prefer adding on pullbacks toward support after good news, rather than at gap-up highs.
+
+**potential_exit_conditions_or_targets:**
+- Trim added tranches if the catalyst underdelivers (for example, a weak foldable reception, delayed Siri features, or margin below 45%).
+- Take partial profits into the $373-$380 range if catalyst adds have rallied ahead of fundamentals.
+- Exit the catalyst tranche entirely on a clear thesis break, such as sustained negative commentary on the upgrade cycle.
+
+**primary_risks_specific_to_this_strategy:**
+- Product timelines can slip, and AI monetization is unproven.
+- Stock moves often price in expected catalysts, so "good news" may not lift the price.
+- Dependence on a third party (Gemini) introduces strategic and execution risk.
+- Memory-cost inflation could persist longer than expected.
+
+---
+
+### Strategy 6: Defensive Contingency Plan (Range-Bound / Bearish Scenario)
+
+**description_rationale:** A conditional plan for when the bullish setup fails. Warning signs include a decisive close below $347, a guidance or margin miss, adverse regulatory action, or Section 301 tariffs taking effect. The strategy reduces exposure in steps and, if desired, adds limited-cost downside hedges (such as put spreads) rather than liquidating entirely. It covers the bearish and range-bound scenarios that the other strategies mostly treat as risks.
+
+**alignment_with_user_profile:**
+- *Risk (moderate):* Prioritizes capital preservation when conditions turn, while keeping a core holding for the medium-term thesis.
+- *Period (medium-term):* Designed to preserve capital through a drawdown so you can re-enter within your 1-3 year window.
+
+**key_market_indicators_to_watch:**
+- A daily or weekly close below $347, then below roughly $330 and $315
+- Guidance cuts or gross margin below 45%
+- Formal adoption or enactment of Section 301 tariffs on China
+- DOJ or EU DMA rulings with material business-model impact
+- Further insider selling beyond the November transactions (COO Sabih Khan, director Arthur Levinson)
+- Declining analyst targets or rating downgrades
+
+**potential_entry_conditions (to begin de-risking):**
+- *Level 1:* A confirmed close below $347 combined with a negative fundamental or news trigger. Trim about 20-25% or add a put-spread hedge.
+- *Level 2:* A break below roughly $330 with deteriorating fundamentals. Reduce a further 20-25%.
+- Avoid acting on a single intraday dip with no supporting news. Require confirmation (closing basis, and volume checked independently).
+
+**potential_exit_conditions_or_targets (to restore exposure):**
+- Re-add exposure when price reclaims $347-$358 with stabilizing fundamentals, or when valuation falls to a level you find attractive (for example, a mid-30s P/E with intact earnings growth).
+- Remove hedges once the specific risk has resolved (for example, a tariff outcome clarified or a regulatory ruling issued).
+
+**primary_risks_specific_to_this_strategy:**
+- Whipsaw risk: selling a dip that quickly reverses locks in losses and tax consequences.
+- Hedges cost money and can decay if the feared event doesn't occur.
+- Defensive timing is difficult. Rules must be set in advance to avoid emotional decisions.
+
+---
+
+## 3. Strategy Comparison
+
+| # | Strategy | Market Outlook | Complexity | Uses Options? | Best For |
+|---|---|---|---|---|---|
+| 1 | Staged Core Accumulation | Neutral to moderately bullish | Low | No | Building a position patiently |
+| 2 | Core + Protective Collar | Cautiously bullish, event risk high | Medium-High | Yes | Downside protection with capped upside |
+| 3 | Cash-Secured Put Program | Neutral to mildly bullish | Medium | Yes | Entering at a discount while earning premium |
+| 4 | Valuation-Band Compounder | Bullish long-term, valuation-aware | Low-Medium | No | Disciplined sizing and rebalancing |
+| 5 | Catalyst Overlay | Bullish if catalysts confirm | Medium | No | Adding on evidence of the iPhone 18/AI thesis |
+| 6 | Defensive Contingency | Bearish or range-bound | Medium | Optional | Capital preservation if the setup breaks |
+
+**Combining strategies:** These are modular. A coherent moderate-risk blend might be Strategy 1 or 3 for entry, Strategy 4 for ongoing sizing, Strategy 5 for adds, Strategy 2 around major events, and Strategy 6 as the pre-set risk plan.
+
+---
+
+## 4. Scenario Map
+
+| Scenario | Trigger | Most Relevant Strategies |
+|---|---|---|
+| **Bullish** | $358.54 record reclaimed, margins at or above guide, positive iPhone 18/AI signals | 1 (Tranche 3), 4 (trim discipline), 5 |
+| **Neutral / range-bound** | Price holds about $347-$358, mixed news | 1, 3, 2 (hedged carry) |
+| **Bearish** | Close below $347, margin or guidance miss, tariffs or regulatory shock | 6, 2, 3 (assignment risk) |
+
+---
+
+## 5. Monitoring Checklist
+
+1. **Price levels:** $347 (support), $358.54 (record), then $373-$380 (analyst high-end cluster).
+2. **Margins:** Gross margin against the 45-46% guide, and the memory-cost trend.
+3. **Demand:** iPhone 18/foldable signals, Services growth, and the Greater China trend.
+4. **Policy and legal:** Section 301 tariff status, DOJ and EU DMA developments.
+5. **Sentiment:** Target changes, rating changes, and further insider transactions.
+6. **Data gaps to fill yourself:** Current volume, implied volatility, the next earnings date, and updated prices.
+
+---
+
+## 6. Important Disclaimer: For Educational and Informational Purposes Only
+
+The information and trading strategy outlines provided by this tool, including any analysis, commentary, or potential scenarios, are generated by an AI model and are for educational and informational purposes only. They do not constitute, and should not be interpreted as, financial advice, investment recommendations, endorsements, or offers to buy or sell any securities or other financial instruments.
+
+Google and its affiliates make no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability, or availability with respect to the information provided. Any reliance you place on such information is therefore strictly at your own risk.
+
+This is not an offer to buy or sell any security. Investment decisions should not be made based solely on the information provided here. Financial markets are subject to risks, and past performance is not indicative of future results. You should conduct your own thorough research and consult with a qualified independent financial advisor before making any investment decisions.
+
+By using this tool and reviewing these strategies, you acknowledge that you understand this disclaimer and agree that Google and its affiliates are not liable for any losses or damages arising from your use of or reliance on this information.
+
+---
+
+*Note: I don't have a state-write tool in this session, so the six strategies above are structured for storage under `proposed_trading_strategies`. The orchestrating layer will need to persist them.*""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x71df14e7542c226c> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0x9a7eb5331d576f39-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"No Apple Inc. 8-K dated December 2026 appeared in the search results. The latest earnings 8-K was filed Nov 2, 2026 (Items 2.02 and 9.01) and covered fiscal Q4 results for the quarter ended Sept 26, 2026.\", \"url\": \"https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000024/aapl-20261102.htm\", \"published\": \"2026-11-02\", \"publisher\": \"SEC EDGAR\"}, {\"statement\": \"An EDGAR filing list for Apple shows the most recent 8-Ks as 2026-11-09 (Items 8.01, 9.01), 2026-11-02 (Items 2.02, 9.01), 2026-09-01 (8-K/A, Item 5.02), 2026-07-30 and 2026-04-30 (both Items 2.02, 9.01). None is dated December 2026.\", \"url\": \"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000320193&type=8-K&dateb=&owner=include&count=40\", \"published\": \"2026-12-08\", \"publisher\": \"SEC EDGAR\"}, {\"statement\": \"Apple's Q1 FY2026 8-K, filed Jan 29, 2026, reported revenue of $143.8 billion, up 16% year over year, and diluted EPS of $2.84.\", \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000032019326000005/aapl-20260129.htm\", \"published\": \"2026-01-29\", \"publisher\": \"SEC EDGAR\"}, {\"statement\": \"A Dec 1, 2026 8-K in the search results was filed by Apple Hospitality REIT, Inc., not Apple Inc. It concerned an updated investor presentation.\", \"url\": \"https://www.sec.gov/Archives/edgar/data/1418121/000119312526483822/aple-20261201.htm\", \"published\": \"2026-12-01\", \"publisher\": \"SEC EDGAR\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x9a7eb5331d576f39> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0xa2a4149db20e8728-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"Apple reported fiscal Q4 2026 (quarter ended Sept 26, 2026) revenue of $114.5 billion, up 12% year over year, a September-quarter record. Diluted EPS was $2.10, up 14%.\", \"url\": \"https://www.apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results/\", \"publisher\": \"Apple Newsroom\", \"published\": \"2026-11-02\"}, {\"statement\": \"The release says iPhone reached a September-quarter revenue record and Services reached an all-time high. The page gives no dollar figures for either.\", \"url\": \"https://www.apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results/\", \"publisher\": \"Apple Newsroom\", \"published\": \"2026-11-02\"}, {\"statement\": \"CEO John Ternus is quoted: \\\"Today, Apple is proud to report a September quarter revenue record of $114.5 billion, up 12 percent from a year ago.\\\" CFO Kevan Parekh is quoted: \\\"Apple delivered September quarter records for net income and EPS.\\\"\", \"url\": \"https://www.apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results/\", \"publisher\": \"Apple Newsroom\", \"published\": \"2026-11-02\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xa2a4149db20e8728> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0xb58f679c4455099f-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"The European Commission welcomed Apple's changes to its EU business terms, which followed a 2025 non-compliance decision on steering. It praised the removal of the Core Technology Fee but did not mention the new 5% Core Technology Commission.\", \"url\": \"https://www.gsmarena.com/epic_games_thinks_that_apples_new_eu_app_store_rules_still_violate_the_digital_markets_act-news-74278.php\", \"publisher\": \"GSMArena\", \"published\": \"2026-08-21\"}, {\"statement\": \"Apple's new EU terms charge 10% or 15% on payments made through linked web pages, depending on whether a third-party payment processor is used. Third-party stores also pay a 5% Core Technology Commission. Apple also widened eligibility to run third-party iOS app stores.\", \"url\": \"https://www.gsmarena.com/epic_games_thinks_that_apples_new_eu_app_store_rules_still_violate_the_digital_markets_act-news-74278.php\", \"publisher\": \"GSMArena\", \"published\": \"2026-08-21\"}, {\"statement\": \"Epic Games says Apple's terms \\\"deliberately violate the Digital Markets Act\\\". It argues the DMA requires free link-outs to the web and \\\"effective use\\\" of competing stores. It warns that the law will be meaningless if the Commission accepts the terms and drops enforcement.\", \"url\": \"https://www.gsmarena.com/epic_games_thinks_that_apples_new_eu_app_store_rules_still_violate_the_digital_markets_act-news-74278.php\", \"publisher\": \"GSMArena\", \"published\": \"2026-08-21\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xb58f679c4455099f> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0xb8649e26810c6bbf-result> a prov:Entity ;
+    rdfs:label "data_analyst_agent result" ;
+    prov:value """**Market Analysis Report for: AAPL (Apple Inc.)**
+
+**Report Date:** 2026-12-08
+**Information Freshness Target:** Data primarily from the last 7 days (Dec 1–8, 2026). Older items are included only for context and are flagged with their dates.
+**Number of Unique Primary Sources Consulted:** 21. This is above the target of 10, but only about 8 are within the 7-day window.
+
+The search tool worked on this retry. Every statement below comes from the collected search results. Where results were thin or conflicting, I say so.
+
+**1. Executive Summary**
+* AAPL closed at $351.19 on Dec 1, 2026 and at $349.46 on Dec 7. It was trading near $346.55 intraday on Dec 7. The stock is about 2% below its Nov 27 record close of $358.54 after five straight monthly gains. It trades at 39x trailing earnings, near its tracked high of 42, with a market value of about $5.1 trillion.
+* Analyst sentiment is bullish. The consensus is Buy (44 analysts), with an average target of $348.62, a median of $360 and a range of $250–$425. Morgan Stanley raised its target to $373 from $350 on Dec 7. Analysts cite the iPhone 18, a foldable iPhone, Apple Intelligence rollouts and Services.
+* Fiscal Q4 2026 revenue was a September-quarter record of $114.5B, up 12%, with diluted EPS of $2.10, up 14%. December-quarter guidance is for 7–10% revenue growth and a 45–46% gross margin. That margin is below the 46.3% analyst average, mainly because of memory costs and early Siri AI costs.
+* The main risks are rising memory costs, proposed US Section 301 tariffs, a Greater China revenue miss, and ongoing antitrust and EU Digital Markets Act (DMA) scrutiny. Valuation near the top of its tracked range adds to these.
+* Apple filed no Apple Inc. 8-K in December 2026 as of the Dec 8 EDGAR listing. Insiders (the COO and a director) sold shares in November.
+
+**2. Recent SEC Filings & Regulatory Information**
+* **Nothing new in the 7-day window:** The EDGAR list (dated Dec 8) shows Apple's most recent 8-Ks as Nov 9 (Items 8.01, 9.01), Nov 2 (Items 2.02, 9.01), Sept 1 (8-K/A, Item 5.02), July 30 and April 30. None is dated December 2026. A Dec 1 8-K that appeared in results belongs to Apple Hospitality REIT, a different company, and I excluded it.
+* **8-K, Nov 9 (just outside the window):** Apple completed the sale of seven note series totaling $7.5B.
+  * Floating rate notes: $500M due 2028 and $750M due 2029.
+  * Fixed rate notes: 4.650% due 2028 ($1.0B), 4.750% due 2029 ($1.0B), 4.900% due 2031 ($1.0B), 5.100% due 2033 ($1.25B) and 5.350% due 2036 ($2.0B).
+  * The notes are senior unsecured. The underwriters were Goldman Sachs, BofA Securities, Deutsche Bank and J.P. Morgan. They were issued under shelf registration S-3 No. 333-282937.
+* **8-K, Nov 2:** This was the earnings 8-K for the fiscal Q4 quarter ended Sept 26, 2026.
+* **Form 4 insider activity (all outside the 7-day window, but the most recent available):**
+  * COO Sabih Khan sold 55,000 shares on Nov 25 at about $349.38 and 55,000 on Nov 27 at $356.26. The filing was dated Nov 30. He holds 1,010,919 shares directly, plus 31,632 in a family trust.
+  * Director Arthur Levinson sold 36,792 shares at $352.26 and 53,208 at $353.43 on Nov 16, and gifted 50,000 shares. He holds 3,559,576 shares directly.
+  * CFO Kevan Parekh settled RSUs on Oct 15 and made small sales under a Rule 10b5-1 plan on Oct 16. He holds 17,539 shares.
+  * The sales are by executives and directors at prices near the highs. The filings give no reasons for them.
+
+**3. Recent News, Stock Performance Context & Market Sentiment**
+* **Significant News:**
+  * **Q4 results (Nov 2):**
+    * Apple reported record September-quarter revenue of $114.5B (+12%).
+    * iPhone set a September-quarter revenue record and Services an all-time high. The release gives no dollar figures for either.
+    * Gross margin was 47.9%, and Greater China revenue of $17.54B missed estimates.
+  * **Margin and costs:**
+    * Tariff refunds added about 1 point to September-quarter margin and about 2 points to June-quarter margin. Management says it has received "the vast majority" of the refunds.
+    * Without the refunds, margin would have fallen about 1 point from the June quarter, mainly on memory costs.
+    * The CEO called memory price movement "unprecedented". Apple expects higher memory costs beyond December. Manufacturing purchase obligations rose $33B quarter on quarter.
+    * Apple raised prices on Macs and iPads in June and on iPhones in September. Management said this "provided some offset", but it is too early to judge buyer response.
+  * **Leadership:** John Ternus became CEO effective Sept 1, 2026, succeeding Tim Cook. Arthur Levinson became lead independent director and Johny Srouji became chief hardware officer. Sabih Khan took over as COO in 2025.
+  * **AI:** Apple launched Siri AI in June 2026, powered by a Google Gemini partnership. Early Siri AI costs are cited in the December-quarter margin guidance.
+  * **Tariffs:** The US proposed new Section 301 tariffs on 14 trading partners, with up to an extra 20% on most Chinese goods on top of existing 25% duties. They are proposed, not in effect. Smartphones and laptops made in India and Vietnam would be exempt.
+* **Stock Performance Context:**
+  * AAPL closed at $351.19 on Dec 1, down 0.79% from $354.00 at the end of November.
+  * One article dated Dec 4 reported a close of $346.90, down 1.15%, and described $347 as a support test. The article doesn't say which day that close was.
+  * AAPL closed at $349.46 on Dec 7 and traded at $346.55 (-0.20%) at 12:42 p.m. ET that day, in a narrow range despite the Morgan Stanley target raise.
+  * No volume data was reported in the collected sources.
+* **Market Sentiment:** Bullish but valuation-aware. Analysts are positive on the product cycle and on Services. A 24/7 Wall St. piece asks whether it is "time to take profits" after five straight monthly gains. Bernstein said the Double Eleven shopping period was soft for smartphones, yet argues Apple is gaining share in China and globally.
+
+**4. Recent Analyst Commentary & Outlook**
+* **Consensus (StockAnalysis.com, Dec 7):** 44 analysts rate the stock Buy. The average target is $348.62, which is slightly below the Dec 7 close. The median is $360 and the range is $250–$425. The page lists no formal upgrades or downgrades in this period.
+* **Morgan Stanley (Erik Woodring, Dec 7):** Raised the target to $373 from $350 with an Overweight rating. StockAnalysis labels this "Buy". The target implies about 7.8% upside. The rationale is multi-year upgrade cycles driven by the iPhone 18 lineup, the foldable iPhone Duo and Apple Intelligence rollouts. It also cites an installed base above 1.5B iPhones, Services expansion and growing free cash flow. TipRanks/TheFly ties the call to Morgan Stanley's 2027 hardware positioning, including its "Hardware 5" Overweight list.
+* **Others:**
+  * Bernstein (Dec 2): Buy/Outperform, $380 target.
+  * Bank of America (Dec 4): Buy, $370 target.
+  * Evercore ISI: Outperform, $380 target, reaffirmed Dec 3.
+  * Baird (Dec 7): Buy, $340 target.
+  * Needham (Dec 7): Hold, no target listed.
+* **Outlook:** Targets cluster above the current price. Baird's $340 target and Needham's Hold are the cautious end of the range.
+
+**5. Key Risks & Opportunities**
+* **Identified Risks:**
+  * **Memory costs and margins:** Memory costs are rising and expected to keep rising. December-quarter margin guidance of 45–46% is below the 46.3% analyst average. Tariff refunds that flattered recent margins are largely received, so that benefit won't repeat.
+  * **Tariffs:** The proposed Section 301 tariffs on China are not yet in effect. Apple's "supply chain diversification" language has not appeared on its earnings calls since July 2025.
+  * **Greater China:** Revenue of $17.54B missed estimates, and Double Eleven smartphone demand was soft.
+  * **Pricing:** The effect of Apple's price increases on demand is not yet known.
+  * **Antitrust and regulation (older sources, 2024–2025):**
+    * The DOJ and 15 states sued Apple over smartphone monopolization in March 2024.
+    * Apple's attempt to dismiss the suit failed in June 2025.
+    * In May 2025 a federal judge referred Apple for a criminal contempt investigation over its conduct after the Epic injunction.
+    * Apple was fined €500M by the EU over anti-steering provisions, and the EU is investigating its App Store policies under the DMA.
+    * Epic says Apple's new EU terms (10–15% on link-outs and a 5% Core Technology Commission) still violate the DMA. As of Aug 2026 the Commission welcomed the changes.
+    * I found no December 2026 updates on these cases.
+  * **Valuation:** The 39x trailing P/E is near the tracked high of 42, and the stock sits just below its record.
+  * **Insider selling:** The COO and a director sold shares in November.
+* **Identified Opportunities:**
+  * **Product cycle:** The iPhone 18 lineup, the foldable iPhone Duo and Apple Intelligence rollouts.
+  * **Installed base:** More than 1.5B iPhones.
+  * **Services:** All-time-high revenue.
+  * **Siri AI:** Built into the OS with Gemini, which may weaken the App Store distribution advantage of competing AI apps. The source says it is unclear whether the launch ends claims that Apple is losing the AI race.
+  * **Financials:** Record September-quarter revenue, net income and EPS, plus growing free cash flow.
+  * **Market share:** Bernstein sees share gains in China and globally.
+  * **Debt:** The $7.5B note sale shows continued access to debt markets.
+
+**6. Key Reference Articles (21 sources)**
+No author names were available in any result. Items 1–3 and 5 fall within the 7-day window. Items 4, 11, 12, 13 and 14 are close to it. The remaining items are older context.
+
+1. **Title:** Apple stock is up 5 months straight – time to take profits?
+   **URL:** https://247wallst.com/investing/2026/12/02/apple-stock-is-up-5-months-straight-time-to-take-profits/
+   **Source:** 24/7 Wall St. | **Author:** n/a | **Date:** 2026-12-02
+   **Relevance:** Source for the Dec 1 close, valuation multiples and market cap.
+2. **Title:** SEC EDGAR 8-K filing list for Apple (CIK 0000320193)
+   **URL:** https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000320193&type=8-K&dateb=&owner=include&count=40
+   **Source:** SEC EDGAR | **Author:** n/a | **Date:** 2026-12-08
+   **Relevance:** Shows no Apple Inc. 8-K in December 2026.
+3. **Title:** StockAnalysis.com AAPL forecast
+   **URL:** https://stockanalysis.com/stocks/aapl/forecast/
+   **Source:** StockAnalysis.com | **Author:** n/a | **Date:** 2026-12-07
+   **Relevance:** Consensus, price targets and individual analyst actions.
+4. **Title:** Morgan Stanley raises Apple price target to $373 from $350
+   **URL:** https://macdailynews.com/2026/12/07/morgan-stanley-raises-apple-price-target-to-373-from-350/
+   **Source:** MacDailyNews | **Author:** n/a | **Date:** 2026-12-07
+   **Relevance:** Morgan Stanley's rationale and implied upside.
+5. **Title:** Apple price target raised to $373 from $350 at Morgan Stanley (TheFly)
+   **URL:** https://www.tipranks.com/news/the-fly/apple-price-target-raised-to-373-from-350-at-morgan-stanley-thefly-news
+   **Source:** TipRanks / TheFly | **Author:** n/a | **Date:** 2026-12-07
+   **Relevance:** Confirms the target change and ties it to Morgan Stanley's 2027 hardware positioning.
+6. **Title:** Apple (AAPL) stock price report, Dec 7 trading
+   **URL:** https://en.edaily.co.kr/news/eda202612085033/
+   **Source:** EDAILY | **Author:** n/a | **Date:** 2026-12-08
+   **Relevance:** Intraday price on Dec 7; no volume reported.
+7. **Title:** AAPL tests $347 support as Wall Street stays bullish
+   **URL:** https://www.tradingpedia.com/2026/12/04/aapl-tests-347-support-as-wall-street-stays-bullish/
+   **Source:** Tradingpedia | **Author:** n/a | **Date:** 2026-12-04
+   **Relevance:** Price action plus the Evercore and Bernstein views on China.
+8. **Title:** Apple Form 4 (Sabih Khan)
+   **URL:** https://www.sec.gov/Archives/edgar/data/0000320193/000114036126046128/form4.xml
+   **Source:** SEC EDGAR | **Author:** n/a | **Date:** 2026-11-30
+   **Relevance:** Most recent COO insider sales.
+9. **Title:** Apple Form 4 (Arthur Levinson)
+   **URL:** https://www.sec.gov/Archives/edgar/data/0000320193/000114036126044773/form4.xml
+   **Source:** SEC EDGAR | **Author:** n/a | **Date:** 2026-11-18
+   **Relevance:** Director sales and gift.
+10. **Title:** Apple Form 4 (Kevan Parekh)
+    **URL:** https://www.sec.gov/Archives/edgar/data/0000320193/000114036126040126/form4.xml
+    **Source:** SEC EDGAR | **Author:** n/a | **Date:** 2026-10-19
+    **Relevance:** CFO RSU settlement and 10b5-1 sales (older context).
+11. **Title:** Apple Form 8-K (notes offering)
+    **URL:** https://www.sec.gov/Archives/edgar/data/320193/000114036126042798/ef20085077_8k.htm
+    **Source:** SEC EDGAR | **Author:** n/a | **Date:** 2026-11-09
+    **Relevance:** Details of the $7.5B debt issuance.
+12. **Title:** Apple Form 8-K (fiscal Q4 earnings)
+    **URL:** https://www.sec.gov/Archives/edgar/data/0000320193/000032019326000024/aapl-20261102.htm
+    **Source:** SEC EDGAR | **Author:** n/a | **Date:** 2026-11-02
+    **Relevance:** Confirms the earnings filing (Items 2.02, 9.01).
+13. **Title:** Apple reports fourth quarter results
+    **URL:** https://www.apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results/
+    **Source:** Apple Newsroom | **Author:** n/a | **Date:** 2026-11-02
+    **Relevance:** Official Q4 figures and executive quotes.
+14. **Title:** Apple warns memory cost pressure will persist past year-end
+    **URL:** https://en.sedaily.com/international/2026/11/03/apple-warns-memory-cost-pressure-will-persist-past-year-end
+    **Source:** Seoul Economic Daily | **Author:** n/a | **Date:** 2026-11-03
+    **Relevance:** December-quarter guidance, memory costs and China miss.
+15. **Title:** What has Apple stopped talking about?
+    **URL:** https://www.trefis.com/stock/aapl/articles/629737/what-has-apple-stopped-talking-about/2026-11-30
+    **Source:** Trefis | **Author:** n/a | **Date:** 2026-11-30
+    **Relevance:** Tariff-refund effect on margins and the price increases.
+16. **Title:** The US will hit China and 13 other trading partners with fresh tariffs affecting Apple
+    **URL:** https://www.gsmarena.com/the_us_will_hit_china_and_13_other_trading_partners_with_fresh_tariffs_affecting_apple-news-75659.php
+    **Source:** GSMArena | **Author:** n/a | **Date:** 2026-11-26
+    **Relevance:** The proposed Section 301 tariffs.
+17. **Title:** Epic Games thinks Apple's new EU App Store rules still violate the DMA
+    **URL:** https://www.gsmarena.com/epic_games_thinks_that_apples_new_eu_app_store_rules_still_violate_the_digital_markets_act-news-74278.php
+    **Source:** GSMArena | **Author:** n/a | **Date:** 2026-08-21
+    **Relevance:** EU regulatory exposure (older context).
+18. **Title:** Apple announces first CEO transition in 15 years
+    **URL:** https://www.hcamag.com/us/news/general/apple-announces-first-ceo-transition-in-15-years-as-leadership-era-shifts/572413
+    **Source:** HCAMag | **Author:** n/a | **Date:** 2026-04-21
+    **Relevance:** The Ternus CEO succession (older context).
+19. **Title:** Apple launches Siri AI with Google Gemini partnership
+    **URL:** https://www.indexbox.io/blog/apple-launches-siri-ai-with-google-gemini-partnership-aiming-to-redefine-its-ai-strategy/
+    **Source:** IndexBox | **Author:** n/a | **Date:** 2026-06-09
+    **Relevance:** AI strategy (older context).
+20. **Title:** The Road Ahead for Apple: Navigating Regulatory Challenges
+    **URL:** https://www.financialcontent.com/article/marketminute-2025-9-9-the-road-ahead-for-apple-navigating-regulatory-challenges-and-anticipating-q4-earnings
+    **Source:** FinancialContent (MarketMinute) | **Author:** n/a | **Date:** 2025-09-09
+    **Relevance:** DOJ, contempt and EU DMA background (older context).
+21. **Title:** US takes on Apple in antitrust lawsuit
+    **URL:** https://gulfnews.com/business/us-takes-on-apple-in-antitrust-lawsuit-1.1711033188091
+    **Source:** Gulf News | **Author:** n/a | **Date:** 2024-03-21
+    **Relevance:** Original DOJ suit (older context).
+
+**Data caveats:**
+* Several items are outside the 7-day window and are flagged as older context.
+* The search results gave no URL or date for any fiscal Q1 2026 or later-2025 Apple Newsroom executive items that I relied on, so I left them out.
+* Morgan Stanley's rating appears as "Buy" on StockAnalysis and "Overweight" elsewhere. These are the same stance, labeled differently.
+* Item 13's URL is the one returned by search (2026/11 path).""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xb8649e26810c6bbf> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0xc8ea8f255e0c807c-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"Stockanalysis.com (44 analysts, S&P Global) shows a consensus rating of Buy for AAPL. The average price target is $348.62 and the median is $360. The range is $250 to $425. The stock closed at $349.46 on Dec 7, 2026. The page lists no formal upgrades or downgrades in this period.\", \"url\": \"https://stockanalysis.com/stocks/aapl/forecast/\", \"published\": \"2026-12-07\", \"publisher\": \"StockAnalysis.com\"}, {\"statement\": \"Morgan Stanley's Erik Woodring maintained a Buy rating on Apple and raised his price target from $350 to $373 on Dec 7, 2026.\", \"url\": \"https://stockanalysis.com/stocks/aapl/forecast/\", \"published\": \"2026-12-07\", \"publisher\": \"StockAnalysis.com\"}, {\"statement\": \"Bank of America's Wamsi Mohan maintained a Buy rating with a $370 target on Dec 4, 2026. Bernstein's Mark Li maintained a Buy rating with a $380 target on Dec 2, 2026.\", \"url\": \"https://stockanalysis.com/stocks/aapl/forecast/\", \"published\": \"2026-12-07\", \"publisher\": \"StockAnalysis.com\"}, {\"statement\": \"Baird's William Power reiterated a Buy rating with a $340 target on Dec 7, 2026. Needham's Laura Martin maintained a Hold rating the same day, with no target listed.\", \"url\": \"https://stockanalysis.com/stocks/aapl/forecast/\", \"published\": \"2026-12-07\", \"publisher\": \"StockAnalysis.com\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xc8ea8f255e0c807c> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0xcb9c72ff7a3757ec-result> a prov:Entity ;
+    rdfs:label "data_analyst_agent result" ;
+    prov:value """I couldn't produce the AAPL market analysis report because the search tool failed. All eight of my google_search calls returned "No such tool available". They covered SEC filings, Form 4 insider activity, news, analyst ratings, risks, leadership changes, earnings and AI partnerships.
+
+The report has to rest only on freshly collected sources, and I have none. I haven't filled the gap from memory or guesses. Any prices, analyst targets, filing details or news I wrote would be unverified and could be wrong or out of date as of 2026-12-08.
+
+Report status for AAPL:
+- Sources consulted: 0 of the 10 targeted.
+- Sections 1-6: Not completed, because there is no collected data to support them.
+
+Next steps:
+1. Check that google_search is enabled in this environment, then re-run the request. I can repeat the same eight queries as soon as the tool responds.
+2. Alternatively, paste in articles, filings or analyst notes, and I'll build the structured report from only those.
+
+For a quick manual check meanwhile, the primary sources are Apple's EDGAR filing list (8-K, 10-Q and Form 4 filings) and the Apple Investor Relations site.""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xcb9c72ff7a3757ec> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0xcf86cb6bc0f1e0e7-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"Apple announced Tim Cook will step down as CEO and John Ternus, hardware engineering chief, will become CEO effective 1 September 2026. The board approved it unanimously as long-term succession planning. Ternus, 51, will also join the board.\", \"url\": \"https://www.hcamag.com/us/news/general/apple-announces-first-ceo-transition-in-15-years-as-leadership-era-shifts/572413\", \"publisher\": \"HCAMag\", \"published\": \"2026-04-21\"}, {\"statement\": \"Arthur Levinson, non-executive chairman for 15 years, will become lead independent director. Johny Srouji will take the expanded role of chief hardware officer.\", \"url\": \"https://www.hcamag.com/us/news/general/apple-announces-first-ceo-transition-in-15-years-as-leadership-era-shifts/572413\", \"publisher\": \"HCAMag\", \"published\": \"2026-04-21\"}, {\"statement\": \"Apple announced Jennifer Newstead (formerly Meta's chief legal officer) joins as senior vice president in January 2026. She becomes general counsel on March 1, 2026, succeeding Kate Adams.\", \"url\": \"https://www.apple.com/newsroom/2025/12/apple-announces-executive-transitions/\", \"publisher\": \"Apple Newsroom\", \"published\": \"2025-12-04\"}, {\"statement\": \"Kate Adams will retire in late 2026. Lisa Jackson, VP for Environment, Policy, and Social Initiatives, retires in late January 2026. Her teams will report to COO Sabih Khan.\", \"url\": \"https://www.apple.com/newsroom/2025/12/apple-announces-executive-transitions/\", \"publisher\": \"Apple Newsroom\", \"published\": \"2025-12-04\"}, {\"statement\": \"Apple announced Jeff Williams will hand the COO role to Sabih Khan, SVP of Operations, later in July 2025. Apple called it a long-planned succession. Williams will oversee design, Apple Watch and health until he retires later in the year.\", \"url\": \"https://www.apple.com/newsroom/2025/07/apple-announces-chief-operating-officer-transition/\", \"publisher\": \"Apple Newsroom\", \"published\": \"2025-07-08\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xcf86cb6bc0f1e0e7> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0xdd3ff1ad59065c6d-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"Apple COO Sabih Khan reported open-market sales (code S) of 55,000 shares on 2026-11-25 at a weighted average of $349.38 and 55,000 shares on 2026-11-27 at $356.26. That left him with 1,010,919 shares held directly. A separate 31,632 shares are held by a family trust.\", \"url\": \"https://www.sec.gov/Archives/edgar/data/0000320193/000114036126046128/form4.xml\", \"published\": \"2026-11-30\", \"publisher\": \"SEC EDGAR\"}, {\"statement\": \"Apple director Arthur Levinson reported selling 36,792 shares at $352.26 and 53,208 shares at $353.43 on 2026-11-16. He also gifted 50,000 shares at $0, leaving 3,559,576 shares held directly. He holds a further 56,000 shares by spouse.\", \"url\": \"https://www.sec.gov/Archives/edgar/data/0000320193/000114036126044773/form4.xml\", \"published\": \"2026-11-18\", \"publisher\": \"SEC EDGAR\"}, {\"statement\": \"Apple CFO Kevan Parekh reported an RSU settlement of 10,926 shares on 2026-10-15, with 5,361 shares withheld for tax at $342.00. On 2026-10-16 he made five small sales under a Rule 10b5-1 plan at $342.66 to $347.46. These left him with 17,539 shares.\", \"url\": \"https://www.sec.gov/Archives/edgar/data/0000320193/000114036126040126/form4.xml\", \"published\": \"2026-10-19\", \"publisher\": \"SEC EDGAR\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xdd3ff1ad59065c6d> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0xdf7078c1983d5878-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"Apple closed at $346.90, down 1.15%, on the day covered by the article. Evercore ISI and Bernstein both rate Apple Outperform with $380 price targets, and Evercore reaffirmed on Dec 3. Bernstein argues Apple is gaining share in China and globally, even though the Double Eleven shopping period was soft for smartphones. Apple reported record iPhone revenue for the September quarter.\", \"url\": \"https://www.tradingpedia.com/2026/12/04/aapl-tests-347-support-as-wall-street-stays-bullish/\", \"publisher\": \"Tradingpedia\", \"published\": \"2026-12-04\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xdf7078c1983d5878> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0xedce8db9a25d44e4-result> a prov:Entity ;
+    rdfs:label "execution_analyst_agent result" ;
+    prov:value """# AAPL Execution Plan: Moderate Risk, Medium-Term (1-3 Years)
+
+> **Important Disclaimer: For Educational and Informational Purposes Only.**
+> The information and trading strategy outlines provided by this tool, including any analysis, commentary, or potential scenarios, are generated by an AI model and are for educational and informational purposes only. They do not constitute, and should not be interpreted as, financial advice, investment recommendations, endorsements, or offers to buy or sell any securities or other financial instruments.
+> Google and its affiliates make no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability, or availability with respect to the information provided. Any reliance you place on such information is therefore strictly at your own risk.
+> This is not an offer to buy or sell any security. Investment decisions should not be made based solely on the information provided here. Financial markets are subject to risks, and past performance is not indicative of future results. You should conduct your own thorough research and consult with a qualified independent financial advisor before making any investment decisions.
+> By using this tool and reviewing these strategies, you acknowledge that you understand this disclaimer and agree that Google and its affiliates are not liable for any losses or damages arising from your use of or reliance on this information.
+
+---
+
+## 0. Assumptions and Items to Verify
+
+### Default assumptions (you gave no execution preferences)
+
+| Item | Assumption |
+|---|---|
+| Account | Standard US retail brokerage, **taxable** (IRA differences noted in Section VII) |
+| Broker | No preference. Assumes $0 stock commissions and roughly $0.50-$0.65 per options contract plus small regulatory fees. **Verify with your broker.** |
+| Options approval | Enough for cash-secured puts, covered calls, protective puts, collars, and vertical spreads (typically Level 3 at most brokers). |
+| Order preference | **Limit orders by default.** Market orders only in a true emergency exit (Section VI). |
+| Trading hours | Regular session only (9:30-16:00 ET). No extended-hours fills. |
+| Portfolio size | Not provided. I use an **illustrative $500,000 portfolio with a 10% maximum AAPL weight ($50,000 at cost)**. Scale every figure to your own numbers. |
+| Share price basis | Reference price is the Dec 7, 2026 close of **$349.46**. Re-check the live price before acting. |
+
+### Data gaps to verify before placing any order
+
+1. **Volume.** None was reported. "Support held" and "breakout confirmed" are weak signals without it. Pull the 50-day average volume and relative volume from your broker. I use **at least 1.2x average volume** as a working confirmation threshold for breakouts. That is a rule of thumb, not a derived figure.
+2. **Implied volatility.** Unknown. Check the 30-day IV, **IV rank/percentile**, and the IV term structure in your broker's options tools. Strategies 2 and 3 depend on it (Section II.C).
+3. **Next earnings date.** Unknown. Confirm it on Apple's Investor Relations page. Historically the December-quarter report falls in late January or early February, but confirm this. Every event-based rule below keys off it.
+4. **Trailing EPS.** I back into about **$8.96** (349.46 / 39). Confirm the exact figure and whether your source uses GAAP or non-GAAP, since the valuation bands depend on it.
+5. **Ex-dividend dates and the current dividend.** These matter for short calls and early assignment.
+6. **Live price.** The report is dated Dec 8 but describes the Dec 7 close.
+
+---
+
+## I. Foundational Execution Philosophy
+
+### 1. How the inputs shape the plan
+
+- **Moderate risk** means no single event should do lasting damage. The plan uses staged entries, a defined loss budget, hedges only where they are cheap or event-justified, and closing-price triggers rather than intraday reactions.
+- **Medium-term (1-3 years)** means the thesis runs on earnings growth, margins, and valuation, not daily noise. Triggers use **closes**, reviews are weekly with a monthly valuation check, and holding periods can be managed toward **long-term capital gains** (more than 1 year).
+- **Limit-order preference** fits AAPL well. It is among the most liquid securities in the world and its equity spread is typically a cent or two. The limit-order cost is mostly fill uncertainty, not price. Options, especially long-dated ones, are where limit discipline matters most.
+
+### 2. The risk/reward snapshot at about $349
+
+| Reference | Price | vs. $349.46 |
+|---|---|---|
+| Consensus average target | $348.62 | -0.2% |
+| Consensus median target | $360 | +3.0% |
+| Strategy trim zone | $373-$380 | +6.7% to +8.7% |
+| Street high / low target | $425 / $250 | +21.6% / -28.5% |
+| Level 1 defensive line | $347 | -0.7% |
+| Level 2 defensive line | ~$330 | -5.6% |
+| Tranche 3 pullback level | $315 | -9.9% |
+
+**Implication:** The average target sits at the current price, and the likely upside to the trim zone (+7-9%) is only modestly larger than the distance to the Level 2 line (-5.6%). This is not a "buy it all now" setup. It supports the staged structure, a valuation cap on adds, and treating earnings growth, not multiple expansion, as the required source of future returns.
+
+### 3. Valuation-to-price map (Strategy 4 made operational)
+
+Using EPS of about $8.96 (trailing, **to be refreshed after every earnings report**):
+
+| Trailing P/E | Approx. price | Plan implication |
+|---|---|---|
+| 34x | $305 | Full target weight, strongest add zone |
+| 35x | $314 | Full target weight (aligns with Tranche 3 at ~$315) |
+| 36x | $323 | |
+| 37x | $332 | Aligns with Tranche 2 ($328-$336 is about 36.6-37.5x) |
+| 38x | $340 | |
+| **39x** | **$349** | **Base weight (Tranche 1 only)** |
+| 40x | $358 | Aligns with the $358.54 breakout line |
+| 41x | $367 | Stop adding, begin trimming review |
+| 42x | $376 | Aligns with the $373-$380 trim zone ($373 is about 41.6x, $380 about 42.4x) |
+
+Strategies 1, 4, and the trim zone are the same framework expressed three ways. Because EPS changes each quarter, **the price bands drift upward if earnings grow.** If EPS rises 3%, 39x moves from about $349 to about $360. Recompute after each report.
+
+### 4. Target weight by valuation (sizing rule)
+
+| P/E zone | Share of maximum AAPL allocation |
+|---|---|
+| 39x-40x | ~33% (Tranche 1 only) |
+| 36x-38x | ~67% |
+| 34x-35x | 100% |
+| 41x | Hold, no adds |
+| 42x or higher without upward EPS revisions | Reduce toward 67% |
+
+### 5. Strategy precedence (resolving built-in conflicts)
+
+The six strategies overlap, so you need rules for when they disagree:
+
+1. **Strategy 6 Level 2 overrides all buy rules.** Cancel resting buy orders and pause tranches and catalyst adds.
+2. **Fundamental vs. technical test.** Several levels conflict: Tranche 2 buys at $328-$336, but Level 2 sells below ~$330. Resolve this by asking what caused the drop.
+   - *Fundamentals intact* (market-wide selloff, no estimate cuts, no guidance miss): Strategy 1/4 buys proceed and Level 2 selling does not trigger.
+   - *Fundamentals deteriorating* (guidance cut, a final tariff or ruling that hits earnings, estimate downgrades, a worsening China miss): Level 1/2 defensive actions apply and resting buys are cancelled.
+3. **The valuation cap (Strategy 4) limits Strategies 1 and 5 buys.** No catalyst add above ~40x on updated EPS unless estimates have also moved up.
+4. **One AAPL risk budget.** Shares, short-put collateral (strike x 100), and add-on sleeves all count toward the same 10% cap (Section II.D).
+
+---
+
+## II. Entry Execution Strategy
+
+### A. Pre-trade checklist (do this before the first order)
+
+- [ ] Confirm the live price and the Dec 8 close, and that it is **above $347**.
+- [ ] Confirm the earnings date and mark it. Decide whether the entry is before or after the print.
+- [ ] Pull volume, relative volume, and IV rank.
+- [ ] Check the headline calendar for the Section 301 tariff process, DOJ and EU DMA rulings, and Fed and macro events in the next 5 sessions.
+- [ ] Set price alerts: $358.54, $347, $336, $330, $315, $373, $380.
+- [ ] Write the plan down (tranche sizes, cap, triggers) before placing the first order.
+
+### B. Tranche 1: core entry (about 1/3 of target)
+
+**Signal:** Strategy 1 says buy if **$347 holds on a close.** The Dec 7 close of $349.46 satisfies this, provided the Dec 8 close also holds.
+
+**Timing:**
+- Place orders between **about 10:00 and 15:30 ET.** The first 15-30 minutes have wide spreads and erratic prints, and the final minutes have closing-auction volatility.
+- Avoid entries within about 30 minutes of a scheduled macro release or a known court or regulatory announcement.
+- If a tariff or ruling decision is expected within days, wait for it or buy only half the tranche. Do not guess the outcome.
+
+**Order:** Limit buy, **DAY**.
+- Start at the bid plus $0.01-$0.02, or the midpoint.
+- If unfilled after about 20-30 minutes, step the limit up in $0.10-$0.25 increments.
+- **Price cap: about $351** (roughly 0.4% above the Dec 7 close). If price runs past the cap, do not chase. Wait for a pullback toward $347-$349 or move to the pullback-based tranches.
+
+**Illustrative size:** 1/3 of $50,000 is about $16,700, or roughly **47 shares at $348**.
+
+### C. Option-based entry (Strategy 3: cash-secured puts)
+
+Strategy 3 can replace Tranches 2 and 3 by getting paid to wait. It has a **sizing problem at modest account sizes**:
+
+- One contract at a $330 strike requires **about $33,000** of collateral, which is about two full tranches in the illustrative account. **If your account cannot afford that (more than about 6-7% of the portfolio), skip Strategy 3 and use Strategy 1 limit orders.**
+- Counting rule: **short-put notional (strike x 100) counts against the 10% AAPL cap.**
+
+**Contract selection:**
+- Expiry: **30-60 days.** This captures the steepest part of time decay while leaving room to manage.
+- Strike: **$325-$335**, which is about 4-7% below spot and about 36-37.5x trailing P/E, consistent with Tranche 2's price zone. Check the delta. A common range for this style is roughly **0.15-0.25**, which is a rule of thumb and not a derived value.
+- **Earnings:** Prefer an expiry that ends **before** the earnings date. Choosing an expiry that spans the print is acceptable only if you would genuinely be happy to own shares at the strike after a gap down, and then only for a one-contract or tranche-sized position. Short puts across earnings carry gap risk that a stop cannot manage.
+
+**IV logic (an important interaction):**
+- Selling puts is better when IV is **higher.**
+- Buying protection (the collar's put) is better when IV is **lower.**
+- So Strategy 3 and Strategy 2 are complementary. Use IV rank to choose which to run. **If IV rank is low (for example below about 30), puts pay little. Favor stock limit orders instead.** IV is currently unknown, so this decision waits on your check.
+
+**Order mechanics:**
+- Sell-to-open, **limit at the midpoint or slightly above**, DAY. Work it in $0.01-$0.05 steps.
+- If the bid-ask spread is wide relative to the premium (more than roughly 3-5% of the mid), wait or choose a more liquid strike or expiry.
+- Immediately after the fill, place a **GTC buy-to-close at 50% of the premium received.** For example, if you sold at $4.00, enter a $2.00 buy-to-close. Strategy 3 allows 50-75%. The 50% target is preferred for moderate risk because it frees collateral and reduces tail risk sooner.
+
+**Premium math to run before entry** (I have not invented premium figures, since IV is unknown):
+- Breakeven = strike - premium received.
+- Return on collateral = premium / strike. Annualized = premium / strike x 365 / days to expiry.
+- Compare the breakeven with the share-purchase alternative. A put is only better if the breakeven is lower than your tranche price, or the premium compensates you for the chance that shares never reach the strike.
+
+### D. Initial position sizing and risk allocation
+
+**Method: fixed-fractional with a maximum drawdown budget.**
+- Maximum AAPL allocation: **10% of portfolio** (adjust to your overall holdings, since a diversified portfolio may already hold AAPL through index funds. Check that overlap).
+- Loss budget at full size: about **1-1.5% of total portfolio** from average cost to the thesis-break zone.
+
+**Illustrative $500k portfolio:**
+
+| Tranche | Price | Shares | Cost |
+|---|---|---|---|
+| T1 | $348 | 47 | $16,356 |
+| T2 | $332 | 50 | $16,600 |
+| T3 | $315 | 52 | $16,380 |
+| **Total** | **avg ~$331** | **149** | **~$49,336** |
+
+If price falls 10-12% below the ~$331 average (about $292-$298), the loss on 149 shares is **about $5,200, roughly 1.0% of the portfolio.** That is within the moderate budget.
+
+If only T1 is held (47 shares at $348), the same 10-12% drawdown from cost ($306-$313) costs about $1,650-$1,970, or **about 0.3-0.4%.**
+
+**Rules:**
+- Do not fund tranche size from margin. Keep it fully cash-funded.
+- Reserve cash for T2 and T3 *before* starting T1 so you are not forced to choose between buying and holding other positions.
+
+### E. Initial stop-loss methodology
+
+For a 1-3 year core holding, I do not recommend a tight resting stop on the whole position:
+- A tight stop (such as one just below $347) sits only about 0.7% below the entry and invites whipsaws.
+- Stop orders can fill well below the stop price in a gap, and in a gap a stop-limit may not fill at all.
+
+**Recommended structure:**
+
+| Layer | Rule |
+|---|---|
+| Alerts and closing-price rules | Strategy 6 Level 1 ($347 close + negative trigger) and Level 2 (~$330 + deteriorating fundamentals) |
+| Thesis-break review | **Close 10-12% below average cost** (Strategy 1). Triggers a full written re-evaluation, not an automatic sale. |
+| Volatility sanity check | Compare the review distance with AAPL's 14-day ATR (from your charting tool). If the review level is inside about 2x ATR, it is too tight for a medium-term hold. |
+| Optional hard backstop | A GTC stop-limit on the remainder at about 12-15% below average cost if you cannot monitor daily. |
+
+**Defining a "negative trigger"** (it is not defined in the strategy, so I propose):
+1. Guidance cut or a margin miss versus the 45-46% guide.
+2. A final adverse ruling or tariff action quantifiably hitting earnings (not just a headline).
+3. Two or more credible estimate cuts or downgrades within a week.
+4. Failure to reclaim $347 within three sessions, **on above-average volume** (volume data needed).
+
+---
+
+## III. Holding and In-Trade Management
+
+### A. Monitoring cadence (medium-term)
+
+| Frequency | Action |
+|---|---|
+| **Daily** (2-5 minutes) | Check alerts only. Do not react to intraday moves. |
+| **Weekly** | Price versus the levels, news on tariffs, DOJ, and the EU, position weight, resting orders still valid. |
+| **Monthly** | Refresh trailing P/E, forward estimates, and analyst target drift. Check IV rank if options are open. |
+| **Quarterly (earnings)** | Full KPI review and rebalance. |
+| **Semiannual** | Review the 10% cap and whether the overall portfolio plan still fits. |
+
+**KPIs to track:**
+- Revenue growth against the 7-10% guide, and gross margin against the 45-46% guide.
+- Greater China revenue trend (the stated miss).
+- Memory cost commentary and its margin effect.
+- Regulatory and legal: Section 301 tariffs, DOJ, and EU DMA outcomes.
+- Estimate revisions (direction matters more than level).
+- Trailing and forward P/E against the 39x base and 42x ceiling.
+- Position weight versus target.
+
+### B. Dynamic risk management
+
+- **Move to breakeven?** Not recommended for a core holding. It turns a position into a high-probability stop-out. Instead, after a partial sell (Section V), the remaining shares carry a locked-in cushion.
+- **Ratchet review levels:** After a close above $358.54, raise the thesis-break review line to **10% below the new higher reference** or the 50-day average, whichever is lower (confirm your preferred moving average). Review monthly. Do not tighten more often than monthly.
+- **Collar overlay around events (Strategy 2):** see C below.
+
+### C. Event collar (Strategy 2) execution
+
+**What it does:** It brackets the position inside roughly a **$310-$320 floor** and a **$375-$390 cap**. The put strikes are about 8-12% below spot and the call strikes about 8-12% above.
+
+**Consistency check:** The call cap ($375-$390) sits almost on top of the trim zone ($373-$380). A short call at $375-$380 effectively automates the trim, but **assignment removes all covered shares,** not just a quarter or third. That conflicts with a 1-3 year compounding thesis, so:
+
+- **Collar only part of the position** (for example, 100 shares in the illustrative account, which is about 2/3 of 149 shares) and leave the remainder unhedged.
+- Sell the call at or above **$380** if you want to keep upside during the trim window, even though this reduces the premium available to offset the put.
+
+**Execution:**
+- Minimum **100 shares per contract pair.** Not possible below 100 shares.
+- Expiry: 6-12 months, choosing one that spans **at least the next two earnings reports**. Closing early costs the bid-ask on each leg and forfeits remaining time value.
+- Enter as a **single multi-leg (collar) limit order** with a net debit or credit limit, to avoid leg risk. Start at the combined midpoint. Long-dated spreads can be materially wider than near-term options, so be patient and work the price.
+- **Zero-cost collars:** Put skew often makes the equidistant put more expensive than the call. To reach zero cost you may need the call closer to spot, which cuts the upside and makes assignment likelier. Accept a small net debit instead of pulling the call closer.
+- **IV timing:** Prefer entry when IV rank is **not elevated.** If IV is high, buying the put is expensive. Consider a put spread (Section VI.D), or wait.
+- **Roll:** 1-2 months before expiry. Roll as a single multi-leg order. Do not roll a short call up and out if shares are near the cap and the thesis has changed. Review it as a new decision.
+
+**Ex-dividend caution:** If a short call is in the money and its remaining time value is less than the upcoming dividend, early assignment risk rises. Check ex-dividend dates.
+
+### D. Handling volatility and drawdowns
+
+| Situation | Response |
+|---|---|
+| Down 3-5%, fundamentals intact | Do nothing. Let resting limit buys work. |
+| Gap down (more than ~3%) | Review the news first. Cancel resting buy orders if the cause is company-specific. |
+| Break of $347 on a close | Apply the Strategy 6 Level 1 test. |
+| Volatility spike (VIX or AAPL IV) | Avoid new option purchases at elevated IV. Consider selling premium (cash-secured puts) only if still within the cap. |
+| Down 10-12% from average cost | Full written review. A decision to hold must be as explicit as a decision to sell. |
+
+Never average down without checking the valuation cap and the fundamental test.
+
+---
+
+## IV. Accumulation (Scaling-In) Strategy
+
+### A. Conditions and rationale
+
+Adds are justified only when **one of these** is true *and* the valuation cap is respected:
+
+1. **Pullback to a defined level with intact fundamentals.** T2 at $328-$336 (36.6-37.5x) and T3 at about $315 (about 35x).
+2. **Post-earnings confirmation.** Revenue within or above 7-10% growth and gross margin within or above 45-46%. For T2 the strategy allows "within guidance"; for Strategy 5 catalyst adds the bar is higher (at least 46% gross margin).
+3. **Breakout confirmation.** A close above $358.54 on at least 1.2x average volume (volume data needed).
+
+### B. Execution tactics
+
+**Tranche 2:**
+- **Price route:** GTC limit buys laddered as half at **$336** and half at **$330**. Cancel the $330 order if fundamentals deteriorate (it sits at the Level 2 line). GTC orders typically expire after 60-90 days, so re-enter them.
+- **Cancel or review the resting orders before earnings.** A gap through a limit fills you at the open price, which may be well below $330 on bad news.
+- **Earnings route:** Wait for the **first regular session after the report** and use a limit order on a pullback. Do not buy the after-hours spike. **Check updated P/E.** If a strong print lifts price above ~39-40x on new EPS, skip T2 and keep the cash.
+
+**Tranche 3 (two mutually exclusive routes, never both):**
+- **Pullback route:** GTC limit at **$315** (about 35x, the mid-30s add zone).
+- **Breakout route:** After a **close** above $358.54 with volume confirmation, enter a limit order the next session. **Size it at no more than about 1/2 of a tranche** unless updated EPS keeps P/E at or below ~40x. Chasing strength at 40x contradicts the valuation framework.
+- If neither route triggers within about 6 months, re-underwrite the plan. Do not force the purchase.
+
+**Catalyst sleeve (Strategy 5):**
+- Reserve about **10-15% of the AAPL allocation** (or about one half-tranche) as a dedicated sleeve for event adds.
+- Add only on pullbacks toward support after the event. Do not buy the first spike.
+- Events: the earnings report, WWDC (typically June), the iPhone event (typically September). **Verify dates.**
+
+### C. Recomputing risk after each add
+
+After every fill, recompute and write down:
+- New average cost (total cost / total shares).
+- **Thesis-break review line = average cost x 0.88-0.90.**
+- Total AAPL exposure including short-put collateral as a percentage of the portfolio. **It must stay at or below 10%.**
+- Dollar loss at the review line as a percentage of the portfolio. **Target 1.0-1.5%.**
+
+**Do not pyramid with larger size on the way up.** For the breakout route, use equal-or-smaller sizes.
+
+---
+
+## V. Partial Sell (Profit-Taking and Scaling-Out)
+
+### A. Triggers
+
+| Trigger | Action |
+|---|---|
+| Price reaches **$373-$380** (about 41.6-42.4x) | Trim **25-33%** (Strategy 1). A moderate-risk investor should lean toward 33% if no estimate upgrades have accompanied the move. |
+| P/E reaches or exceeds **42x** without matching upward EPS revisions | Trim toward 67% of target weight (Strategy 4). |
+| Catalyst underdelivers (revenue under 7% growth, margin under 45%, worsening China) | Trim 20-25% or move to Strategy 6 (Strategy 5). |
+| Position weight exceeds 12% of the portfolio (above cap plus drift) | Rebalance down to 10% at the next scheduled review. |
+
+If price reaches $373-$380 **and** estimates have risen enough to hold P/E near 39-40x, the valuation trigger is not met. Consider trimming less (for example 15-20%) rather than ignoring the price target entirely. The $373-$380 level is also where most of the Street's high targets cluster, so upside beyond it needs new information.
+
+### B. Execution
+
+- **Order type:** GTC **limit sell** orders placed in advance, laddered across the zone. For example, one third at $373, one third at $377, and one third at $380. This avoids the need to react intraday and captures better prices on spikes.
+- **Tax-lot selection:** Choose lots **specifically** (specific lot identification) rather than defaulting to first-in-first-out.
+  - Sell lots held **more than one year** for long-term treatment, where possible.
+  - Avoid selling lots at a loss within 30 days of buying more shares (wash sale). Check this before a trim and a Tranche 2 or 3 add overlap.
+- **Short call alternative:** If trimming by selling a covered call at $375-$380 instead (Strategy 2's call leg), note that assignment is **all-or-nothing per contract.** Use it only on the quantity you are willing to lose.
+
+### C. Managing the remainder
+
+- After a trim, **the remaining shares are the core position.** Move the thesis-break review line to **10% below the trim price (about $336-$342)** or the 50-day average, whichever is lower. This keeps a profit cushion without turning the core into a short-term trade.
+- Hold the proceeds in cash or T-bills, earmarked for re-adds at 36-38x or below.
+- **Re-add rule:** Re-enter only if price returns to the valuation add zone, or if estimates rise enough to reset the bands.
+
+---
+
+## VI. Full Exit Strategy
+
+### A. Profitable full exit
+
+A full exit is unusual for a 1-3 year core holding. Consider it only if:
+- The thesis has run its course: price is above the Street's high-end cluster ($370-$380) **and** P/E is above 42x **and** estimates are falling.
+- Gross margin falls below 45% for two consecutive quarters, or revenue growth drops below the guide for two quarters.
+- A structural change occurs (a regulatory outcome that forces a business model change, or a durable loss of share in a major market).
+- You need the capital for a better opportunity or a rebalancing decision (document it).
+
+### B. Exit at a loss
+
+| Trigger | Action |
+|---|---|
+| Level 1: close below $347 + negative trigger | Trim 20-25%, **or** put-spread hedge (Section D) |
+| Level 2: break below ~$330 with deteriorating fundamentals | Reduce a further **20-25%** |
+| Close **10-12% below average cost** | Mandatory written review. Sell if the fundamental thesis no longer holds. |
+| Breach of the optional GTC backstop | Automatic exit |
+
+**Whipsaw warning for Tranche 1.** T1 is bought at about $348 and Level 1 is at $347, only about 0.3% below. If you hold only T1, a trim of 20-25% of a one-third position is tiny and carries tax and wash-sale complications. **With only T1 held, prefer pausing T2 and T3 and keeping the line as an alert, and apply the trim rule when the position is larger.**
+
+**Re-adding after a defensive trim:** Strategy 6 re-adds when price reclaims **$347-$358**. Require **two consecutive closes** above the level (with volume confirmation if available). Single-day reclaims are noise.
+
+### C. Order types for exits
+
+- **Planned exits:** GTC limit sells (as in Section V).
+- **Defensive exits on a closing trigger:** Enter a **limit sell the next morning after 10:00 ET**, priced at or slightly below the bid. Reprice every 5-10 minutes if needed.
+- **Emergency (a crash, halt, or confirmed catastrophic news):** A **marketable limit** (limit set a few dollars below the bid) is preferable to a pure market order. It fills like a market order but caps the damage from a bad print. Use a pure market order only if the limit has failed to fill and the exit is essential.
+- **Stop-limit orders:** Set the limit well below the stop (for example, a $3-$5 gap) to improve the chance of execution in a fast market. Be aware that in a gap, even this may not fill.
+
+### D. Put-spread hedge (Strategy 6, Level 1 alternative)
+
+- **Structure:** Buy a put about 3-4% below spot (around $335) and sell a lower put (around $305-$310). Use **60-120 days** to expiry, long enough to cover the risk window.
+- **Order:** A single vertical-spread limit order at the mid net debit. Set a **maximum net debit you will pay before placing** (as an illustration, no more than about 2% of the hedged share value).
+- **Why a spread:** It is cheaper than an outright put because you give up protection below the short strike. For a moderate-risk investor, protection against a 5-15% fall is the main need.
+- **Remove the hedge** once the risk resolves: sell the spread to close, using a limit order at the mid net credit. Do not let it decay to expiration unmanaged.
+
+### E. Slippage and market impact
+
+- AAPL stock: spreads are tight and a position of this size has **no practical market impact.** Slippage comes mostly from chasing price.
+- Options: **spread width is the main cost.** Always check the spread as a percentage of the mid. Prefer liquid, standard-expiry strikes, avoid the first and last 15-30 minutes, and use multi-leg orders.
+- Avoid adding or removing size during the minutes around major scheduled releases.
+
+---
+
+## VII. Cost Implications and Tax Considerations
+
+### A. Cost summary
+
+| Item | Estimate / note |
+|---|---|
+| Stock commissions | Typically $0. Verify. |
+| Options commissions | About $0.50-$0.65 per contract per leg (plus small fees). A collar costs 2 legs to open and 2 to close. |
+| Stock spread | Typically $0.01-$0.02, negligible. |
+| Options spreads | Near-term, liquid strikes are tight. **Long-dated (6-12 month) contracts can be materially wider. Verify live,** and work orders from the mid. |
+| Cash drag | Short-put collateral is idle cash. Hold it in a money market fund or T-bills if your broker allows, since the yield partly offsets the drag. |
+| Opportunity cost | The collar's short call gives up gains above the cap. The cash-secured put may never fill if price doesn't fall. |
+
+### B. Tax considerations (US, general only, **confirm with a tax professional**)
+
+- **Holding period:** Gains on shares held **more than 1 year** are long-term. Medium-term holding (1-3 years) can capture this. Trims of lots under 1 year are taxed as ordinary income.
+- **Cash-secured puts:** If the put expires or is bought back, the premium is generally a **short-term gain.** If assigned, the premium **reduces the cost basis** and the holding period starts at assignment.
+- **Covered calls and collars:** These can be treated as **straddles** under IRS rules, which may suspend the holding period or defer losses. "Qualified covered call" rules apply in limited cases. A **protective put on shares you've held under a year** can reset the holding period (married-put and straddle rules). A tight collar on an appreciated position can in extreme cases raise **constructive sale** issues, though the wide bands here (8-12%) make that less likely. **Get this reviewed before running a collar in a taxable account.**
+- **Wash sale rule:** Selling shares at a loss and buying substantially identical securities (including shares from an assigned put or, in some cases, options) within 30 days before or after can disallow the loss. This matters in the Level 1 trim followed by a Tranche 2 buy sequence.
+- **Single-stock options** do not receive the 60/40 treatment that applies to certain index options.
+- **IRA/tax-advantaged accounts:** Wash sale and straddle issues largely disappear, but some options strategies (such as cash-secured puts or spreads) may need specific approval levels, and you cannot use margin. Losses are not deductible.
+
+---
+
+## VIII. Execution Calendar and Checklist
+
+| Phase | Timing | Actions |
+|---|---|---|
+| **0. Preparation** | This week | Run the pre-trade checklist (II.A). Verify the earnings date, IV rank, volume, and EPS. Set alerts. |
+| **1. Entry** | After verification | Tranche 1 (II.B), or Strategy 3 puts if IV rank is favorable and the account can afford a contract (II.C). |
+| **2. Pullback accumulation** | Ongoing | GTC limits for T2 and T3. Re-enter expired orders. Cancel before earnings. |
+| **3. Earnings window** | Per the confirmed date | Cancel resting buys the day before. Assess the print against the 7-10% growth and 45-46% margin guidance. Recompute EPS and P/E bands. Decide on T2 or a catalyst add. Consider a short-dated collar or put-spread hedge **only if IV is acceptable.** |
+| **4. Trim zone** | If price reaches $373-$380 | Execute pre-placed laddered limit sells. |
+| **5. Quarterly review** | Each quarter | Rebalance to the valuation-band weight (Section I.4). Update the cap, review KPIs, and refresh the thesis-break line. |
+| **6. Annual review** | Yearly | Re-assess the 10% cap, lot ages for tax, and the options overlay. |
+
+---
+
+## IX. Trade-offs and Alternatives
+
+- **Strategy 1 vs. Strategy 3:** Stock tranches guarantee ownership but not a good price. Puts pay you to wait but may never fill, and one contract is large relative to a $500k account. At smaller sizes, Strategy 1 is the practical choice.
+- **Collar vs. no hedge:** A collar lowers volatility and downside but caps the upside near the trim zone, which can work against a 1-3 year compounding goal. A partial or event-only collar is a better fit for the moderate profile than a permanent one.
+- **Closing-price triggers vs. resting stops:** Closing-based rules avoid intraday noise but expose you to overnight gaps. The optional backstop stop is the compromise.
+- **Valuation discipline vs. momentum:** The valuation cap may cause you to miss a continued run above $358-$380. That is a deliberate cost of the moderate approach. If AAPL's earnings grow enough, the bands move up and the plan adapts.
+- **Higher-confidence alternative:** If you want less complexity, run **Strategies 1, 4, and 6 only** (stock tranches, valuation sizing, and the defensive plan), and add options only after the IV and earnings-date checks are done.
+
+---
+
+**Reminder:** Several inputs (volume, IV, earnings date, exact EPS, option premiums) are unverified, and the portfolio size is illustrative. Treat the numbers above as a framework to adjust to live data. This plan is educational only and is not financial advice. Please consult a qualified independent financial advisor and tax professional before acting.""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xedce8db9a25d44e4> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0xf16bcc0039e066f8-result> a prov:Entity ;
+    rdfs:label "risk_analyst_agent result" ;
+    prov:value """# AAPL Financial Plan: Extended Risk Analysis Report
+
+**Analyst:** risk_analyst_agent | **Report date:** 2026-12-08
+**Profile:** Moderate risk attitude | Medium-term horizon (1-3 years)
+
+> **Important Disclaimer: For Educational and Informational Purposes Only.**
+> The information and trading strategy outlines provided by this tool, including any analysis, commentary, or potential scenarios, are generated by an AI model and are for educational and informational purposes only. They do not constitute, and should not be interpreted as, financial advice, investment recommendations, endorsements, or offers to buy or sell any securities or other financial instruments.
+> Google and its affiliates make no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability, or availability with respect to the information provided. Any reliance you place on such information is therefore strictly at your own risk.
+> This is not an offer to buy or sell any security. Investment decisions should not be made based solely on the information provided here. Financial markets are subject to risks, and past performance is not indicative of future results. You should conduct your own thorough research and consult with a qualified independent financial advisor before making any investment decisions.
+> By using this tool and reviewing these strategies, you acknowledge that you understand this disclaimer and agree that Google and its affiliates are not liable for any losses or damages arising from your use of or reliance on this information.
+
+**Scope note:** The execution plan was truncated partway through Section IV. This review covers entry, sizing, stops, holding rules, drawdown responses, the collar design, and the start of accumulation. Exit execution, tax-lot handling, dividends, monitoring logistics, and any later contingency sections were not available. Some conclusions may change once the full text is reviewed. The $500,000 portfolio and 10% cap are illustrative figures, not the user's actual ones.
+
+---
+
+## 1. Executive Summary of Risks
+
+**Overall qualitative risk rating: MEDIUM, with a MEDIUM-HIGH plan-coherence risk as currently written.**
+
+| Dimension | Rating | Reason |
+|---|---|---|
+| Capital at risk (illustrative) | Medium-Low | Cash-funded, no margin, 10% single-stock cap. A 30% fall on a fully built position costs about 3% of the portfolio. |
+| Entry valuation / return asymmetry | Medium-High | Price is $349.46, with the consensus average target at $348.62 (−0.2%). Trailing P/E is about 39x against a tracked high of 42x. |
+| Internal rule consistency | **High** | Several buy and sell triggers overlap or contradict each other (Section 9). |
+| Options complexity | Medium-High | Assignment, gap, collateral, and tax-treatment risks sit on top of a "moderate" medium-term plan. |
+| Input reliability | Medium-High | Volume, implied volatility, earnings date, portfolio size, and the live price are unverified. |
+
+**The five most critical risks:**
+1. **Contradictory rules.** The plan can buy and sell in the same price zone. The GTC buy at $330 sits exactly on the Level 2 sell trigger below about $330. Level 1 ($347) sits about 0.3% below the planned Tranche 1 fill.
+2. **Thin valuation cushion.** Upside to the trim zone ($373-$380) is about 7-9%. Downside to the collar floor or Tranche 3 is about 8-10%. Consensus targets imply roughly zero 12-month return at spot.
+3. **Single-stock concentration.** AAPL is a $5.1T mega-cap near its record high ($358.54 on Nov 27) with a stretched multiple. It is probably also held indirectly through index funds, which the plan does not count.
+4. **Earnings quality and guidance.** About 1 point of the 47.9% gross margin came from largely received tariff refunds. December-quarter guidance (45-46%) is below the 46.3% consensus. Trailing EPS of about $8.96 may overstate run-rate earnings.
+5. **Option-leg mismatch with a moderate profile.** Short puts add assignment and gap risk. The collar caps upside and may affect holding-period tax treatment.
+
+---
+
+## 2. Consistency With Risk Attitude and Horizon
+
+| Element | Alignment | Comment |
+|---|---|---|
+| 10% max single-stock weight, fully cash-funded, no margin | ✅ Aligned | Appropriate for moderate risk, provided the real portfolio and other AAPL exposure are verified. |
+| Staged three-tranche accumulation | ✅ Aligned | Reduces timing risk. Mitigated further if tranches are tied to fundamentals rather than price alone. |
+| Closing-price triggers, no tight stop on the core | ✅ Aligned | Fits a 1-3 year horizon and limits whipsaw. |
+| Valuation-band sizing (P/E zones) | ⚠️ Partly | Sensible, but based on trailing EPS and an unsourced "mid-30s" lower band. |
+| 30-60 day cash-secured puts | ⚠️ Mismatch | A short-dated income tactic layered on a multi-year core. It adds turnover, short-term tax treatment, and assignment timing risk. |
+| Event collars (6-12 months) | ⚠️ Partly | Horizon-compatible, but the cap conflicts with the compounding thesis and the tax philosophy. |
+| Daily alerts, weekly review, discretionary "fundamental tests" | ⚠️ Mismatch | A moderate, medium-term investor is being asked to run a fairly active, judgment-heavy process. |
+| Six overlapping strategies | ⚠️ Complexity | Complexity itself is a risk for a moderate investor. |
+
+**Verdict:** The capital-allocation skeleton (cap, cash funding, staging) fits a moderate, medium-term profile. The tactical overlay (short puts, event collars, triggers around $347) pushes toward an active-trader style. That is where the misalignment lies.
+
+---
+
+## 3. Market Risks
+
+### Identification
+- **Directional and valuation risk.** At about 39x trailing earnings versus a 42x high, multiple expansion has limited room, while compression has plenty.
+- **Earnings revisions risk.** Guidance implies a sequential gross-margin decline of roughly 2.4 points at the midpoint, from 47.9% to about 45.5%. Causes are memory costs, early Siri AI costs, and the loss of one-time tariff refunds. If consensus EPS moves down, a "35x trailing" buy may actually be about 38x forward.
+- **Regulatory and policy risk.** DOJ antitrust suit, EU DMA scrutiny, and proposed Section 301 China tariffs (not in effect). These are binary and gap-prone.
+- **Demand and geographic risk.** Greater China revenue ($17.54B) missed estimates. The price-increase demand effect is unknown.
+- **Third-party and leadership risk.** The Siri AI strategy depends on the Gemini partnership. John Ternus became CEO on Sept 1, 2026, so the transition falls inside your 1-3 year window.
+- **Macro and rate sensitivity.** High-multiple mega-caps tend to be sensitive to rates, and AAPL is highly correlated with the broad market and large-cap tech. Diversification inside the portfolio may help less in a broad selloff.
+- **Weak signal:** November insider sales (COO, a director) are often routine or pre-scheduled, so treat them as a minor sentiment input, not a trigger.
+
+### Assessment
+**Illustrative earnings-versus-multiple arithmetic (not a forecast).** It starts from the plan's implied trailing EPS of about $8.96.
+
+| EPS growth/yr | EPS in 2 years | Price at 30x | at 35x | at 39x |
+|---|---|---|---|---|
+| 8% | ~$10.45 | ~$314 | ~$366 | ~$408 |
+| 12% | ~$11.24 | ~$337 | ~$393 | ~$438 |
+
+If the multiple compresses to about 30x, two years of 8% earnings growth leaves the price roughly where it is today. A moderate investor should understand that the thesis depends on both continued earnings growth and a multiple that stays high.
+
+**Drawdown arithmetic on the illustrative $49,336 full position** (about 149 shares at an average of about $331):
+
+| Fall from average cost | Loss | % of $500k |
+|---|---|---|
+| 10% | ~$4,900 | ~1.0% |
+| 20% | ~$9,900 | ~2.0% |
+| 30% | ~$14,800 | ~3.0% |
+| 50% | ~$24,700 | ~4.9% |
+
+The plan's "$5,200 / 1.0%" figure is accurate only if all three tranches have filled. If only Tranche 1 ($348 × 47) has filled, a 10-12% fall costs about $1,600-$2,000. These losses are tolerable for a moderate investor. The larger risk is not the loss size but the rule conflicts that could cause bad decisions during a drawdown.
+
+**Earnings-quality note (my estimate):** One point of gross margin on $114.5B of revenue is roughly $1.1B pre-tax, about 3% of the quarter's $2.10 EPS. That is small, but it shows the "record" print was slightly flattered, and the December quarter lacks that help.
+
+### Mitigation
+- Size on **forward** EPS (or a blend with trailing) and refresh after each earnings report. Do not treat the $8.96 map as static.
+- Source and document the lower valuation band (the "mid-30s" is an assumption). Add a historical P/E range with a source date.
+- Include indirect AAPL exposure (index funds, ETFs) in the 10% cap, or at minimum disclose it.
+- Add a **macro/volatility overlay.** For example, pause Tranche 2 and 3 purchases if the broad market falls more than a set percentage in a month, or if VIX spikes above a user-defined level, until the fundamental test is done.
+
+---
+
+## 4. Liquidity Risks
+
+### Identification and Assessment
+- **Shares:** At about 47-52 shares per tranche (~$16k each) the order sizes are trivial relative to any plausible AAPL volume, so equity slippage risk is low. *Volume is not in the data pack, so this is an inference, not a verified fact.*
+- **Options:** Near-dated AAPL options are typically very liquid. **6-12 month collar legs and put-spreads are usually wider and less liquid**, and the plan relies on multi-leg limit orders at the midpoint. Unfilled orders and wider spreads are likely.
+- **Gap and stress liquidity:** Resting GTC limit buys do not protect against price gaps. A fill during a stress event can occur well below the order price on a bad-news gap, and resting orders do not wait for the "fundamental test."
+
+### Mitigation
+- Verify average daily volume and option open interest/spreads on the specific strikes before acting.
+- Use net-price limit orders on multi-leg trades and set a maximum acceptable debit in advance.
+- Trade away from the open and close (the plan's 10:00-15:30 ET window is reasonable).
+- Replace the resting GTC buys at $336/$330/$315 with **price alerts followed by manual limit orders** (see Section 9, C1/C10).
+
+---
+
+## 5. Options-Specific Risks (Strategies 2, 3, and 6 hedges)
+
+### Cash-secured puts (Strategy 3)
+| Risk | Detail |
+|---|---|
+| **Assignment/gap risk** | A $330 strike is about 5.6% below the $349.46 close. Assignment is most likely after bad news, so you are assigned when the fundamental test is least favorable. |
+| **Collateral** | One contract needs about $33,000 (6.6% of $500k), right at the plan's own skip threshold of about 6-7%. On a smaller real portfolio, Strategy 3 may be unusable. |
+| **Over-allocation on assignment** | Assignment of 100 shares at $330 plus a filled Tranche 1 ($348 × 47) is about $49,000, roughly 99% of the cap, at a P/E of about 37x. The sizing map allows only about 67% in the 36-38x zone. |
+| **Capped reward, large downside** | Premium is small relative to the $33,000 downside exposure. The break-even is just below the strike, so a move down of any size is borne almost entirely by you. |
+| **Earnings overlap** | The plan prefers expiries before earnings. If the December-quarter report lands in late January as in prior years (*verify*), a 60-day put from today likely spans it. Only the roughly 30-day end of the range avoids it. |
+| **Tax/wash-sale** | Premium is generally short-term income. If shares were sold at a loss within the last or next 30 days, assignment can trigger wash-sale rules. |
+
+### Collar (Strategy 2)
+- **Capped upside:** With the call at $380 or above, the investor surrenders upside beyond about 8.7% above spot. The plan's trim zone is already $373-$380, so the cap is consistent with it, but it removes the "let the compounder run" outcome.
+- **Zero-cost is unlikely:** Equity put skew usually makes puts pricier than equidistant calls, so the plan's willingness to accept a net debit is realistic. Implied volatility is unknown, so the cost cannot be estimated.
+- **Early assignment/dividend risk** on the short call near ex-dividend dates. Assignment would also force a taxable sale.
+- **Tax treatment:** Holding a protective put or a collar can affect holding-period and straddle-rule treatment. The plan's stated goal of managing toward long-term capital gains may be partly undone. *Confirm with a tax professional before using it.*
+- **Partial coverage:** The collar covers 100 of 149 shares by design, which is sensible, but it leaves 49 unhedged shares. Make sure hedge ratios are tracked when shares are later trimmed.
+
+### Put-spread hedge (Strategy 6, Level 1)
+- Protection is capped at the lower strike and decays with time.
+- It must be explicitly removed or rolled. The plan says "remove once risk resolves" but does not define who decides or when.
+
+### Mitigation
+1. Treat Strategy 3 as an **alternative** to Tranche 2, not an addition. Sell at most one contract, and only if Tranche 1 has not yet filled in full.
+2. Use the 0.15-0.25 delta rule and avoid earnings by expiry selection.
+3. Adopt a rule for put assignment: no sale of other AAPL shares at a loss within 30 days of assignment without tax review.
+4. Write a one-paragraph **hedge-unwind rule**: if the Level 1 or 2 sells occur while a collar or put is open, what happens to the put, and which shares are being hedged?
+
+---
+
+## 6. Counterparty & Platform Risks
+
+### Identification
+- **No preferred broker is specified.** Options approval level, commissions (about $0.50-$0.65 per contract assumed), GTC duration limits, multi-leg order support, and early-assignment handling vary by broker.
+- Order-routing and platform outage risk during exactly the high-volatility events the plan responds to.
+- **GTC order behavior:** Many brokers cancel GTC orders after a fixed period (commonly 60-90 days, *verify*) and some adjust limit prices on ex-dividend dates.
+- Data feed risk: the plan relies on closing prices, EPS estimates, analyst changes, and IV rank from sources that are not identified.
+
+### Assessment
+Impact is moderate. Losses from platform failure would most likely come from a missed hedge or a stale GTC order, not a loss of funds.
+
+### Mitigation
+- Choose a regulated, well-capitalized broker with SIPC coverage (US). Confirm options approval level for covered, cash-secured, and multi-leg strategies before the plan starts.
+- Enable two-factor authentication and, if any API is used, restrict key permissions (no withdrawals).
+- Keep a secondary way to place orders (phone desk or a second broker's app).
+- Record the source for each data input: earnings date, EPS, IV rank, and consensus data.
+
+---
+
+## 7. Operational & Technological Risks
+
+- **Process burden:** Daily alerts, weekly reviews, monthly valuation refresh, quarterly earnings review, and semiannual cap review, plus six strategies and multiple precedence rules. Missing a step is likely over a 1-3 year period.
+- **Discretion risk:** The "fundamental intact vs deteriorating" test is the tie-breaker for most conflicts (Tranche 2 vs Level 2, averaging down, Level 1 triggers). It is subjective, so outcomes depend on mood and news flow.
+- **Unmeasurable triggers:**
+  - "Failure to reclaim $347 within three sessions on **above-average volume**" and the "1.2x average volume" breakout rule need volume data the plan does not have.
+  - "Two or more estimate cuts or downgrades in a week" is noisy with 44 covering analysts.
+- **Parameter errors:** The "about $16,700" Tranche 1 figure does not match 47 shares at $348-$351 (about $16,400-$16,500). This is minor, but it shows the numbers are not reconciled.
+- **Timing logic:** Tranche 1 requires "$347 holds **on a close**" but the entry order is placed between 10:00 and 15:30 ET the same day. The close cannot be known when the order is placed.
+
+**Mitigation:**
+- Condense the plan to a **one-page decision tree** and a pre-trade checklist (cap check, P/E zone, event calendar, open orders, open hedges).
+- Define each trigger so it can be computed from available data. Define volume-based triggers only after volume data is sourced.
+- Define Tranche 1 as "prior-day close at or above $347," or buy at the open of the next session.
+- Log every trade with the rule that triggered it.
+
+---
+
+## 8. Strategy-Specific & Model Risks
+
+- **Static valuation model:** The P/E-to-price map uses fixed trailing EPS. EPS moves with revisions, one-offs, and buybacks, so the zones move too.
+- **Unanchored bands:** The 42x upper band is "tracked high"; the 34-35x "add" zone has no stated source.
+- **Anchoring on $347 and $358.54:** The plan builds levels around round-number technical points, and a "support test" reading is one data point.
+- **Confirmation and decision-lag risk:** Waiting for post-earnings confirmation or a breakout above $358.54 means buying after the move, at 40x+ multiples. This conflicts with the plan's own valuation caps (see C4 below).
+- **Regime sensitivity:** Rules designed for range-bound dip-buying fail in a persistent downtrend (adds happen early and the position is larger when fundamentals deteriorate) and in a persistent uptrend (the plan remains under-allocated because it is waiting for pullbacks).
+- **No expected-return statement:** The plan lacks a target return, a probability-weighted scenario view, or a benchmark. Without them, you cannot judge whether the options overlays are worth their cost relative to simply buying the stock.
+- **Single-stock concentration:** All outcomes depend on one company. Idiosyncratic events (antitrust remedy, product recall, supply-chain disruption, leadership transition) are not diversifiable within the position.
+
+**Mitigation:** Add a benchmark (for example, a broad large-cap index) and review quarterly whether the AAPL sleeve is justifying its risk. Pre-define what outcome would cause you to stop adding, and write down the thesis (earnings growth drivers, multiple assumption) with a revisit date.
+
+---
+
+## 9. Internal Conflict Register
+
+| ID | Conflict | Why it matters | Suggested resolution |
+|---|---|---|---|
+| **C1** | **Tranche 2 GTC buys at $336/$330 vs. Level 2 "reduce further 20-25% below about $330."** The $330 limit buy fills at the same price where the sell rule starts. | Buying and selling the same shares in the same zone, with transaction costs and possible wash-sale issues. Resting orders fill whether or not the fundamental test is done. | Make price levels **alerts only**. Buy or sell only after the written fundamental test. Keep Level 2 purely fundamentals-driven, or place Tranche 2 clearly above (or below) the Level 2 line. |
+| **C2** | **Level 1 trigger ($347) vs. the entry and the drawdown rule.** $347 is about 0.7% below the last close and about 0.3% below the $348 Tranche 1 price, yet the drawdown guidance says "do nothing on a 3-5% decline with intact fundamentals," and Tranche 2 buys 4-6% lower. | A trivial move can trigger a trim immediately after entry (whipsaw). Level 1 and the accumulation plan work against each other. | Move Level 1 to a level meaningfully below entry, or make it hedging-only until the position has a buffer. Require the negative trigger to be fundamental, not only price. |
+| **C3** | Tranche 1 needs a **closing** confirmation but the order is placed intraday. | The condition cannot be evaluated when the order is placed. | Use the prior close, or execute at the next day's open. |
+| **C4** | **Tranche 3 breakout buy above $358.54 (about 40.0x) vs. the sizing map**, which allows only about 33% cumulative at 39-40x (already used by Tranche 1), and no adds at 41x. | A full-size third tranche on breakout would exceed the zone cap. | Cap breakout adds at the zone-allowed amount, and require upward EPS revisions. |
+| **C5** | **CSP assignment vs. staged sizing.** About $33,000 of assignment plus Tranche 1 brings the position to roughly 99% of the cap at about 37x. | Skips the staged build and the P/E zone limit. | Treat the CSP as the Tranche 2 substitute, not an addition. Require Tranche 1 not to be fully filled. |
+| **C6** | **Collar and put hedges vs. Level 1/2 sells and the long-term tax goal.** | Orphaned hedges, mismatched share counts, and possible holding-period effects. | Write a hedge-unwind rule and consult a tax professional. |
+| **C7** | **The "10-12% below average cost" review** depends on a moving average cost. With only Tranche 1 filled, it is about $306-$313, already below Level 2. With all three tranches filled (average about $331), it is about $291-$298. | By then Levels 1 and 2 would already have sold 40-50% of the position, so the review fires after the position has been sharply cut. | Define review thresholds per tranche, or on the original Tranche 1 cost. |
+| **C8** | **Optional GTC stop-limit at 12-15% below average cost.** | In a gap, a stop-limit may not execute at all. It also can contradict the "no tight stop" philosophy and the written-review process. | Use alerts and a written review. If a stop is used, prefer a stop-market only after considering gap slippage, or skip it. |
+| **C9** | **Strategy 5 add-on-earnings** vs. valuation cap. Meeting a 7-10% guide is the base case, and post-earnings strength may already be at 40x+. | Encourages buying after a run-up. | Require that the add pass the P/E-zone cap on forward EPS. |
+| **C10** | **GTC buys during adverse events.** Resting orders fill preferentially when bad news hits. | Adverse selection. | Replace with alerts. |
+
+---
+
+## 10. Psychological Risks
+
+- **Anchoring on the record close ($358.54) and on the consensus "Buy"** (44 analysts), even though the average target equals the current price.
+- **FOMO on breakouts:** the plan includes an explicit breakout buy and post-earnings adds.
+- **Averaging-down bias** (Tranches 2 and 3, resting buys). The plan warns about this, but the fundamental test is subjective and can be rationalized.
+- **Loss aversion at Level 1 and 2:** following a sell rule after buying, then watching the price recover, may lead to abandoning the rules.
+- **Overconfidence after a winning CSP streak** (premium income looks easy until a gap assignment).
+- **Overtrading** through weekly and daily checks on a 1-3 year position.
+
+**Mitigation:**
+- Keep a journal that records the trigger, the fundamental-test answer, and your emotional state.
+- Pre-commit in writing to the conflict resolutions above (before the price gets there).
+- Set a rule for a maximum number of discretionary overrides per quarter.
+- Define a "cooling-off" rule: no new orders within 24 hours of a gap move of more than 3%, except pre-defined ones.
+- Reduce check frequency (for example, alerts only, with a weekly review) so you are not reacting to daily noise.
+
+---
+
+## 11. Unverified Inputs and Data Gaps
+
+| Input | Status | Effect on the plan |
+|---|---|---|
+| Portfolio size (assumed $500k) and the actual AAPL cap | Illustrative | Determines whether Strategy 3 is feasible (about $33k collateral) and the real dollar risk. |
+| Other AAPL exposure (funds, ETFs, employer stock) | Unknown | The true concentration may exceed 10%. |
+| Volume / average daily volume | Missing | Breakout, "above-average volume," and 1.2x triggers cannot be evaluated. |
+| Implied volatility / IV rank | Missing | Collar cost, CSP premium, and the "IV rank below 30 → use stock orders" rule cannot be applied. |
+| Next earnings date | Unknown | Expiry selection, event collars, and Tranche 2 timing depend on it. |
+| Trailing EPS (about $8.96, implied) | Derived | The whole P/E-to-price map depends on it. |
+| Dividend and ex-dividend dates | Missing | Early-assignment and GTC-adjustment risk. |
+| Live price | Stale (Dec 7 close) | Entry price cap (about $351) and distance-to-trigger numbers will shift. |
+| Broker, option approval level, tax status | Unknown | Feasibility of options strategies and wash-sale/holding-period exposure. |
+| Source age | "Several sources older context" | Analyst targets and news may be stale. |
+
+---
+
+## 12. Prioritized Recommendations
+
+1. **Resolve C1, C2, and C7 before any trade.** Rewrite Levels 1 and 2 so they are triggered by fundamentals, sit clearly apart from buy levels, and are calibrated to the actual cost basis.
+2. **Replace resting GTC buys with alerts and manual limit orders** after the written fundamental test.
+3. **Treat the CSP as an alternative to Tranche 2**, only if collateral is 6-7% or less of the real portfolio and expiry avoids earnings. Otherwise skip Strategy 3.
+4. **Use the collar sparingly** (100 shares, call at $380 or more, spanning at least two earnings reports), after a tax check and a written unwind rule.
+5. **Verify the data gaps** in Section 11 first, in particular portfolio size, other AAPL exposure, IV, earnings date, and live price.
+6. **Anchor the valuation map to forward EPS** and a sourced multiple range, and refresh it after each report.
+7. **Simplify.** Consider whether Strategy 1 with Strategy 6 (defensive, fundamentals-based) is enough, with options as optional extras. For a moderate, medium-term investor, fewer moving parts is likely better.
+8. **Add a benchmark, thesis statement, and review date** so that a failed thesis has a defined exit condition.
+
+---
+
+## 13. Overall Alignment With User Profile & Concluding Remarks
+
+**Aligned:**
+- The 10% cap, cash funding, and staged entry fit a moderate, medium-term profile. In the illustrative case, a 30% AAPL decline costs about 3% of the portfolio.
+- Closing-price triggers, a written review before selling, and no tight stops suit a 1-3 year horizon.
+
+**Misaligned or at risk:**
+- The tactical overlay (30-60 day puts, event collars, triggers sitting within about 1% of the entry price) is more active than a moderate, medium-term investor needs.
+- The rule set, as written, contains conflicts that could force buying and selling in the same zone, and the tie-breaker is subjective.
+- Entry is near a record high, at a multiple close to its tracked ceiling, with consensus targets implying no near-term upside, and with an earnings-quality question mark. The asymmetry is not compelling at spot, which is a reason to value the staged, patient approach and avoid chasing breakouts.
+
+**Residual risks even after mitigation:**
+- Single-company, single-sector exposure that cannot be diversified inside the position.
+- Regulatory, tariff, and AI-partnership events that gap prices.
+- Multiple compression that outweighs earnings growth over the horizon.
+- Option-related tax and assignment complications.
+- Dependence on unverified inputs.
+
+**Trade-offs the user must accept if proceeding:**
+- Accept that staged buying may leave the position underweight if the stock rises without a pullback.
+- Accept that collars and covered structures trade upside for protection and may complicate tax treatment.
+- Accept that the "fundamental test" is judgment, not a rule, and will sometimes be wrong.
+- Accept a possible 20-30% drawdown in the stock even with the plan working as designed.
+
+**Bottom line:** At about Medium risk, the plan is *broadly suitable* for a moderate, medium-term investor **after** the conflicts are fixed and the unverified inputs are confirmed. As written today, the execution rules are more likely to fail through internal inconsistency than through market risk alone.
+
+---
+
+*This report is for educational and informational purposes only and is not financial, tax, or legal advice. Please see the disclaimer at the top of this report.*""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xf16bcc0039e066f8> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0xfbd00c92dff410f7-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"Apple's Form 8-K, event date November 5, 2026 and signed November 9, 2026 by CFO Kevan Parekh, reports under Item 8.01 (Other Events) that on November 9, 2026 Apple completed the sale of seven series of notes totaling $7.5 billion.\", \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000114036126042798/ef20085077_8k.htm\", \"published\": \"2026-11-09\", \"publisher\": \"SEC EDGAR\"}, {\"statement\": \"The notes are senior unsecured obligations ranking equally with Apple's other unsecured, unsubordinated debt. They were sold under an underwriting agreement dated November 5, 2026. The representatives were Goldman Sachs & Co. LLC, BofA Securities, Deutsche Bank Securities and J.P. Morgan Securities LLC.\", \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000114036126042798/ef20085077_8k.htm\", \"published\": \"2026-11-09\", \"publisher\": \"SEC EDGAR\"}, {\"statement\": \"The series are: floating rate notes due 2028 ($500M) and due 2029 ($750M), 4.650% notes due 2028 ($1.0B), 4.750% due 2029 ($1.0B), 4.900% due 2031 ($1.0B), 5.100% due 2033 ($1.25B) and 5.350% due 2036 ($2.0B). Each matures on November 9 of its year.\", \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000114036126042798/ef20085077_8k.htm\", \"published\": \"2026-11-09\", \"publisher\": \"SEC EDGAR\"}, {\"statement\": \"Floating rate notes pay interest quarterly starting February 9, 2027. Fixed rate notes pay semi-annually on May 9 and November 9, starting May 9, 2027.\", \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000114036126042798/ef20085077_8k.htm\", \"published\": \"2026-11-09\", \"publisher\": \"SEC EDGAR\"}, {\"statement\": \"The notes were issued under an indenture dated November 1, 2024 with The Bank of New York Mellon Trust Company, N.A. as trustee. An Officer's Certificate dated November 9, 2026 sets the terms. They were issued under Form S-3 Reg. No. 333-282937. Exhibit 5.1 is a Latham & Watkins LLP legality opinion.\", \"url\": \"https://www.sec.gov/Archives/edgar/data/320193/000114036126042798/ef20085077_8k.htm\", \"published\": \"2026-11-09\", \"publisher\": \"SEC EDGAR\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xfbd00c92dff410f7> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x069bdef689ea597d> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T03:56:23.237755+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:56:19.887461+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/data_analyst_agent> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 3649 ;
+    provvoc:outputTokens 420 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x728eeaf2b5cc36b4> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x093676c5dbc71e4a> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T03:56:15.707276+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:56:09.903807+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 6086 ;
+    provvoc:outputTokens 538 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x3286b0f69a23d387> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x09dc832e62c6c59d> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T03:56:09.898704+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:56:01.272666+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/trading_analyst_agent> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 3282 ;
+    provvoc:outputTokens 963 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xe22296fb32c697e1> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x1634992483ec1689> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T04:06:57.581075+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T04:04:30.505126+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/risk_analyst_agent> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 7518 ;
+    provvoc:outputTokens 18843 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x28f62ee98c9346c0> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x2b635ebc5885f185> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T04:04:30.496200+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T04:04:00.500888+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 31675 ;
+    provvoc:outputTokens 3594 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xdb94f9155e06606d> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x5ff8d2afe5da7cda> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T03:55:56.657190+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:55:51.538312+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 4619 ;
+    provvoc:outputTokens 559 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x1cf1e0e5828b4e76> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x6051f26bfc9fa12d> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T03:55:38.128390+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:55:33.887960+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 3478 ;
+    provvoc:outputTokens 681 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x9912893343293cec> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x662ea227ee426eed> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T04:07:16.292122+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T04:06:57.590146+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 42692 ;
+    provvoc:outputTokens 3121 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xdb94f9155e06606d> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x73aa53a3e69c062a> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T03:55:40.084292+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:55:38.135486+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 4105 ;
+    provvoc:outputTokens 135 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x1cf1e0e5828b4e76> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x78c93f1f31649739> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T04:04:00.495238+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T04:01:12.055662+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/execution_analyst_agent> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 5267 ;
+    provvoc:outputTokens 21123 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xee48a1cc904ccef0> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x836cd18e8ee278c0> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T04:01:12.047630+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T04:00:58.894277+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 22382 ;
+    provvoc:outputTokens 1758 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xdb94f9155e06606d> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xa6b0ce17059b182c> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T03:56:01.261766+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:55:56.668874+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 5135 ;
+    provvoc:outputTokens 440 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x3286b0f69a23d387> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xad30e24cf638d9f2> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T03:57:41.611475+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:57:37.743327+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/data_analyst_agent> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 8917 ;
+    provvoc:outputTokens 431 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x728eeaf2b5cc36b4> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xaea0169e10c14cb0> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T03:55:51.531783+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:55:40.093074+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/data_analyst_agent> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 13173 ;
+    provvoc:outputTokens 1504 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xc215ad8258e8b7d7> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xd686ac2bf8426aec> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T04:00:58.888362+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:59:55.153889+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/trading_analyst_agent> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 3766 ;
+    provvoc:outputTokens 8206 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x668a4e91f38a5a34> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xe7b313e3cd222996> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T03:59:55.141533+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:59:49.717576+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 14055 ;
+    provvoc:outputTokens 787 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xdb94f9155e06606d> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xece669e094d41e86> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T03:56:19.881614+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:56:15.717256+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 6576 ;
+    provvoc:outputTokens 426 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xdb94f9155e06606d> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xfc0df479c0065973> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T03:59:49.712101+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:58:31.031369+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/data_analyst_agent> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 33716 ;
+    provvoc:outputTokens 15303 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x728eeaf2b5cc36b4> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/requester-lab> a prov:Person ;
+    rdfs:label "lab" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0x0db16257abccbd84-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"Apple AI strategy partnership product launch\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0x17e6ce05d39ee8f5-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"Apple AAPL shares price movement trading volume\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0x24221c343cea5adc-arguments> a prov:Entity ;
+    rdfs:label "trading_analyst_agent arguments" ;
+    prov:value "{\"request\": \"Develop potential trading strategies for AAPL (Apple Inc.). User risk attitude: moderate. User investment period: medium-term. IMPORTANT: The market_data_analysis_output is NOT available. The data_analyst failed because its search tool returned 'No such tool available', so there are no verified prices, analyst targets, filings or news. Do not invent or assume any current market data. Build the strategies as general, conditional frameworks (for example entry, exit and position-sizing rules defined by criteria the user must verify), and clearly mark which inputs need confirming against current data. Present the extended version of the results as markdown.\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0x26dd9bb518edcd9c-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"Apple risks regulatory antitrust lawsuit tariffs\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0x2ab6e0e50e241f38-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"Apple AAPL Morgan Stanley price target $373 Woodring\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0x51c18ce9bd0ebfa7-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"Apple AAPL stock news this week\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0x617b60293376dfaf-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"Apple tariffs China supply chain memory costs December 2026\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0x71df14e7542c226c-arguments> a prov:Entity ;
+    rdfs:label "trading_analyst_agent arguments" ;
+    prov:value "{\"request\": \"Develop potential trading strategies for AAPL (Apple Inc.). User risk attitude: moderate. User investment period: medium-term. The market_data_analysis_output is now available (report dated 2026-12-08). Key points: AAPL closed at $349.46 on Dec 7, 2026 (record close $358.54 on Nov 27; about 2% below), trading near $346.55 intraday Dec 7, with $347 described as a support test. Trailing P/E is about 39x versus a tracked high of 42, and market cap is about $5.1T. Consensus is Buy (44 analysts), average target $348.62, median $360, range $250-$425. Morgan Stanley raised its target to $373 from $350 (Overweight). Bernstein $380, Evercore ISI $380, BofA $370, Baird $340 (Buy), Needham Hold. Fiscal Q4 2026 revenue was a record $114.5B (+12%) and diluted EPS $2.10 (+14%). December-quarter guidance is 7-10% revenue growth and a 45-46% gross margin, below the 46.3% analyst average, because of memory costs and early Siri AI costs. Tariff refunds that flattered margins are largely received. Risks: rising memory costs, proposed Section 301 tariffs on China (not yet in effect), Greater China revenue miss ($17.54B), antitrust/DOJ and EU DMA scrutiny, valuation near the top of its range, and insider selling in November (COO Sabih Khan and director Arthur Levinson). Opportunities: iPhone 18 and foldable iPhone cycle, Apple Intelligence and Siri AI (Gemini partnership), Services at an all-time high, an installed base above 1.5B iPhones, and growing free cash flow. New CEO John Ternus since Sept 1, 2026. Caveats: no volume data was reported, and several sources are older context. Please generate one or more strategies tailored to this analysis, the moderate risk attitude and the medium-term horizon. Present the extended version of the results as markdown.\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0x9a7eb5331d576f39-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"Apple AAPL SEC filing 8-K December 2026\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0xa2a4149db20e8728-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"Apple earnings revenue iPhone services latest quarter results\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0xb58f679c4455099f-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"Apple EU Digital Markets Act App Store Epic DOJ December 2026\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0xb8649e26810c6bbf-arguments> a prov:Entity ;
+    rdfs:label "data_analyst_agent arguments" ;
+    prov:value "{\"request\": \"Please provide a comprehensive market data analysis for the ticker AAPL (Apple Inc.). This is a retry: the previous attempt failed because the search tool returned 'No such tool available'. Use only freshly collected, verifiable sources. If the search tool is still unavailable, say so clearly and don't fill the gap from memory or assumptions.\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0xc8ea8f255e0c807c-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"Apple AAPL analyst price target rating upgrade downgrade\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0xcb9c72ff7a3757ec-arguments> a prov:Entity ;
+    rdfs:label "data_analyst_agent arguments" ;
+    prov:value "{\"request\": \"Please provide a comprehensive market data analysis for the ticker AAPL (Apple Inc.).\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0xcf86cb6bc0f1e0e7-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"Apple leadership change executive announcement\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0xdd3ff1ad59065c6d-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"Apple AAPL Form 4 insider transaction\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0xdf7078c1983d5878-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"Apple stock news December 2026 iPhone demand\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0xedce8db9a25d44e4-arguments> a prov:Entity ;
+    rdfs:label "execution_analyst_agent arguments" ;
+    prov:value "{\"request\": \"Define a detailed execution plan for the AAPL (Apple Inc.) trading strategies below. User risk attitude: moderate. User investment period: medium-term (1-3 years). Execution preferences: none given. The user asked for default assumptions, so assume a standard US retail brokerage account with options approval, no preferred broker, and a preference for limit orders over market orders. Please state these assumptions clearly in the plan. Present the extended version of the results as markdown.\\n\\nMarket context (market_data_analysis_output, report dated 2026-12-08): AAPL closed at $349.46 on Dec 7, 2026 (record close $358.54 on Nov 27). Intraday on Dec 7 it traded near $346.55, and $347 is described as a support test. Trailing P/E is about 39x versus a tracked high of 42. Market cap is about $5.1T. Consensus is Buy (44 analysts), average target $348.62, median $360, range $250-$425. The high-end target cluster is $370-$380 (Morgan Stanley $373, Bernstein $380, Evercore $380, BofA $370). December-quarter guidance is 7-10% revenue growth and a 45-46% gross margin. Event risks: proposed Section 301 tariffs, DOJ and EU DMA rulings, memory costs, the Greater China miss. Data gaps: no volume data was reported, and implied volatility and the next earnings date are not known. Flag these for the user to verify.\\n\\nProposed trading strategies (proposed_trading_strategies_output):\\n1. Staged Core Accumulation on Pullbacks. Tranche 1 (about 1/3) near current levels if $347 holds on a close. Tranche 2 (about 1/3) on a 4-6% pullback (about $328-$336) or after December-quarter earnings if margins land within guidance. Tranche 3 (about 1/3) at about $315 or on a confirmed move above $358.54. Trim 25-33% near $373-$380. Re-evaluate if price closes 10-12% below average cost.\\n2. Core Position with Protective Collar. Buy a put about 8-12% below spot (about $310-$320) and sell a call about 8-12% above (about $375-$390), using 6-12 month expiries. Roll 1-2 months before expiry. Prefer entry when implied volatility is not elevated.\\n3. Cash-Secured Put Entry Program. Sell puts with 30-60 days to expiry at strikes of about $325-$335. Hold cash collateral. Buy back at 50-75% of max profit. If assigned, move to Strategy 1 or 2 or sell covered calls.\\n4. Valuation-Band Compounder with Rebalancing. Hold a base weight at or below about 39x P/E. Add toward the mid-30s. Trim when P/E nears or exceeds 42x or price reaches $373-$380 without matching earnings upgrades. Rebalance quarterly or semiannually.\\n5. Product and AI Catalyst Overlay (event-driven adds). Add on earnings or product events when revenue growth meets or beats the 7-10% guide and gross margin is at or above 46%, or when Greater China stabilizes. Prefer adding on pullbacks toward support. Trim if the catalyst underdelivers.\\n6. Defensive Contingency Plan. Level 1: a confirmed close below $347 plus a negative trigger, then trim 20-25% or add a put-spread hedge. Level 2: a break below about $330 with deteriorating fundamentals, then reduce a further 20-25%. Re-add exposure when price reclaims $347-$358 or valuation is attractive. Remove hedges once the risk resolves.\\n\\nThe strategies are modular. A suggested moderate-risk blend is Strategy 1 or 3 for entry, 4 for sizing, 5 for adds, 2 around major events, and 6 as the pre-set risk plan. Please cover order types, timing, tranche and options execution mechanics, cost implications (spreads, commissions, slippage, tax considerations), and the monitoring and contingency steps, aligned with the moderate risk profile.\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0xf16bcc0039e066f8-arguments> a prov:Entity ;
+    rdfs:label "risk_analyst_agent arguments" ;
+    prov:value "{\"request\": \"Evaluate the overall risk of the proposed AAPL (Apple Inc.) financial plan (data, strategies, execution). User risk attitude: moderate. User investment period: medium-term (1-3 years). Please check consistency with the stated risk attitude and horizon, and point out misalignments and concentrated risks. Present the extended version of the results as markdown.\\n\\n=== market_data_analysis_output (report dated 2026-12-08) ===\\nAAPL closed at $349.46 on Dec 7, 2026 (record close $358.54 on Nov 27, about 2% below). Intraday on Dec 7 about $346.55, and $347 is described as a support test. Trailing P/E is about 39x versus a tracked high of 42. Market cap is about $5.1T. Consensus is Buy (44 analysts), average target $348.62, median $360, range $250-$425. Morgan Stanley $373 (Overweight), Bernstein $380, Evercore ISI $380, BofA $370, Baird $340 (Buy), Needham Hold. Fiscal Q4 2026 revenue was a record $114.5B (+12%) and diluted EPS $2.10 (+14%). Gross margin was 47.9%, helped by tariff refunds (about 1 point), which are largely received. December-quarter guidance is 7-10% revenue growth and a 45-46% gross margin, below the 46.3% analyst average, because of memory costs and early Siri AI costs. Greater China revenue of $17.54B missed estimates. Risks: rising memory costs, proposed Section 301 tariffs on China (not in effect), DOJ antitrust suit, EU DMA scrutiny, valuation near the top of its range, price increases with unknown demand effect, and November insider selling (COO Sabih Khan, director Arthur Levinson). Opportunities: iPhone 18 and foldable cycle, Apple Intelligence and Siri AI (Gemini partnership, a third-party dependency), record Services, installed base above 1.5B iPhones, growing free cash flow. New CEO John Ternus since Sept 1, 2026. Data gaps: no volume data, implied volatility unknown, next earnings date unknown; several sources are older context.\\n\\n=== proposed_trading_strategies_output ===\\n1. Staged Core Accumulation on Pullbacks: three tranches. T1 (about 1/3) near current levels if $347 holds on a close. T2 (about 1/3) on a 4-6% pullback ($328-$336) or after December-quarter earnings if margins are within guidance. T3 (about 1/3) at about $315 or on a confirmed move above $358.54. Trim 25-33% near $373-$380. Re-evaluate if price closes 10-12% below average cost.\\n2. Core Position with Protective Collar: buy a put about 8-12% below spot ($310-$320) and sell a call about 8-12% above ($375-$390), 6-12 month expiries, rolled 1-2 months before expiry. Prefer entry when implied volatility is not elevated. Caps upside.\\n3. Cash-Secured Put Entry Program: sell 30-60 day puts at $325-$335 strikes, hold cash collateral, buy back at 50-75% of max profit. If assigned, move to Strategy 1 or 2 or sell covered calls. Gap risk on assignment.\\n4. Valuation-Band Compounder with Rebalancing: hold a base weight at or below about 39x P/E, add toward the mid-30s, trim when P/E nears or exceeds 42x or price reaches $373-$380 without earnings upgrades. Rebalance quarterly or semiannually.\\n5. Product and AI Catalyst Overlay: add on earnings or product events when revenue growth meets or beats the 7-10% guide and gross margin is at or above 46%, or when Greater China stabilizes. Prefer adding on pullbacks. Trim if the catalyst underdelivers.\\n6. Defensive Contingency Plan: Level 1, a confirmed close below $347 plus a negative trigger, then trim 20-25% or add a put-spread hedge. Level 2, a break below about $330 with deteriorating fundamentals, then reduce a further 20-25%. Re-add exposure when price reclaims $347-$358 or valuation is attractive. Remove hedges once the risk resolves.\\nSuggested blend: Strategy 1 or 3 for entry, 4 for sizing, 5 for adds, 2 around major events, 6 as the pre-set risk plan.\\n\\n=== execution_plan_output (summary; the plan text I received was cut off partway through Section IV, so the later sections were not available to me) ===\\nAssumptions: standard US retail taxable brokerage account with options approval, no preferred broker, limit orders by default, regular session only, roughly $0.50-$0.65 per options contract. Illustrative $500,000 portfolio with a 10% maximum AAPL weight ($50,000 at cost). These are illustrative, not the user's actual figures. Data gaps to verify: volume, implied volatility, next earnings date, trailing EPS (about $8.96 implied), dividend and ex-dividend dates, live price.\\nPhilosophy: closing-price triggers rather than intraday, weekly reviews with a monthly valuation check, and holding periods managed toward long-term capital gains.\\nValuation-to-price map using EPS of about $8.96: 35x about $314, 37x about $332, 39x about $349 (base weight, Tranche 1 only), 40x about $358, 42x about $376. Sizing by P/E zone: about 33% of the maximum allocation at 39-40x, about 67% at 36-38x, 100% at 34-35x, no adds at 41x, and reduce toward 67% at 42x or higher without upward EPS revisions.\\nPrecedence rules: Strategy 6 Level 2 overrides all buy rules. Resolve conflicts (Tranche 2 buys at $328-$336 versus Level 2 selling below about $330) by asking whether fundamentals are intact or deteriorating. The valuation cap limits Strategies 1 and 5 adds above about 40x. One AAPL risk budget: shares, short-put collateral (strike x 100) and add-on sleeves all count toward the same 10% cap.\\nEntry: Tranche 1 limit buy, DAY, placed between about 10:00 and 15:30 ET, starting at bid plus $0.01-$0.02, stepping up $0.10-$0.25, price cap about $351, about 47 shares (about $16,700). Cash-secured puts: one $330 contract needs about $33,000 collateral, which is a sizing problem for a $500k account, and the plan advises skipping Strategy 3 if collateral exceeds about 6-7% of the portfolio. Delta rule of thumb 0.15-0.25. Prefer expiries before earnings. Sell-to-open at midpoint, GTC buy-to-close at 50% of the premium. If IV rank is low (below about 30), favor stock limit orders. Illustrative tranches: T1 $348 x 47, T2 $332 x 50, T3 $315 x 52, total about 149 shares, about $49,336, average about $331. A 10-12% fall below that average costs about $5,200, roughly 1.0% of the portfolio. Fully cash-funded, no margin.\\nStops: no tight resting stop on the core position (whipsaw and gap risk). Alerts and closing-price rules for Strategy 6 levels. A 10-12% below average cost close triggers a written review, not an automatic sale. Compare to 2x ATR. Optional GTC stop-limit at 12-15% below average cost if the user cannot monitor daily. Proposed negative triggers: guidance or margin miss, an adverse ruling or tariff action that quantifiably hits earnings, two or more estimate cuts or downgrades in a week, failure to reclaim $347 within three sessions on above-average volume.\\nHolding: daily alert checks, weekly review, monthly valuation refresh, quarterly earnings review, semiannual cap review. No move-to-breakeven stops. Event collar: bracket about $310-$320 floor and $375-$390 cap. The call cap overlaps the trim zone and assignment would remove all covered shares, so collar only part of the position (for example 100 of 149 shares) and sell the call at or above $380. Needs 100 shares per contract. Choose expiry spanning at least two earnings reports. Enter as a single multi-leg limit order and accept a small net debit rather than pulling the call closer. Watch ex-dividend and early assignment risk. Drawdown responses: do nothing on a 3-5% decline with intact fundamentals, review the news on a gap down of more than 3%, apply Level 1 on a close below $347, and do a full written review at 10-12% below average cost. Never average down without checking the valuation cap and the fundamental test.\\nAccumulation (Section IV, partial): adds require a defined pullback with intact fundamentals, post-earnings confirmation, or a breakout above $358.54 on at least 1.2x average volume (a rule of thumb, volume data needed). Tranche 2 is planned as GTC limit buys laddered at $336 and $330.\\n\\nPlease also flag the following: internal conflicts between strategies (for example Tranche 2 buys at $328-$336 versus Level 2 selling below about $330), the options-related risks (assignment, gap risk, collateral, capped upside), the fact that the plan rests on several unverified inputs (volume, IV, earnings date, portfolio size), and the concentration risk of a single-stock position at about a $5.1T market cap near its highs with the average analyst target equal to the current price.\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0xfbd00c92dff410f7-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"Apple Inc. 8-K November 9 2026 Item 8.01\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/session/adk-adk-20261208T035533-aapl> a provvoc:Session ;
+    rdfs:label "adk-adk-20261208T035533-aapl" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x0db16257abccbd84> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T03:57:36.728620+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:56:23.314426+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0x0db16257abccbd84-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x728eeaf2b5cc36b4> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x0ee0622c3831f542> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T03:55:51.533924+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:55:40.086524+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xcb9c72ff7a3757ec> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x160b0c4608db8e94> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T04:07:16.294035+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:56:15.710597+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/run> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x17e6ce05d39ee8f5> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T03:57:27.451625+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:56:23.299204+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0x17e6ce05d39ee8f5-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x728eeaf2b5cc36b4> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x26dd9bb518edcd9c> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T03:57:19.374625+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:56:23.288004+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0x26dd9bb518edcd9c-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x728eeaf2b5cc36b4> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x28f62ee98c9346c0> a provvoc:AgentInvocation ;
+    rdfs:label "risk_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T04:06:57.582464+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T04:04:30.503739+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/risk_analyst_agent> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x50bb8ced960d153d> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x2ab6e0e50e241f38> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T03:58:17.368188+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:57:41.641851+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0x2ab6e0e50e241f38-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x728eeaf2b5cc36b4> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x50bb8ced960d153d> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T04:06:57.584923+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T04:04:30.498027+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xf16bcc0039e066f8> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x51c18ce9bd0ebfa7> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T03:56:56.942382+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:56:23.241084+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0x51c18ce9bd0ebfa7-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x728eeaf2b5cc36b4> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x617b60293376dfaf> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T03:58:31.028469+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:57:41.652734+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0x617b60293376dfaf-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x728eeaf2b5cc36b4> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x668a4e91f38a5a34> a provvoc:AgentInvocation ;
+    rdfs:label "trading_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T04:00:58.890450+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:59:55.152815+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/trading_analyst_agent> ;
+    provvoc:iteration 2 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xbf1138efc619afd1> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x8d926a19c2a1d801> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T03:55:56.659636+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:55:38.131701+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/run> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x8f3266c3cd9b55ef> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T04:04:00.497725+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T04:01:12.049724+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xedce8db9a25d44e4> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x9382fdaae4f6d924> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T03:56:15.709474+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:55:56.660789+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/run> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x9912893343293cec> a provvoc:AgentInvocation,
+        provvoc:Routing ;
+    rdfs:label "financial_coordinator" ;
+    prov:endedAtTime "2026-12-08T03:55:38.130209+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:55:33.841335+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/financial_coordinator> ;
+    provvoc:candidate <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/data_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/execution_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/risk_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/trading_analyst_agent> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xbb18b5fb1216e2ca> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x9a7eb5331d576f39> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T03:56:35.884140+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:56:23.249928+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0x9a7eb5331d576f39-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x728eeaf2b5cc36b4> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xa2a4149db20e8728> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T03:57:12.328101+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:56:23.273651+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0xa2a4149db20e8728-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x728eeaf2b5cc36b4> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xb58f679c4455099f> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T03:58:22.970217+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:57:41.647366+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0xb58f679c4455099f-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x728eeaf2b5cc36b4> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xb8cce623154f79d6> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T03:56:09.900958+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:56:01.264941+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x24221c343cea5adc> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xbb18b5fb1216e2ca> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T03:55:38.130896+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:55:33.832330+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/run> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xbf1138efc619afd1> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T04:00:58.891006+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:59:55.143403+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x71df14e7542c226c> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xc215ad8258e8b7d7> a provvoc:AgentInvocation ;
+    rdfs:label "data_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T03:55:51.533347+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:55:40.088885+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/data_analyst_agent> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x0ee0622c3831f542> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xc8ea8f255e0c807c> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T03:56:55.791199+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:56:23.265379+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0xc8ea8f255e0c807c-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x728eeaf2b5cc36b4> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xcf86cb6bc0f1e0e7> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T03:57:37.740439+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:56:23.306414+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0xcf86cb6bc0f1e0e7-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x728eeaf2b5cc36b4> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xdd3ff1ad59065c6d> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T03:57:14.373578+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:56:23.256901+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0xdd3ff1ad59065c6d-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x728eeaf2b5cc36b4> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xdf7078c1983d5878> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T03:58:06.234102+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:57:41.625708+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0xdf7078c1983d5878-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x728eeaf2b5cc36b4> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xe22296fb32c697e1> a provvoc:AgentInvocation ;
+    rdfs:label "trading_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T03:56:09.900419+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:56:01.268311+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/trading_analyst_agent> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xb8cce623154f79d6> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xebbf66c04392f93b> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T03:59:49.714348+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:56:19.883567+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xb8649e26810c6bbf> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xee48a1cc904ccef0> a provvoc:AgentInvocation ;
+    rdfs:label "execution_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T04:04:00.497242+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T04:01:12.054476+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/execution_analyst_agent> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x8f3266c3cd9b55ef> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xfbd00c92dff410f7> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T03:58:03.142823+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:57:41.613007+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0xfbd00c92dff410f7-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x728eeaf2b5cc36b4> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/tool/execution_analyst_agent> a provvoc:Tool ;
+    rdfs:label "execution_analyst_agent" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/tool/risk_analyst_agent> a provvoc:Tool ;
+    rdfs:label "risk_analyst_agent" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/user> a prov:Person ;
+    rdfs:label "user" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x24221c343cea5adc> a provvoc:ToolCall ;
+    rdfs:label "trading_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T03:56:09.901606+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:56:01.263471+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0x24221c343cea5adc-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/financial_coordinator> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x3286b0f69a23d387> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/tool/trading_analyst_agent> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x71df14e7542c226c> a provvoc:ToolCall ;
+    rdfs:label "trading_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T04:00:58.891762+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:59:55.142822+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0x71df14e7542c226c-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/financial_coordinator> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xdb94f9155e06606d> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/tool/trading_analyst_agent> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xb8649e26810c6bbf> a provvoc:ToolCall ;
+    rdfs:label "data_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T03:59:49.715130+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:56:19.883035+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0xb8649e26810c6bbf-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/financial_coordinator> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xdb94f9155e06606d> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/tool/data_analyst_agent> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xcb9c72ff7a3757ec> a provvoc:ToolCall ;
+    rdfs:label "data_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T03:55:51.536039+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:55:40.085749+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0xcb9c72ff7a3757ec-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/financial_coordinator> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x1cf1e0e5828b4e76> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/tool/data_analyst_agent> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xedce8db9a25d44e4> a provvoc:ToolCall ;
+    rdfs:label "execution_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T04:04:00.498471+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T04:01:12.049098+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0xedce8db9a25d44e4-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/financial_coordinator> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xdb94f9155e06606d> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/tool/execution_analyst_agent> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xf16bcc0039e066f8> a provvoc:ToolCall ;
+    rdfs:label "risk_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T04:06:57.586093+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T04:04:30.497451+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/entity/0xf16bcc0039e066f8-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/financial_coordinator> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xdb94f9155e06606d> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/tool/risk_analyst_agent> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/tool/data_analyst_agent> a provvoc:Tool ;
+    rdfs:label "data_analyst_agent" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/tool/trading_analyst_agent> a provvoc:Tool ;
+    rdfs:label "trading_analyst_agent" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x1cf1e0e5828b4e76> a provvoc:AgentInvocation,
+        provvoc:Routing ;
+    rdfs:label "financial_coordinator" ;
+    prov:endedAtTime "2026-12-08T03:55:56.658998+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:55:38.133996+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/financial_coordinator> ;
+    provvoc:candidate <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/data_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/execution_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/risk_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/trading_analyst_agent> ;
+    provvoc:iteration 2 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x8d926a19c2a1d801> ;
+    provvoc:selected <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/data_analyst_agent> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x3286b0f69a23d387> a provvoc:AgentInvocation,
+        provvoc:Routing ;
+    rdfs:label "financial_coordinator" ;
+    prov:endedAtTime "2026-12-08T03:56:15.708904+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:55:56.662982+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/financial_coordinator> ;
+    provvoc:candidate <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/data_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/execution_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/risk_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/trading_analyst_agent> ;
+    provvoc:iteration 3 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x9382fdaae4f6d924> ;
+    provvoc:selected <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/trading_analyst_agent> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/run> a provvoc:Run ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/user> ;
+    provvoc:contentCaptured true ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/session/adk-adk-20261208T035533-aapl> ;
+    provvoc:source "google-adk 2.13.0 with litellm none" ;
+    ns1:requestedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/requester-lab> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/execution_analyst_agent> a provvoc:Agent ;
+    rdfs:label "execution_analyst_agent" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/financial_coordinator> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/risk_analyst_agent> a provvoc:Agent ;
+    rdfs:label "risk_analyst_agent" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/financial_coordinator> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xdb94f9155e06606d> a provvoc:AgentInvocation,
+        provvoc:Routing ;
+    rdfs:label "financial_coordinator" ;
+    prov:endedAtTime "2026-12-08T04:07:16.293517+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:56:15.712609+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/financial_coordinator> ;
+    provvoc:candidate <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/data_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/execution_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/risk_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/trading_analyst_agent> ;
+    provvoc:iteration 4 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x160b0c4608db8e94> ;
+    provvoc:selected <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/data_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/execution_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/risk_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/trading_analyst_agent> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/trading_analyst_agent> a provvoc:Agent ;
+    rdfs:label "trading_analyst_agent" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/financial_coordinator> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/tool/google_search> a provvoc:Tool ;
+    rdfs:label "google_search" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0x728eeaf2b5cc36b4> a provvoc:AgentInvocation ;
+    rdfs:label "data_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T03:59:49.713785+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T03:56:19.886135+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/data_analyst_agent> ;
+    provvoc:iteration 2 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/step/0xebbf66c04392f93b> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/model/gcp.vertex_ai%2Fsonnet> a provvoc:Model ;
+    rdfs:label "sonnet" ;
+    provvoc:provider "gcp.vertex_ai" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/financial_coordinator> a provvoc:Agent ;
+    rdfs:label "financial_coordinator" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/user> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/data_analyst_agent> a provvoc:Agent ;
+    rdfs:label "data_analyst_agent" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T035533-aapl/agent/financial_coordinator> .
+

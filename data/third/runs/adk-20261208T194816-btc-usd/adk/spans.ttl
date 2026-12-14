@@ -1,0 +1,429 @@
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix provvoc: <https://w3id.org/prov-voc#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/step/0x2159d424ba5c99c6> a provvoc:ModelCall ;
+    rdfs:label "generate_content sonnet" ;
+    prov:endedAtTime "2026-12-08T19:58:26.267435+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:57:48.084751+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/adk/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 40275 ;
+    provvoc:outputTokens 4980 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/adk/step/0x5c857fb235030c24> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/otel-genai/adk/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/step/0x2240b7bb40f87b30> a provvoc:ToolCall ;
+    rdfs:label "execute_tool google_search" ;
+    prov:endedAtTime "2026-12-08T19:48:57.897788+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:48:24.885193+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/adk/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/adk/step/0x590d8949bca2f1fa> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/otel-genai/adk/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/step/0x2c4988cb3e905c55> a provvoc:ModelCall ;
+    rdfs:label "generate_content sonnet" ;
+    prov:endedAtTime "2026-12-08T19:57:48.078491+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:56:03.581049+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/adk/agent/risk_analyst_agent> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 6904 ;
+    provvoc:outputTokens 13550 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/adk/step/0x5dec335c3a215e45> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/otel-genai/adk/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/step/0x2fea7153e86040b1> a provvoc:ToolCall ;
+    rdfs:label "execute_tool google_search" ;
+    prov:endedAtTime "2026-12-08T19:48:46.453882+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:48:24.908684+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/adk/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/adk/step/0x590d8949bca2f1fa> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/otel-genai/adk/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/step/0x309b8e41b1b8b2bb> a provvoc:ModelCall ;
+    rdfs:label "generate_content sonnet" ;
+    prov:endedAtTime "2026-12-08T19:56:03.573622+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:55:39.050235+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/adk/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 30149 ;
+    provvoc:outputTokens 2947 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/adk/step/0x5c857fb235030c24> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/otel-genai/adk/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/step/0x37694bcb5959e476> a provvoc:ModelCall ;
+    rdfs:label "generate_content sonnet" ;
+    prov:endedAtTime "2026-12-08T19:52:06.238010+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:51:36.837780+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/adk/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 38920 ;
+    provvoc:outputTokens 5520 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/adk/step/0xc784b8fd4b657434> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/otel-genai/adk/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/step/0x3849bcd20aa6e5f5> a provvoc:ToolCall ;
+    rdfs:label "execute_tool google_search" ;
+    prov:endedAtTime "2026-12-08T19:49:17.424573+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:48:24.896857+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/adk/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/adk/step/0x590d8949bca2f1fa> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/otel-genai/adk/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/step/0x38d70eaed48a0b87> a provvoc:ToolCall ;
+    rdfs:label "execute_tool google_search" ;
+    prov:endedAtTime "2026-12-08T19:49:17.108768+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:48:24.914328+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/adk/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/adk/step/0x590d8949bca2f1fa> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/otel-genai/adk/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/step/0x3c98380cab39bab8> a provvoc:ModelCall ;
+    rdfs:label "generate_content sonnet" ;
+    prov:endedAtTime "2026-12-08T19:48:20.685882+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:48:16.828576+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/adk/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 3608 ;
+    provvoc:outputTokens 679 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/adk/step/0x46c7afd614c31656> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/otel-genai/adk/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/step/0x50547df0a68a4131> a provvoc:ToolCall ;
+    rdfs:label "execute_tool (merged)" ;
+    prov:endedAtTime "2026-12-08T19:49:17.425422+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:49:17.425343+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/adk/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/adk/step/0x590d8949bca2f1fa> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/otel-genai/adk/tool/%28merged%20tools%29> .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/step/0x73f38c3cf96bde54> a provvoc:ModelCall ;
+    rdfs:label "generate_content sonnet" ;
+    prov:endedAtTime "2026-12-08T19:48:22.554261+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:48:20.694041+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/adk/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 4235 ;
+    provvoc:outputTokens 174 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/adk/step/0x6d34f365cec5d9c3> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/otel-genai/adk/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/step/0xaea1c846c0384599> a provvoc:ModelCall ;
+    rdfs:label "generate_content sonnet" ;
+    prov:endedAtTime "2026-12-08T19:55:39.045007+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:52:16.514958+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/adk/agent/execution_analyst_agent> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 5512 ;
+    provvoc:outputTokens 26143 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/adk/step/0x2d0958aa81247778> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/otel-genai/adk/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/step/0xb72d7a57d6089b1a> a provvoc:ModelCall ;
+    rdfs:label "generate_content sonnet" ;
+    prov:endedAtTime "2026-12-08T19:50:21.413934+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:49:17.429731+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/adk/agent/data_analyst_agent> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 31742 ;
+    provvoc:outputTokens 12077 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/adk/step/0x590d8949bca2f1fa> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/otel-genai/adk/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/step/0xbe04dab6632d3d6c> a provvoc:ModelCall ;
+    rdfs:label "generate_content sonnet" ;
+    prov:endedAtTime "2026-12-08T19:51:36.832045+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:50:33.708967+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/adk/agent/trading_analyst_agent> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 4211 ;
+    provvoc:outputTokens 8493 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/adk/step/0x918bdfe9fe344d80> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/otel-genai/adk/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/step/0xc1c54301de3cb761> a provvoc:ModelCall ;
+    rdfs:label "generate_content sonnet" ;
+    prov:endedAtTime "2026-12-08T19:48:24.881051+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:48:22.561170+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/adk/agent/data_analyst_agent> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 3739 ;
+    provvoc:outputTokens 310 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/adk/step/0x590d8949bca2f1fa> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/otel-genai/adk/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/step/0xcc3fe7ddee2f2437> a provvoc:ModelCall ;
+    rdfs:label "generate_content sonnet" ;
+    prov:endedAtTime "2026-12-08T19:52:16.507445+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:52:06.249468+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/adk/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 20543 ;
+    provvoc:outputTokens 1599 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/adk/step/0x5c857fb235030c24> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/otel-genai/adk/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/step/0xd65d2be4ea310938> a provvoc:ToolCall ;
+    rdfs:label "execute_tool google_search" ;
+    prov:endedAtTime "2026-12-08T19:48:47.873700+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:48:24.891122+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/adk/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/adk/step/0x590d8949bca2f1fa> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/otel-genai/adk/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/step/0xe41370b758287dcf> a provvoc:ModelCall ;
+    rdfs:label "generate_content sonnet" ;
+    prov:endedAtTime "2026-12-08T19:50:26.625461+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:50:21.419292+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/adk/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 9875 ;
+    provvoc:outputTokens 810 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/adk/step/0x6d34f365cec5d9c3> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/otel-genai/adk/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/step/0xe4f860055832484c> a provvoc:ModelCall ;
+    rdfs:label "generate_content sonnet" ;
+    prov:endedAtTime "2026-12-08T19:50:33.701996+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:50:26.641719+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/adk/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 10642 ;
+    provvoc:outputTokens 1120 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/adk/step/0xc784b8fd4b657434> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/otel-genai/adk/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/step/0xe84545f61c247955> a provvoc:ToolCall ;
+    rdfs:label "execute_tool google_search" ;
+    prov:endedAtTime "2026-12-08T19:49:14.276492+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:48:24.902586+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/adk/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/adk/step/0x590d8949bca2f1fa> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/otel-genai/adk/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/session/adk-20261208T194816-btc-usd> a provvoc:Session ;
+    rdfs:label "adk-20261208T194816-btc-usd" .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/step/0x0d07d9d2f0658e4b> a provvoc:Step ;
+    rdfs:label "invoke_workflow data_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T19:50:21.416171+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:48:22.556081+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/adk/agent/financial_coordinator> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/adk/step/0x38eaa50ebe534d58> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/step/0x16931a6908111357> a provvoc:ToolCall ;
+    rdfs:label "execute_tool trading_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T19:51:36.835115+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:50:33.703519+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/adk/agent/financial_coordinator> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/adk/step/0xc784b8fd4b657434> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/otel-genai/adk/tool/trading_analyst_agent> .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/step/0x1c415154f89a649d> a provvoc:ToolCall ;
+    rdfs:label "execute_tool execution_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T19:55:39.047794+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:52:16.509407+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/adk/agent/financial_coordinator> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/adk/step/0x5c857fb235030c24> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/otel-genai/adk/tool/execution_analyst_agent> .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/step/0x2a153bd6f846d1f8> a provvoc:Step ;
+    rdfs:label "invoke_workflow execution_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T19:55:39.047103+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:52:16.509999+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/adk/agent/financial_coordinator> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/adk/step/0x1c415154f89a649d> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/step/0x2d0958aa81247778> a provvoc:AgentInvocation ;
+    rdfs:label "invoke_agent execution_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T19:55:39.046547+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:52:16.513507+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/adk/agent/execution_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/adk/step/0x2a153bd6f846d1f8> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/step/0x38eaa50ebe534d58> a provvoc:ToolCall ;
+    rdfs:label "execute_tool data_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T19:50:21.417304+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:48:22.555504+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/adk/agent/financial_coordinator> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/adk/step/0x6d34f365cec5d9c3> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/otel-genai/adk/tool/data_analyst_agent> .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/step/0x46c7afd614c31656> a provvoc:AgentInvocation ;
+    rdfs:label "invoke_agent financial_coordinator" ;
+    prov:endedAtTime "2026-12-08T19:48:20.687802+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:48:16.785109+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/adk/agent/financial_coordinator> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/adk/step/0xe46b068e2e03f12f> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/step/0x55d17e238985af95> a provvoc:Step ;
+    rdfs:label "invoke_workflow risk_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T19:57:48.080811+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:56:03.575621+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/adk/agent/financial_coordinator> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/adk/step/0xb247b37553451cc8> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/step/0x5dec335c3a215e45> a provvoc:AgentInvocation ;
+    rdfs:label "invoke_agent risk_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T19:57:48.080286+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:56:03.580072+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/adk/agent/risk_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/adk/step/0x55d17e238985af95> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/step/0x6afa5d87d1852e9f> a provvoc:Step ;
+    rdfs:label "invoke_workflow trading_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T19:51:36.834411+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:50:33.704292+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/adk/agent/financial_coordinator> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/adk/step/0x16931a6908111357> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/step/0x7af49f467eca8651> a provvoc:Step ;
+    rdfs:label "invoke_workflow financial_coordinator" ;
+    prov:endedAtTime "2026-12-08T19:58:26.274371+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:52:06.242347+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/adk/run> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/step/0x918bdfe9fe344d80> a provvoc:AgentInvocation ;
+    rdfs:label "invoke_agent trading_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T19:51:36.833782+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:50:33.706371+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/adk/agent/trading_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/adk/step/0x6afa5d87d1852e9f> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/step/0x91c0f7066ea89cd7> a provvoc:Step ;
+    rdfs:label "invoke_workflow financial_coordinator" ;
+    prov:endedAtTime "2026-12-08T19:50:26.627983+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:48:20.689306+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/adk/run> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/step/0xb247b37553451cc8> a provvoc:ToolCall ;
+    rdfs:label "execute_tool risk_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T19:57:48.081485+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:56:03.575019+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/adk/agent/financial_coordinator> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/adk/step/0x5c857fb235030c24> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/otel-genai/adk/tool/risk_analyst_agent> .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/step/0xcce0bf84939aed8b> a provvoc:Step ;
+    rdfs:label "invoke_workflow financial_coordinator" ;
+    prov:endedAtTime "2026-12-08T19:52:06.241046+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:50:26.628940+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/adk/run> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/step/0xe46b068e2e03f12f> a provvoc:Step ;
+    rdfs:label "invoke_workflow financial_coordinator" ;
+    prov:endedAtTime "2026-12-08T19:48:20.688485+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:48:16.777104+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/adk/run> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/tool/%28merged%20tools%29> a provvoc:Tool ;
+    rdfs:label "(merged tools)" .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/tool/data_analyst_agent> a provvoc:Tool ;
+    rdfs:label "data_analyst_agent" .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/tool/execution_analyst_agent> a provvoc:Tool ;
+    rdfs:label "execution_analyst_agent" .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/tool/risk_analyst_agent> a provvoc:Tool ;
+    rdfs:label "risk_analyst_agent" .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/tool/trading_analyst_agent> a provvoc:Tool ;
+    rdfs:label "trading_analyst_agent" .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/agent/execution_analyst_agent> a provvoc:Agent ;
+    rdfs:label "execution_analyst_agent" .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/agent/risk_analyst_agent> a provvoc:Agent ;
+    rdfs:label "risk_analyst_agent" .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/agent/trading_analyst_agent> a provvoc:Agent ;
+    rdfs:label "trading_analyst_agent" .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/step/0x6d34f365cec5d9c3> a provvoc:AgentInvocation ;
+    rdfs:label "invoke_agent financial_coordinator" ;
+    prov:endedAtTime "2026-12-08T19:50:26.627298+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:48:20.691520+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/adk/agent/financial_coordinator> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/adk/step/0x91c0f7066ea89cd7> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/step/0xc784b8fd4b657434> a provvoc:AgentInvocation ;
+    rdfs:label "invoke_agent financial_coordinator" ;
+    prov:endedAtTime "2026-12-08T19:52:06.239587+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:50:26.630983+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/adk/agent/financial_coordinator> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/adk/step/0xcce0bf84939aed8b> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/run> a provvoc:Run ;
+    provvoc:contentCaptured false ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/adk/session/adk-20261208T194816-btc-usd> ;
+    provvoc:source "otel-genai spans" .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/step/0x5c857fb235030c24> a provvoc:AgentInvocation ;
+    rdfs:label "invoke_agent financial_coordinator" ;
+    prov:endedAtTime "2026-12-08T19:58:26.273634+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:52:06.244875+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/adk/agent/financial_coordinator> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/adk/step/0x7af49f467eca8651> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/tool/google_search> a provvoc:Tool ;
+    rdfs:label "google_search" .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/step/0x590d8949bca2f1fa> a provvoc:AgentInvocation ;
+    rdfs:label "invoke_agent data_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T19:50:21.415550+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T19:48:22.557817+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/otel-genai/adk/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/otel-genai/adk/step/0x0d07d9d2f0658e4b> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/agent/data_analyst_agent> a provvoc:Agent ;
+    rdfs:label "data_analyst_agent" .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/model/gcp.vertex_ai%2Fsonnet> a provvoc:Model ;
+    rdfs:label "sonnet" ;
+    provvoc:provider "gcp.vertex_ai" .
+
+<https://w3id.org/prov-voc/run/otel-genai/adk/agent/financial_coordinator> a provvoc:Agent ;
+    rdfs:label "financial_coordinator" .
+

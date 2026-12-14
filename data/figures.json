@@ -1,0 +1,719 @@
+{
+ "replay": {
+  "same": 936,
+  "different": 9
+ },
+ "methods_final": {
+  "value match": 469,
+  "page match": 148,
+  "statement match": 88,
+  "recomputation": 52
+ },
+ "proof_runs": [
+  {
+   "run": "lab-20261021T013944-266435",
+   "ticker": "MSFT",
+   "methods": {
+    "value match": 33,
+    "page match": 8,
+    "statement match": 10,
+    "recomputation": 3
+   }
+  },
+  {
+   "run": "lab-20261021T014833-f0eb75",
+   "ticker": "MSFT",
+   "methods": {
+    "value match": 35,
+    "statement match": 7,
+    "recomputation": 3,
+    "page match": 6
+   }
+  },
+  {
+   "run": "lab-20261021T020936-876876",
+   "ticker": "AAPL",
+   "methods": {
+    "value match": 38,
+    "page match": 4,
+    "statement match": 7,
+    "recomputation": 3
+   }
+  },
+  {
+   "run": "lab-20261021T022037-b48154",
+   "ticker": "NVDA",
+   "methods": {
+    "value match": 43,
+    "page match": 7,
+    "recomputation": 3,
+    "statement match": 6
+   }
+  },
+  {
+   "run": "lab-20261104T171909-ac1430",
+   "ticker": "AMZN",
+   "methods": {
+    "value match": 36,
+    "page match": 7,
+    "statement match": 5,
+    "recomputation": 3
+   }
+  },
+  {
+   "run": "lab-20261105T192157-413b18",
+   "ticker": "MSFT",
+   "methods": {
+    "value match": 46,
+    "statement match": 12,
+    "page match": 6,
+    "recomputation": 4
+   }
+  },
+  {
+   "run": "lab-20261105T194210-5db0e4",
+   "ticker": "NVDA",
+   "methods": {
+    "value match": 42,
+    "recomputation": 4,
+    "statement match": 5,
+    "page match": 6
+   }
+  },
+  {
+   "run": "lab-20261105T230823-5e8bd4",
+   "ticker": "AAPL",
+   "methods": {
+    "value match": 34,
+    "page match": 9,
+    "recomputation": 3,
+    "statement match": 5
+   }
+  },
+  {
+   "run": "lab-20261105T232348-e7061f",
+   "ticker": "BTC-USD",
+   "methods": {
+    "value match": 9,
+    "page match": 15,
+    "recomputation": 4,
+    "statement match": 3
+   }
+  },
+  {
+   "run": "lab-20261105T233825-c4dd99",
+   "ticker": "ETH-USD",
+   "methods": {
+    "value match": 8,
+    "statement match": 5,
+    "page match": 12,
+    "recomputation": 3
+   }
+  },
+  {
+   "run": "lab-20261106T001039-528391",
+   "ticker": "SPY",
+   "methods": {
+    "page match": 14,
+    "value match": 11,
+    "recomputation": 3,
+    "statement match": 1
+   }
+  },
+  {
+   "run": "lab-20261108T055303-468b3e",
+   "ticker": "MSFT",
+   "methods": {
+    "value match": 36,
+    "statement match": 6,
+    "page match": 6,
+    "recomputation": 1
+   }
+  },
+  {
+   "run": "lab-20261109T191104-6ffa6e",
+   "ticker": "AAPL",
+   "methods": {
+    "value match": 35,
+    "statement match": 5,
+    "page match": 12,
+    "recomputation": 4
+   }
+  },
+  {
+   "run": "lab-20261109T192433-8e225f",
+   "ticker": "AMZN",
+   "methods": {
+    "value match": 40,
+    "page match": 13,
+    "statement match": 6,
+    "recomputation": 5
+   }
+  },
+  {
+   "run": "lab-20261113T193652-2c3c6b",
+   "ticker": "SPY",
+   "methods": {
+    "value match": 11,
+    "page match": 18,
+    "statement match": 3,
+    "recomputation": 3
+   }
+  },
+  {
+   "run": "lab-20261113T193708-74cf02",
+   "ticker": "SPY",
+   "methods": {
+    "value match": 12,
+    "recomputation": 3,
+    "page match": 5,
+    "statement match": 2
+   }
+  }
+ ],
+ "draft1": {
+  "pass value match": 640,
+  "pass page match": 240,
+  "pass statement match": 141,
+  "pass recomputation": 60,
+  "fail binding": 47,
+  "fail value match": 2,
+  "fail recomputation": 12
+ },
+ "perturb": {
+  "digit": {
+   "n": 665,
+   "binding": 663,
+   "presence": 87,
+   "only_binding": 576,
+   "only_presence": 0,
+   "n_structured": 499,
+   "binding_structured": 499,
+   "n_text": 166,
+   "binding_text": 164
+  },
+  "wrong": {
+   "n": 683,
+   "binding": 683,
+   "presence": 634,
+   "only_binding": 49,
+   "only_presence": 0,
+   "n_structured": 514,
+   "binding_structured": 514,
+   "n_text": 169,
+   "binding_text": 169
+  },
+  "unit": {
+   "n": 265,
+   "binding": 265,
+   "presence": 264,
+   "only_binding": 1,
+   "only_presence": 0,
+   "n_structured": 177,
+   "binding_structured": 177,
+   "n_text": 88,
+   "binding_text": 88
+  },
+  "period": {
+   "n": 174,
+   "binding": 174,
+   "presence": 122,
+   "only_binding": 52,
+   "only_presence": 0,
+   "n_structured": 174,
+   "binding_structured": 174
+  },
+  "source": {
+   "n": 449,
+   "binding": 449,
+   "presence": 52,
+   "only_binding": 397,
+   "only_presence": 0,
+   "n_structured": 414,
+   "binding_structured": 414,
+   "n_text": 35,
+   "binding_text": 35
+  }
+ },
+ "draft1_failures": [
+  {
+   "run": "lab-20261021T013944-266435",
+   "claim": "C19",
+   "text": "45%",
+   "reason": "45% is in the sentence but the writer bound it to no source",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261021T013944-266435",
+   "claim": "C21",
+   "text": "28,",
+   "reason": "28, is in the sentence but the writer bound it to no source",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261021T014833-f0eb75",
+   "claim": "C13",
+   "text": "6%",
+   "reason": "6% is in the sentence but the writer bound it to no source",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261021T014833-f0eb75",
+   "claim": "C19",
+   "text": "$3.949T",
+   "reason": "$3.949T is not in R2",
+   "method": "value match"
+  },
+  {
+   "run": "lab-20261021T020936-876876",
+   "claim": "C16",
+   "text": "2.5%",
+   "reason": "no single operation on M1, M4 gives 2.5%",
+   "method": "recomputation"
+  },
+  {
+   "run": "lab-20261021T022037-b48154",
+   "claim": "C1",
+   "text": "66.2%",
+   "reason": "'66.2%' is not a number of the sentence",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261021T022037-b48154",
+   "claim": "C1",
+   "text": "66%",
+   "reason": "66% is in the sentence but the writer bound it to no source",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261021T022037-b48154",
+   "claim": "C2",
+   "text": "12.17",
+   "reason": "'12.17' is not a number of the sentence",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261021T022037-b48154",
+   "claim": "C19",
+   "text": "200",
+   "reason": "200 is in the sentence but the writer bound it to no source",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261021T022037-b48154",
+   "claim": "C19",
+   "text": "20",
+   "reason": "20 is in the sentence but the writer bound it to no source",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261021T022037-b48154",
+   "claim": "C20",
+   "text": "1.01",
+   "reason": "1.01 is in the sentence but the writer bound it to no source",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261021T022037-b48154",
+   "claim": "C20",
+   "text": "2.03",
+   "reason": "2.03 is in the sentence but the writer bound it to no source",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261021T022037-b48154",
+   "claim": "C20",
+   "text": "7.01",
+   "reason": "7.01 is in the sentence but the writer bound it to no source",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261104T171909-ac1430",
+   "claim": "C18",
+   "text": "30",
+   "reason": "30 is in the sentence but the writer bound it to no source",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261105T194210-5db0e4",
+   "claim": "C12",
+   "text": "$9.93B",
+   "reason": "no single operation on F49, F28 gives $9.93B",
+   "method": "recomputation"
+  },
+  {
+   "run": "lab-20261105T230823-5e8bd4",
+   "claim": "C13",
+   "text": "$3.95B",
+   "reason": "no single operation on F40, F43 gives $3.95B",
+   "method": "recomputation"
+  },
+  {
+   "run": "lab-20261105T232348-e7061f",
+   "claim": "C11",
+   "text": "30",
+   "reason": "30 is in the sentence but the writer bound it to no source",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261105T232348-e7061f",
+   "claim": "C12",
+   "text": "24",
+   "reason": "24 is in the sentence but the writer bound it to no source",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261105T232348-e7061f",
+   "claim": "C14",
+   "text": "$515M",
+   "reason": "'$515M' is not a number of the sentence",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261105T232348-e7061f",
+   "claim": "C21",
+   "text": "$1B",
+   "reason": "$1B comes from R23, which the claim does not cite",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261105T233825-c4dd99",
+   "claim": "C9",
+   "text": "30",
+   "reason": "30 is in the sentence but the writer bound it to no source",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261105T233825-c4dd99",
+   "claim": "C13",
+   "text": "86.3%",
+   "reason": "no single operation on R17 gives 86.3%",
+   "method": "recomputation"
+  },
+  {
+   "run": "lab-20261106T001039-528391",
+   "claim": "C10",
+   "text": "30",
+   "reason": "30 is in the sentence but the writer bound it to no source",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261106T001039-528391",
+   "claim": "C12",
+   "text": "500",
+   "reason": "500 is in the sentence but the writer bound it to no source",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261106T001039-528391",
+   "claim": "C14",
+   "text": "21.21%",
+   "reason": "no single operation on R4 gives 21.21%",
+   "method": "recomputation"
+  },
+  {
+   "run": "lab-20261106T001039-528391",
+   "claim": "C15",
+   "text": "37.54%",
+   "reason": "no single operation on R4 gives 37.54%",
+   "method": "recomputation"
+  },
+  {
+   "run": "lab-20261106T001039-528391",
+   "claim": "C15",
+   "text": "10",
+   "reason": "10 is in the sentence but the writer bound it to no source",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261106T001039-528391",
+   "claim": "C18",
+   "text": "497",
+   "reason": "497 is in the sentence but the writer bound it to no source",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261106T001039-528391",
+   "claim": "C22",
+   "text": "497",
+   "reason": "497 is in the sentence but the writer bound it to no source",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261113T193652-2c3c6b",
+   "claim": "C1",
+   "text": "500",
+   "reason": "500 is in the sentence but the writer bound it to no source",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261113T193652-2c3c6b",
+   "claim": "C2",
+   "text": "500",
+   "reason": "500 is in the sentence but the writer bound it to no source",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261113T193652-2c3c6b",
+   "claim": "C5",
+   "text": "252",
+   "reason": "252 is not in M3",
+   "method": "value match"
+  },
+  {
+   "run": "lab-20261113T193652-2c3c6b",
+   "claim": "C8",
+   "text": "500",
+   "reason": "500 is in the sentence but the writer bound it to no source",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261113T193652-2c3c6b",
+   "claim": "C11",
+   "text": "$31.76 billion",
+   "reason": "no single operation on R16 gives $31.76 billion",
+   "method": "recomputation"
+  },
+  {
+   "run": "lab-20261113T193652-2c3c6b",
+   "claim": "C19",
+   "text": "500",
+   "reason": "500 is in the sentence but the writer bound it to no source",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261113T193652-2c3c6b",
+   "claim": "C21",
+   "text": "500",
+   "reason": "500 is in the sentence but the writer bound it to no source",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261113T193708-74cf02",
+   "claim": "C2",
+   "text": "500",
+   "reason": "500 is in the sentence but the writer bound it to no source",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261113T193708-74cf02",
+   "claim": "C5",
+   "text": "$672.04",
+   "reason": "$672.04 comes from M2, which the claim does not cite",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261113T193708-74cf02",
+   "claim": "C5",
+   "text": "$753.10",
+   "reason": "$753.10 comes from M1, which the claim does not cite",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261113T193708-74cf02",
+   "claim": "C9",
+   "text": "30",
+   "reason": "30 is in the sentence but the writer bound it to no source",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261113T193708-74cf02",
+   "claim": "C13",
+   "text": "500",
+   "reason": "500 is in the sentence but the writer bound it to no source",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261113T193708-74cf02",
+   "claim": "C18",
+   "text": "500",
+   "reason": "500 is in the sentence but the writer bound it to no source",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261113T193708-74cf02",
+   "claim": "C20",
+   "text": "884394",
+   "reason": "884394 is in the sentence but the writer bound it to no source",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261116T184412-71a4de",
+   "claim": "C18",
+   "text": "497",
+   "reason": "497 is in the sentence but the writer bound it to no source",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261116T184412-71a4de",
+   "claim": "C19",
+   "text": "500",
+   "reason": "500 is in the sentence but the writer bound it to no source",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261116T190147-0955de",
+   "claim": "C15",
+   "text": "30",
+   "reason": "30 is in the sentence but the writer bound it to no source",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261116T190151-d42bf8",
+   "claim": "C9",
+   "text": "24.9%",
+   "reason": "24.9%: no evidence F2",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261116T190151-d42bf8",
+   "claim": "C9",
+   "text": "$94.04B",
+   "reason": "$94.04B comes from F3, which the claim does not cite",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261116T190151-d42bf8",
+   "claim": "C12",
+   "text": "11.6%",
+   "reason": "no single operation on F28, F22 gives 11.6%",
+   "method": "recomputation"
+  },
+  {
+   "run": "lab-20261116T191210-b89ded",
+   "claim": "C9",
+   "text": "10.7%",
+   "reason": "no single operation on F10, F3 gives 10.7%",
+   "method": "recomputation"
+  },
+  {
+   "run": "lab-20261116T191210-b89ded",
+   "claim": "C10",
+   "text": "30.0%",
+   "reason": "no single operation on F14, F3 gives 30.0%",
+   "method": "recomputation"
+  },
+  {
+   "run": "lab-20261116T191210-b89ded",
+   "claim": "C18",
+   "text": "$267.46",
+   "reason": "$267.46 comes from M2, which the claim does not cite",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261116T191210-b89ded",
+   "claim": "C18",
+   "text": "$352.58",
+   "reason": "$352.58 comes from M1, which the claim does not cite",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261116T191210-b89ded",
+   "claim": "C19",
+   "text": "30",
+   "reason": "30 is in the sentence but the writer bound it to no source",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261116T191316-33f111",
+   "claim": "C19",
+   "text": "30",
+   "reason": "30 is in the sentence but the writer bound it to no source",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261116T191316-33f111",
+   "claim": "C22",
+   "text": "9",
+   "reason": "9 is in the sentence but the writer bound it to no source",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261116T191316-33f111",
+   "claim": "C22",
+   "text": "5",
+   "reason": "5 is in the sentence but the writer bound it to no source",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261116T192222-99596a",
+   "claim": "C17",
+   "text": "30",
+   "reason": "30 is in the sentence but the writer bound it to no source",
+   "method": "binding"
+  },
+  {
+   "run": "lab-20261116T193348-7032df",
+   "claim": "C10",
+   "text": "46.5%",
+   "reason": "no single operation on F8, F3 gives 46.5%",
+   "method": "recomputation"
+  },
+  {
+   "run": "lab-20261116T193348-7032df",
+   "claim": "C10",
+   "text": "3.6 points",
+   "reason": "no single operation on F8, F3, F55 gives 3.6 points",
+   "method": "recomputation"
+  },
+  {
+   "run": "lab-20261116T193348-7032df",
+   "claim": "C18",
+   "text": "30",
+   "reason": "30 is in the sentence but the writer bound it to no source",
+   "method": "binding"
+  }
+ ],
+ "replay_diff": [
+  [
+   "lab-20261021T013944-266435",
+   1,
+   "C19"
+  ],
+  [
+   "lab-20261021T013944-266435",
+   1,
+   "C21"
+  ],
+  [
+   "lab-20261021T014833-f0eb75",
+   1,
+   "C13"
+  ],
+  [
+   "lab-20261021T014833-f0eb75",
+   1,
+   "C19"
+  ],
+  [
+   "lab-20261021T014833-f0eb75",
+   2,
+   "C19"
+  ],
+  [
+   "lab-20261021T014833-f0eb75",
+   3,
+   "C19"
+  ],
+  [
+   "lab-20261021T020936-876876",
+   1,
+   "C16"
+  ],
+  [
+   "lab-20261021T022037-b48154",
+   1,
+   "C19"
+  ],
+  [
+   "lab-20261021T022037-b48154",
+   1,
+   "C20"
+  ]
+ ],
+ "controls": {
+  "n": 305,
+  "binding": 1,
+  "presence": 28
+ }
+}

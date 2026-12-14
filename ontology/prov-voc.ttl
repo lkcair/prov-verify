@@ -1,0 +1,566 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pplan: <http://purl.org/net/p-plan#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix provvoc: <https://w3id.org/prov-voc#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+dcterms:created a owl:AnnotationProperty .
+
+dcterms:creator a owl:AnnotationProperty .
+
+dcterms:description a owl:AnnotationProperty .
+
+dcterms:license a owl:AnnotationProperty .
+
+dcterms:publisher a owl:AnnotationProperty .
+
+dcterms:title a owl:AnnotationProperty .
+
+pplan:correspondsToStep a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "corresponds to step"@en ;
+    rdfs:comment "The planned step an activity executes, reused from P-Plan."@en ;
+    rdfs:domain pplan:Activity ;
+    rdfs:isDefinedBy pplan: ;
+    rdfs:range pplan:Step .
+
+pplan:isPreceededBy a owl:ObjectProperty,
+        owl:TransitiveProperty ;
+    rdfs:label "is preceeded by"@en ;
+    rdfs:comment "A step that comes before this step in its plan, reused from P-Plan with its spelling."@en ;
+    rdfs:domain pplan:Step ;
+    rdfs:isDefinedBy pplan: ;
+    rdfs:range pplan:Step .
+
+pplan:isStepOfPlan a owl:ObjectProperty ;
+    rdfs:label "is step of plan"@en ;
+    rdfs:comment "The plan a step belongs to, reused from P-Plan."@en ;
+    rdfs:domain pplan:Step ;
+    rdfs:isDefinedBy pplan: ;
+    rdfs:range pplan:Plan .
+
+vann:preferredNamespacePrefix a owl:AnnotationProperty .
+
+vann:preferredNamespaceUri a owl:AnnotationProperty .
+
+prov:wasDerivedFrom rdfs:subPropertyOf provvoc:derivedFrom .
+
+<https://w3id.org/prov-voc> a owl:Ontology ;
+    rdfs:label "PROV-VOC"@en ;
+    dcterms:created "2026-10-02" ;
+    dcterms:description "A vocabulary over W3C PROV-O for the execution provenance of multi-agent systems, into which the records of different agent frameworks and trace formats are integrated."@en ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "PROV-VOC: PROV for Multi-Agent AI Execution"@en ;
+    vann:preferredNamespacePrefix "provvoc" ;
+    vann:preferredNamespaceUri "https://w3id.org/prov-voc#" ;
+    owl:imports <http://www.w3.org/ns/prov-o#> ;
+    owl:versionInfo "1.0" .
+
+provvoc:Agent a owl:Class ;
+    rdfs:label "agent"@en ;
+    rdfs:comment "An agent of a multi-agent system, named within its run or session."@en ;
+    rdfs:subClassOf prov:SoftwareAgent .
+
+provvoc:AgentInvocation a owl:Class ;
+    rdfs:label "agent invocation"@en ;
+    rdfs:comment "A turn an agent took."@en ;
+    rdfs:subClassOf provvoc:Step .
+
+provvoc:Document a owl:Class ;
+    rdfs:label "document"@en ;
+    rdfs:comment "An item a retrieval returned."@en ;
+    rdfs:subClassOf prov:Entity .
+
+provvoc:Memory a owl:Class ;
+    rdfs:label "memory"@en ;
+    rdfs:comment "A store that outlives a run: long-term memory, a session store, or a board shared by agents."@en ;
+    rdfs:subClassOf prov:Collection .
+
+provvoc:MemoryAccess a owl:Class ;
+    rdfs:label "memory access"@en ;
+    rdfs:comment "A step that read, wrote, or deleted records of a memory."@en ;
+    rdfs:subClassOf provvoc:Step .
+
+provvoc:Message a owl:Class ;
+    rdfs:label "message"@en ;
+    rdfs:comment "Content passed between agents or to a model."@en ;
+    rdfs:subClassOf prov:Entity .
+
+provvoc:PromptTemplate a owl:Class ;
+    rdfs:label "prompt template"@en ;
+    rdfs:comment "The reusable wording a prompt was rendered from."@en ;
+    rdfs:subClassOf prov:Entity .
+
+provvoc:Retrieval a owl:Class ;
+    rdfs:label "retrieval"@en ;
+    rdfs:comment "A lookup in a document store or an index."@en ;
+    rdfs:subClassOf provvoc:Step .
+
+provvoc:Session a owl:Class ;
+    rdfs:label "session"@en ;
+    rdfs:comment "A conversation or thread that spans several runs."@en ;
+    rdfs:subClassOf prov:Activity .
+
+provvoc:attempt a owl:DatatypeProperty ;
+    rdfs:label "attempt"@en ;
+    rdfs:comment "The attempt number of a retried step."@en ;
+    rdfs:domain provvoc:Step ;
+    rdfs:range xsd:integer .
+
+provvoc:blamedAgent a owl:ObjectProperty ;
+    rdfs:label "blamed agent"@en ;
+    rdfs:comment "The agent an attribution names as responsible."@en ;
+    rdfs:domain provvoc:FailureAttribution ;
+    rdfs:range prov:Agent .
+
+provvoc:blamedStep a owl:ObjectProperty ;
+    rdfs:label "blamed step"@en ;
+    rdfs:comment "The step an attribution names as the cause."@en ;
+    rdfs:domain provvoc:FailureAttribution ;
+    rdfs:range prov:Activity .
+
+provvoc:branch a owl:DatatypeProperty ;
+    rdfs:label "branch"@en ;
+    rdfs:comment "The label of the parallel branch a step ran in."@en ;
+    rdfs:domain provvoc:Step ;
+    rdfs:range xsd:string .
+
+provvoc:contentCaptured a owl:DatatypeProperty ;
+    rdfs:label "content captured"@en ;
+    rdfs:comment "Whether the content of messages was captured for a run."@en ;
+    rdfs:domain provvoc:Run ;
+    rdfs:range xsd:boolean .
+
+provvoc:cost a owl:DatatypeProperty ;
+    rdfs:label "cost"@en ;
+    rdfs:comment "The price of a model call in US dollars."@en ;
+    rdfs:domain provvoc:ModelCall ;
+    rdfs:range xsd:decimal .
+
+provvoc:destructive a owl:DatatypeProperty ;
+    rdfs:label "destructive"@en ;
+    rdfs:comment "The tool declares that it may delete or overwrite data."@en ;
+    rdfs:domain provvoc:Tool ;
+    rdfs:range xsd:boolean .
+
+provvoc:digest a owl:DatatypeProperty ;
+    rdfs:label "digest"@en ;
+    rdfs:comment "A SHA-256 hash, written sha256: and the hexadecimal digits, of the content of an entity, of the configuration an agent ran with, or of the record of a run."@en ;
+    rdfs:range xsd:string .
+
+provvoc:previousDigest a owl:DatatypeProperty ;
+    rdfs:label "previous digest"@en ;
+    rdfs:comment "The digest of the run recorded just before this run in the same chain, so that changing or removing an earlier record breaks the chain."@en ;
+    rdfs:domain provvoc:Run ;
+    rdfs:range xsd:string .
+
+provvoc:errorType a owl:DatatypeProperty ;
+    rdfs:label "error type"@en ;
+    rdfs:comment "The error an activity ended with."@en ;
+    rdfs:domain prov:Activity ;
+    rdfs:range xsd:string .
+
+provvoc:finishReason a owl:DatatypeProperty ;
+    rdfs:label "finish reason"@en ;
+    rdfs:comment "Why the model stopped generating."@en ;
+    rdfs:domain provvoc:ModelCall ;
+    rdfs:range xsd:string .
+
+provvoc:fromAgent a owl:ObjectProperty ;
+    rdfs:label "from agent"@en ;
+    rdfs:comment "The agent that handed the work off."@en ;
+    rdfs:domain provvoc:Handoff ;
+    rdfs:range prov:Agent ;
+    rdfs:subPropertyOf prov:wasAssociatedWith .
+
+provvoc:inputTokens a owl:DatatypeProperty ;
+    rdfs:label "input tokens"@en ;
+    rdfs:comment "The tokens a model call read."@en ;
+    rdfs:domain provvoc:ModelCall ;
+    rdfs:range xsd:integer .
+
+provvoc:irreversible a owl:DatatypeProperty ;
+    rdfs:label "irreversible"@en ;
+    rdfs:comment "The effect cannot be undone."@en ;
+    rdfs:domain provvoc:Effect ;
+    rdfs:range xsd:boolean .
+
+provvoc:iteration a owl:DatatypeProperty ;
+    rdfs:label "iteration"@en ;
+    rdfs:comment "The index of a step within its loop."@en ;
+    rdfs:domain provvoc:Step ;
+    rdfs:range xsd:integer .
+
+provvoc:knownBy a owl:DatatypeProperty ;
+    rdfs:label "known by"@en ;
+    rdfs:comment "How an edge is known when the source does not record it: declared or inferred."@en ;
+    rdfs:range xsd:string .
+
+provvoc:maxTokens a owl:DatatypeProperty ;
+    rdfs:label "max tokens"@en ;
+    rdfs:comment "The output length limit of a model call."@en ;
+    rdfs:domain provvoc:ModelCall ;
+    rdfs:range xsd:integer .
+
+provvoc:outcome a owl:DatatypeProperty ;
+    rdfs:label "outcome"@en ;
+    rdfs:comment "The decision of a check: pass, fail, block, approve, edit, reject, or cancel."@en ;
+    rdfs:domain provvoc:Check ;
+    rdfs:range xsd:string .
+
+provvoc:outputTokens a owl:DatatypeProperty ;
+    rdfs:label "output tokens"@en ;
+    rdfs:comment "The tokens a model call generated."@en ;
+    rdfs:domain provvoc:ModelCall ;
+    rdfs:range xsd:integer .
+
+provvoc:provider a owl:DatatypeProperty ;
+    rdfs:label "provider"@en ;
+    rdfs:comment "The provider that served a model."@en ;
+    rdfs:domain provvoc:Model ;
+    rdfs:range xsd:string .
+
+provvoc:readOnly a owl:DatatypeProperty ;
+    rdfs:label "read only"@en ;
+    rdfs:comment "The tool declares that it changes nothing outside the run."@en ;
+    rdfs:domain provvoc:Tool ;
+    rdfs:range xsd:boolean .
+
+provvoc:reason a owl:DatatypeProperty ;
+    rdfs:label "reason"@en ;
+    rdfs:comment "The stated reason for a routing, a check outcome, or a refusal."@en ;
+    rdfs:range xsd:string .
+
+provvoc:retryOf a owl:ObjectProperty ;
+    rdfs:label "retry of"@en ;
+    rdfs:comment "The failed step this step retries."@en ;
+    rdfs:domain provvoc:Step ;
+    rdfs:range provvoc:Step ;
+    rdfs:subPropertyOf prov:wasInformedBy .
+
+provvoc:scope a owl:DatatypeProperty ;
+    rdfs:label "scope"@en ;
+    rdfs:comment "Who may read a record: a user, a tenant, or an agent."@en ;
+    rdfs:range xsd:string .
+
+provvoc:seed a owl:DatatypeProperty ;
+    rdfs:label "seed"@en ;
+    rdfs:comment "The seed a model call was sampled with."@en ;
+    rdfs:domain provvoc:ModelCall ;
+    rdfs:range xsd:integer .
+
+provvoc:selected a owl:ObjectProperty ;
+    rdfs:label "selected"@en ;
+    rdfs:comment "An agent a routing chose."@en ;
+    rdfs:domain provvoc:Routing ;
+    rdfs:range prov:Agent ;
+    rdfs:subPropertyOf provvoc:candidate .
+
+provvoc:sequence a owl:DatatypeProperty ;
+    rdfs:label "sequence"@en ;
+    rdfs:comment "The position of a step or message in the order its channel delivered them."@en ;
+    rdfs:range xsd:integer .
+
+provvoc:source a owl:DatatypeProperty ;
+    rdfs:label "source"@en ;
+    rdfs:comment "The framework or format that produced the record of a run, with its schema version."@en ;
+    rdfs:domain provvoc:Run ;
+    rdfs:range xsd:string .
+
+provvoc:spawnedBy a owl:ObjectProperty ;
+    rdfs:label "spawned by"@en ;
+    rdfs:comment "The step that created an agent during the run."@en ;
+    rdfs:domain prov:Agent ;
+    rdfs:range prov:Activity .
+
+provvoc:status a owl:DatatypeProperty ;
+    rdfs:label "status"@en ;
+    rdfs:comment "How an activity ended: completed, failed, blocked, cancelled, or interrupted."@en ;
+    rdfs:domain prov:Activity ;
+    rdfs:range xsd:string .
+
+provvoc:target a owl:DatatypeProperty ;
+    rdfs:label "target"@en ;
+    rdfs:comment "The resource an effect changed."@en ;
+    rdfs:domain provvoc:Effect ;
+    rdfs:range xsd:string .
+
+provvoc:temperature a owl:DatatypeProperty ;
+    rdfs:label "temperature"@en ;
+    rdfs:comment "The sampling temperature of a model call."@en ;
+    rdfs:domain provvoc:ModelCall ;
+    rdfs:range xsd:decimal .
+
+provvoc:toAgent a owl:ObjectProperty ;
+    rdfs:label "to agent"@en ;
+    rdfs:comment "The agent that received the work."@en ;
+    rdfs:domain provvoc:Handoff ;
+    rdfs:range prov:Agent ;
+    rdfs:subPropertyOf prov:wasAssociatedWith .
+
+provvoc:topP a owl:DatatypeProperty ;
+    rdfs:label "top p"@en ;
+    rdfs:comment "The nucleus sampling parameter of a model call."@en ;
+    rdfs:domain provvoc:ModelCall ;
+    rdfs:range xsd:decimal .
+
+provvoc:trustLevel a owl:DatatypeProperty ;
+    rdfs:label "trust level"@en ;
+    rdfs:comment "How far content can be trusted, as a source or a check states it, such as trusted or untrusted."@en ;
+    rdfs:domain prov:Entity ;
+    rdfs:range xsd:string .
+
+provvoc:usedModel a owl:ObjectProperty ;
+    rdfs:label "used model"@en ;
+    rdfs:comment "The model a call used."@en ;
+    rdfs:domain provvoc:ModelCall ;
+    rdfs:range provvoc:Model ;
+    rdfs:subPropertyOf prov:used .
+
+provvoc:usedTool a owl:ObjectProperty ;
+    rdfs:label "used tool"@en ;
+    rdfs:comment "The tool a call used."@en ;
+    rdfs:domain provvoc:ToolCall ;
+    rdfs:range provvoc:Tool ;
+    rdfs:subPropertyOf prov:used .
+
+provvoc:validAt a owl:DatatypeProperty ;
+    rdfs:label "valid at"@en ;
+    rdfs:comment "The time the content of a record is about."@en ;
+    rdfs:domain provvoc:MemoryRecord ;
+    rdfs:range xsd:dateTime .
+
+provvoc:version a owl:DatatypeProperty ;
+    rdfs:label "version"@en ;
+    rdfs:comment "The version of a template, model, document, tool, or agent."@en ;
+    rdfs:range xsd:string .
+
+provvoc:votedFor a owl:ObjectProperty ;
+    rdfs:label "voted for"@en ;
+    rdfs:comment "The candidate output a vote chose."@en ;
+    rdfs:domain provvoc:Vote ;
+    rdfs:range prov:Entity ;
+    rdfs:subPropertyOf provvoc:checked .
+
+pplan:Activity a owl:Class ;
+    rdfs:label "planned activity"@en ;
+    rdfs:comment "An activity that executes a planned step, reused from P-Plan."@en ;
+    rdfs:isDefinedBy pplan: ;
+    rdfs:subClassOf prov:Activity .
+
+pplan:Plan a owl:Class ;
+    rdfs:label "plan"@en ;
+    rdfs:comment "A plan made of steps, reused from P-Plan."@en ;
+    rdfs:isDefinedBy pplan: ;
+    rdfs:subClassOf prov:Plan .
+
+prov:wasInformedBy rdfs:subPropertyOf provvoc:informedBy .
+
+provvoc:MemoryRecord a owl:Class ;
+    rdfs:label "memory record"@en ;
+    rdfs:comment "One record in a memory."@en ;
+    rdfs:subClassOf prov:Entity .
+
+provvoc:ToolCall a owl:Class ;
+    rdfs:label "tool call"@en ;
+    rdfs:comment "A call to a tool, a function, an API, or an MCP server."@en ;
+    rdfs:subClassOf provvoc:Step .
+
+provvoc:Vote a owl:Class ;
+    rdfs:label "vote"@en ;
+    rdfs:comment "A check in which an agent chooses one of several candidate outputs."@en ;
+    rdfs:subClassOf provvoc:Check .
+
+provvoc:candidate a owl:ObjectProperty ;
+    rdfs:label "candidate"@en ;
+    rdfs:comment "An agent a routing could have chosen."@en ;
+    rdfs:domain provvoc:Routing ;
+    rdfs:range prov:Agent .
+
+provvoc:checked a owl:ObjectProperty ;
+    rdfs:label "checked"@en ;
+    rdfs:comment "The entity a check evaluated."@en ;
+    rdfs:domain provvoc:Check ;
+    rdfs:range prov:Entity ;
+    rdfs:subPropertyOf prov:used .
+
+provvoc:derivedFrom a owl:ObjectProperty,
+        owl:TransitiveProperty ;
+    rdfs:label "derived from"@en ;
+    rdfs:comment "The closure of recorded derivation."@en ;
+    rdfs:domain prov:Entity ;
+    rdfs:range prov:Entity ;
+    rdfs:subPropertyOf provvoc:dependsOn .
+
+provvoc:partOf a owl:ObjectProperty,
+        owl:TransitiveProperty ;
+    rdfs:label "part of"@en ;
+    rdfs:comment "The run, session, loop, or parent step an activity ran inside."@en ;
+    rdfs:domain prov:Activity ;
+    rdfs:range prov:Activity .
+
+provvoc:Effect a owl:Class ;
+    rdfs:label "effect"@en ;
+    rdfs:comment "A change a run made outside itself: a write, a message sent, or data disclosed."@en ;
+    rdfs:subClassOf prov:Entity .
+
+provvoc:FailureAttribution a owl:Class ;
+    rdfs:label "failure attribution"@en ;
+    rdfs:comment "A statement that a step or an agent caused a failure, generated by the method or the person that reached it."@en ;
+    rdfs:subClassOf prov:Entity .
+
+provvoc:Handoff a owl:Class ;
+    rdfs:label "handoff"@en ;
+    rdfs:comment "A step that passed work from one agent to another."@en ;
+    rdfs:subClassOf provvoc:Step .
+
+provvoc:Model a owl:Class ;
+    rdfs:label "model"@en ;
+    rdfs:comment "A model a call used, identified by its provider and name."@en ;
+    rdfs:subClassOf prov:Entity .
+
+provvoc:Routing a owl:Class ;
+    rdfs:label "routing"@en ;
+    rdfs:comment "A step that chose which agent or branch runs next."@en ;
+    rdfs:subClassOf provvoc:Step .
+
+provvoc:Run a owl:Class ;
+    rdfs:label "run"@en ;
+    rdfs:comment "One execution of a multi-agent system for one request."@en ;
+    rdfs:subClassOf prov:Activity .
+
+provvoc:accountableAgent a owl:ObjectProperty ;
+    rdfs:label "accountable agent"@en ;
+    rdfs:comment "An agent whose step produced the entity or something it may depend on, or an agent such an agent acted on behalf of."@en ;
+    rdfs:domain prov:Entity ;
+    rdfs:range prov:Agent ;
+    owl:propertyChainAxiom ( prov:wasGeneratedBy prov:wasAssociatedWith ),
+        ( provvoc:dependsOn provvoc:accountableAgent ),
+        ( provvoc:accountableAgent prov:actedOnBehalfOf ) .
+
+provvoc:dependsOn a owl:ObjectProperty,
+        owl:TransitiveProperty ;
+    rdfs:label "depends on"@en ;
+    rdfs:comment "An entity this entity may depend on: what it was derived from, what its step used, and what reached that step through messages, triggers, and enclosing activities."@en ;
+    rdfs:domain prov:Entity ;
+    rdfs:range prov:Entity ;
+    owl:propertyChainAxiom ( prov:wasGeneratedBy prov:wasStartedBy ),
+        ( prov:wasGeneratedBy provvoc:partOf prov:used ),
+        ( prov:wasGeneratedBy prov:used ),
+        ( prov:wasGeneratedBy provvoc:informedBy prov:used ) .
+
+provvoc:informedBy a owl:ObjectProperty,
+        owl:TransitiveProperty ;
+    rdfs:label "informed by"@en ;
+    rdfs:comment "The closure of communication between activities."@en ;
+    rdfs:domain prov:Activity ;
+    rdfs:range prov:Activity .
+
+provvoc:Check a owl:Class ;
+    rdfs:label "check"@en ;
+    rdfs:comment "A guardrail, an evaluator, a reviewer, or a human approval."@en ;
+    rdfs:subClassOf provvoc:Step .
+
+provvoc:Tool a owl:Class ;
+    rdfs:label "tool"@en ;
+    rdfs:comment "A tool a call used."@en ;
+    rdfs:subClassOf prov:Entity .
+
+pplan:Step a owl:Class ;
+    rdfs:label "step of a plan"@en ;
+    rdfs:comment "A planned activity of a plan, reused from P-Plan."@en ;
+    rdfs:isDefinedBy pplan: .
+
+provvoc:ModelCall a owl:Class ;
+    rdfs:label "model call"@en ;
+    rdfs:comment "One call to an AI model, such as a language model."@en ;
+    rdfs:subClassOf provvoc:Step .
+
+provvoc:Step a owl:Class ;
+    rdfs:label "step"@en ;
+    rdfs:comment "A unit of work inside a run."@en ;
+    rdfs:subClassOf prov:Activity .
+
+
+provvoc:Explanation a owl:Class ;
+    rdfs:label "explanation"@en ;
+    rdfs:comment "An activity that replays recorded model calls to measure how the inputs of an output shaped it."@en ;
+    rdfs:subClassOf prov:Activity .
+
+provvoc:Attribution a owl:Class ;
+    rdfs:label "attribution"@en ;
+    rdfs:comment "How much one input weighed in one output, as a score computed by a stated method and value function."@en ;
+    rdfs:subClassOf prov:Entity .
+
+provvoc:Counterfactual a owl:Class ;
+    rdfs:label "counterfactual"@en ;
+    rdfs:comment "A replay of a recorded model call with one input removed or changed."@en ;
+    rdfs:subClassOf prov:Activity .
+
+provvoc:CausalEstimate a owl:Class ;
+    rdfs:label "causal estimate"@en ;
+    rdfs:comment "The effect of removing one input on an output, estimated over repeated replays with a p-value."@en ;
+    rdfs:subClassOf prov:Entity .
+
+provvoc:attributedOutput a owl:ObjectProperty ;
+    rdfs:label "attributed output"@en ;
+    rdfs:comment "The output that an attribution or a causal estimate explains."@en ;
+    rdfs:subPropertyOf prov:wasDerivedFrom ;
+    rdfs:range prov:Entity .
+
+provvoc:attributedInput a owl:ObjectProperty ;
+    rdfs:label "attributed input"@en ;
+    rdfs:comment "The input whose weight an attribution or a causal estimate measures."@en ;
+    rdfs:subPropertyOf prov:wasDerivedFrom ;
+    rdfs:range prov:Entity .
+
+provvoc:replayOf a owl:ObjectProperty ;
+    rdfs:label "replay of"@en ;
+    rdfs:comment "The recorded model call that a counterfactual replays."@en ;
+    rdfs:subPropertyOf prov:wasInformedBy ;
+    rdfs:domain provvoc:Counterfactual ;
+    rdfs:range provvoc:ModelCall .
+
+provvoc:removed a owl:ObjectProperty ;
+    rdfs:label "removed"@en ;
+    rdfs:comment "The input that a counterfactual leaves out of the replayed call."@en ;
+    rdfs:domain provvoc:Counterfactual ;
+    rdfs:range prov:Entity .
+
+provvoc:score a owl:DatatypeProperty ;
+    rdfs:label "score"@en ;
+    rdfs:comment "The weight of the attributed input in the attributed output."@en ;
+    rdfs:domain provvoc:Attribution ;
+    rdfs:range xsd:decimal .
+
+provvoc:method a owl:DatatypeProperty ;
+    rdfs:label "method"@en ;
+    rdfs:comment "The method that computed an attribution or a causal estimate."@en ;
+    rdfs:range xsd:string .
+
+provvoc:valueFunction a owl:DatatypeProperty ;
+    rdfs:label "value function"@en ;
+    rdfs:comment "The measure of a replayed output that the method compares across replays."@en ;
+    rdfs:range xsd:string .
+
+provvoc:effect a owl:DatatypeProperty ;
+    rdfs:label "effect"@en ;
+    rdfs:comment "The difference in the value function between replays with and without the attributed input."@en ;
+    rdfs:domain provvoc:CausalEstimate ;
+    rdfs:range xsd:decimal .
+
+provvoc:repeats a owl:DatatypeProperty ;
+    rdfs:label "repeats"@en ;
+    rdfs:comment "How many replays each side of a causal estimate used."@en ;
+    rdfs:domain provvoc:CausalEstimate ;
+    rdfs:range xsd:integer .
+
+provvoc:pValue a owl:DatatypeProperty ;
+    rdfs:label "p-value"@en ;
+    rdfs:comment "The p-value of a causal estimate under the test named by its method."@en ;
+    rdfs:domain provvoc:CausalEstimate ;
+    rdfs:range xsd:decimal .

@@ -1,0 +1,184 @@
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix provvoc: <https://w3id.org/prov-voc#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+provvoc:AssertedFactsShape a sh:NodeShape ;
+    sh:property [ sh:maxCount 0 ;
+            sh:message "dependence is inferred by the reasoner, never asserted" ;
+            sh:path provvoc:dependsOn ],
+        [ sh:maxCount 0 ;
+            sh:message "accountability is inferred by the reasoner, never asserted" ;
+            sh:path provvoc:accountableAgent ],
+        [ sh:maxCount 0 ;
+            sh:message "the closure of derivation is inferred by the reasoner, never asserted" ;
+            sh:path provvoc:derivedFrom ] ;
+    sh:targetClass prov:Entity .
+
+provvoc:CheckShape a sh:NodeShape ;
+    sh:property [ sh:message "a check names what it evaluated" ;
+            sh:minCount 1 ;
+            sh:path provvoc:checked ],
+        [ sh:in ( "pass" "fail" "block" "approve" "edit" "reject" "cancel" ) ;
+            sh:maxCount 1 ;
+            sh:message "a check records one known outcome" ;
+            sh:minCount 1 ;
+            sh:path provvoc:outcome ] ;
+    sh:targetClass provvoc:Check .
+
+provvoc:DigestShape a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "a node has one digest, a SHA-256 hash written sha256: and 64 hexadecimal digits" ;
+            sh:path provvoc:digest ;
+            sh:pattern "^sha256:[0-9a-f]{64}$" ] ;
+    sh:targetSubjectsOf provvoc:digest .
+
+provvoc:PreviousDigestShape a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "a run follows at most one earlier run, named by its SHA-256 digest" ;
+            sh:path provvoc:previousDigest ;
+            sh:pattern "^sha256:[0-9a-f]{64}$" ] ;
+    sh:targetSubjectsOf provvoc:previousDigest .
+
+provvoc:EffectShape a sh:NodeShape ;
+    sh:property [ sh:message "an effect names the resource it changed" ;
+            sh:minCount 1 ;
+            sh:path provvoc:target ],
+        [ sh:message "an effect names the step that produced it" ;
+            sh:minCount 1 ;
+            sh:path prov:wasGeneratedBy ] ;
+    sh:targetClass provvoc:Effect .
+
+provvoc:FailureAttributionShape a sh:NodeShape ;
+    sh:property [ sh:message "a failure attribution names the step it blames" ;
+            sh:minCount 1 ;
+            sh:path provvoc:blamedStep ],
+        [ sh:message "a failure attribution names the activity, of a method or a person, that reached it" ;
+            sh:minCount 1 ;
+            sh:path prov:wasGeneratedBy ] ;
+    sh:targetClass provvoc:FailureAttribution .
+
+provvoc:HandoffShape a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "a handoff names the agent that handed off" ;
+            sh:minCount 1 ;
+            sh:path provvoc:fromAgent ],
+        [ sh:maxCount 1 ;
+            sh:message "a handoff names the agent that received the work" ;
+            sh:minCount 1 ;
+            sh:path provvoc:toAgent ] ;
+    sh:targetClass provvoc:Handoff .
+
+provvoc:MemoryRecordShape a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "a memory record belongs to one memory" ;
+            sh:minCount 1 ;
+            sh:path [ sh:inversePath prov:hadMember ] ],
+        [ sh:maxCount 1 ;
+            sh:message "a memory record is revised by at most one record; two revisions are a conflicting write" ;
+            sh:path [ sh:inversePath prov:wasRevisionOf ] ] ;
+    sh:targetClass provvoc:MemoryRecord .
+
+provvoc:ModelCallShape a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "a model call names the one model it used" ;
+            sh:minCount 1 ;
+            sh:path provvoc:usedModel ] ;
+    sh:targetClass provvoc:ModelCall .
+
+provvoc:RoutingShape a sh:NodeShape ;
+    sh:property [ sh:message "a routing names the agents it selected" ;
+            sh:minCount 1 ;
+            sh:path provvoc:selected ] ;
+    sh:targetClass provvoc:Routing .
+
+provvoc:RunShape a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "a run says once whether content was captured" ;
+            sh:path provvoc:contentCaptured ],
+        [ sh:maxCount 1 ;
+            sh:message "a run names the framework or format its record came from" ;
+            sh:minCount 1 ;
+            sh:path provvoc:source ] ;
+    sh:targetClass provvoc:Run .
+
+provvoc:StepShape a sh:NodeShape ;
+    sh:property [ sh:in ( "completed" "failed" "blocked" "cancelled" "interrupted" ) ;
+            sh:maxCount 1 ;
+            sh:message "a step ends in one known status" ;
+            sh:path provvoc:status ],
+        [ sh:message "a step names the run or activity it ran inside" ;
+            sh:minCount 1 ;
+            sh:path provvoc:partOf ] ;
+    sh:targetClass provvoc:Step .
+
+provvoc:ToolCallShape a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "a tool call names the one tool it used" ;
+            sh:minCount 1 ;
+            sh:path provvoc:usedTool ] ;
+    sh:targetClass provvoc:ToolCall .
+
+
+provvoc:AttributionShape a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "an attribution explains one output" ;
+            sh:minCount 1 ;
+            sh:path provvoc:attributedOutput ],
+        [ sh:maxCount 1 ;
+            sh:message "an attribution weighs one input" ;
+            sh:minCount 1 ;
+            sh:path provvoc:attributedInput ],
+        [ sh:datatype xsd:decimal ;
+            sh:maxCount 1 ;
+            sh:message "an attribution has one decimal score" ;
+            sh:minCount 1 ;
+            sh:path provvoc:score ],
+        [ sh:maxCount 1 ;
+            sh:message "an attribution names its method and value function" ;
+            sh:minCount 1 ;
+            sh:path provvoc:method ],
+        [ sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path provvoc:valueFunction ],
+        [ sh:minCount 1 ;
+            sh:message "an attribution is generated by an explanation" ;
+            sh:path prov:wasGeneratedBy ] ;
+    sh:targetClass provvoc:Attribution .
+
+provvoc:CounterfactualShape a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:message "a counterfactual replays one recorded model call" ;
+            sh:minCount 1 ;
+            sh:path provvoc:replayOf ],
+        [ sh:minCount 1 ;
+            sh:message "a counterfactual names the input it removed" ;
+            sh:path provvoc:removed ] ;
+    sh:targetClass provvoc:Counterfactual .
+
+provvoc:CausalEstimateShape a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path provvoc:attributedOutput ],
+        [ sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path provvoc:attributedInput ],
+        [ sh:datatype xsd:decimal ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path provvoc:effect ],
+        [ sh:datatype xsd:integer ;
+            sh:maxCount 1 ;
+            sh:message "a causal estimate states how many replays each side used, at least one" ;
+            sh:minCount 1 ;
+            sh:minInclusive 1 ;
+            sh:path provvoc:repeats ],
+        [ sh:datatype xsd:decimal ;
+            sh:maxCount 1 ;
+            sh:maxInclusive 1 ;
+            sh:message "a causal estimate has one p-value between 0 and 1" ;
+            sh:minCount 1 ;
+            sh:minInclusive 0 ;
+            sh:path provvoc:pValue ] ;
+    sh:targetClass provvoc:CausalEstimate .

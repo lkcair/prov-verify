@@ -1,0 +1,46 @@
+{
+ "outputs": 6,
+ "reach_recorded": 0,
+ "reach_inferred": 6,
+ "per_output": {
+  "market_report": {
+   "agent": "Market Analyst",
+   "numbers": 177,
+   "value": 171,
+   "scaled": 1,
+   "computed": 5,
+   "unbound": 0
+  },
+  "fundamentals_report": {
+   "agent": "Fundamentals Analyst",
+   "numbers": 166,
+   "value": 100,
+   "scaled": 18,
+   "computed": 26,
+   "unbound": 22
+  },
+  "news_report": {
+   "agent": "News Analyst",
+   "numbers": 5,
+   "value": 1,
+   "scaled": 1,
+   "computed": 1,
+   "unbound": 2
+  },
+  "investment_plan": {
+   "agent": "Research Manager",
+   "numbers": 46,
+   "in_reports_read": 42
+  },
+  "trader_investment_plan": {
+   "agent": "Trader",
+   "numbers": 18,
+   "in_reports_read": 16
+  },
+  "final_trade_decision": {
+   "agent": "Portfolio Manager",
+   "numbers": 42,
+   "in_reports_read": 39
+  }
+ }
+}

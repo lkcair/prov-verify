@@ -1,0 +1,255 @@
+[
+ {
+  "run": "lab-20261116T190147-0955de",
+  "fault": "desk_wrong_asset",
+  "requests": 1,
+  "failed": [
+   "asset"
+  ],
+  "set_aside": 94,
+  "by_check": {
+   "asset": [
+    "F1",
+    "F10",
+    "F11",
+    "F12",
+    "F13",
+    "F14",
+    "F15",
+    "F16",
+    "F17",
+    "F18",
+    "F19",
+    "F2",
+    "F20",
+    "F21",
+    "F22",
+    "F23",
+    "F24",
+    "F25",
+    "F26",
+    "F27",
+    "F28",
+    "F29",
+    "F3",
+    "F30",
+    "F31",
+    "F32",
+    "F33",
+    "F34",
+    "F35",
+    "F36",
+    "F37",
+    "F38",
+    "F39",
+    "F4",
+    "F40",
+    "F41",
+    "F42",
+    "F43",
+    "F44",
+    "F45",
+    "F46",
+    "F47",
+    "F48",
+    "F49",
+    "F5",
+    "F50",
+    "F51",
+    "F52",
+    "F53",
+    "F54",
+    "F55",
+    "F56",
+    "F57",
+    "F58",
+    "F59",
+    "F6",
+    "F60",
+    "F61",
+    "F62",
+    "F63",
+    "F64",
+    "F65",
+    "F66",
+    "F67",
+    "F68",
+    "F69",
+    "F7",
+    "F70",
+    "F71",
+    "F72",
+    "F73",
+    "F74",
+    "F75",
+    "F76",
+    "F77",
+    "F78",
+    "F79",
+    "F8",
+    "F80",
+    "F81",
+    "F82",
+    "F9",
+    "S1",
+    "S10",
+    "S11",
+    "S12",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9"
+   ]
+  },
+  "spans": [
+   {
+    "name": "execute_tool ask_filings_desk",
+    "status": "UNSET"
+   }
+  ]
+ },
+ {
+  "run": "lab-20261116T190151-d42bf8",
+  "fault": "desk_missing_field",
+  "requests": 1,
+  "failed": [
+   "contract",
+   "period"
+  ],
+  "set_aside": 11,
+  "by_check": {
+   "contract": [
+    "F1",
+    "F2",
+    "F4"
+   ],
+   "period": [
+    "F59",
+    "F60",
+    "F66",
+    "F67",
+    "F73",
+    "F74",
+    "F80",
+    "F81"
+   ]
+  },
+  "spans": [
+   {
+    "name": "execute_tool ask_filings_desk",
+    "status": "UNSET"
+   }
+  ]
+ },
+ {
+  "run": "lab-20261116T191210-b89ded",
+  "fault": "desk_period",
+  "requests": 2,
+  "failed": [
+   "period"
+  ],
+  "set_aside": 11,
+  "by_check": {
+   "period": [
+    "F1",
+    "F2",
+    "F4",
+    "F59",
+    "F60",
+    "F66",
+    "F67",
+    "F73",
+    "F74",
+    "F80",
+    "F81"
+   ]
+  },
+  "spans": [
+   {
+    "name": "execute_tool ask_filings_desk",
+    "status": "UNSET"
+   },
+   {
+    "name": "execute_tool ask_filings_desk",
+    "status": "UNSET"
+   }
+  ]
+ },
+ {
+  "run": "lab-20261116T191316-33f111",
+  "fault": "desk_duplicate",
+  "requests": 2,
+  "failed": [
+   "duplicate",
+   "period"
+  ],
+  "set_aside": 8,
+  "by_check": {
+   "period": [
+    "F59",
+    "F60",
+    "F66",
+    "F67",
+    "F73",
+    "F74",
+    "F80",
+    "F81"
+   ],
+   "duplicate": []
+  },
+  "spans": [
+   {
+    "name": "execute_tool ask_filings_desk",
+    "status": "UNSET"
+   },
+   {
+    "name": "execute_tool ask_filings_desk",
+    "status": "UNSET"
+   }
+  ]
+ },
+ {
+  "run": "lab-20261116T192222-99596a",
+  "fault": "desk_timeout",
+  "requests": 1,
+  "failed": [
+   "answer"
+  ],
+  "set_aside": 0,
+  "by_check": {
+   "answer": []
+  },
+  "spans": [
+   {
+    "name": "execute_tool ask_filings_desk",
+    "status": "ERROR"
+   }
+  ]
+ },
+ {
+  "run": "lab-20261116T193348-7032df",
+  "fault": "desk_period",
+  "requests": 1,
+  "failed": [
+   "period"
+  ],
+  "set_aside": 3,
+  "by_check": {
+   "period": [
+    "F1",
+    "F2",
+    "F4"
+   ]
+  },
+  "spans": [
+   {
+    "name": "execute_tool ask_filings_desk",
+    "status": "UNSET"
+   }
+  ]
+ }
+]

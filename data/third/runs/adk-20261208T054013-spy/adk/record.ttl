@@ -1,0 +1,1747 @@
+@prefix ns1: <https://w3id.org/prov-voc-collab#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix provvoc: <https://w3id.org/prov-voc#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/approver> a prov:Person ;
+    rdfs:label "approver" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/entity/0x1aed4d2ca5af55ba-result> a prov:Entity ;
+    rdfs:label "data_analyst_agent result" ;
+    prov:value """**Market Analysis Report for: SPY (SPDR S&P 500 ETF Trust)**
+
+**Report Date:** 2026-12-08
+**Information Freshness Target:** Data primarily from the last 7 days (since about 2026-12-01). Older items are flagged where used.
+**Number of Unique Primary Sources Consulted:** 21 distinct URLs, listed in Section 6. Two of them (the CNBC page and the FactSet PDF) were not readable, so only their headline or metadata was used.
+
+**1. Executive Summary**
+* SPY closed at $728.08 on Dec 4, down 1.5% on the day and about 5% over the past month. The S&P 500 closed at 7,297.07 and is up roughly 7% for 2026. The index entered a correction in November (more than 10% below its Oct 6 record) and has partly recovered. The AI-stock selloff drove the decline.
+* The key near-term catalyst is the Fed's Dec 9 meeting. Markets price about a 93% chance of a quarter-point hike. The November jobs report showed a loss of 6,000 jobs against an expected gain of 84,000. Core PCE inflation was 3.3% in October, and the 10-year Treasury yield is reported at about 5.1%.
+* Sentiment is cautious but dip-buying continues. SPY took in an estimated $8.97B in the week of Nov 23–27, its largest weekly inflow since the week ended Sep 25. Strategists keep 2027 targets of 7,800–8,900.
+* Volatility is elevated. Realized volatility over 21 sessions was about 31%, against 30-day implied volatility of about 17.5%. Two sources suggest options may be underpricing risk.
+* No material SEC filings were found within the 7-day window. The only filing-related items are a distribution announcement and an older Rule 497 prospectus.
+
+**2. Recent SEC Filings & Regulatory Information**
+* **Distribution:** The Trust announced its interim distribution schedule on Dec 2, 2026 (via TipRanks). The ex-date is Dec 17, the record date is Dec 18, and the payment date is Jan 29, 2027.
+* **Older filing (outside the window):** A Rule 497 filing dated Jan 27, 2026 is a Singapore prospectus attaching the U.S. Prospectus dated Jan 26, 2026. It lists an expiry of Jan 27, 2027. It gives no new information on current conditions.
+* No recent N-PORT, N-CSR, 8-K or Form 4 items were found for SPY. As a unit investment trust, SPY is unlikely to have 8-K or Form 4 events. I did not confirm that from the sources.
+* Regulatory context in the sources: possible AI regulation under a Democratic-led Congress from January (Reuters via Business Day). Reports that Nvidia delayed its quarterly filing also weighed on the index.
+
+**3. Recent News, Stock Performance Context & Market Sentiment**
+* **Significant News:**
+  * Dec 4: Tech (XLK) fell 3.8%, AMD fell 8% and Broadcom fell 7.8%. Six of 11 sectors closed lower.
+  * Nvidia fell 8% to about $139 and is down 31% over the month. It is the index's heaviest weight at about $3.4T market cap. It was also described as about 45% below its record high. Reports that OpenAI missed revenue targets raised doubts about AI demand.
+  * The November jobs report showed a 6,000 job loss.
+  * Upcoming: Fed decision and Chair Kevin Warsh's press conference on Dec 9, with the dot plot (about two hikes expected for 2027). US inflation data is due Dec 10. Broadcom's earnings are seen as a test of AI sentiment.
+  * The Fed hiked in September, its first hike in three years, then held at 3.75%–4% in October.
+* **Stock Performance Context:**
+  * SPY was about $728 on Dec 4. The VIX was about 18 per 24/7 Wall St., versus 21.96 on Dec 1 per a Substack note.
+  * Source inconsistencies: Webull reported a Nov 21 S&P close of 6,910.39 (down 3.70%), which is the November low area. Reuters gave differing "below peak" figures (about 5% as of Thursday, about 7% as of Friday).
+  * SPY options volume on Dec 4 was 14.09M contracts (6.62M calls, 7.47M puts), above the 30-day average of 13.05M. One source showed a put-call ratio of 1.20.
+  * The one-year implied volatility high was 30.61% on Nov 20.
+  * Forward P/E is about 17, the lowest since 2023. December has averaged a 1.4% gain since 1950.
+  * Flows: US-listed ETFs had taken in about $2T through Dec 7, 33% above the 2025 record. SPY, QQQ and SGOV were among the top funds by inflows. US equity funds took in about $450B year to date. These flow figures are estimates and may be revised.
+  * AUM (Dec 4, TipRanks): SPY $785.56B, IVV $851.73B, VOO $1.08T. Older sources give different figures, and the POEMS VOO figure of about $1.6T is an outlier.
+* **Market Sentiment:** Cautious and fragile, with a bargain-hunting undertone.
+  * Strategist Sameer Samana called the market "very fragile" and suggested a range of recent highs to lows for three to six months.
+  * Morgan Stanley sees a dip at the start of Warsh's press conference as a possible entry point.
+  * Heavy SPY inflows and low forward valuations support the bullish side. Realized volatility, the AI selloff and hawkish Fed risk support the bearish side.
+
+**4. Recent Analyst Commentary & Outlook**
+* **2027 S&P 500 targets (set Nov 10–25, so slightly outside the 7-day window):**
+  * UBS (Keith Parker): 8,900, unchanged. UBS Global Wealth Management: 8,200.
+  * Goldman Sachs (Ben Snider): 8,700. Bear case about 5,600, bull case about 9,400. Sources disagree on the 2027 earnings growth forecast (18% in one, about 11% in another).
+  * Morgan Stanley (Mike Wilson): 8,700, raised from 8,000. Only the CNBC headline was seen.
+  * Barclays (Venu Krishna): 8,700, down from 8,800.
+  * JPMorgan (Dubravko Lakos-Bujas): 8,200.
+  * Bank of America (Savita Subramanian): 7,800, the lowest of those listed. Bull case 8,500, bear case 6,600.
+  * FinScans cites analysts seeing a 9.6% rally to about 8,000 in 2027. That page is an AI-generated summary.
+* **2026 targets:** The index sits below every year-end 2026 target in a Nov 21 Webull chart of 20 firms. Those targets ranged from 7,100 (BofA, Ned Davis) to 8,100 (Oppenheimer), with an average of about 7,600 (Goldman). The Nov 21 close was 6,910.39, and the Dec 4 close of 7,297.07 is still below all of them.
+* **Earnings:** A search summary gave a Q4 2026 S&P 500 earnings growth estimate of about 29.5% from FactSet. I could not verify this because the PDF was unreadable, so treat it as unconfirmed.
+* No SPY-specific price targets or rating changes were found. SPY tracks the index, so index targets are the relevant proxy.
+
+**5. Key Risks & Opportunities**
+* **Identified Risks:**
+  * A hawkish Fed on Dec 9. A hike is priced in, but a dot plot showing more than two 2027 hikes would be read as hawkish. A weak jobs report adds uncertainty about how far the Fed goes.
+  * Core PCE at 3.3% and a 10-year yield around 5.1%.
+  * AI-sector concentration. Nvidia and other AI stocks are sharply lower, and there are doubts about AI demand (OpenAI revenue miss reports, Nvidia filing delay). A return of AI fears could take the index back toward the November lows near 6,900.
+  * Volatility. Realized volatility of about 31% is well above implied volatility of about 17%, so year-end risk may be underpriced.
+  * Possible AI regulation under a Democratic-led Congress from January.
+  * Labor market weakness (job losses in November).
+  * Data quality caveats: conflicting figures across sources, and some estimates are unverified.
+* **Identified Opportunities:**
+  * Strong flows into SPY and record ETF inflows.
+  * Forward P/E of about 17, the lowest since 2023.
+  * Strategist 2027 targets of 7,800–8,900, implying roughly 7%–22% upside from 7,297. This is my calculation from the cited figures.
+  * Seasonality: December has averaged a 1.4% gain since 1950.
+  * Possible entry point around the Fed press conference (Morgan Stanley view).
+  * The upcoming dividend, with an ex-date of Dec 17.
+
+**6. Key Reference Articles (21 sources)**
+1. **Title:** S&P 500 Today: What Investors Need to Know Before the Stock Market Opens | **URL:** https://247wallst.com/investing/2026/12/07/sp-500-today-what-investors-need-to-know-before-the-stock-market-opens-2/ | **Source:** 24/7 Wall St. | **Date:** 2026-12-07 | **Relevance:** SPY price move, Nvidia selloff, VIX and 10-year yield.
+2. **Title:** SPDR S&P 500 ETF Trust Announces Interim Distribution Schedule | **URL:** https://www.tipranks.com/news/company-announcements/spdr-sp-500-etf-trust-announces-interim-distribution-schedule | **Source:** TipRanks | **Date:** 2026-12-02 | **Relevance:** Distribution dates.
+3. **Title:** (Webull news article on year-end 2026 S&P 500 targets; title not retrieved) | **URL:** https://www.webull.com/news/15963703288644608 | **Source:** Webull | **Date:** 2026-11-21 | **Relevance:** Index position versus 2026 strategist targets (older than the window).
+4. **Title:** ETF flows: SPY, QQQ lead inflows, IVV outflow (week of 2026-11-30) | **URL:** https://unusualwhales.com/news/etf-flows-spy-qqq-lead-inflows-ivv-outflow-week-2026-11-30 | **Source:** Unusual Whales | **Date:** 2026-11-30 | **Relevance:** SPY's $8.97B weekly inflow.
+5. **Title:** US ETFs pass $2 trillion inflows in 2026 | **URL:** https://wisevoter.com/world/us/2026/12/07/us-etfs-pass-2-trillion-inflows-2026 | **Source:** Wisevoter | **Date:** 2026-12-07 | **Relevance:** Year-to-date industry flows.
+6. **Title:** Stock Market News for Dec 7, 2026 | **URL:** https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-7-132100787.html | **Source:** Yahoo Finance (Zacks) | **Date:** 2026-12-07 | **Relevance:** Dec 4 close, sector moves, jobs data and Fed odds.
+7. **Title:** SEC EDGAR Rule 497 filing (Singapore prospectus) | **URL:** https://www.sec.gov/Archives/edgar/data/884394/000119312526023648/d935960d497.htm | **Source:** SEC EDGAR | **Date:** 2026-01-27 | **Relevance:** The only SEC filing found, and an older one.
+8. **Title:** Fed interest rate outlook set to test US stock markets' rebound | **URL:** https://whbl.com/2026/12/04/fed-interest-rate-outlook-set-to-test-us-stock-markets-rebound/ | **Source:** Reuters via WHBL | **Date:** 2026-12-04 | **Relevance:** Fed path, correction and "very fragile" commentary.
+9. **Title:** Wall St Week Ahead: Fed rate decision puts stock market's shaky recovery to the test | **URL:** https://www.businessday.co.za/world/americas/2026-12-06-wall-st-week-ahead-fed-rate-decision-puts-stock-markets-shaky-recovery-to-the-test/ | **Source:** Reuters via Business Day | **Date:** 2026-12-06 | **Relevance:** Dot plot expectations, AI regulation risk and seasonality.
+10. **Title:** S&P 500 eyes 8,000 target as investors weigh Fed meeting | **URL:** https://finscans.com/news/2026/12/08/sp-500-eyes-8000-target-as-investors-weigh-fed-meeting-and | **Source:** FinScans (AI-generated summary) | **Date:** 2026-12-08 | **Relevance:** Valuation, Nvidia and AI demand doubts. Lower reliability.
+11. **Title:** Wall Street 2027 S&P 500 targets (Goldman, JPMorgan, BofA, UBS) | **URL:** https://ceoeconomy.com/article/wall-street-2027-sp500-targets-goldman-jpmorgan-bofa-ubs | **Source:** CEO Economy | **Date:** 2026-11-29 | **Relevance:** Strategist 2027 targets (slightly older than the window).
+12. **Title:** Morgan Stanley S&P 500 target: 8,700 for 2027 (headline only; page returned HTTP 403) | **URL:** https://www.cnbc.com/2026/11/16/morgan-stanley-sp-500-target-2027.html | **Source:** CNBC | **Date:** 2026-11-16 | **Relevance:** Corroborates the Morgan Stanley target headline.
+13. **Title:** Pre-Market Note: December 1, 2026 | **URL:** https://theadaptivetrader.substack.com/p/pre-market-note-december-1-2026 | **Source:** The Adaptive Trader (Substack) | **Date:** 2026-12-01 | **Relevance:** VIX level and gamma positioning.
+14. **Title:** SPY Options | **URL:** https://www.thetrading.tools/spy-options | **Source:** thetrading.tools | **Date:** about 2026-12-04 | **Relevance:** Implied volatility and options volume.
+15. **Title:** SPY Options Chain | **URL:** https://optioncharts.io/options/SPY | **Source:** OptionCharts | **Date:** about 2026-12-04 | **Relevance:** IV rank, put-call ratio and the Dec 4 close.
+16. **Title:** SPY Volatility | **URL:** https://unusualwhales.com/stock/SPY/volatility | **Source:** Unusual Whales | **Date:** about 2026-12 | **Relevance:** One-year IV high and realized volatility.
+17. **Title:** The Options Market May Be Underestimating Year-End Risk | **URL:** https://talkmarkets.com/article/the-options-market-may-be-underestimating-year-end-risk | **Source:** TalkMarkets | **Date:** not stated | **Relevance:** Implied versus realized volatility gap.
+18. **Title:** FactSet Earnings Insight (Dec 4, 2026; PDF unreadable) | **URL:** https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_120426.pdf | **Source:** FactSet | **Date:** 2026-12-04 | **Relevance:** Earnings growth data, unverified.
+19. **Title:** SPY Similar ETFs | **URL:** https://www.tipranks.com/etf/spy/similar-etfs | **Source:** TipRanks | **Date:** 2026-12-04 (last modified) | **Relevance:** AUM comparison versus VOO and IVV.
+20. **Title:** Guide to US S&P 500 ETFs 2026 | **URL:** https://usstock.today/en/blog/guide-us-sp500-etf-2026 | **Source:** usstock.today | **Date:** 2026-07-03 | **Relevance:** Older AUM context.
+21. **Title:** S&P 500 ETFs: Comparing IVV, VOO, SPY, CSPX, SPYL, S27 | **URL:** https://www.poems.com.sg/market-journal/sp-500-etfs-comparing-ivv-voo-spy-cspx-spyl-s27/ | **Source:** POEMS | **Date:** 2026-06-16 | **Relevance:** Older AUM context. The VOO figure looks anomalous.
+
+Author names were not available for any source.""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x1aed4d2ca5af55ba> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/entity/0x21997e9b771a4ca8-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"SPY took in an estimated $8.97B in the week of Nov 23\\u201327, 2026 (about 1.2% of assets). That was the largest inflow among the 76 large ETFs tracked that week and SPY's largest weekly inflow since the week ended Sep 25. The figures are estimates derived from daily changes in shares outstanding and may be revised.\", \"url\": \"https://unusualwhales.com/news/etf-flows-spy-qqq-lead-inflows-ivv-outflow-week-2026-11-30\", \"publisher\": \"Unusual Whales\", \"published\": \"2026-11-30\"}, {\"statement\": \"US-listed ETFs had taken in about $2 trillion in net inflows through Dec 7, 2026, which is 33% above the 2025 record. SPY was named among the year's top funds by inflows, alongside QQQ and SGOV.\", \"url\": \"https://wisevoter.com/world/us/2026/12/07/us-etfs-pass-2-trillion-inflows-2026\", \"publisher\": \"Wisevoter\", \"published\": \"2026-12-07\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x21997e9b771a4ca8> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/entity/0x24866dee8c754fce-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"Pre-market note for Dec 1, 2026: the VIX/VIX3M ratio was back in contango at 0.97, and the VIX was 21.96, still in the \\\"WIDE\\\" band. SPY was in positive gamma on every horizon.\", \"url\": \"https://theadaptivetrader.substack.com/p/pre-market-note-december-1-2026\", \"published\": \"2026-12-01\", \"publisher\": \"The Adaptive Trader (Substack)\"}, {\"statement\": \"SPY 30-day at-the-money implied volatility was 17.5% on Dec 4, which is the 82nd percentile of its history since 2024. The 7-day IV was 19.3% and the 90-day IV was 16.9%.\", \"url\": \"https://www.thetrading.tools/spy-options\", \"publisher\": \"thetrading.tools\"}, {\"statement\": \"SPY options volume on Dec 4 was 14,089,885 contracts (6,615,316 calls and 7,474,569 puts), against a 30-day average of 13,048,234.\", \"url\": \"https://www.thetrading.tools/spy-options\", \"publisher\": \"thetrading.tools\"}, {\"statement\": \"SPY's 30-day implied volatility was about 17.3% to 17.9% across sources, with an IV rank of 35. Another page showed Dec 4 options volume of 4.1M contracts and a put-call ratio of 1.20. The 4.1M figure is probably a partial-day snapshot. SPY closed at $728.08 on Dec 4, down 1.5%.\", \"url\": \"https://optioncharts.io/options/SPY\", \"publisher\": \"OptionCharts\"}, {\"statement\": \"SPY's one-year IV high was 30.61% on 11/20/26. Realized volatility over the last 21 sessions was 31.1%, well above implied volatility.\", \"url\": \"https://unusualwhales.com/stock/SPY/volatility\", \"publisher\": \"Unusual Whales\"}, {\"statement\": \"A TalkMarkets article argues the options market may be underestimating year-end risk. It cites 5-session average implied volatility of about 16.0 against realized volatility of about 31.5.\", \"url\": \"https://talkmarkets.com/article/the-options-market-may-be-underestimating-year-end-risk\", \"publisher\": \"TalkMarkets\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x24866dee8c754fce> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/entity/0x289c4d67fc768a2a-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"The S&P 500 closed Friday, Dec 4, 2026 at 7,297.07, down 108.91 points (1.5%). Tech (XLK) fell 3.8%, AMD fell 8% and Broadcom fell 7.8%. Six of 11 sectors closed lower.\", \"url\": \"https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-7-132100787.html\", \"publisher\": \"Yahoo Finance (Zacks)\", \"published\": \"2026-12-07\"}, {\"statement\": \"The November jobs report showed employers shedding 6,000 jobs, against an expected gain of 84,000.\", \"url\": \"https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-7-132100787.html\", \"publisher\": \"Yahoo Finance (Zacks)\", \"published\": \"2026-12-07\"}, {\"statement\": \"Markets priced in about a 93% chance of a quarter-point Fed rate hike on Dec 9, according to CME FedWatch.\", \"url\": \"https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-7-132100787.html\", \"publisher\": \"Yahoo Finance (Zacks)\", \"published\": \"2026-12-07\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x289c4d67fc768a2a> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/entity/0x49f2865adb4cfe68-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"A Rule 497 filing is a Singapore prospectus for the State Street SPDR S&P 500 ETF Trust (ticker SPY). It is dated January 27, 2026 and attaches the U.S. Prospectus dated January 26, 2026. The page says the Trust was formerly known as SPDR Trust, Series 1 and SPDR S&P 500 ETF Trust. The page also gives an expiry date of January 27, 2027.\", \"url\": \"https://www.sec.gov/Archives/edgar/data/884394/000119312526023648/d935960d497.htm\", \"published\": \"2026-01-27\", \"publisher\": \"SEC EDGAR\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x49f2865adb4cfe68> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/entity/0x560134463595e201-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"SPY fell 1.5% on Friday to about $728 and is down about 5% over the past month. The article says the S&P 500 is up 7% this year, VIX is about 18, and the 10-year Treasury yield is 5.1%.\", \"url\": \"https://247wallst.com/investing/2026/12/07/sp-500-today-what-investors-need-to-know-before-the-stock-market-opens-2/\", \"publisher\": \"24/7 Wall St.\", \"published\": \"2026-12-07\"}, {\"statement\": \"Nvidia fell 8% on Friday to about $139 and is down 31% over the month. The article calls it the S&P 500's heaviest weight, with a market cap of about $3.4 trillion. Nasdaq futures were falling ahead of Monday's open.\", \"url\": \"https://247wallst.com/investing/2026/12/07/sp-500-today-what-investors-need-to-know-before-the-stock-market-opens-2/\", \"publisher\": \"24/7 Wall St.\", \"published\": \"2026-12-07\"}, {\"statement\": \"SPDR S&P 500 ETF Trust announced its interim distribution schedule. The ex-date is Dec 17, 2026, the record date is Dec 18, 2026 and the payment date is Jan 29, 2027.\", \"url\": \"https://www.tipranks.com/news/company-announcements/spdr-sp-500-etf-trust-announces-interim-distribution-schedule\", \"publisher\": \"TipRanks\", \"published\": \"2026-12-02\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x560134463595e201> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/entity/0x64b4bbda2dea5150-result> a prov:Entity ;
+    rdfs:label "execution_analyst_agent result" ;
+    prov:value """# SPY Execution Plan: Staged Core Accumulation, Barbell Allocation and Protective Hedge
+
+**Prepared:** 2026-12-08 (Tue) | **Instrument:** SPY | **Risk:** Moderate | **Horizon:** Medium-term (months) | **Execution preferences:** none stated (defaults below)
+
+> ## ⚠️ Important Disclaimer: For Educational and Informational Purposes Only
+> The information and trading strategy outlines provided by this tool, including any analysis, commentary, or potential scenarios, are generated by an AI model and are for educational and informational purposes only. They do not constitute, and should not be interpreted as, financial advice, investment recommendations, endorsements, or offers to buy or sell any securities or other financial instruments.
+>
+> Google and its affiliates make no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability, or availability with respect to the information provided. Any reliance you place on such information is therefore strictly at your own risk.
+>
+> This is not an offer to buy or sell any security. Investment decisions should not be made based solely on the information provided here. Financial markets are subject to risks, and past performance is not indicative of future results. You should conduct your own thorough research and consult with a qualified independent financial advisor before making any investment decisions.
+>
+> By using this tool and reviewing these strategies, you acknowledge that you understand this disclaimer and agree that Google and its affiliates are not liable for any losses or damages arising from your use of or reliance on this information.
+
+**Additional notes on this document:**
+- All option prices are model-based estimates, not live quotes. Re-price against live quotes before trading.
+- Several inputs are flagged as conflicting or unverified (see §I.3). Refresh them before acting.
+- Tax comments are general, not tax advice.
+
+---
+
+## 0. Plan at a Glance
+
+| Component | Role | Size (% of allocation) | Default status |
+|---|---|---|---|
+| **SPY core** (Strategy 1) | Staged accumulation, 4 tranches × 15% | **60%** | ON |
+| **T-bill sleeve** (Strategy 5) | Ballast, funding source, dry powder | **35%** | ON |
+| **Flex slice** | Either satellite trades (S2/S4) or the dip-reserve tilt, never both at once | **5%** | OFF (sits in T-bills) |
+| **Hedge** (Strategy 6 put-spread primary; Strategy 3 collar alternate) | Tail protection on about 50% of deployed core | Premium ≤ 1% of allocation per cycle (expected about 0.45–0.5%) | Layered in after T1/T2 |
+
+**Strategic target after the build:** 65% SPY (60 core + 5 flex) / 35% T-bills. Until tranches are deployed, 100% of capital sits in T-bills.
+
+**Key levels** (reference SPY = $728.08, the Dec 4 close; refresh before use):
+
+| Level | Price | vs. $728.08 | Use |
+|---|---|---|---|
+| Relief/breakout zone | $735–740 | +0.9% to +1.6% | Breakout entry trigger (S2, T3 alt.) |
+| Tranche 2 zone | $705–715 | −3.2% to −1.8% | T2 pullback ladder |
+| Tranche 3 zone | $690–700 | −5.2% to −3.9% | T3 ladder (conditional) |
+| November low (6,910 ÷ 10) | ≈ $689–691 | ≈ −5% | Thesis-critical support |
+| Weekly-close review line | **$685** | −5.9% | Cut 1/3–1/2 of core |
+| Barbell dip band (−7% to −10%) | $655–677 | | Dip-reserve tilt (gated) |
+| Hard floor, weekly close | **$655–660** | ≈ −10% | Exit remaining core |
+| Hedge long put (≈5% OTM) | ≈ $690–692 | −5% | Hedge deductible |
+| Hedge short put (≈15% OTM) | ≈ $619–620 | −15% | Hedge cap |
+| Collar call alt. (+8–12%) | $786–815 | | Upside cap (alt. only) |
+
+---
+
+## I. Foundational Execution Philosophy
+
+### I.1 Synthesis
+
+1. **Moderate risk implies price control and defined loss.**
+   - Prefer limit and marketable-limit orders over market orders.
+   - Cap the risk of every tranche, and layer in defined-risk option protection.
+   - Avoid open-ended short-option exposure (no naked legs).
+2. **Medium-term horizon means weekly closes matter more than intraday prints.**
+   - Core invalidation is judged on weekly closes, not resting intraday stops.
+   - The realized-volatility maths below shows tight intraday stops would be whipsawed.
+3. **No stated execution preferences means cost-efficient, patient execution.**
+   - Zero-commission ETF trades, option spreads as single combo orders, and no algos.
+   - Position sizes are assumed small relative to SPY's liquidity.
+4. **The data shows a macro-hostile, volatile tape.**
+   - The Fed is expected to hike into a payroll contraction (−6,000 vs. +84,000 expected).
+   - Core PCE is 3.3% and the 10-year yield is about 5.1%.
+   - Realized volatility is about 31% against implied of about 17.5%.
+   - This argues for staged entry, no chasing, a hedge, and a real T-bill ballast.
+
+### I.2 Explicit default execution assumptions
+
+| Item | Assumption |
+|---|---|
+| Account | U.S. retail taxable account, cash or Reg-T margin, no leverage used |
+| Options approval | Level sufficient for long puts, vertical spreads and covered calls |
+| Commissions | $0 on ETF trades; about $0.50–0.65 per option contract per leg; small pass-through fees (SEC/FINRA on sales, OCC/exchange on options, a few cents per contract) |
+| Order handling | Limit-order-first; no TWAP/VWAP; no extended-hours trading |
+| Capital | Unstated. Everything is a % of the allocation; contract counts use a formula (§VII) |
+| Settlement | T+1 for ETFs and option premium |
+| DRIP | Off. Dividends go to the T-bill sleeve and are redeployed by rule |
+| Lot method | Specific-lot identification (highest-cost-first for trims) |
+| Short-term T-bill yield | Unknown. Verify against current bills before judging "cost of waiting" |
+| Rates for option estimates | About 4% risk-free (an assumption; moves put prices) |
+
+### I.3 Data caveats and pre-trade refresh (do not skip)
+
+The report is dated Dec 8 but its last SPY close is Dec 4, so **the Dec 7 close and today's action are missing**. Refresh these before any order:
+
+- SPY last/close, VIX, and the live bid/ask for the chosen option strikes.
+- The exact Broadcom report date, and the dividend amount (about $2 per share, an estimate).
+- **Forward P/E of about 17 looks low** for an index at 7,297, so treat valuation as unverified.
+  - If correct, the earnings yield is about 5.9% against a 10-year at 5.1%, a thin equity premium.
+  - If forward P/E is nearer the low 20s, the earnings yield is below the 10-year.
+  - Either way, valuation does not support aggressive sizing, and the plan does not rely on it.
+- The Fed-hike probability (about 93%) and the −6,000 payroll print are single-source. The plan is built around the event reaction, not the prior.
+
+### I.4 Volatility maths that shapes every level
+
+| | Realized (31%) | Implied (17.5%) |
+|---|---|---|
+| 1-day 1σ | ≈ 1.95% ≈ **$14** | ≈ 1.1% ≈ $8 |
+| 1-week 1σ | ≈ 4.3% ≈ **$31** | ≈ 2.4% ≈ $17.5 |
+
+- Stops tighter than about $14 (one realized daily σ) on SPY are likely to be hit by noise.
+  - S2's 3–4% stop (≈ $22–29) is about 1.5–2 daily σ. This is acceptable on a closing basis.
+  - S4's 1.5–2% stop (≈ $10–14) is about 1 daily σ. This is whipsaw-prone intraday, so use closing-basis triggers.
+- The $705–715 T2 zone is about one realized daily σ from spot. The T2 limit ladder will plausibly fill within days, not weeks.
+- Realized above implied makes **options cheap relative to realized movement.**
+  - This favors buying protection (S6) over selling it.
+  - It disfavors the collar's short call, which is sold at a low implied level while the stock is moving more than that.
+
+---
+
+## II. Entry Execution Strategy
+
+### II.1 Event calendar and timing rules (all times ET)
+
+| Date | Event | Execution rule |
+|---|---|---|
+| **Tue Dec 8** | Pre-event | Refresh data. Park 100% in T-bills. Confirm options approval and buying power. Set price alerts ($735, $740, $715, $705, $700, $690, $685). **No SPY orders.** |
+| **Wed Dec 9** | FOMC (statement 2:00 pm, press conference about 2:30 pm, Chair Warsh) | **No new orders about 1:45–3:00 pm.** Place no resting orders into the event. Observe the close. Do not act on the first minutes of the press conference. |
+| **Thu Dec 10** | CPI 8:30 am; Broadcom earnings (verify; likely after the close) | Wait until at least 10:00 am. **No T1 today.** After-close earnings from an AI bellwether can gap the next open, and AI is the driver of the recent selloff. |
+| **Fri Dec 11** | First entry window | T1 window **10:00 am–3:30 pm**, after the Broadcom gap resolves. |
+| **Mon–Wed Dec 14–16** | Fallback T1 window | T1 should be done by Dec 16 unless Scenario C applies (below). |
+| **Thu Dec 17** | **SPY ex-dividend** (record Dec 18; pay Jan 29) | Price mechanically opens about $2 lower (about 0.27%), which is not a loss. Check that resting GTC orders survived. Many brokers adjust or cancel GTCs on ex-dates. |
+| **Fri Dec 18** | Third Friday: quarterly options expiration ("triple witching") plus index rebalance (verify) | **Avoid discretionary entries.** Widened spreads and closing-auction volume distortions. |
+| Dec 24 (early close, 1 pm) to Jan 1 | Holiday liquidity | Avoid new tranches and hedge opens. Liquidity is thin. |
+| Early–mid Jan | Jobs report, CPI, Q4 earnings start, late-Jan FOMC (confirm dates) | T2/T4 inputs. |
+
+**General intraday rules for SPY:**
+- Avoid the first 15 minutes (9:30–9:45) and the last 5–10 minutes for discretionary orders.
+- Best liquidity is 10:00 am–3:30 pm, away from scheduled releases.
+- SPY options trade until 4:15 pm, but quotes after 4:00 pm (when the underlying has stopped) are less reliable. Do not open hedges then.
+
+### II.2 Tranche 1: decision matrix (Dec 11 onward)
+
+T1 is 15% of allocation (25% of the core). Choose the scenario that best fits the post-FOMC/CPI picture:
+
+| Scenario | Observable condition | T1 action |
+|---|---|---|
+| **A. Relief** | SPY **closes above $735–740**, volume above average, VIX falling | Buy T1 in full via marketable limit. **Do not chase above about $751** (+1.5% above the breakout). If extended, place a retest limit at $736–740. |
+| **B. Controlled dip** | SPY down about 1.5–3% (about $706–717) then **stabilizing** (a daily close above the prior day's low, VIX not making new highs) | Buy T1 in full, and consider pulling T2 forward at the next higher low. |
+| **C. Disorderly dip** | SPY down more than 3% (below about $706) **and VIX above about 25** | **Halve T1 (7.5%)**, or wait for two stabilizing closes. This is the "falling knife" guard. |
+| **D. Chop** | SPY holding about $720–735 with no clear signal | Buy T1 with a limit at or below the prior close by Dec 16. Dec 17 or later is marginally tax-preferable (see §IX). Do not wait past Dec 17 for the sake of a few cents. |
+
+**Go/no-go filter for any T1** (all should be true, otherwise halve or defer):
+1. FOMC and CPI are digested, with no unscheduled shock (a surprise dot plot, a hawkish tone with a violent reversal).
+2. SPY is not mid-liquidation (not down more than 3% on the day, and VIX not above 25).
+3. 10-year yield is not accelerating (the 5.1% level is not being broken decisively higher).
+4. The pre-trade data refresh (§I.3) is done.
+
+### II.3 Order types and placement
+
+| Purpose | Order type | Reasoning |
+|---|---|---|
+| T1 and any "buy now" fill | **Marketable limit** (limit = ask + $0.03–0.05), Day | SPY spreads are about $0.01, so this behaves like a market order but caps adverse prints. Preferred under a moderate attitude. |
+| T2 and T3 pullback ladders | **GTC limit buys**, split into 5-point sub-orders | Price precision; patience is the strategy. Re-verify on Dec 17 (ex-dividend). |
+| Breakout entries | Wait for the **daily close** above $740, then a limit at the retest ($736–740). If no retest within 5 sessions, enter half at a marketable limit and cap the price at about +1.5%. | Avoids buying false intraday breakouts, which realized vol makes frequent. |
+| Closing-basis rules ($685 weekly review) | **Discretionary**, or **MOC** (cutoff typically about 3:50 pm; confirm with broker) | A resting stop-market at $685 would be triggered by noise (about 0.4 weekly σ at realized vol). The rule is based on the weekly close. |
+| Hard-floor protection | Alert at $660 plus manual action; optional **stop-limit** (limit about $1.00 below the stop) if unmonitored | Stop-market can slip in gaps. A stop-limit may not fill. Neither is perfect, so the hedge is the true backstop. |
+
+### II.4 Ladder specifics (core sleeve, % of allocation)
+
+| Tranche | Size | Trigger | Orders |
+|---|---|---|---|
+| **T1** | 15% | Scenario A/B/D (II.2) | Marketable limit(s) Dec 11–16 |
+| **T2** | 15% | (a) pullback to $705–715, **or** (b) post-CPI/January data confirm no inflation re-acceleration (core CPI at or below expectations, 10-year not breaking higher) | GTC limits: 5% @ $715, 5% @ $710, 5% @ $705. If (b) fires first, buy at a marketable limit after 10 am. |
+| **T3** | 15% | Pullback to $690–700 **with the November low (≈$690) holding**, **or** confirmed break above $735–740 (daily close above $740 on above-average volume with falling VIX, or two consecutive closes above $740) | 5% GTC @ $700, 5% @ $695, final 5% **manual only** once SPY prints a daily close back above the low of the test (reversal confirmation). Breakout alt.: retest limit at $736–740. |
+| **T4** | 15% (optional) | After January data and clarity on AI regulation; SPY above its 10-week moving average; VIX below about 22 | Marketable limit, mid-session |
+
+**Time-based fallback:** If T2/T3 haven't triggered by about **Jan 20**, deploy T2 anyway on a calm day (to limit opportunity cost) if SPY is above $700. The strategy's own risks include opportunity cost and behavioral risk (not buying after the dip you waited for).
+
+### II.5 Position sizing and risk allocation
+
+**Method:** fixed allocation tranches with **risk per tranche = tranche % × (entry − $685) ÷ entry**.
+
+| Tranche (illustrative entry) | Risk to $685 (% of allocation) |
+|---|---|
+| T1 @ ~$728 | 15% × 5.9% ≈ **0.88%** |
+| T2 @ ~$710 | 15% × 3.5% ≈ **0.53%** |
+| T3 @ ~$695 | 15% × 1.4% ≈ **0.22%** |
+| T4 @ ~$730 | 15% × 6.2% ≈ **0.94%** |
+
+- Even with all four built, the paper loss at $685 is about **2.6% of allocation**, before any cut or hedge payoff.
+- The unhedged paper loss at $655 (−10% from reference) is about **5% of allocation**.
+- A 50% hedge (S6) offsets about 1.5 points at $655, for a net of about 3.5%, less premium of about 0.5%.
+- Gap risk is not captured in these figures, which is why the hedge exists.
+
+**Portfolio fit:** 35% in T-bills plus a hedge keeps total equity beta contained.
+- Maximum equity weight is 65% (70% only if the dip tilt is used), consistent with a moderate attitude.
+
+### II.6 Initial invalidation strategy
+
+- **Core (S1):** no resting stop. **Review line = weekly close below $685**, which sits about 0.7% below the November low (≈$689–691). Hence the "does the low hold?" condition for T3 and the review line are only about $5 apart.
+  - T3 buys therefore carry a thin buffer, which is why the final 5% is manual.
+- **Optional alert tier:** daily close below $690 on rising volume → freeze further tranches (no T3/T4 until it recovers) without selling.
+- **Volatility check:** compute ATR(14) on the daily chart. If ATR is about $12, then 2×ATR ≈ $24, which is consistent with a $685 line from a $710 average entry (about $25).
+  - If ATR is much larger, widen the buffer *and* shrink tranche sizes instead of keeping the same size with a looser line.
+
+---
+
+## III. Holding and In-Trade Management
+
+### III.1 Monitoring cadence (medium-term, moderate)
+
+| Frequency | Task (about time) |
+|---|---|
+| **Daily** (5–10 min, after the close) | SPY close vs. $685/$690/$735–740; VIX; 10-year yield; open orders still alive; option position P&L |
+| **Weekly** (30 min, Friday close) | **Official trigger check:** weekly close vs. $685 and $655–660; VIX trend; realized vs. implied vol; trim-level distance |
+| **Monthly** (60 min) | Barbell weights; hedge delta/days to expiry; tax-lot report; T-bill maturities |
+| **Quarterly / post-FOMC** | Full S5 review; resize targets; decide hedge roll |
+| **Event-driven** | FOMC, CPI, jobs, mega-cap AI earnings: apply the same "wait, then act" protocol |
+
+**KPIs to track:**
+- Weekly SPY close vs. levels.
+- VIX (watch 22 and 28–30).
+- Realized vs. implied volatility gap (a persistent gap above 10 points means keep hedging).
+- Core PCE/CPI trend; fed funds futures path; 10-year yield (alert at about 5.4%; a decisive break higher pressures equities given the thin equity premium).
+- Put-call ratio (about 1.20 now). Sustained readings above 1.2 with VIX below 20 suggest crowded hedging. This is an informational input, not a trigger.
+- Breadth and AI-leadership behavior.
+- ETF flows (about $8.97B in a week): low-weight, because flow data is noisy.
+
+### III.2 Dynamic risk management
+
+| Situation | Action | Rationale |
+|---|---|---|
+| Price at or above +4% above avg cost | Raise the review line from $685 to **breakeven on the weekly close** | Protects gains without being stopped by noise |
+| After the first trim (+8–10%) | Switch to a trailing rule: **weekly close below the 10-week moving average** (or a 3×ATR chandelier, whichever is higher) | Lets the remainder run in a trend while limiting giveback |
+| VIX above 22 | **Pause new tranches** unless the price trigger is hit; halve their size | Vol regime filter (moderate risk) |
+| VIX above 28–30 | Close the S6 spread (it will have appreciated; this is the strategy's rule) and decide between re-hedging at lower strikes and cutting core | Locks gains when protection is most valuable. See VII.5 on the "unhedged at the worst time" risk. |
+| Weekly close < $685 | Cut core by 1/3 (default) or 1/2 if the breach comes with a macro catalyst (hawkish surprise, yields above about 5.4%, widening credit spreads) | Applies S1's rule with a risk-scaled choice |
+
+### III.3 Handling volatility and drawdowns (unstopped)
+
+- **Do not add** to a drawdown just because it is cheaper. Adding follows the tranche rules in §IV, and the S5 dip reserve is gated (§IV.3).
+- If SPY falls 3–5% below the T1 price but is above $685: hold, check the hedge delta, and confirm VIX is not above 28.
+- **Behavioral guardrail:** the plan's rules are written in advance. Between weekly reviews, only the pre-listed levels may be acted on, so a bad day does not become a bad decision.
+
+---
+
+## IV. Accumulation (Scaling-In) Strategy
+
+### IV.1 Conditions and rationale
+
+Accumulation *is* Strategy 1. The tranches in §II.4 are the plan. Additional adds beyond the four tranches are **not** permitted, except the gated dip reserve below.
+
+Valid reasons to add:
+- A successful test of the $690–700 zone with a reversal, which implies the November low is holding.
+- A confirmed breakout through $735–740 on volume (trend confirmation, a different logic from dip buying).
+- A benign data print sequence: CPI/PCE not re-accelerating and the 10-year yield stabilizing.
+
+### IV.2 Execution tactics
+
+- **Pyramiding pattern:** equal tranches (15% each) are used rather than shrinking sizes. The staged price zones already enforce lower prices for later adds.
+  - Under Scenario C, T1 is halved and the remainder rolls forward, which is a decreasing-size adaptation.
+- **Average cost:** track it by lot. Example: T1 at 728, T2 at 710 and T3 at 695 gives an average of about $711 on 45% of allocation.
+- **Combined invalidation** is always re-expressed as the single $685 weekly-close line and the single $655–660 floor, not per-tranche stops.
+- **Hedge resizing:** after each tranche, recompute the hedge ratio (see §VII.2).
+
+### IV.3 Barbell dip reserve (S5 rule)
+
+- **Trigger:** SPY falls 7–10% from the reference ($655–677).
+- **Action:** move up to **5 points** from T-bills into SPY, using the flex slice. If satellites are on, they must first be closed.
+- **Gate (resolves a conflict):** S1 says re-evaluate (and potentially cut) below a weekly close of $685, while S5 says buy SPY at −7–10%. These overlap in the same price zone. The plan therefore says:
+  - The S5 purchase is allowed **only if** the weekly review at or below $685 concluded "thesis intact, cut not taken". In practice it is rarely used.
+  - If a cut was taken, the tilt is cancelled.
+- **Maximum equity:** 70% (core + flex), equal to the S5 trim threshold.
+
+### IV.4 Rebalancing maths (an important finding)
+
+With a 65/35 target:
+- **Upside:** a +10% SPY rally lifts equities to about 67% of the portfolio, short of the 70% (5-point) trim band. That band only triggers after about **+25%**. So the **+10% rally rule is the operative upside rule**, and the 5-point band is a backstop.
+- **Downside:** a −10% fall takes equity weight to about 62.6%. This is not enough on its own to rebalance, so the **−7–10% rule is the operative downside rule**.
+- **Rebalance after +10%:** selling only about 2–3 points of allocation restores 65/35.
+
+---
+
+## V. Partial Sell Strategy (Profit-Taking)
+
+### V.1 Triggers and sizing
+
+| Trigger | Action |
+|---|---|
+| **+8% above average cost** (e.g., about $769 on a $712 average) | Sell **12–15% of the core position** (half of the 25–30% trim) |
+| **+10% above average cost** (about $783) | Sell another **12–15%** |
+| Further extension (about +15–18%) or weekly close below the 10-week MA | Optional additional 15–25% of remaining shares |
+| Post-FOMC satellite entries (S2): +4% (about $757) / +6% ($755–770) | Sell half at +4%, the remainder at +6% |
+
+Because the trigger is relative to average cost, it is a rule of thumb, not a fixed price. From the reference price, +8–10% is about $786–801, which is also near the lower end of S3's call strikes.
+
+### V.2 Tactics
+
+- **Order:** GTC limit sell orders at the trigger prices, placed after the lot is acquired. Use limit orders, since SPY is liquid and rarely gaps through targets without trading them.
+- **Lot selection:** specific identification, **highest-cost lots first** (§IX).
+- **Proceeds:** go to T-bills. This takes equity weight to roughly 47–50% after a full 27.5% trim, below the S5 60–70% range. That is accepted: **the S1 trim overrides the S5 range** and S5 targets are reset at the next quarterly review.
+
+### V.3 Managing the remainder
+
+- Move the review line to **breakeven** on the weekly close, then apply the trailing rule (III.2).
+- Resize the hedge to the remaining shares (§VII.4).
+- Keep a re-entry rule: if SPY falls back to the trailing line and then recovers, the T-bill proceeds may be redeployed, subject to the 65% ceiling.
+
+---
+
+## VI. Full Exit Strategy
+
+### VI.1 Profitable exit conditions
+
+- **Time:** end of the 6–12 month horizon. Before selling at about 11–12 months, check whether waiting for the 1-year anniversary converts gains to long-term (§IX).
+- **Target achieved:** SPY approaches the low end of strategist targets (S&P 7,800 ≈ SPY $780) with weakening momentum. Do not treat strategist targets as forecasts.
+- **Trend exhaustion:** two consecutive weekly closes below the 10-week MA after a gain of 15% or more.
+- **Macro regime change:** the Fed hikes beyond the expected path (more than about two 2027 hikes), 10-year yields break decisively above about 5.4%, or the labor data deteriorates further while inflation stays high (a stagflation signal).
+
+### VI.2 Loss-limiting exit conditions
+
+| Condition | Action |
+|---|---|
+| Weekly close below **$685** | Cut 1/3 (default) to 1/2 of core, per S1 |
+| Weekly close below **$655–660** (about −10%) | **Exit remaining core**, close satellites, keep or monetize the hedge |
+| VIX above 28–30 | Monetize the S6 spread (rule), then re-decide |
+| Satellite stops (S2/S4) | Closing-basis stops: S2 at a close 3–4% below entry or below $690 (whichever is higher); S4 below about $680 |
+| Time stop (S2) | 4–6 weeks from entry |
+
+### VI.3 Order types for exits
+
+- **Orderly exits:** limit orders priced at the bid (or marketable limits at bid − $0.05).
+- **Urgent exits** (hard floor or a gap day): market or marketable limit. Accept slippage over remaining exposed. For a liquid ETF this is typically a few cents.
+- **Options exits:** combo orders at mid, working down toward the natural price. Closing a deeply in-the-money spread near expiry may be cheaper by exercising/closing as a unit rather than leg by leg. Do not exercise one leg alone.
+
+### VI.4 Slippage and market impact
+
+- SPY normally has a **$0.01 spread** and deep size, so market impact is negligible for positions below roughly $5M.
+- For larger sizes, slice into 5–10 orders of at most about 1% of recent 5-minute volume.
+- Avoid exits at the open, during the 2:00–3:00 pm FOMC window, and in the first minutes after CPI.
+
+---
+
+## VII. Hedge Implementation Playbook
+
+### VII.1 Choice: S6 (put-spread) as the default, S3 (collar) as the alternate
+
+| Factor | **S6 Put-spread** | **S3 Collar** |
+|---|---|---|
+| Upside | Uncapped | Capped at about $786–815, near where strategist targets begin (S&P 7,800–8,900 ≈ SPY $780–890) |
+| Cost | Net debit (estimated about 1.4–1.7% of hedged notional) | About zero (estimated debit $0–3) |
+| Dec 17 ex-dividend assignment risk | None (no short call) | Short call is far OTM, so risk is negligible, but it grows if the call is rolled closer |
+| Vol view | **Buys cheap protection** (implied 17.5% below realized 31%) | Sells upside at a low implied level |
+| Complexity / tax | Moderate | Higher: constructive-sale and straddle questions (§IX) |
+| Tail coverage | Capped below about $619 | Floor at the put strike |
+
+**Choose S6 by default.** Choose S3 if the priority is zero out-of-pocket cost and giving up gains above about $790 is acceptable.
+
+### VII.2 Timing and sizing
+
+- **Do not buy puts before owning shares.** A put without shares is a directional bet. Pre-event hedging on Dec 8–9 is therefore skipped. (S1's timeline says "optionally hedge" on Dec 9–10.) It is **not** recommended here: there is no position to protect, and event-day implied vol is typically elevated, which makes protection pricier.
+- **Open the hedge** once T1 is filled and ideally after T2 (when 30% of allocation is invested), between **Dec 11 and Dec 16**, outside 9:30–10:00 and 3:45–4:15.
+- **Hedge ratio:** about **50% of deployed core notional**, rising toward 50–65% as the core builds.
+- **Contract count:** `contracts = (hedge ratio × SPY $ exposure) ÷ (100 × SPY price)`.
+  - At about $728, one contract covers about $72,800 of notional. At a 50% ratio, one contract hedges about $146,000 of SPY exposure.
+  - **If your SPY exposure is below roughly $75,000–100,000,** use **XSP** (1/10 size, cash-settled, European-style) or skip the hedge and rely on tranche sizing. XSP spreads are thinner and wider.
+
+### VII.3 S6 contract specification (illustrative, re-derive from live prices)
+
+- **Expiry:** Apr 16, 2027 (about 4 months) or Mar 19, 2027 (about 3 months). Apr 16 covers the Feb–Apr review window, and the 30-day roll lands about Mar 17.
+- **Long put:** strike = round(0.95 × spot) → about **$690–692**.
+- **Short put:** strike = round(0.85 × spot) → about **$619–620**.
+- **Indicative pricing** (assumes about 21% IV at the long strike, 25% at the short strike, about 4% rates):
+
+| Item | Estimate |
+|---|---|
+| Long put | about $16–17 |
+| Short put | about $5 |
+| **Net debit** | about **$10–12 per share (≈ 1.4–1.7% of spot)** → $1,000–1,200 per contract |
+| Break-even at expiry | about $680 (≈ −6.5%) |
+| Maximum payoff | about $72 per share (spread width) at or below about $620 |
+| Budget check | 50% hedge on 60% core ≈ 30 points × 1.55% ≈ **0.47% of allocation** (within the ≤ 1% cap; the strategy allows 1–2%) |
+
+If the debit exceeds about **1.8% of spot**, then widen (buy the put 6–7% OTM) or shorten the term.
+
+**Tail note:** below about $620, the hedge no longer helps, so extreme crashes (more than 15%) are partially unprotected. This is acceptable for a moderate attitude, and the $655–660 exit floor keeps the core from sitting there.
+
+### VII.4 Option leg execution
+
+1. Enter as **one multi-leg combo order** (vertical put spread), **never leg-by-leg**, to avoid legging risk.
+2. Start at the **mid-price**, then step by $0.02–0.05 every 30–60 seconds toward the natural price. Set a hard limit at the debit cap.
+3. Execute 10:00 am–3:30 pm. Avoid Dec 18 (expiration/rebalance distortions).
+4. Check that the combo bid/ask is within model value ± about $0.10. Wide quotes mean wait.
+5. **Resizing:** after trims or exits, close the matching number of spreads, reducing the hedge in step with the shares.
+6. **Roll rule (S6):** roll or close at about **30 DTE** (about Mar 17 for the Apr expiry). Roll only if shares remain; do not buy a new hedge on a fully trimmed core.
+7. **Assignment:** both legs are far OTM, so early assignment is unlikely. If the short put is assigned in a crash, close the spread as a unit or exercise the long put, and do not leave one side open.
+8. **Holiday note:** June 18, 2027 may be a market holiday (Juneteenth observed); if rolling to June, check the expiration date (likely Jun 17).
+
+### VII.5 Alternate: S3 collar execution
+
+- **Structure per 100 shares:** buy a put ≈ 7–10% OTM ($655–680, for example about $670) and sell a call ≈ 8–12% OTM ($786–815, for example about $790), same expiry.
+- **Indicative:** put about $12, call about $10, so a net debit of roughly $2 (≈ 0.3%).
+- **Entry:** one combo order at a net debit or credit limit of ≤ $0.50 per share. If it exceeds that, lower the call strike or lower the put strike.
+- **Ex-dividend (Dec 17):** the call is far OTM, so early-assignment risk is negligible. **If the call is ever in the money with extrinsic value below the dividend (≈ $2) the day before ex-date, it is at risk. Check on Dec 16.**
+- **Roll:** at 30–45 DTE or if SPY nears the call strike (an up-and-out roll, which often costs a debit).
+- **Trade-off:** the collar caps the upside. In a rally to $800+, you lose the gain above the call strike and also the S1 trim logic changes.
+
+### VII.6 S6 vol rule: the "unhedged at the worst time" risk
+
+The S6 rule to close if VIX exceeds about 28–30 realizes the hedge's gain but leaves the core unprotected when vol is highest. Preferred handling:
+- Take the profit.
+- Re-hedge with a **lower, narrower spread** only if the premium budget allows.
+- If the core is already being cut by the $685/$655 rules, accept being unhedged on the smaller remainder.
+
+---
+
+## VIII. Liquidity, Slippage and Cost Budget
+
+| Item | Typical figure (assumed, verify) | Notes |
+|---|---|---|
+| SPY bid-ask | $0.01 (about 0.0014%) | Negligible; 5 trades × 15% costs almost nothing |
+| SPY commissions | $0 | Assumption |
+| Sales regulatory fees | Pennies per $10,000 sold | Check broker schedule |
+| SPY options bid-ask (ATM–5% OTM, quarterly) | about $0.03–0.15 | Wider away from the money |
+| 15% OTM put bid-ask | about $0.05–0.20 | Largest friction |
+| Option commissions | $0.50–0.65 per contract per leg + pass-throughs of a few cents | |
+| **Round-trip cost for one put-spread** | about **$3–4 commissions + $10–25 slippage ≈ 2–3% of the debit** | Plan for it |
+| T-bill ETF (SGOV/BIL style) | Expense ratio roughly 0.09–0.14% | Verify; bills bought directly have no expense ratio |
+| Opportunity cost of staging | Difference between T-bill yield and SPY return while waiting | The price for "falling knife" protection |
+
+**Liquidity:** SPY options volume was 14.09M contracts on Dec 4, and the ETF itself trades tens of millions of shares daily, so retail-size orders are non-issues. For orders above about 100 contracts, work them in clips of 10–25 at mid.
+
+**T-bill implementation:**
+- Buy 4-, 8- and 13-week bills (or SGOV/BIL for flexibility).
+- Avoid duration: the 10-year at about 5.1% in a hiking cycle is a rate-risk trade, not ballast.
+- In a **cash** account, sell the ETF the day before a buy to avoid good-faith/free-riding violations (T+1 settlement). In margin accounts this is a non-issue.
+
+---
+
+## IX. Tax Considerations (taxable account; general information only)
+
+1. **Short-term vs. long-term:**
+   - Core lots bought Dec 11–17, 2026 become long-term only after **more than one year** (sales on or after about Dec 12–18, 2027).
+   - Trims at +8–10% will almost certainly be **short-term** (ordinary rates). Use highest-cost lots first and consider the anniversary before a late-horizon exit.
+2. **Satellites (S2/S4):** short-term gains at ordinary rates plus any state tax erode a 4–6% target. This is why they are **OFF by default**, and capped at the 5% flex slice if used.
+3. **Dividends (Dec 17 ex-date):**
+   - A purchase before ex-date earns a ≈ $2 dividend you owe tax on, while the price drops by about the same amount. There is no real gain, and a small tax cost (about 0.06% of position).
+   - Chop-scenario entries on or after Dec 17 are marginally more tax-efficient. This is minor and should not delay a valid signal.
+   - **Qualified-dividend status** requires holding more than 60 days in the 121-day window around ex-date. Early trims or **holding long puts (which can suspend the holding period)** may make the dividend non-qualified. The amount is small.
+4. **Options and straddles:**
+   - A long put against long shares is generally a "straddle" under IRC §1092 (**holding-period suspension and loss deferral**).
+   - A collar adds **constructive-sale (§1259)** questions, mainly if the bands are narrow.
+   - **Wide bands (7–12%) as specified are generally less problematic, but confirm with a CPA.**
+   - Put spreads that expire worthless generate short-term capital losses, which are deferred if offset by unrealized gains in the shares.
+5. **Wash sales:** if SPY shares are sold at a loss and SPY (or substantially identical securities, including calls or short puts) is bought within 30 days before/after, the loss is disallowed. **Swapping to VOO/IVV is common practice but is not guaranteed to be treated as non-identical.** Avoid re-establishing option hedges that would trigger it.
+6. **Alternative:** XSP/SPX options are Section 1256 contracts (60/40 treatment, cash-settled, European, no early assignment). They bring different mixed-straddle rules versus SPY shares, so discuss with a tax adviser.
+7. **T-bills:** interest is exempt from state income tax, which is useful in high-tax states. Bill ETFs pass through only part of this. Check.
+8. **Records:** keep a lot ledger (date, shares, cost, tranche, hedge linkage).
+
+---
+
+## X. Rebalancing and Monitoring Calendar
+
+| When | Action |
+|---|---|
+| Dec 8 | Data refresh, alerts, funding |
+| Dec 9–10 | Observe only |
+| Dec 11–16 | T1; open hedge (50% of deployed core) |
+| Dec 17 | Ex-dividend check: GTC orders, short-call risk if using S3 |
+| Dec 18 | No entries (triple witching) |
+| Dec 24–Jan 1 | Holiday: no new tranches or hedge opens |
+| Jan 8–15 | Jobs/CPI/Q4 earnings start: T2 evaluation |
+| Jan 29 | Dividend paid → T-bill sleeve |
+| Late Jan | FOMC (confirm): post-event protocol |
+| Feb–Apr | Quarterly S5 review; T4 decision; trim triggers armed |
+| ~Mar 17 | S6 30-DTE roll/close decision (Apr 16 expiry) |
+| Quarterly | Reset targets; recompute hedge ratio; harvest losses if appropriate |
+
+---
+
+## XI. Alignment with the Market Data
+
+| Data point | Execution implication |
+|---|---|
+| SPY $728.08, −1.5% on the day, about −5% on the month | Do not chase. Staged zones are based on the Dec 4 level, so refresh before acting. |
+| November low about 6,910 (≈ $690) | The T3 zone and $685 review line are within about $5 of each other, so T3's last slice is manual. |
+| Fed meeting with a hike about 93% priced; dot plot about two 2027 hikes | The surprise lies in the dots and tone, not the hike. No orders around 2:00–3:00 pm. |
+| Jobs −6,000 vs. +84,000; core PCE 3.3% | Stagflation risk: justifies the T-bill sleeve (35%), the hedge, and the VIX/10-year filters. |
+| 10-year about 5.1% | Competes with equities; alert at about 5.4%. Avoid long-duration bonds as ballast. |
+| Realized vol about 31% vs. implied about 17.5%; VIX about 18 | Use **closing-basis** rules; options are relatively cheap vs. realized (buy S6; the collar's short call underprices realized movement). |
+| Put-call ratio about 1.20; options volume 14.09M | Crowded hedging: informational, no trading signal on its own. |
+| ETF inflows about $8.97B/week | Low-weight; do not infer direction. |
+| Forward P/E about 17 (unverified) | Valuation is not relied upon. The 2027 targets of 7,800–8,900 inform trim levels, not sizing. |
+| Dec 17 ex-date; Dec 18 record; Jan 29 pay | Chop-scenario T1 on or after Dec 17; DRIP off; short-call assignment check (collar only). |
+
+---
+
+## XII. Key Trade-offs and Final Checklist
+
+**Trade-offs acknowledged:**
+- **Staging vs. opportunity cost:** a sharp relief rally leaves you partly invested. The Jan 20 fallback and Scenario A address this.
+- **Hedge cost vs. protection:** about 0.5% of allocation per cycle buys a defined tail floor between about $690 and $620, but not below.
+- **Weekly-close rules vs. gap risk:** reduce whipsaw, but gaps can exceed the line. The hedge and the $655–660 floor cover this.
+- **Taxes vs. signals:** the trims are short-term-taxed. This is accepted for risk control, but anniversary dates are noted.
+
+**Before the first order, confirm:**
+- [ ] Fresh SPY/VIX/10-year data, and the exact Broadcom date
+- [ ] FOMC and CPI have been digested (Dec 11 earliest)
+- [ ] The scenario (A–D) is identified and T1 sized accordingly
+- [ ] Funding is staged in T-bills, with DRIP off
+- [ ] Alerts and GTC orders are set and verified
+- [ ] Hedge contract count is computed (or XSP/skip decision made)
+- [ ] The tax lot method is set to specific identification
+
+---
+
+> **Reminder:** This is an AI-generated educational outline, not financial or tax advice. Prices, volatilities and costs here are estimates built from the provided (partly unverified) data. Verify everything with live quotes, and consult a qualified, independent financial and tax professional before making investment decisions.""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x64b4bbda2dea5150> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/entity/0x8898d61f656b517d-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"The S&P 500 closed Friday at 6,910.39, down 265.44 points (3.70%). That is about +0.95% for 2026, measured from the 2025 close of 6,845.50. The article says the index sits below every Wall Street year-end 2026 target.\", \"url\": \"https://www.webull.com/news/15963703288644608\", \"publisher\": \"Webull\", \"published\": \"2026-11-21\"}, {\"statement\": \"The article cites a chart of 20 firms' December 2025 year-end 2026 S&P 500 targets. Bank of America and Ned Davis Research were lowest at 7,100. Societe Generale was at 7,300, and Barclays and BMO were at 7,400. JPMorgan, HSBC and Stifel were at 7,500.\", \"url\": \"https://www.webull.com/news/15963703288644608\", \"publisher\": \"Webull\", \"published\": \"2026-11-21\"}, {\"statement\": \"Goldman Sachs' target was 7,600, which matches the average target in the article. Morgan Stanley and Wells Fargo were at 7,800, Deutsche Bank at 8,000, and Oppenheimer at 8,100 (Street high). All of these sit above the Nov 21 close.\", \"url\": \"https://www.webull.com/news/15963703288644608\", \"publisher\": \"Webull\", \"published\": \"2026-11-21\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x8898d61f656b517d> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/entity/0x9332de328b638d6d-result> a prov:Entity ;
+    rdfs:label "risk_analyst_agent result" ;
+    prov:value """# Risk Analysis Report: SPY Staged Accumulation Plan (Moderate Risk, Medium-Term)
+
+> **Important Disclaimer: For Educational and Informational Purposes Only.**
+> The information and trading strategy outlines provided by this tool, including any analysis, commentary, or potential scenarios, are generated by an AI model and are for educational and informational purposes only. They do not constitute, and should not be interpreted as, financial advice, investment recommendations, endorsements, or offers to buy or sell any securities or other financial instruments.
+> Google and its affiliates make no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability, or availability with respect to the information provided. Any reliance you place on such information is therefore strictly at your own risk.
+> This is not an offer to buy or sell any security. Investment decisions should not be made based solely on the information provided here. Financial markets are subject to risks, and past performance is not indicative of future results. You should conduct your own thorough research and consult with a qualified independent financial advisor before making any investment decisions.
+> By using this tool and reviewing these strategies, you acknowledge that you understand this disclaimer and agree that Google and its affiliates are not liable for any losses or damages arising from your use of or reliance on this information.
+
+**Report date:** 2026-12-08 | **Instrument:** SPY | **Profile:** Moderate risk, medium-term (months)
+**Basis:** The data_analyst summary (last SPY close Dec 4), the six proposed strategies, and the execution plan, which was truncated after section IV.2. I did not independently verify any market data. Loss figures are my own approximations from the plan's stated levels and assumptions, not live-priced results.
+
+---
+
+## 1. Executive Summary of Risks
+
+**Overall qualitative risk rating: MEDIUM, with near-term event risk elevated to MEDIUM-HIGH through about Dec 18.**
+
+The core design fits a moderate, months-long profile. It stages entries over 4-8 weeks, caps equity at about 65%, keeps about 35% in T-bills, hedges about half the deployed core, and sets explicit review and floor levels. The build-out risk is modest: a full build at the $685 review line is about 2.6% of allocation at risk, and the unhedged loss at $655 is about 5%.
+
+The most critical risks, in order of importance:
+
+1. **Regime risk with a hawkish macro backdrop.** A Fed hike is about 93% priced and the dot plot may show about two more 2027 hikes. Core PCE is 3.3%, the 10-year yield is about 5.1%, and November payrolls were -6,000 against +84,000 expected. The backdrop is stagflation-like, so neither "good news" nor "bad news" is clearly bullish.
+2. **Volatility mispricing and gap risk.** Realized volatility is about 31% against a VIX of about 18. Price moves are about 1.7x what implied pricing suggests. Tight rules and weekly-close triggers are exposed to gaps.
+3. **Internal inconsistencies in the plan.** The T3 buy zone ($690-700) sits only about 1-2% above the $685 review line, which would cut core. The hedge long put (about $690-692) begins paying only after a roughly 5% decline. The tranche math also does not reconcile (Section 7).
+4. **AI-sector concentration** inside a diversified-looking ETF, with a possible regulatory catalyst in January.
+5. **Data quality.** Several inputs are single-source or flagged unverified, and the Dec 7 and Dec 8 market action is missing.
+6. **Complexity and discipline load.** Six strategies, multiple date-specific rules and a multi-leg option overlay are a lot for a moderate investor to execute consistently.
+
+---
+
+## 2. Market Risks
+
+### 2.1 Identification and assessment
+
+| Risk | Evidence from inputs | Impact on this plan |
+|---|---|---|
+| **Rate and inflation shock** | Hike about 93% priced, core PCE 3.3%, 10-year yield about 5.1% | A hawkish dot plot or hot CPI (Dec 10) could extend the November correction. The 10-year at 5.1% against a claimed forward earnings yield of about 5.9% gives a thin equity risk premium. |
+| **Growth and labor weakness** | Payrolls -6,000 vs +84,000 expected (single-source) | Tightening into a weakening labor market raises recession and earnings-revision risk. The 2027 bear cases (Goldman 5,600, BofA 6,600) are about 23% and 10% below the current index. |
+| **AI/mega-cap concentration** | Nvidia about -31% in a month, XLK -3.8% on Dec 4, Broadcom earnings pending, possible AI regulation from January | SPY is diversified by count but not by return drivers. A further AI unwind can dominate index returns regardless of the other holdings. |
+| **Volatility regime and gap risk** | Realized about 31%, VIX about 18, put-call ratio about 1.20 | One-day 1-sigma is about $14 (1.9%) and one-week about $31 (4.3%). Implied volatility may be catching up to realized, which can mean sudden VIX spikes and gaps through levels. |
+| **Event clustering** | FOMC Dec 9, CPI Dec 10, Broadcom, ex-dividend Dec 17, triple witching Dec 18, holiday thinness Dec 24-Jan 1 | Many binary events fall in a short window. The execution plan handles this well with its no-order windows. |
+| **Opportunity cost** | 100% in T-bills until tranches deploy | A rally above $740 may leave T2/T3 unfilled, so the plan could stay under-invested. The Jan 20 fallback only triggers if SPY is above $700. |
+| **Dividend mechanics** | Ex-date Dec 17, about $2 (0.27%) | This is a mechanical price drop, not a loss. It can distort GTC limit orders and stop levels. |
+
+### 2.2 Approximate scenario table (allocation-level)
+
+Assumptions: full 60% core build at an average cost of about $712, 35% T-bills, hedge on 50% of core with a $690/$619 put spread, premium about 0.5%, and no gap beyond the stated levels.
+
+| SPY level | Core P&L | Hedge offset | Approx. net |
+|---|---|---|---|
+| $690 | about -1.9% | about 0 | about -2.4% incl. premium |
+| $655 | about -4.8% | about +1.5% | about -3.3% to -3.8% |
+| $620 (hedge max) | about -7.8% | about +3.0% | about -5.3% |
+| $560 (Goldman-style bear), no exits executed | about -12.8% | about +3.0% (capped) | about -10% to -11% |
+
+The T-bill sleeve offsets some of this through carry. The table shows that the hedge is a partial buffer for a moderate drawdown, not tail protection. Below about $620 only the floor exit and sizing protect you.
+
+### 2.3 Alignment with moderate risk and a months-long horizon
+
+- A roughly 4-5% allocation-level loss at $655 is in line with moderate tolerance.
+- A roughly 10% tail loss is borderline. It is acceptable only if this allocation is a limited part of the total net worth, which is not stated in the inputs.
+- For a months-long horizon, short-term noise matters less than forced exits. The plan's weekly-close rules are designed to avoid noise exits, but they create the whipsaw problem in Section 7.
+
+### 2.4 Mitigation
+
+- Keep the 100% T-bill default until events are digested. Do not shortcut the Dec 9 and Dec 10 no-order windows.
+- Treat VIX above about 22 as a pause or halve signal for new tranches, as planned. Add a rule on rising realized volatility, for example a 10-day realized volatility above 30% means T2/T3 sizes are halved.
+- Pre-define the response to a 10-year yield above about 5.4%, since the plan already uses it as a macro catalyst. Make it a scheduled check rather than a judgment call.
+- Consider capping AI-related exposure at the overall portfolio level, outside this allocation, rather than relying on SPY's diversification.
+- Add a rule for the opportunity-cost case. For example, if SPY closes above $750 with VIX below 18 and T2/T3 are unfilled, deploy at most one additional half-tranche. Accept that you will not fill the planned size rather than chase.
+
+---
+
+## 3. Liquidity Risks
+
+**Identification and assessment.** SPY is among the most liquid instruments in the world (14.09M options contracts traded on Dec 4). Liquidity risk for ETF execution is low even for large retail orders. The risks are narrower:
+
+- **Option liquidity is the weak point.** Long-dated SPY puts at 5-15% out of the money have wider spreads than the ETF, and spreads widen during stress. A 3-4 month put spread is cheap to open in calm conditions and expensive to close when VIX is above 28-30, which is the exact trigger in S6.
+- **Thin periods.** Dec 24-Jan 1 and the minutes around FOMC (2:00-3:00 pm Dec 9) have wider spreads and erratic fills. The plan already avoids both.
+- **Triple witching (Dec 18)** adds volume and pinning effects that distort prices near expiry.
+- **Marketable limits at ask + $0.03-0.05** are appropriate for SPY. They can still miss fills in a fast market.
+
+**Mitigation.**
+- Use limit orders on every option leg. Enter spreads as a single multi-leg order at or near the mid, never leg by leg.
+- Open hedges in the mid-session, avoiding the first and last 30 minutes.
+- Do not wait for a VIX spike to decide on hedge exit. The plan already sets a VIX above 28-30 close rule, so pre-stage the closing order logic and accept a reasonable fill rather than waiting for the mid.
+- Avoid expiries close to witching weeks when opening hedges. Choose monthly expiries with high open interest.
+
+---
+
+## 4. Counterparty and Platform Risks
+
+**Identification.** The inputs do not name a broker. The plan assumes a US retail taxable account, cash or Reg-T margin without leverage, and options approval for long puts, spreads and covered calls. The relevant risks are:
+
+- Broker outage or order-routing failure during FOMC or CPI days.
+- GTC order handling around the ex-dividend date (some brokers adjust or cancel GTC limit orders).
+- Data feed errors. The report itself flags conflicting sources and unverified figures.
+- Account-level restrictions. Spreads can be rejected if options approval or margin rules do not match the plan.
+- Brokerage insolvency or fraud. SIPC covers securities up to $500k (including $250k cash), but it does not protect against market losses.
+
+**Mitigation.**
+- Verify options approval for vertical spreads before Dec 9. Test with a small order.
+- Confirm in writing how your broker treats GTC limit orders on the ex-dividend date, and re-enter orders on Dec 17 if needed.
+- Enable two-factor authentication, and use app and web access as redundant channels. Keep the broker's phone line for emergencies.
+- Do not use API keys with withdrawal rights if any automation is added.
+- Keep T-bills in the same account or in a money market fund at a major broker, and check the account's SIPC membership.
+- Cross-check closing prices and the key events (FOMC outcome, CPI) with at least two sources before acting.
+
+---
+
+## 5. Operational and Technological Risks
+
+**Identification.** The plan is rule-dense. It has specific dates, price bands, tranche sizes, VIX thresholds, closing-basis rules and option legs. This creates several operational risks:
+
+- **Rule overload:** missing a date (Dec 17 GTC check, Dec 18 avoidance) or misapplying the weekly-close rule.
+- **Closing-basis execution:** the $685 and $655-660 rules depend on a weekly or daily close, which requires acting at the close (MOC or next-open orders). A trader who is not watching may act a day late.
+- **Stale data:** the data ends on Dec 4, and the Dec 7 and Dec 8 price action is missing. The reference price ($728.08) may be out of date by FOMC day.
+- **Truncated execution plan:** the received text ends after section IV.2. The accumulation tactics remainder, exits, option leg execution, costs, tax treatment and rebalancing details were not received. These are real gaps in a plan that depends on option execution and exit rules.
+- **Fat-finger and sizing errors** on multi-leg options (wrong strikes, wrong ratio versus the shares held).
+
+**Mitigation.**
+- Refresh the data before any order. Re-anchor every level to the actual Dec 8 close and the post-FOMC price, and rescale the zones if SPY moved more than about 1%.
+- Create a one-page checklist with the dates, price bands, and a go/no-go filter (events digested, SPY not mid-liquidation, 10-year yield not accelerating, data refreshed). Complete it before each tranche.
+- Use alerts for $735-740, $715, $705, $700, $685 and $660, plus VIX 22 and 28.
+- Keep a trade log and reconcile it weekly with the plan.
+- Request or recreate the missing execution sections, especially exits, option leg execution and tax handling, before relying on the plan.
+- Check option orders on a preview screen, verifying the net debit, strikes, expiry and contract count (for hedge sizing, 100 shares per contract).
+
+---
+
+## 6. Counter-view on Tax and Cost (partially assessed)
+
+The tax section of the execution plan was cut off, so this is only a high-level view:
+
+- Trimming 25-30% at +8-10% within a 6-12 month horizon will mostly generate short-term gains, taxed as ordinary income. This conflicts with a medium-term horizon only if the taxable account is sensitive to the holding-period rules. Quantify before trimming.
+- Collars and protective puts can trigger straddle rules that suspend the holding period or defer losses. Covered calls on SPY may also create qualified covered call complications. These apply mainly if S3 is chosen as the alternate hedge.
+- SPY options are not Section 1256 contracts, unlike index options, so the 60/40 treatment does not apply.
+- Frequent tranche rebalancing across the ex-dividend date carries a small drag. Specific-lot identification is the right default.
+- Wash-sale rules apply if you realize a loss on the $685 cut and re-buy within 30 days, for example when a later tranche fills.
+- Hedge cost drag is about 0.45-0.5% of allocation per 3-4 month cycle, or roughly 1.5-2% per year if continuously rolled. That is meaningful relative to expected equity risk premium, particularly with a 10-year yield at 5.1%.
+
+Confirm all of this with a qualified tax professional.
+
+---
+
+## 7. Strategy-Specific and Model Risks
+
+### 7.1 Internal consistency issues (highest practical importance)
+
+1. **T3 sits too close to the review line.** T3 buys at $700/$695 with a $685 weekly-close review that cuts 1/3 to 1/2 of core. With weekly 1-sigma of about $31, a normal-distribution approximation gives roughly a 35-40% chance that a given weekly close is below $685 when starting from $695. Even from $728 the chance on a single weekly close is nearly 8%, and cumulatively over several weeks it is much higher. Buying T3 and then cutting soon after is a built-in whipsaw. The plan's own volatility math ("tight intraday stops are whipsaw-prone") applies here too.
+2. **Hedge activates after the review line logic begins.** The long put at about $690-692 pays nothing until SPY has fallen about 5%. The $685 review would cut core at about the same time, so you may be reducing the core while the hedge is just becoming active. After the cut the 50% hedge ratio becomes more than 50% of the remaining core, which means over-hedged and a net short bias in a rebound.
+3. **Hard-floor exit and hedge interaction.** When the $655-660 floor triggers a full exit of the core, the put spread remains. It then becomes a standalone bearish position that can lose value on a rebound. The plan needs an explicit rule to close or monetize the spread with the core exit.
+4. **Tranche math.** Four tranches of 15% equal 60%, but the target is 65% SPY and the maximum is 65% (70% with the dip tilt). T4 is optional, so without it the core is 45%. The 2.6% full-build paper loss figure only works if all four tranches including T4 are filled. State plainly which numbers apply at each stage.
+5. **Hedge horizon mismatch.** Hedges last 3-4 months against a 6-12 month holding horizon. Roll timing, roll cost and the risk of being unhedged at the worst time (after closing at VIX 28-30) are not yet specified.
+6. **Short-horizon satellites.** S2 (4-6 week time stop, 3-4% stop) and S4 (range-bound swing) are shorter than the stated medium-term horizon and add trade count. The flex slice is only 5%, but S4 is described as a 10-20% satellite, so the sizes do not agree.
+
+### 7.2 Inherent strategy risks
+
+- **Averaging down into a possible regime change.** Laddered buys at $715/$710/$705/$700/$695 are fine if the November low holds, but they add exposure as evidence worsens. The no-add-outside-rules instruction helps.
+- **Closing-basis stops are gap-exposed.** The plan notes that gap risk is not captured in the sizing. A weekend gap through $655 could produce a loss well beyond the 5% estimate.
+- **Valuation uncertainty.** The forward P/E of about 17 looks low for the index level and is flagged unverified. If the real figure is above 20, the equity risk premium is thinner than the plan assumes. The FactSet Q4 earnings growth of about 29.5% is also unverified and should not drive sizing.
+- **Single-source macro inputs** (hike probability, payrolls) could be wrong. The plan's go/no-go filter depends on them.
+- **Option pricing is model-based.** The plan states that all option prices are estimates. Put skew often makes real quotes more expensive than a flat-volatility model suggests, and the 0.45-0.5% premium may be understated.
+- **S3 collar risk.** The sold call caps upside at 8-12% above spot and carries early assignment risk near the ex-dividend date, which matters if it is used as the alternate hedge.
+
+### 7.3 Mitigation
+
+- **Reconcile the stop and entry zones.** Either lower the core review line to about $675-680 for T3 lots, shrink T3 to 7.5-10%, or require two consecutive weekly closes below $685. Choose one rule and write it down.
+- **Resize hedges after any core cut.** Specify that hedge notional is reset to 50% of the remaining core, with the cost of adjusting included.
+- **Link exits.** A floor-exit order should include closing the put spread the same day (or deliberately keeping it, with a stated reason).
+- **Reconcile tranche arithmetic.** State the equity weights after T1, T2, T3 and T4, and the full-build loss for each stage.
+- **Align the hedge cycle.** Plan two to three hedge cycles across 6-12 months, budget about 1-1.5% of allocation per year, and set a roll window of about 30-45 days before expiry.
+- **Drop or shrink the satellites.** For a moderate profile, S1 + S5 + S6 is sufficient. S2 and S4 add complexity for limited benefit.
+- **Verify the inputs.** Check the forward P/E and earnings growth against two sources before relying on them.
+- **Review quarterly.** Re-validate the key levels, the hedge cost, and whether the 10-year yield and Fed path still support the plan.
+
+---
+
+## 8. Psychological Risks
+
+**Identification and assessment.**
+
+| Bias | How it shows up in this plan |
+|---|---|
+| **FOMO** | A relief rally above $735-740 after the Fed tempts you to chase beyond the $751 limit, or to skip the staging. |
+| **Anchoring** | Fixation on the Oct 6 record, the $689-691 November low, or "the dip I should have bought." |
+| **Loss aversion** | Reluctance to execute the $685 cut, especially right after a T3 purchase, or moving the line lower informally. |
+| **Regret and rule-bending** | After the Dec 9 reaction, second-guessing the no-order window, or buying early because a move seems obvious. |
+| **Recency bias** | Overweighting the AI selloff (Nvidia -31%) in either direction. |
+| **Overconfidence from complexity** | Having six strategies and a hedge can feel like control, which may encourage adding satellites. |
+| **Hedge anxiety** | Closing the hedge at the VIX spike and then being unprotected, or buying more hedge after the spike when premiums are highest. |
+| **Decision fatigue** | Daily, weekly, monthly and quarterly cadences plus many levels invite lapses. |
+
+**Mitigation.**
+- Write the plan as an if-then rulebook and sign or date it before Dec 9.
+- Journal each action with the reason, the rule it follows, and your emotional state. Review weekly.
+- Set a stand-aside rule: no discretionary trades within 24 hours of a loss over about 1% of allocation.
+- Pre-commit to the "do not chase above about $751" line.
+- Use broker alerts and GTC orders for the ladder to reduce screen-watching.
+- Limit the number of active strategies, and keep the 5% flex slice OFF unless a written trigger is met.
+- Set realistic expectations. The staged approach will usually feel "wrong" in either a sharp rally or a sharp drop.
+
+---
+
+## 9. Overall Alignment with User Profile and Concluding Remarks
+
+**Alignment summary**
+
+| Dimension | Assessment |
+|---|---|
+| **Moderate risk attitude** | **Largely aligned.** About 65% equity, 35% T-bills, staged entries, a partial hedge and a defined floor are consistent with a moderate profile. The plan is closer to moderate-conservative in its asset mix. |
+| **Medium-term (months) horizon** | **Mostly aligned.** The 6-12 month core and staged build fit. S2 (4-6 weeks) and S4 (swing) are shorter than the horizon and are better dropped. The 3-4 month hedge cycle needs a roll plan. |
+| **Execution preferences** | **Aligned.** Limit-order-first, no extended hours, no leverage and avoidance of illiquid windows are all consistent with a cost-conscious, low-latency-insensitive approach. The option legs add cost and operational demand. |
+
+**Significant residual risks even with mitigations**
+- **Gap and tail risk.** A move through $620 (the hedge maximum) or an overnight gap through the $655-660 floor is only partly protected. A bear-case outcome could cost about 10% of allocation.
+- **Whipsaw cost.** The T3 and review-line overlap can create repeated buy-then-cut cycles unless the rules are reconciled.
+- **Hedge drag.** Expect about 1.5-2% per year of premium cost if rolled continuously, which is large relative to equity risk premium at a 5.1% 10-year yield.
+- **Under-investment.** The staging may leave you partly in T-bills during a sustained rally.
+- **Data and plan gaps.** Missing Dec 7-8 data, unverified valuation and earnings inputs, and the truncated execution plan reduce confidence in the specifics.
+- **Concentration.** One instrument with heavy AI exposure carries a correlated risk that the hedge only partly offsets. The total portfolio context is unknown.
+
+**Trade-offs you must accept if you proceed**
+1. You give up some upside (staging, T-bill sleeve, hedge cost, possible collar cap) in exchange for a smaller, more predictable drawdown.
+2. You accept a rules-based exit at $685 or $655-660, which can lock in losses before a rebound.
+3. You accept complexity and the need for disciplined execution across many dates and levels.
+4. You accept that the hedge does not cover extreme tail events, and that closing it at a volatility spike may leave you exposed.
+
+**Recommended next steps before Dec 9**
+1. Refresh prices and verify the unverified inputs. Rescale the levels to the actual latest close.
+2. Reconcile the T3 zone, review line, hedge strike and floor exit (Section 7.1).
+3. Reconcile the tranche and equity-weight arithmetic.
+4. Obtain the missing execution sections: exits, option leg execution, costs, tax and rebalancing.
+5. Simplify to S1 + S5 + S6, and keep S2, S4 and the flex slice off unless you can justify them in writing.
+6. Confirm options approval, GTC handling around Dec 17 and your tax situation with your broker and a tax professional.
+
+With those fixes, the plan's overall risk is reasonably consistent with a moderate, medium-term investor. Without them, the internal conflicts could turn a moderate plan into a whipsaw-prone one.
+
+*Reminder: this report is educational and informational only and is not financial advice. Please read the disclaimer at the top of this report.*""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x9332de328b638d6d> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/entity/0xbd8d1c6e8c1214c0-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"The Fed's final 2026 meeting is Wednesday, Dec 9. Futures nearly fully price a quarter-point hike, with a small chance of a half-point move. The Fed hiked in September, its first hike in three years, then held at 3.75%-4% in October. Core PCE inflation was 3.3% year over year in October.\", \"url\": \"https://whbl.com/2026/12/04/fed-interest-rate-outlook-set-to-test-us-stock-markets-rebound/\", \"publisher\": \"Reuters via WHBL\", \"published\": \"2026-12-04\"}, {\"statement\": \"The S&P 500 entered a correction in November, falling more than 10% below its Oct 6 record. As of Thursday's close it was about 5% below the peak and up 8% for 2026. The AI-stock selloff drove the decline, and Broadcom's earnings are a test of AI sentiment. Hawkish Fed signals could renew volatility, and Sameer Samana called the market 'very fragile'.\", \"url\": \"https://whbl.com/2026/12/04/fed-interest-rate-outlook-set-to-test-us-stock-markets-rebound/\", \"publisher\": \"Reuters via WHBL\", \"published\": \"2026-12-04\"}, {\"statement\": \"Investors will watch Chair Kevin Warsh's press conference and the dot plot. Analysts expect the dot plot to show about two hikes in 2027, and more than two would be seen as hawkish. A weak November jobs report eased fears of hikes but casts doubt on how far the Fed goes next year.\", \"url\": \"https://www.businessday.co.za/world/americas/2026-12-06-wall-st-week-ahead-fed-rate-decision-puts-stock-markets-shaky-recovery-to-the-test/\", \"publisher\": \"Reuters via Business Day\", \"published\": \"2026-12-06\"}, {\"statement\": \"The S&P 500 closed Friday about 7% below its Oct 6 record and up about 7% for the year. It fell after reports that Nvidia was delaying its quarterly filing. Possible AI regulation under a Democratic-led Congress from January is another uncertainty. Samana suggested the index could range between recent highs and lows for three to six months. December has averaged a 1.4% gain since 1950.\", \"url\": \"https://www.businessday.co.za/world/americas/2026-12-06-wall-st-week-ahead-fed-rate-decision-puts-stock-markets-shaky-recovery-to-the-test/\", \"publisher\": \"Reuters via Business Day\", \"published\": \"2026-12-06\"}, {\"statement\": \"Nvidia is about 45% below its record high, and reports say OpenAI missed revenue targets, which has raised doubts about AI demand. If AI fears return, the S&P 500 could fall back to its November lows near 6,900. Analysts see a 9.6% rally to about 8,000 in 2027. US inflation data is due Dec 10.\", \"url\": \"https://finscans.com/news/2026/12/08/sp-500-eyes-8000-target-as-investors-weigh-fed-meeting-and\", \"publisher\": \"FinScans\", \"published\": \"2026-12-08\"}, {\"statement\": \"The S&P 500's forward P/E has fallen to about 17, the lowest since 2023. US equity funds took in about $450 billion year to date in 2026. Morgan Stanley expects a more balanced Fed than markets anticipate, and a dip at the start of Warsh's press conference could be an entry point. This page is an AI-generated summary.\", \"url\": \"https://finscans.com/news/2026/12/08/sp-500-eyes-8000-target-as-investors-weigh-fed-meeting-and\", \"publisher\": \"FinScans\", \"published\": \"2026-12-08\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xbd8d1c6e8c1214c0> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/entity/0xcbaeb9299a954ac3-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"FactSet's Earnings Insight page redirects to the report file EarningsInsight_120426.pdf, whose metadata gives a creation date of December 4, 2026. I couldn't read the report text because the PDF is compressed. I did not verify any Q4 2026 S&P 500 earnings growth figure from the page itself. The search tool's summary gave a Q4 2026 estimate of about 29.5%, but I didn't confirm that figure on a page.\", \"url\": \"https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_120426.pdf\", \"published\": \"2026-12-04\", \"publisher\": \"FactSet\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xcbaeb9299a954ac3> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/entity/0xce82cefdd6c15b85-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"TipRanks' SPY similar-ETFs page lists SPY AUM at $785.56B, VOO at $1.08T and IVV at $851.73B. Prices are as of the Dec 4, 2026 close. The page shows no publication date, only a last-modified date.\", \"url\": \"https://www.tipranks.com/etf/spy/similar-etfs\", \"published\": \"2026-12-04 (last modified)\", \"publisher\": \"TipRanks\"}, {\"statement\": \"A guide to S&P 500 ETFs puts SPY at about $777B AUM, VOO at about $973B and IVV at about $885B, using data from early July 2026.\", \"url\": \"https://usstock.today/en/blog/guide-us-sp500-etf-2026\", \"published\": \"2026-07-03\", \"publisher\": \"usstock.today\"}, {\"statement\": \"POEMS lists SPY at about $768B, IVV at about $831B and VOO at about $1.6T, with data as of 26 May 2026. The VOO figure is far above the other sources' figures. It may include all Vanguard share classes, but the page doesn't say so.\", \"url\": \"https://www.poems.com.sg/market-journal/sp-500-etfs-comparing-ivv-voo-spy-cspx-spyl-s27/\", \"published\": \"2026-06-16\", \"publisher\": \"POEMS\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xce82cefdd6c15b85> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/entity/0xd475b973089e3922-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"Goldman Sachs chief US equity strategist Ben Snider set a year-end 2027 S&P 500 target of 8,700 in a note published Nov 17, 2026. His bear case is about 5,600 and his bull case about 9,400. The article gives Goldman's earnings growth forecast as 18% in 2027, down from 30% in 2026. Another search summary said about 11%, so the two sources disagree.\", \"url\": \"https://ceoeconomy.com/article/wall-street-2027-sp500-targets-goldman-jpmorgan-bofa-ubs\", \"publisher\": \"CEO Economy\", \"published\": \"2026-11-29\"}, {\"statement\": \"Morgan Stanley's Mike Wilson set an S&P 500 target of 8,700 on Nov 16, 2026, raised from 8,000.\", \"url\": \"https://ceoeconomy.com/article/wall-street-2027-sp500-targets-goldman-jpmorgan-bofa-ubs\", \"publisher\": \"CEO Economy\", \"published\": \"2026-11-29\"}, {\"statement\": \"Bank of America's Savita Subramanian has the lowest 2027 target at 7,800 (set Nov 25), with a bull case of 8,500 and a bear case of 6,600. JPMorgan's Dubravko Lakos-Bujas is at 8,200 (Nov 24).\", \"url\": \"https://ceoeconomy.com/article/wall-street-2027-sp500-targets-goldman-jpmorgan-bofa-ubs\", \"publisher\": \"CEO Economy\", \"published\": \"2026-11-29\"}, {\"statement\": \"UBS strategist Keith Parker kept his target at 8,900 (Nov 10 note), and UBS Global Wealth Management is at 8,200 (Nov 18). Barclays' Venu Krishna is at 8,700, down from 8,800.\", \"url\": \"https://ceoeconomy.com/article/wall-street-2027-sp500-targets-goldman-jpmorgan-bofa-ubs\", \"publisher\": \"CEO Economy\", \"published\": \"2026-11-29\"}, {\"statement\": \"A CNBC article titled 'Morgan Stanley S&P 500 target: 8,700 for 2027' appears in search results, and the date in its URL is 2026-11-16. I couldn't open it (HTTP 403), so I only saw the headline. Another search result is headlined 'JPMorgan S&P 500 forecast: 8,200 by end of 2027', and its URL date is 2026-11-25.\", \"url\": \"https://www.cnbc.com/2026/11/16/morgan-stanley-sp-500-target-2027.html\", \"publisher\": \"CNBC\", \"published\": \"2026-11-16\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xd475b973089e3922> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/entity/0xdffa8dcfbfb2db15-result> a prov:Entity ;
+    rdfs:label "trading_analyst_agent result" ;
+    prov:value """# Proposed Trading Strategies for SPY (Medium-Term, Moderate Risk)
+
+**Inputs confirmed:**
+- `user_risk_attitude` = moderate
+- `user_investment_period` = medium-term (months)
+- `market_data_analysis_output` = provided (data_analyst report dated 2026-12-08)
+
+The prerequisite check passed, so I formulated the strategies below. The full set is intended for the `proposed_trading_strategies` state key. I can't confirm from this session that the write to state succeeded.
+
+Based on the market analysis and your preferences, I have formulated **6** potential trading strategy outlines for your consideration.
+
+---
+
+## Market Read
+
+| Theme | Evidence in the analysis | Implication |
+|---|---|---|
+| **Fragile, range-prone market** | Correction in November (low area ~6,910), partial recovery to 7,297. Samana expects a range of recent highs to lows for 3-6 months. | Favors staged entries and range-aware tactics over all-in directional bets. |
+| **Event-heavy near term** | Fed on Dec 9 (about 93% priced for a hike, dot plot showing ~2 hikes in 2027), CPI on Dec 10, Broadcom earnings. | Short-term volatility is likely. Entry timing matters more than usual. |
+| **Valuation support** | Forward P/E ~17, lowest since 2023. Strategist 2027 targets are 7,800-8,900 (about 7%-22% upside). | The medium-term skew is constructive if macro risks don't escalate. |
+| **Macro headwinds** | Jobs -6k vs +84k expected, core PCE 3.3%, 10-year yield ~5.1%, Fed still hiking. | Stagflation-like tension. A hawkish surprise is the main downside trigger. |
+| **Volatility mismatch** | 21-day realized ~31% vs 30-day implied ~17.5%, VIX ~18. Options may underprice risk. | Protection is relatively cheap. Selling premium is less attractive. |
+| **Concentration risk** | The AI selloff drove the decline (Nvidia -31% in a month). AI-demand doubts and possible regulation. | SPY's top-heavy tech weighting is the main source of drawdown risk. |
+
+**Approximate SPY-equivalent levels** (SPY ≈ S&P 500 ÷ 10, an approximation, not exact):
+- November low: ~$691
+- Recent close: ~$728
+- Prior record: at least ~$768. This is inferred from the correction being more than 10% from the Oct 6 high, so verify it.
+
+**Data caveats:** The analysis notes conflicting sources and unverified estimates, such as the FactSet Q4 earnings growth of ~29.5%. I did not rely on those figures. The realized vs implied volatility gap is unusually large, so verify live quotes before acting.
+
+---
+
+## Strategy 1: Staged Core Accumulation (Scale-In Plan)
+
+**description_rationale:**
+This is the baseline strategy. Rather than trying to time the Fed, CPI, and AI-earnings cluster, you build a SPY position in 3-4 tranches over several weeks. The case for owning SPY rests on valuation (forward P/E ~17), the strategist targets above current levels, dip-buying flows (~$8.97B inflows in the week of Nov 23-27), and December's historical seasonality (+1.4% average). The case against buying everything now rests on fragile sentiment, a hawkish Fed, and a 5.1% 10-year yield. Scaling in lets you participate if the market rallies and buy cheaper if it retests lows.
+
+**alignment_with_user_profile:**
+- *Moderate risk:* It limits regret and timing risk without abandoning upside.
+- *Medium-term:* Tranches are spread over ~4-8 weeks, with a holding horizon of 6-12 months.
+
+**key_market_indicators_to_watch:**
+- Dot plot (more than two 2027 hikes would be a negative signal) and Warsh's tone
+- Core inflation (Dec 10 release) vs the 3.3% core PCE baseline
+- 10-year yield trend (a sustained move well above 5.1% is a headwind)
+- Forward P/E staying near or below ~17-18
+- AI-bellwether results (Broadcom) and Nvidia's price behavior
+
+**potential_entry_conditions:**
+- *Tranche 1 (~25-33%):* Shortly after the Dec 9 FOMC once the initial reaction settles. Morgan Stanley flags a dip at the start of Warsh's press conference as a possible entry, so a dip-buy there is an option.
+- *Tranche 2:* On a pullback toward ~$705-$715, or after CPI confirms inflation isn't re-accelerating.
+- *Tranche 3:* Near the ~$690-$700 area if the November low is retested and holds, or on a confirmed break above ~$735-$740 with improving breadth.
+- *Optional Tranche 4:* After the January data and AI-regulation clarity.
+
+**potential_exit_conditions_or_targets:**
+- *Profit targets:* Trim 25-30% at ~+8-10% (the low end of strategist targets), and reassess the rest as the index nears the prior record zone.
+- *Risk control:* Re-evaluate the thesis on a weekly close below ~$685, which is a breach of the November low. Consider reducing by a third to a half.
+- *Thesis breakers:* Hawkish Fed repricing combined with a rising 10-year yield and negative earnings revisions.
+
+**primary_risks_specific_to_this_strategy:**
+- Buying into a downtrend ("catching a falling knife") if the November low fails.
+- Opportunity cost if the market rips higher after the Fed and you've only deployed one tranche.
+- Behavioral risk of abandoning the plan mid-volatility.
+
+---
+
+## Strategy 2: Post-FOMC Event-Driven Entry
+
+**description_rationale:**
+This is a tactical overlay on Strategy 1. The next three sessions carry an unusual density of catalysts: FOMC and the dot plot (Dec 9), CPI (Dec 10), and Broadcom earnings. A hike is ~93% priced, so the market's reaction depends on guidance (the dot plot, the 2027 path, Warsh's tone) rather than the decision itself. The strategy waits for the reaction and enters in the direction the market confirms. A "sell the news" dip is a buy candidate, and so is a relief rally that holds above resistance.
+
+**alignment_with_user_profile:**
+- *Moderate risk:* It avoids committing capital before the event, with defined invalidation levels.
+- *Medium-term:* The event is the entry trigger, but the position is held for months toward the strategist-target thesis.
+
+**key_market_indicators_to_watch:**
+- Number of 2027 hikes in the dot plot (≈2 is expected; more than 2 is hawkish)
+- The VIX reaction (a spike above ~22-25 followed by reversal is often a useful entry signal)
+- Put-call ratio (~1.20 on Dec 4, and elevated readings can signal hedging that fades after the event)
+- Breadth and tech/AI leadership (XLK) after the event
+- Broadcom's guidance as an AI-sentiment read
+
+**potential_entry_conditions:**
+- *Dip scenario:* Enter in stages if SPY drops ~1.5-3% on the Fed or CPI and then stabilizes (a higher intraday low, or a close back above the prior day's midpoint).
+- *Relief scenario:* Enter if SPY closes above ~$735-$740 on rising volume after the Fed, with a falling VIX.
+- *Avoid:* Entering in the first minutes of the press conference without confirmation.
+
+**potential_exit_conditions_or_targets:**
+- *Tactical target:* +4-6% (roughly $755-$770 area, near the prior highs) for the trading portion, with the rest rolled into the core position.
+- *Stop:* A close ~3-4% below entry, or a close below ~$690.
+- *Time stop:* If the position hasn't worked within ~4-6 weeks, reassess.
+
+**primary_risks_specific_to_this_strategy:**
+- Whipsaw: initial moves reverse repeatedly around Fed events.
+- Compounding macro surprises (CPI hot after a hawkish dot plot).
+- Gap risk: signals arrive after the move, so entry prices may be worse.
+
+---
+
+## Strategy 3: Core Holding with a Protective Collar
+
+**description_rationale:**
+This strategy holds SPY and hedges the downside with options. The analysis shows 30-day implied volatility (~17.5%) well below 21-day realized volatility (~31%), and notes that options may be underpricing year-end risk. That makes protective puts relatively inexpensive. Financing part of the cost by selling an out-of-the-money call (a collar) caps upside but reduces net cost. Given strategist targets 7%-22% higher, the call strike should sit far enough out not to give up the likely upside.
+
+**alignment_with_user_profile:**
+- *Moderate risk:* It defines a maximum loss, which suits investors who want exposure but can't tolerate another 10%+ drawdown.
+- *Medium-term:* Options with 3-6 months to expiry match the horizon. Longer-dated options reduce roll frequency.
+
+**key_market_indicators_to_watch:**
+- Implied vs realized volatility. If implied rises sharply, protection gets expensive, so buy before that happens.
+- VIX term structure
+- Skew (put premiums vs call premiums)
+- Fed path and 10-year yield
+- Concentration signals (AI mega-caps' contribution to SPY moves)
+
+**potential_entry_conditions:**
+- Establish the hedge when you already own SPY (or are building it) and implied volatility is still low relative to realized, ideally before or just after the Dec 9-10 events.
+- *Illustrative structure (not a recommendation):* Buy a put roughly 7-10% below spot (~$655-$680) and sell a call roughly 8-12% above spot (~$785-$815), with 3-6 months to expiry. Adjust strikes so the net cost is near zero or a small debit.
+- Check bid-ask spreads and liquidity (SPY options are very liquid, with 14M+ contracts traded on Dec 4).
+
+**potential_exit_conditions_or_targets:**
+- *Roll or close:* Roll the collar when ~30-45 days remain, or if SPY approaches the call strike.
+- *Remove the hedge:* If macro risks fade (Fed pivots, the 10-year yield falls, AI sentiment stabilizes) and implied volatility has risen, you may sell the put to recoup value.
+- *Loss floor:* The put sets the floor, with maximum loss approximately entry price minus put strike plus net premium.
+
+**primary_risks_specific_to_this_strategy:**
+- Capped upside if the rally to strategist targets (~$780-$890) arrives sooner.
+- Option decay erodes the put's value if the market grinds sideways.
+- Early-assignment and dividend considerations on the short call. The Dec 17 ex-dividend date matters for in-the-money calls.
+- Execution complexity (multi-leg orders, margin rules, tax treatment).
+
+---
+
+## Strategy 4: Range-Bound Swing Trading (Support/Resistance Play)
+
+**description_rationale:**
+Samana's view that the market may trade between recent highs and lows for 3-6 months suggests a range of roughly ~$690 to the high-$700s or prior-record area. If the range persists, repeatedly buying near support and trimming near resistance can outperform buy-and-hold. This is the most active strategy here, so size it as a satellite position, not the core.
+
+**alignment_with_user_profile:**
+- *Moderate risk:* Position sizes are small (e.g., 10-20% of the allocation) with predefined stops.
+- *Medium-term:* It works over a 3-6 month range-bound window. It's a poor fit if a decisive trend develops.
+
+**key_market_indicators_to_watch:**
+- Support zone ~$690-$705 and resistance zone ~$745-$770 (verify against live charts)
+- RSI or other oscillators at extremes (e.g., RSI below 35 near support)
+- Volume on breakouts and breakdowns
+- VIX spikes above ~25 near support (often a contrarian signal)
+- Fund flows (continued ETF inflows indicate dip-buying)
+
+**potential_entry_conditions:**
+- *Buy:* A test of the support zone that holds on a daily close, with a spike in volume or VIX followed by a reversal candle.
+- *Trim or short-term sell:* Approaches to resistance with weakening momentum or negative divergence.
+- *Do not trade the range:* After a confirmed break (e.g., two consecutive closes beyond the range on strong volume).
+
+**potential_exit_conditions_or_targets:**
+- *Targets:* The opposite end of the range, or the midpoint (~$725-$735) for partial profits.
+- *Stops:* A close ~1.5-2% beyond the range boundary (e.g., below ~$680 for long entries).
+- *Range failure:* On an upside breakout, convert part of the position into the core holding. On a downside breakdown, exit and reassess.
+
+**primary_risks_specific_to_this_strategy:**
+- Range breakdown or breakout invalidates the premise, which is likely if the Fed or inflation surprises.
+- Realized volatility of ~31% means stops can be hit by noise.
+- Transaction costs and taxes from frequent trading (short-term gains).
+- The range itself is an opinion from one strategist, not an established fact.
+
+---
+
+## Strategy 5: Barbell: SPY Plus Short-Duration Treasuries/Cash
+
+**description_rationale:**
+With the 10-year Treasury at ~5.1%, fixed income now competes with equities for returns. The barbell splits capital between SPY (growth, targets above current levels) and short-duration Treasuries or T-bill equivalents (yield, low volatility, dry powder). A moderate allocation of, say, 60-70% equities and 30-40% short-duration bonds participates in the potential upside while cushioning drawdowns and funding opportunistic buys on dips. Short duration reduces exposure to further yield rises, which matter given the hawkish Fed.
+
+**alignment_with_user_profile:**
+- *Moderate risk:* It directly mirrors a balanced allocation.
+- *Medium-term:* Short-dated Treasuries (3-12 months) can be matched to the investment window.
+
+**key_market_indicators_to_watch:**
+- Yield curve shape and the 10-year yield (~5.1%)
+- Real yields: the 5.1% nominal yield vs core PCE of 3.3% implies a positive real yield
+- Fed path and dot plot
+- Equity risk premium (forward earnings yield from a ~17 P/E is roughly 5.9%, which is close to the 10-year yield, so there is little equity cushion)
+- Labor data (a further weak jobs print could push yields lower and favor longer duration)
+
+**potential_entry_conditions:**
+- Set the initial split (e.g., 65/35) after the Dec 9-10 events.
+- Rebalance on thresholds: if SPY falls ~7-10%, move part of the bond sleeve into SPY. If SPY rallies ~10%, rebalance back toward target weights.
+- Extend duration modestly if the labor market keeps deteriorating and the Fed signals an end to hikes.
+
+**potential_exit_conditions_or_targets:**
+- *Rebalancing as exit discipline:* Trim equities when they exceed the target weight by ~5 percentage points.
+- *Review point:* Reassess at 3-month intervals or after major Fed meetings.
+- *Shift to more equity:* If the Fed pauses and inflation falls toward 2.5-3%.
+
+**primary_risks_specific_to_this_strategy:**
+- Lower upside capture in a strong rally (the bond sleeve drags).
+- Reinvestment risk when short-term bonds mature in a falling-rate environment.
+- Inflation risk if core PCE stays elevated and erodes fixed-income returns.
+- The equity/bond correlation may be positive in an inflation-driven selloff, reducing diversification.
+
+---
+
+## Strategy 6: Tactical Downside Hedge via Put Spread (Bear-Case Protection)
+
+**description_rationale:**
+This is a smaller, lower-cost hedge for investors who already hold diversified equity exposure and want protection against the bear-case scenarios in the analysis: a hawkish dot plot (more than two 2027 hikes), a deeper AI unwind, weak jobs data, or regulatory shocks. Goldman's bear case is 5,600 and Bank of America's is 6,600, so a decline below the November low is plausible. A put spread (buy a put, sell a lower-strike put) costs less than an outright put. It gives defined protection over a specific range, which fits when options are cheap but you want to limit premium spent.
+
+**alignment_with_user_profile:**
+- *Moderate risk:* Risk is limited to the premium paid. It's an insurance-style tool, not a speculative bet.
+- *Medium-term:* Use 3-4 month expiries to cover the window through the early-2027 risks (January AI-regulation changes, dot-plot follow-through, Q4 earnings).
+
+**key_market_indicators_to_watch:**
+- Dot-plot hikes above 2 and Warsh's guidance
+- Hot CPI (Dec 10) vs core PCE of 3.3%
+- A 10-year yield breaking decisively above ~5.1%
+- AI-sector stress (Nvidia, Broadcom results, OpenAI revenue reports)
+- VIX level (buying when ~18 is cheaper than after a spike)
+
+**potential_entry_conditions:**
+- *Illustrative structure (not a recommendation):* Buy a put ~5% below spot (~$690) and sell a put ~15% below spot (~$620), expiring in 3-4 months. Confirm pricing on live quotes.
+- Enter before the Dec 9-10 events if you want to hold through them, or afterward if you prefer to see the reaction first.
+- Size the premium to a small fraction (e.g., ≤1-2%) of the portfolio.
+
+**potential_exit_conditions_or_targets:**
+- *Monetize:* Close the spread if SPY falls into the zone between the strikes and you want to lock in the gain, or if volatility spikes (VIX above ~28-30) boosting the spread's value.
+- *Let it expire:* If the market rises, the loss is capped at the premium.
+- *Roll or close:* At ~30 days to expiry, or once the catalysts have passed.
+
+**primary_risks_specific_to_this_strategy:**
+- Premium loss in a flat or rising market (this is the expected cost of insurance).
+- Protection ends below the short put strike, so a crash beyond ~$620 isn't covered.
+- Time decay, and the hedge can underperform if the decline arrives after expiry.
+- Mis-sizing, since over-hedging reduces returns materially.
+
+---
+
+## Comparison Summary
+
+| # | Strategy | Directional view | Complexity | Active management | Best-fit scenario |
+|---|---|---|---|---|---|
+| 1 | Staged Core Accumulation | Moderately bullish | Low | Low | Choppy market that ends higher |
+| 2 | Post-FOMC Event-Driven Entry | Event-reactive | Medium | Medium-High | Sharp move on Fed/CPI, then stabilization |
+| 3 | Protective Collar | Bullish with protection | High | Medium | Upside likely, but drawdown tolerance is low |
+| 4 | Range-Bound Swing | Neutral | Medium | High | Sideways market for 3-6 months |
+| 5 | Barbell (SPY + Short Treasuries) | Balanced | Low | Low | Uncertain macro, high yields |
+| 6 | Put-Spread Tail Hedge | Defensive | High | Medium | Hawkish or AI-driven selloff |
+
+**Combining strategies:** These are modular. A moderate profile could pair Strategy 1 (core) with Strategy 5 (allocation framework) and add either Strategy 3 or Strategy 6 for hedging. Strategies 2 and 4 are tactical satellites and shouldn't be layered on top of each other without clear position limits.
+
+---
+
+## Suggested Timeline (Illustrative)
+
+| Window | Focus |
+|---|---|
+| Dec 9-10 | FOMC, dot plot, CPI. Mostly observe. Optionally hedge beforehand (Strategies 3 and 6). |
+| Dec 11-18 | Evaluate the reaction. First tranche of Strategy 1 or Strategy 2 entry. Note the Dec 17 ex-dividend date (record date Dec 18, payment Jan 29, 2027). |
+| Late Dec-Jan | Seasonality window, January AI-regulation developments, second tranche. |
+| Feb-Apr | Review the range thesis, Q4 earnings, and the Fed's next steps. Rebalance (Strategy 5). |
+
+---
+
+## Important Disclaimer: For Educational and Informational Purposes Only.
+
+The information and trading strategy outlines provided by this tool, including any analysis, commentary, or potential scenarios, are generated by an AI model and are for educational and informational purposes only. They do not constitute, and should not be interpreted as, financial advice, investment recommendations, endorsements, or offers to buy or sell any securities or other financial instruments.
+
+Google and its affiliates make no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability, or availability with respect to the information provided. Any reliance you place on such information is therefore strictly at your own risk.
+
+This is not an offer to buy or sell any security. Investment decisions should not be made based solely on the information provided here. Financial markets are subject to risks, and past performance is not indicative of future results. You should conduct your own thorough research and consult with a qualified independent financial advisor before making any investment decisions.
+
+By using this tool and reviewing these strategies, you acknowledge that you understand this disclaimer and agree that Google and its affiliates are not liable for any losses or damages arising from your use of or reliance on this information.""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xdffa8dcfbfb2db15> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x0ad4d9cc0ce42b78> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T05:40:47.254081+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T05:40:13.765659+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 3478 ;
+    provvoc:outputTokens 681 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xcb07f81543419591> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x102dfb9f3a72d653> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T05:46:05.064088+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T05:45:19.858251+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 44539 ;
+    provvoc:outputTokens 8168 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x503075ddb4a9337b> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x333af1b759e0a328> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T05:45:19.851095+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T05:44:15.317324+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/trading_analyst_agent> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 4287 ;
+    provvoc:outputTokens 8375 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xd9c445036743e904> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x38fd4d19d15230cb> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T05:52:13.757560+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T05:51:47.189406+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 34427 ;
+    provvoc:outputTokens 3577 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x4c3531ebc778380a> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x4512061dc0a678a4> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T05:54:16.850175+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T05:52:13.765403+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/risk_analyst_agent> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 7405 ;
+    provvoc:outputTokens 13346 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x8479e519fcd5ad18> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x6ea155a305303ec6> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T05:43:59.133647+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T05:42:53.139692+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/data_analyst_agent> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 26476 ;
+    provvoc:outputTokens 12321 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xf22e83d952c5511d> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x7bdb34ec7edd7fbf> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T05:40:50.877848+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T05:40:47.260426+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 4104 ;
+    provvoc:outputTokens 142 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xf7081d9feb21747a> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x853a835986e0ef48> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T05:44:05.244140+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T05:43:59.139848+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 10186 ;
+    provvoc:outputTokens 795 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xf7081d9feb21747a> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x9beeb2ec777ae538> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T05:44:15.311478+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T05:44:05.267033+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 10938 ;
+    provvoc:outputTokens 1323 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x503075ddb4a9337b> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xd5bf4b31a3ba1ba5> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T05:51:47.182184+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T05:46:19.252980+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/execution_analyst_agent> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 5755 ;
+    provvoc:outputTokens 40346 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xb98cf34b8ba66d39> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xdd130fd268e7b76f> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T05:40:55.066356+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T05:40:50.885610+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/data_analyst_agent> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 3576 ;
+    provvoc:outputTokens 516 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xf22e83d952c5511d> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xf1ca84e17674aa23> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T05:54:50.099144+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T05:54:16.857509+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 93070 ;
+    provvoc:outputTokens 5242 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x4c3531ebc778380a> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xff27832aa9fcdfaa> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T05:46:19.247726+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T05:46:05.072400+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 24052 ;
+    provvoc:outputTokens 1969 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x4c3531ebc778380a> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/requester-lab> a prov:Person ;
+    rdfs:label "lab" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/entity/0x1aed4d2ca5af55ba-arguments> a prov:Entity ;
+    rdfs:label "data_analyst_agent arguments" ;
+    prov:value "{\"request\": \"Provide a comprehensive market data analysis for the ticker SPY (SPDR S&P 500 ETF Trust).\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/entity/0x21997e9b771a4ca8-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"SPY ETF fund flows December 2026\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/entity/0x24866dee8c754fce-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"SPY options volume implied volatility VIX December 2026\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/entity/0x289c4d67fc768a2a-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"S&P 500 stock market today December 2026\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/entity/0x49f2865adb4cfe68-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"State Street SPDR S&P 500 ETF Trust SEC filing N-PORT OR N-CSR OR 497\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/entity/0x560134463595e201-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"SPY SPDR S&P 500 ETF Trust news this week\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/entity/0x64b4bbda2dea5150-arguments> a prov:Entity ;
+    rdfs:label "execution_analyst_agent arguments" ;
+    prov:value "{\"request\": \"Define a detailed execution plan for SPY (SPDR S&P 500 ETF Trust) based on the proposed_trading_strategies_output below. User risk attitude: moderate. User investment period: medium-term (months). User execution preferences: none provided, so use default assumptions (state them explicitly). Default assumptions: cover the suggested combination of Strategy 1 (Staged Core Accumulation) as the core, Strategy 5 (Barbell: SPY + short-duration Treasuries/T-bills) as the allocation framework, and a hedge from Strategy 3 (Protective Collar) or Strategy 6 (Put-Spread), with Strategies 2 and 4 treated as optional tactical satellites. Assume a standard U.S. brokerage account with options approval, a taxable account, and no stated capital size (express sizing as percentages of the allocation). Cover order types, timing around the Dec 9 FOMC, Dec 10 CPI and Dec 17 ex-dividend date, tranche sizing, limit/stop levels, option leg execution, liquidity and slippage, commissions/fees/bid-ask costs, tax considerations, rebalancing and monitoring cadence, and alignment with the market data. Provide the extended, detailed version formatted as markdown.\\n\\nmarket_data_analysis_output (summary of the data_analyst report dated 2026-12-08): SPY closed at $728.08 on Dec 4 (down 1.5% on the day, about 5% over the month); S&P 500 at 7,297.07, up about 7% for 2026; November correction (low area about 6,910) and partial recovery driven by an AI-stock selloff. Fed meets Dec 9 (about 93% priced for a quarter-point hike; dot plot expected to show about two 2027 hikes; Chair Warsh press conference); CPI Dec 10; Broadcom earnings. November jobs -6,000 vs +84,000 expected; core PCE 3.3%; 10-year yield about 5.1%. Realized volatility about 31% vs implied about 17.5%; VIX about 18; SPY options volume 14.09M contracts on Dec 4, put-call ratio about 1.20. SPY inflows about $8.97B in one week; forward P/E about 17; 2027 strategist targets 7,800-8,900. SPY ex-dividend Dec 17, record Dec 18, payment Jan 29, 2027. Data caveats: some sources conflict and some figures are unverified.\\n\\nproposed_trading_strategies_output (moderate risk, medium-term):\\nStrategy 1 Staged Core Accumulation: 3-4 tranches over about 4-8 weeks, horizon 6-12 months. Tranche 1 (about 25-33%) after the Dec 9 reaction settles; Tranche 2 on pullback to about $705-$715 or after CPI confirms inflation isn't re-accelerating; Tranche 3 near $690-$700 if the November low holds, or on a confirmed break above $735-$740; optional Tranche 4 after January data and AI-regulation clarity. Exits: trim 25-30% at +8-10%; re-evaluate on a weekly close below about $685 and consider cutting by a third to a half. Risks: falling knife, opportunity cost, behavioral risk.\\nStrategy 2 Post-FOMC Event-Driven Entry: wait for the reaction. Dip entry in stages if SPY falls about 1.5-3% then stabilizes; relief entry on a close above about $735-$740 on rising volume with a falling VIX; avoid the first minutes of the press conference. Target +4-6% (about $755-$770); stop on a close 3-4% below entry or below $690; time stop 4-6 weeks.\\nStrategy 3 Protective Collar: 3-6 month expiries; illustrative buy put about 7-10% below spot (about $655-$680) and sell call about 8-12% above spot (about $785-$815), near-zero net cost; roll at 30-45 days to expiry or if SPY nears the call strike; early assignment risk around the Dec 17 ex-dividend date; multi-leg complexity.\\nStrategy 4 Range-Bound Swing: satellite of about 10-20% of the allocation; support about $690-$705, resistance about $745-$770; stop about 1.5-2% beyond the range (below about $680 for longs).\\nStrategy 5 Barbell: about 60-70% SPY and 30-40% short-duration Treasuries/T-bills (e.g., 65/35) set after Dec 9-10; move bonds into SPY if SPY falls 7-10%; rebalance back if it rallies about 10%; trim equities when 5 points above target weight; review every 3 months or after major Fed meetings.\\nStrategy 6 Tactical Put-Spread Hedge: illustrative buy put about 5% below spot (about $690) and sell put about 15% below (about $620), 3-4 month expiry; premium about 1-2% of the portfolio or less; close if VIX above about 28-30; roll or close at about 30 days to expiry.\\nCombining: Strategy 1 core with Strategy 5 framework plus Strategy 3 or 6 as a hedge; Strategies 2 and 4 are tactical satellites and shouldn't be stacked without position limits.\\nTimeline: Dec 9-10 observe/optionally hedge; Dec 11-18 evaluate reaction and make first entry (ex-dividend Dec 17); late Dec-Jan second tranche; Feb-Apr review and rebalance.\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/entity/0x8898d61f656b517d-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"SPY ETF price target analyst S&P 500 year-end 2026 forecast\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/entity/0x9332de328b638d6d-arguments> a prov:Entity ;
+    rdfs:label "risk_analyst_agent arguments" ;
+    prov:value "{\"request\": \"Provide a comprehensive evaluation of the overall risk of the proposed financial plan for SPY (SPDR S&P 500 ETF Trust). Highlight consistency with the user's stated risk attitude and investment horizon, and point out any potential misalignments or concentrated risks. Provide the extended, detailed version formatted as markdown.\\n\\nUser risk attitude: moderate. User investment period: medium-term (months).\\n\\nmarket_data_analysis_output (summary of the data_analyst report dated 2026-12-08): SPY closed at $728.08 on Dec 4 (down 1.5% on the day, about 5% over the month); S&P 500 at 7,297.07, up about 7% for 2026; November correction (more than 10% below the Oct 6 record, low area about 6,910) and partial recovery, driven by an AI-stock selloff (Nvidia down about 31% in a month; XLK fell 3.8% on Dec 4). Fed meets Dec 9 (about 93% priced for a quarter-point hike; dot plot expected to show about two 2027 hikes; Chair Warsh press conference); CPI Dec 10; Broadcom earnings. November jobs -6,000 vs +84,000 expected; core PCE 3.3%; 10-year yield about 5.1%. Realized volatility about 31% vs implied about 17.5%; VIX about 18; SPY options volume 14.09M contracts on Dec 4, put-call ratio about 1.20. SPY inflows about $8.97B in one week; forward P/E about 17 (flagged as possibly unverified); 2027 strategist targets 7,800-8,900 (Goldman bear case 5,600; BofA bear case 6,600). SPY ex-dividend Dec 17, record Dec 18, payment Jan 29, 2027. Key risks: hawkish Fed/dot plot, high core PCE and 10-year yield, AI-sector concentration and AI-demand doubts, realized vs implied volatility gap, possible AI regulation from January, labor market weakness. Data caveats: some sources conflict and some figures (for example the FactSet Q4 earnings growth estimate of about 29.5%) are unverified; the last SPY close in the report is Dec 4.\\n\\nproposed_trading_strategies_output (moderate risk, medium-term): Six strategies. S1 Staged Core Accumulation (3-4 tranches over about 4-8 weeks, horizon 6-12 months; T1 after Dec 9 reaction, T2 on pullback to about $705-$715 or benign CPI, T3 near $690-$700 if the November low holds or on a break above $735-$740, optional T4 after January data; trim 25-30% at +8-10%; re-evaluate on weekly close below about $685). S2 Post-FOMC Event-Driven Entry (target +4-6%, stop 3-4% below entry or below $690, time stop 4-6 weeks). S3 Protective Collar (buy put 7-10% below spot, sell call 8-12% above spot, 3-6 month expiries; caps upside, early-assignment risk around ex-dividend). S4 Range-Bound Swing (satellite 10-20%, support about $690-$705, resistance about $745-$770). S5 Barbell (about 60-70% SPY and 30-40% short-duration Treasuries/T-bills; rebalance thresholds). S6 Tactical Put-Spread Hedge (buy put about 5% below spot, sell put about 15% below, 3-4 month expiry, premium about 1-2% of portfolio or less; close if VIX above about 28-30). Suggested combination: S1 core + S5 framework + S3 or S6 hedge; S2 and S4 are optional tactical satellites.\\n\\nexecution_plan_output (execution_analyst, prepared 2026-12-08; note: the returned text was truncated after section IV.2, so the sections below are what was received): Defaults assumed: US retail taxable account, cash or Reg-T margin with no leverage, options approval for long puts, vertical spreads and covered calls, $0 ETF commissions and about $0.50-0.65 per option contract per leg, limit-order-first, no extended-hours trading, DRIP off, specific-lot identification, unknown T-bill yield, about 4% risk-free rate for option estimates; all option prices are model estimates, not live quotes. Plan at a glance (% of allocation): SPY core 60% (4 tranches x 15%), T-bill sleeve 35%, flex slice 5% (OFF by default, sits in T-bills; satellite trades or dip-reserve tilt, never both), hedge via S6 put-spread primary (S3 collar alternate) on about 50% of deployed core with premium at most 1% of allocation per cycle (expected about 0.45-0.5%), layered in after T1/T2. Target after build: 65% SPY / 35% T-bills; 100% in T-bills until tranches are deployed; maximum equity weight 65% (70% if dip tilt used). Key levels (reference $728.08): breakout zone $735-740; T2 zone $705-715; T3 zone $690-700; November low about $689-691; weekly-close review line $685 (cut 1/3 to 1/2 of core); barbell dip band $655-677; hard floor on weekly close $655-660 (exit remaining core); hedge long put about $690-692, short put about $619-620. Timing: no SPY orders Dec 8; no new orders about 1:45-3:00 pm on Dec 9 (FOMC 2:00 pm, press conference about 2:30 pm); no T1 on Dec 10 (CPI 8:30 am; Broadcom earnings date to be verified, likely after the close); T1 window Dec 11 10:00 am-3:30 pm with fallback Dec 14-16; Dec 17 ex-dividend (about $2, about 0.27% mechanical drop; check GTC orders survive); avoid discretionary entries Dec 18 (quarterly options expiration/triple witching); avoid new tranches and hedge opens Dec 24-Jan 1 (thin liquidity). T1 decision matrix: A Relief (close above $735-740: buy full via marketable limit, do not chase above about $751), B Controlled dip (down 1.5-3% then stabilizing: buy full), C Disorderly dip (down more than 3% and VIX above about 25: halve T1 to 7.5% or wait for two stabilizing closes), D Chop (buy T1 with limit at or below prior close by Dec 16). Go/no-go filter: events digested, SPY not mid-liquidation, 10-year yield not accelerating, data refreshed. Order types: marketable limits (ask + $0.03-0.05) for buy-now fills; GTC limit ladders for T2 (5% each @ $715, $710, $705) and T3 (5% @ $700, 5% @ $695, final 5% manual only after reversal confirmation); breakout entries on a daily close above $740 then retest limit at $736-740; the $685 review rule is closing-basis/weekly (discretionary or MOC), not a resting stop-market; $660 alert plus optional stop-limit for the hard floor, with the hedge as the true backstop. T4 (optional 15%) after January data, SPY above its 10-week moving average and VIX below about 22. Time-based fallback: deploy T2 around Jan 20 if SPY is above $700. Sizing: risk per tranche = tranche % x (entry - $685) / entry (T1 about 0.88%, T2 about 0.53%, T3 about 0.22%, T4 about 0.94% of allocation); full build paper loss at $685 about 2.6% of allocation; unhedged loss at $655 about 5% of allocation; 50% hedge offsets about 1.5 points for a net of about 3.5% less premium about 0.5%; gap risk not captured. Volatility math: at 31% realized, 1-day 1-sigma is about $14 and 1-week about $31; tight intraday stops are whipsaw-prone. Management: daily, weekly (official trigger check on Friday close), monthly and quarterly cadences; raise review line to breakeven at +4% above average cost; after the first trim use a trailing rule (weekly close below the 10-week moving average or 3x ATR chandelier); pause or halve new tranches if VIX above 22; close S6 spread if VIX above 28-30 and then decide between re-hedging at lower strikes and cutting core (noting the risk of being unhedged at the worst time); weekly close below $685 cuts core by 1/3 (1/2 with a macro catalyst such as hawkish surprise, yields above about 5.4%, or credit spread widening); do not add to drawdowns outside tranche rules. Noted caveats: forward P/E of about 17 looks low for the index level and is treated as unverified (if correct the earnings yield is about 5.9% vs a 5.1% 10-year, a thin equity premium); Fed-hike probability and the -6,000 payroll print are single-source; the Dec 7 close and Dec 8 action are missing from the data. Tax comments (including a marginal preference for entering Dec 17 or later, specific-lot trims, short-term gains) were referenced but the text was cut off before sections on the remainder of accumulation tactics, exits, option leg execution, costs, tax and rebalancing.\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/entity/0xbd8d1c6e8c1214c0-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"S&P 500 risks outlook Federal Reserve December 2026 meeting\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/entity/0xcbaeb9299a954ac3-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"S&P 500 earnings growth Q4 2026 FactSet\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/entity/0xce82cefdd6c15b85-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"SPY vs VOO IVV ETF assets under management 2026\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/entity/0xd475b973089e3922-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"S&P 500 strategist 2027 target Goldman Morgan Stanley\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/entity/0xdffa8dcfbfb2db15-arguments> a prov:Entity ;
+    rdfs:label "trading_analyst_agent arguments" ;
+    prov:value "{\"request\": \"Develop one or more potential trading strategies for SPY (SPDR S&P 500 ETF Trust) based on the market_data_analysis_output below. User risk attitude: moderate. User investment period: medium-term (months). Provide an extended, detailed version of the strategies, formatted as markdown.\\n\\nmarket_data_analysis_output (summary of the data_analyst report dated 2026-12-08):\\n- SPY closed at $728.08 on Dec 4, down 1.5% on the day and about 5% over the past month. The S&P 500 closed at 7,297.07 and is up roughly 7% for 2026. The index entered a correction in November (more than 10% below its Oct 6 record; November low area about 6,910) and has partly recovered. The AI-stock selloff drove the decline (Nvidia down about 31% over the month; XLK fell 3.8% on Dec 4).\\n- Key catalyst: Fed meeting on Dec 9 (Chair Kevin Warsh press conference and dot plot). Markets price about a 93% chance of a quarter-point hike. The dot plot is expected to show about two hikes in 2027. The Fed hiked in September and held at 3.75%-4% in October. US inflation data is due Dec 10. Broadcom earnings are seen as a test of AI sentiment.\\n- Macro: November jobs report showed a loss of 6,000 jobs against an expected gain of 84,000. Core PCE inflation was 3.3% in October. The 10-year Treasury yield is about 5.1%.\\n- Volatility: realized volatility over 21 sessions about 31%, 30-day implied volatility about 17.5%, VIX about 18 (21.96 on Dec 1). The one-year implied volatility high was 30.61% on Nov 20. Options may be underpricing year-end risk. SPY options volume on Dec 4 was 14.09M contracts (6.62M calls, 7.47M puts), put-call ratio about 1.20.\\n- Sentiment and flows: cautious and fragile with dip-buying. SPY took in about $8.97B in the week of Nov 23-27. US-listed ETFs have taken in about $2T year to date. Strategist Sameer Samana called the market very fragile and suggested a range of recent highs to lows for three to six months. Morgan Stanley sees a dip at the start of Warsh's press conference as a possible entry point.\\n- Valuation and targets: forward P/E about 17, the lowest since 2023. December has averaged a 1.4% gain since 1950. 2027 S&P 500 targets: UBS 8,900, Goldman Sachs 8,700 (bear 5,600, bull 9,400), Morgan Stanley 8,700, Barclays 8,700, JPMorgan 8,200, Bank of America 7,800 (bull 8,500, bear 6,600). This implies roughly 7%-22% upside from 7,297. The index is below all year-end 2026 targets (7,100-8,100).\\n- Dividend: SPY ex-dividend date Dec 17, record date Dec 18, payment date Jan 29, 2027.\\n- Key risks: hawkish Fed or dot plot with more than two 2027 hikes; high core PCE and 10-year yield; AI-sector concentration and AI-demand doubts (OpenAI revenue miss reports, Nvidia filing delay); realized versus implied volatility gap; possible AI regulation under a Democratic-led Congress from January; labor market weakness.\\n- Data caveats: sources conflict on some figures, and some estimates are unverified (for example the FactSet Q4 earnings growth estimate of about 29.5%).\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/session/adk-adk-20261208T054013-spy> a provvoc:Session ;
+    rdfs:label "adk-adk-20261208T054013-spy" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x208fcc0f3781cd1c> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T05:43:59.135978+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T05:40:50.879776+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x1aed4d2ca5af55ba> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x21997e9b771a4ca8> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T05:41:40.052918+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T05:40:55.082814+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/entity/0x21997e9b771a4ca8-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xf22e83d952c5511d> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x21d9ee1a4b0cece3> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T05:51:47.184673+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T05:46:19.249690+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x64b4bbda2dea5150> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x24866dee8c754fce> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T05:42:20.389118+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T05:40:55.112383+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/entity/0x24866dee8c754fce-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xf22e83d952c5511d> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x289c4d67fc768a2a> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T05:41:57.992385+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T05:40:55.089190+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/entity/0x289c4d67fc768a2a-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xf22e83d952c5511d> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x4934fd891114f9c0> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T05:54:16.853547+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T05:52:13.759804+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x9332de328b638d6d> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x49f2865adb4cfe68> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T05:42:01.696775+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T05:40:55.094859+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/entity/0x49f2865adb4cfe68-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xf22e83d952c5511d> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x560134463595e201> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T05:41:21.653461+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T05:40:55.069195+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/entity/0x560134463595e201-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xf22e83d952c5511d> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x5cf9b39846b8612f> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T05:46:05.065953+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T05:44:05.247897+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/run> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x8479e519fcd5ad18> a provvoc:AgentInvocation ;
+    rdfs:label "risk_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T05:54:16.852950+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T05:52:13.764480+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/risk_analyst_agent> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x4934fd891114f9c0> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x8898d61f656b517d> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T05:41:27.078705+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T05:40:55.076266+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/entity/0x8898d61f656b517d-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xf22e83d952c5511d> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xb98cf34b8ba66d39> a provvoc:AgentInvocation ;
+    rdfs:label "execution_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T05:51:47.184105+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T05:46:19.252013+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/execution_analyst_agent> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x21d9ee1a4b0cece3> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xbd8d1c6e8c1214c0> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T05:42:29.791220+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T05:40:55.100866+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/entity/0xbd8d1c6e8c1214c0-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xf22e83d952c5511d> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xcb07f81543419591> a provvoc:AgentInvocation,
+        provvoc:Routing ;
+    rdfs:label "financial_coordinator" ;
+    prov:endedAtTime "2026-12-08T05:40:47.256286+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T05:40:13.720859+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/financial_coordinator> ;
+    provvoc:candidate <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/data_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/execution_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/risk_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/trading_analyst_agent> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xddf96ec1ba29c413> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xcbaeb9299a954ac3> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T05:42:53.136202+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T05:40:55.117857+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/entity/0xcbaeb9299a954ac3-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xf22e83d952c5511d> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xce82cefdd6c15b85> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T05:42:46.487306+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T05:40:55.123578+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/entity/0xce82cefdd6c15b85-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xf22e83d952c5511d> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xd475b973089e3922> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T05:42:27.478773+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T05:40:55.106927+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/entity/0xd475b973089e3922-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xf22e83d952c5511d> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xd9c445036743e904> a provvoc:AgentInvocation ;
+    rdfs:label "trading_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T05:45:19.853559+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T05:44:15.315218+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/trading_analyst_agent> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xfd65b50c3f7576a0> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xda658c08549fa50b> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T05:44:05.246675+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T05:40:47.257443+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/run> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xddf96ec1ba29c413> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T05:40:47.256851+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T05:40:13.712496+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/run> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xf48d93412e0e8fad> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T05:54:50.101299+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T05:46:05.066977+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/run> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xfd65b50c3f7576a0> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T05:45:19.854212+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T05:44:15.313403+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xdffa8dcfbfb2db15> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/tool/data_analyst_agent> a provvoc:Tool ;
+    rdfs:label "data_analyst_agent" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/tool/execution_analyst_agent> a provvoc:Tool ;
+    rdfs:label "execution_analyst_agent" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/tool/risk_analyst_agent> a provvoc:Tool ;
+    rdfs:label "risk_analyst_agent" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/tool/trading_analyst_agent> a provvoc:Tool ;
+    rdfs:label "trading_analyst_agent" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/user> a prov:Person ;
+    rdfs:label "user" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x1aed4d2ca5af55ba> a provvoc:ToolCall ;
+    rdfs:label "data_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T05:43:59.137202+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T05:40:50.879200+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/entity/0x1aed4d2ca5af55ba-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/financial_coordinator> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xf7081d9feb21747a> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/tool/data_analyst_agent> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x64b4bbda2dea5150> a provvoc:ToolCall ;
+    rdfs:label "execution_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T05:51:47.185464+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T05:46:19.249108+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/entity/0x64b4bbda2dea5150-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/financial_coordinator> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x4c3531ebc778380a> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/tool/execution_analyst_agent> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x9332de328b638d6d> a provvoc:ToolCall ;
+    rdfs:label "risk_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T05:54:16.854736+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T05:52:13.759180+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/entity/0x9332de328b638d6d-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/financial_coordinator> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x4c3531ebc778380a> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/tool/risk_analyst_agent> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xdffa8dcfbfb2db15> a provvoc:ToolCall ;
+    rdfs:label "trading_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T05:45:19.854951+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T05:44:15.312829+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/entity/0xdffa8dcfbfb2db15-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/financial_coordinator> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x503075ddb4a9337b> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/tool/trading_analyst_agent> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x503075ddb4a9337b> a provvoc:AgentInvocation,
+        provvoc:Routing ;
+    rdfs:label "financial_coordinator" ;
+    prov:endedAtTime "2026-12-08T05:46:05.065479+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T05:44:05.249931+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/financial_coordinator> ;
+    provvoc:candidate <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/data_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/execution_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/risk_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/trading_analyst_agent> ;
+    provvoc:iteration 3 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x5cf9b39846b8612f> ;
+    provvoc:selected <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/trading_analyst_agent> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xf7081d9feb21747a> a provvoc:AgentInvocation,
+        provvoc:Routing ;
+    rdfs:label "financial_coordinator" ;
+    prov:endedAtTime "2026-12-08T05:44:05.246060+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T05:40:47.259143+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/financial_coordinator> ;
+    provvoc:candidate <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/data_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/execution_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/risk_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/trading_analyst_agent> ;
+    provvoc:iteration 2 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xda658c08549fa50b> ;
+    provvoc:selected <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/data_analyst_agent> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/run> a provvoc:Run ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/user> ;
+    provvoc:contentCaptured true ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/session/adk-adk-20261208T054013-spy> ;
+    provvoc:source "google-adk 2.13.0 with litellm none" ;
+    ns1:requestedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/requester-lab> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x4c3531ebc778380a> a provvoc:AgentInvocation,
+        provvoc:Routing ;
+    rdfs:label "financial_coordinator" ;
+    prov:endedAtTime "2026-12-08T05:54:50.100765+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T05:46:05.068769+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/financial_coordinator> ;
+    provvoc:candidate <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/data_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/execution_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/risk_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/trading_analyst_agent> ;
+    provvoc:iteration 4 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xf48d93412e0e8fad> ;
+    provvoc:selected <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/execution_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/risk_analyst_agent> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/execution_analyst_agent> a provvoc:Agent ;
+    rdfs:label "execution_analyst_agent" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/financial_coordinator> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/risk_analyst_agent> a provvoc:Agent ;
+    rdfs:label "risk_analyst_agent" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/financial_coordinator> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/trading_analyst_agent> a provvoc:Agent ;
+    rdfs:label "trading_analyst_agent" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/financial_coordinator> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/tool/google_search> a provvoc:Tool ;
+    rdfs:label "google_search" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0xf22e83d952c5511d> a provvoc:AgentInvocation ;
+    rdfs:label "data_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T05:43:59.135329+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T05:40:50.881693+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/data_analyst_agent> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/step/0x208fcc0f3781cd1c> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/model/gcp.vertex_ai%2Fsonnet> a provvoc:Model ;
+    rdfs:label "sonnet" ;
+    provvoc:provider "gcp.vertex_ai" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/data_analyst_agent> a provvoc:Agent ;
+    rdfs:label "data_analyst_agent" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/financial_coordinator> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/financial_coordinator> a provvoc:Agent ;
+    rdfs:label "financial_coordinator" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T054013-spy/agent/user> .
+

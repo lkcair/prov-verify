@@ -1,0 +1,63 @@
+{
+ "queries": {
+  "a1": "SELECT ?sentence ?agent WHERE {\n ?check a provvoc:Check ;\n  rdfs:label ?label ;\n  provvoc:outcome \"pass\" ;\n  provvoc:checked ?sentence ;\n  prov:used ?evidence .\n FILTER(STRSTARTS(?label,\n  \"statement match\"))\n ?approval collab:approved ?sentence .\n ?evidence prov:wasAttributedTo ?agent }",
+  "a2": "SELECT DISTINCT ?sentence WHERE {\n ?sentence provvoc:dependsOn ?item .\n ?item rdfs:seeAlso ?filing .\n FILTER(CONTAINS(STR(?filing),\n  \"aapl-20260627\")) }",
+  "a3_checks": "SELECT ?label ?outcome ?by WHERE {\n ?check a provvoc:Check ;\n  provvoc:checked <<sentence>> ;\n  rdfs:label ?label ;\n  provvoc:outcome ?outcome ;\n  prov:wasAssociatedWith ?by }",
+  "a3_acc": "SELECT DISTINCT ?agent WHERE {\n <<sentence>> provvoc:accountableAgent ?agent }"
+ },
+ "a1": {
+  "numbers": 88,
+  "runs": 16,
+  "agents": {
+   "research_team": 40,
+   "solvency_analyst": 29,
+   "filings_analyst": 14,
+   "market_analyst": 5
+  }
+ },
+ "a2": {
+  "direct": 44,
+  "inferred": 113,
+  "runs": 9
+ },
+ "a3": {
+  "run": "lab-20261109T191104-6ffa6e",
+  "sentence": "claim-d1-C1",
+  "checks": [
+   [
+    "approval",
+    "approve",
+    "requester-fac0f471-0aae-4cee-b3af-3591ab28f6d7"
+   ],
+   [
+    "model judgment of C1",
+    "pass",
+    "verifier"
+   ],
+   [
+    "value match of 16.4% in C1",
+    "pass",
+    "application"
+   ],
+   [
+    "value match of 27.1% in C1",
+    "pass",
+    "application"
+   ],
+   [
+    "verification of draft 1",
+    "pass",
+    "verifier"
+   ]
+  ],
+  "accountable": [
+   "deployer",
+   "filings_analyst",
+   "filings_desk",
+   "research_director",
+   "lab_report",
+   "user"
+  ],
+  "ticker": "AAPL"
+ }
+}

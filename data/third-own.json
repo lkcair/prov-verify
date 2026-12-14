@@ -1,0 +1,219 @@
+{
+ "tradingagents": {
+  "runs": 16,
+  "claims": 538,
+  "judged": 538,
+  "supported": 444,
+  "partially_supported": 69,
+  "unsupported": 14,
+  "contradicted": 11,
+  "flagged": [
+   {
+    "run": "ta-20261208T024308-nvda",
+    "id": "R31",
+    "sentence": "- Investing: The 35B outflow likely reflects securities purchases and strategic investments.",
+    "verdict": "unsupported",
+    "reason": "Evidence has no investing breakdown; the composition is speculative. The 35B is also a six-month figure."
+   },
+   {
+    "run": "ta-20261208T031705-amzn",
+    "id": "R23",
+    "sentence": "- Cash: Cash fell from $101.8B (2026-03) to $55.8B (2026-09), the lowest level in the table since 2025-06.",
+    "verdict": "contradicted",
+    "reason": "2025-06 cash was 57741, above 55783. This is the lowest since 2023-09 (49605), not since 2025-06."
+   },
+   {
+    "run": "ta-20261208T032118-msft",
+    "id": "R40",
+    "sentence": "Operating margin was about 38% in the mid-2010s, then climbed steadily from 2019.",
+    "verdict": "contradicted",
+    "reason": "Operating margins in 2014\u20132017 were about 25\u201331%, not 38%."
+   },
+   {
+    "run": "ta-20261208T032813-aapl",
+    "id": "R21",
+    "sentence": "- Financing outflows of about $127B (mostly buybacks, dividends and debt activity) slightly exceed free cash flow.",
+    "verdict": "contradicted",
+    "reason": "Financing outflow 127,446 is below FCF 136,056, not above; composition also not in evidence."
+   },
+   {
+    "run": "ta-20261208T033143-btc-usd",
+    "id": "R7",
+    "sentence": "That is about 3.2% of price (my arithmetic).",
+    "verdict": "contradicted",
+    "reason": "After the band-width claim, 8.8k/75,942 = 11.6%, not 3.2%. Only ATR/price (2,442/75,942 = 3.2%) matches, so the referent is unclear."
+   },
+   {
+    "run": "ta-20261208T033602-eth-usd",
+    "id": "R4",
+    "sentence": "- The bands have contracted from a width of about 230 on 10-07 to about 290 now (upper minus lower).",
+    "verdict": "contradicted",
+    "reason": "10-07 width = 2772.07 \u2212 2595.79 \u2248 176, not 230; going from 176 to about 293 is an expansion, not a contraction."
+   },
+   {
+    "run": "ta-20261208T033905-spy",
+    "id": "R12",
+    "sentence": "- SPY is a unit investment trust that tracks the S&P 500.",
+    "verdict": "unsupported",
+    "reason": "Nothing in the evidence describes SPY's structure or its index. This is background knowledge, not something derived from the cited results."
+   },
+   {
+    "run": "ta-20261208T033905-spy",
+    "id": "R13",
+    "sentence": "- The underlying S&P 500 valuation: forward P/E, earnings growth and sector concentration, especially in mega-cap technology.",
+    "verdict": "unsupported",
+    "reason": "The evidence has no S&P 500 forward P/E, earnings growth or sector-concentration data, so this item rests on nothing cited."
+   },
+   {
+    "run": "ta-20261208T033905-spy",
+    "id": "R16",
+    "sentence": "- What SPY is: a vehicle for broad S&P 500 exposure.",
+    "verdict": "unsupported",
+    "reason": "None of the cited tool results describe what SPY holds. It's common knowledge, but the cited evidence doesn't establish it. Grounding: speculative."
+   },
+   {
+    "run": "ta-20261208T034426-msft",
+    "id": "R10",
+    "sentence": "That is unusual, because net income is normally about 80% of operating income.",
+    "verdict": "contradicted",
+    "reason": "Current NI/OI = 36,629/45,915 = 79.8%, i.e. the normal ~80%; not unusual. The prior year (73%) was the outlier."
+   },
+   {
+    "run": "ta-20261208T034426-msft",
+    "id": "R14",
+    "sentence": "Compared with Sep 2025, they are up 13.0%.",
+    "verdict": "contradicted",
+    "reason": "Sep 2025 assets 636,351; increase is 22.5%, not 13.0%."
+   },
+   {
+    "run": "ta-20261208T034844-aapl",
+    "id": "R25",
+    "sentence": "- Total assets hit a record $404.5B.",
+    "verdict": "contradicted",
+    "reason": "Total assets were 406,794 at 2017-12-30, which is higher than 404,548."
+   },
+   {
+    "run": "ta-20261208T034844-aapl",
+    "id": "R46",
+    "sentence": "| Total assets | $404.5B at 2026-09-26, a record | Growing |",
+    "verdict": "contradicted",
+    "reason": "Not a record: total assets were 406,794 at 2017-12-30."
+   },
+   {
+    "run": "ta-20261208T035322-amzn",
+    "id": "R23",
+    "sentence": "Total liabilities isn't tagged, but assets minus equity implies about $630bn, which is roughly $400bn more than a year earlier.",
+    "verdict": "contradicted",
+    "reason": "The implied ~$630bn is right, but a year earlier it was 727,921 \u2212 369,631 = 358,290. The increase is ~$271bn, not ~$400bn. Grounding: computed. Confidence 0.95."
+   },
+   {
+    "run": "ta-20261208T035835-spy",
+    "id": "R13",
+    "sentence": "- SPY is a unit investment trust that tracks the S&P 500.",
+    "verdict": "unsupported",
+    "reason": "Every tool withheld its data, so nothing in the evidence describes SPY's structure or index. Needs research: SPY prospectus on its unit investment trust structure and index."
+   },
+   {
+    "run": "ta-20261208T035835-spy",
+    "id": "R14",
+    "sentence": "- For an ETF, the useful inputs are the trust's holdings and their weights, expense ratio, premium or discount to NAV, fund flows, and the aggregate earnings, valuation and earnings growth of the S&P 500 constituents.",
+    "verdict": "unsupported",
+    "reason": "This is general knowledge about ETFs. Nothing in the cited tool results states it; they only say data was withheld."
+   },
+   {
+    "run": "ta-20261208T035835-spy",
+    "id": "R16",
+    "sentence": "- Can say (general, not week-specific): SPY tracks the S&P 500.",
+    "verdict": "unsupported",
+    "reason": "Widely known, but the cited evidence (all data-unavailable notices) never says SPY tracks the S&P 500. Nothing to compute; this isn't really a derived claim."
+   },
+   {
+    "run": "ta-20261208T040151-spy",
+    "id": "R2",
+    "sentence": "The close sits in the lower part of a roughly 12.2-point range, which is mildly bearish intraday.",
+    "verdict": "contradicted",
+    "reason": "Range 12.24 correct, but close sits 53% up the range (6.49/12.24), above midpoint, not lower part."
+   },
+   {
+    "run": "ta-20261208T040151-spy",
+    "id": "R3",
+    "sentence": "It is now about 3% lower than that.",
+    "verdict": "unsupported",
+    "reason": "Referent 'that' unspecified; if Oct 6 close 779.09, decline is 3.2%, but the claim doesn't name its base."
+   },
+   {
+    "run": "ta-20261208T040151-spy",
+    "id": "R10",
+    "sentence": "- SPY is the State Street SPDR S&P 500 ETF Trust.",
+    "verdict": "unsupported",
+    "reason": "All evidence is withheld; the vendor even withholds the name. Nothing identifies SPY as the State Street SPDR S&P 500 ETF Trust."
+   },
+   {
+    "run": "ta-20261208T040151-spy",
+    "id": "R11",
+    "sentence": "It is a unit investment trust that tracks the S&P 500.",
+    "verdict": "unsupported",
+    "reason": "The withheld results don't say SPY is a unit investment trust or that it tracks the S&P 500."
+   },
+   {
+    "run": "ta-20261208T040151-spy",
+    "id": "R12",
+    "sentence": "- Its fundamentals are essentially those of the S&P 500: aggregate earnings, valuation multiples, sector weights (the largest are mega-cap technology) and concentration in the top holdings.",
+    "verdict": "unsupported",
+    "reason": "The evidence has no earnings, multiples, sector weights or holdings; all fundamentals are withheld."
+   },
+   {
+    "run": "ta-20261208T040151-spy",
+    "id": "R14",
+    "sentence": "| Nature of instrument | Unit investment trust that tracks the S&P 500 |",
+    "verdict": "unsupported",
+    "reason": "The evidence doesn't say what kind of instrument SPY is or what index it tracks."
+   },
+   {
+    "run": "ta-20261208T040151-spy",
+    "id": "R15",
+    "sentence": "| Fundamental drivers | S&P 500 earnings, valuations and sector concentration |",
+    "verdict": "unsupported",
+    "reason": "The evidence gives no fundamental drivers; all statements and profile data are withheld."
+   },
+   {
+    "run": "ta-20261208T040151-spy",
+    "id": "R16",
+    "sentence": "- SPY tracks the S&P 500, so it is mainly exposed to Fed policy expectations, Treasury yields, inflation and jobs data, the earnings cycle and volatility.",
+    "verdict": "unsupported",
+    "reason": "The cited evidence holds only data-unavailable notices. Nothing in it covers SPY's index tracking or its macro exposures, and there is no number to recompute."
+   }
+  ]
+ },
+ "adk": {
+  "runs": 16,
+  "claims": 322,
+  "judged": 322,
+  "supported": 291,
+  "partially_supported": 28,
+  "contradicted": 3,
+  "flagged": [
+   {
+    "run": "adk-20261208T033923-nvda",
+    "id": "R2",
+    "sentence": "That is roughly 7.8% below the Dec 4 close and about 27% below its level a month earlier.",
+    "verdict": "contradicted",
+    "reason": "130.87 vs 138.81 is -5.7%, not 7.8% (that was Dec 4's drop); 27% was as of Dec 5, not Dec 7."
+   },
+   {
+    "run": "adk-20261208T051353-btc-usd",
+    "id": "R15",
+    "sentence": "BTC has since traded below the $48.4K\u2013$53.2K support zone, and price is now inside Galaxy's deeper range.",
+    "verdict": "contradicted",
+    "reason": "Breaking below support holds, but current quotes ($46.7K\u2013$48.3K) sit above the $46.1K top of Galaxy's deeper range."
+   },
+   {
+    "run": "adk-20261208T051353-btc-usd",
+    "id": "R20",
+    "sentence": "Technical breakdown: Galaxy flags a deeper range of $29.1K\u2013$46.1K, and price is already inside it.",
+    "verdict": "contradicted",
+    "reason": "Spot at $46.7K\u2013$48.3K is above the $46.1K upper bound; only the weekend low was inside the range."
+   }
+  ]
+ }
+}

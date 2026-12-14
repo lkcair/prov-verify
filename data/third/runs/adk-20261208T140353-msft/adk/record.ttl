@@ -1,0 +1,1490 @@
+@prefix ns1: <https://w3id.org/prov-voc-collab#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix provvoc: <https://w3id.org/prov-voc#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/approver> a prov:Person ;
+    rdfs:label "approver" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/entity/0x0b98b2339626b77d-result> a prov:Entity ;
+    rdfs:label "data_analyst_agent result" ;
+    prov:value """**Market Analysis Report for: MSFT (Microsoft Corporation)**
+
+**Report Date:** 2026-12-08
+**Information Freshness Target:** Data primarily from the last 7 days (cutoff 2026-12-01). Older items are flagged where used.
+**Number of Unique Primary Sources Consulted:** 19 distinct URLs (target was 10). Search is working this time. Several pages were seen only as search snippets or headlines, and those are flagged below.
+
+**1. Executive Summary**
+* MSFT had its worst week since March 2020. It fell 8.7% [tool] in the week ended Dec 4 and closed at $450.00 [tool]. It was about 19% [tool] below its Nov 4 record close of $555.80 [tool]. Another source puts the drop from the peak at 17.49% [tool].
+* Reported drivers are concerns about OpenAI's revenue outlook, Stifel's view of OpenAI as a drag on Azure, and a tech-wide selloff after an NSA warning. The stock rebounded 1.9% [tool] to $458.57 [tool] on Dec 7, but commentary calls the rebound fragile.
+* Analysts remain strongly positive. Of 58 analysts [tool], 41 rate Strong Buy, 14 Buy and 3 Hold, with no Sells [tool]. The average target is $636.18 [tool], which is 38.73% [tool] above the Dec 7 close.
+* Fundamentals were strong in the last report (fiscal Q1 2027, announced Oct 28, which is outside the 7-day window). Revenue was $92.3B [tool], up 19% [tool], and Azure revenue was $33.2B [tool], up 48% [tool].
+* I found no SEC filings within the last 7 days. The Bryant v. Microsoft antitrust suit is an ongoing legal risk.
+
+**2. Recent SEC Filings & Regulatory Information**
+* **No significant SEC filings within the 7-day window were found.** The items below are older.
+* **Form 8-K (Jan 28, 2026, older):** Item 2.02 reported results for the quarter ended Dec 31, 2025. The press release was furnished as Exhibit 99.1. The filing was signed by Chief Accounting Officer Alice L. Jolla and is not deemed "filed" under Section 18.
+* **Form 4 (transaction Sept 9, 2026, accepted Sept 10, 2026, older):** Vice Chair and President Bradford L. Smith made a bona fide gift of 14,000 [tool] shares at a price of $0 [tool]. He directly holds 444,716.2944 [tool] shares afterward. No Rule 10b5-1 plan was reported. A gift is not an open-market sale.
+* **Litigation (Bryant et al. v. Microsoft, N.D. Cal., No. 5:25-cv-08733-PCP):** 11 [tool] consumers filed it on Oct 13, 2025. They allege the exclusive OpenAI cloud deal restricted computing power and raised prices. On Sept 28, 2026 the judge denied Microsoft's motion to compel arbitration. The Sherman Act claim was dismissed with leave to amend, and two California claims proceed. A notice of appeal to the Ninth Circuit was docketed Oct 14, 2026. As of Nov 25, 2026 there was no class certification and no settlement. The source is a secondary site with no original publication date.
+
+**3. Recent News, Stock Performance Context & Market Sentiment**
+* **Significant News:**
+  * The selloff erased about $320 billion [tool] of market value in a week, more than Nvidia lost.
+  * On Dec 3, MSFT fell 2.0% [tool] as tech sold off after an NSA warning.
+  * The Dec 4 drop was tied to concerns about OpenAI's revenue outlook weighing on AI-related shares. This comes from a search summary I could not verify on the page.
+  * Dec 3: Snowflake expanded its multi-year Microsoft partnership. It committed several billion dollars [tool] to Azure spending over five years, with planned integration with Microsoft Foundry and Copilot.
+  * Earlier: Microsoft announced the Osmos acquisition (an agentic AI data engineering platform) on Jan 5, 2026. The LSEG 10-year partnership dates from 2022. Both are old and give only background.
+  * Earnings (Oct 28, outside the window, from snippets only): revenue was $92.3B [tool], operating income $45.9B [tool], diluted GAAP EPS $4.92 [tool], and EPS excluding the OpenAI investment impact $4.89 [tool] versus expectations of $4.72 [tool]. A Yahoo Finance headline quotes Nadella calling an outage a "perfect storm" and says 48% [tool] Azure growth must carry January. I could not read that article.
+* **Stock Performance Context:**
+  * Dec 4: closed at $450.00 [tool], down 3.66% [tool], on volume of 23,559,886 [tool] shares. Yahoo lists 28,213,238 [tool] for the same day, so volume figures differ by source.
+  * The stock was down 16% [tool] over the prior month.
+  * Dec 7: closed at $458.57 [tool], up $8.57 [tool] (+1.90% [tool]). The day's range was $450.52–$460.17 [tool]. After-hours price was $458.85 [tool]. Volume was 21,706,517 [tool] against an average of about 24.5M [tool]. The S&P 500 slipped about 1% [tool] that day.
+  * Dec 8 commentary has MSFT around $461.60 [tool], and one headline warns of risk of a deeper slide below $450.
+  * The 52-week range is $349.20–$559.15 [tool].
+* **Market Sentiment:** Cautious and short-term bearish in price action. The sharp drawdown, OpenAI-related worries and fragile-rebound commentary point that way. Analyst sentiment is firmly bullish. Much of the price commentary comes from smaller outlets.
+
+**4. Recent Analyst Commentary & Outlook**
+* The consensus is Strong Buy from 58 [tool] analysts (S&P Global, December breakdown: 41 Strong Buy, 14 Buy, 3 Hold, 0 Sell [tool]).
+* Price targets: average $636.18 [tool], median $630 [tool], high $870 [tool], low $440 [tool].
+* Recent actions:
+  * Wells Fargo (Michael Turrin) reiterated Buy with a $750 [tool] target on Dec 7.
+  * Stifel (Brad Reback) maintained Buy with a $650 [tool] target on Dec 7. A separate report says Stifel flagged OpenAI as a drag on Azure.
+  * Evercore ISI (Kirk Materne) maintained Buy with a $635 [tool] target on Dec 2.
+  * Citi (Tyler Radke) reiterated Buy with a $680 [tool] target on Nov 24, which is outside the window.
+  * DZ Bank maintained Buy on Nov 24, with no target listed.
+* I saw no downgrades in the results. The lowest target, $440 [tool], is below the current price.
+
+**5. Key Risks & Opportunities**
+* **Identified Risks:**
+  * OpenAI dependence. Concerns over OpenAI's revenue outlook and its drag on Azure are cited as selloff drivers.
+  * Momentum and technical weakness. The stock is down sharply from its peak and a break below $450 is flagged as a risk.
+  * Macro and sector risk from the tech selloff, including the NSA warning.
+  * Antitrust litigation (Bryant). It is early-stage, with no class certification, but the arbitration denial and surviving California claims keep it open.
+  * Operational risk. A reported outage was called a "perfect storm" (headline only), and the outlook leans on Azure's growth rate being sustained.
+* **Identified Opportunities:**
+  * Strong Azure and AI demand, with 48% [tool] growth and revenue up 19% [tool].
+  * An EPS beat in the last quarter ($4.89 [tool] vs $4.72 [tool] expected).
+  * Large partnerships, such as the multi-billion-dollar Snowflake Azure commitment.
+  * The average analyst target implies 38.73% [tool] upside, with unanimous non-Sell ratings.
+  * Data and AI tooling expansion through acquisitions such as Osmos.
+
+**6. Key Reference Articles (19 sources)**
+1. **Title:** Form 8-K, Microsoft (Jan 28, 2026) | **URL:** https://www.sec.gov/Archives/edgar/data/789019/000119312526027198/msft-20260128.htm | **Source:** SEC EDGAR | **Author:** Not listed (signed by Alice L. Jolla) | **Date:** 2026-01-28 | **Relevance:** The most recent 8-K found, covering quarterly results. It is old and outside the freshness window.
+2. **Title:** Form 4, Microsoft Corp insider trading activity | **URL:** https://www.stocktitan.net/sec-filings/MSFT/form-4-microsoft-corp-insider-trading-activity-1acb9928d915.html | **Source:** Stock Titan | **Author:** Not listed | **Date:** 2026-09-10 | **Relevance:** Shows Bradford Smith's share gift. It is not a recent insider sale.
+3. **Title:** Microsoft stock just had its worst week since March 2020 | **URL:** https://247wallst.com/investing/2026/12/05/microsoft-stock-just-had-its-worst-week-since-march-2020/ | **Source:** 24/7 Wall St. | **Author:** Not listed | **Date:** 2026-12-05 | **Relevance:** Gives the weekly decline and the gap to the record close.
+4. **Title:** Microsoft stock just lost $320 billion in a week, more than Nvidia | **URL:** https://www.fool.com/investing/2026/12/05/microsoft-stock-just-lost-usd320-billion-in-a-week-more-than-nvidia-here-s-what-investors-should-do/ | **Source:** The Motley Fool | **Author:** Not listed | **Date:** 2026-12-05 | **Relevance:** Sizes the market-value loss.
+5. **Title:** Microsoft (MSFT) stock latest: slides 3.66% on Friday, down 16% in a month | **URL:** https://journalarta.com/en/2026/12/07/microsoft-msft-stock-latest-slides-3-66-on-friday-down-16-in-a-month/ | **Source:** JournalArta | **Author:** Not listed | **Date:** 2026-12-07 | **Relevance:** Gives the Dec 4 and one-month moves.
+6. **Title:** MSFT stock at risk of a deeper slide below $450 after a 1.9% rebound | **URL:** https://journalarta.com/en/2026/12/08/msft-stock-at-risk-of-a-deeper-slide-below-450-after-a-1-9-rebound/ | **Source:** JournalArta | **Author:** Not listed | **Date:** 2026-12-08 | **Relevance:** Source for Dec 7 price, volume, range and the OpenAI-linked explanation. Search snippet only.
+7. **Title:** Microsoft (MSFT) stock news, December 4, 2026 | **URL:** https://www.heygotrade.com/en/news/microsoft-msft-stock-news-december-4-2026/ | **Source:** HeyGoTrade | **Author:** Not listed | **Date:** 2026-12-04 | **Relevance:** Ties the Dec 3 drop to the NSA warning.
+8. **Title:** Price prediction: MSFT $461.60 tests a fragile rebound | **URL:** https://blockchain.news/news/20261208-price-prediction-msft-46160-tests-a-fragile-rebound-as | **Source:** Blockchain.News | **Author:** Not listed | **Date:** 2026-12-08 | **Relevance:** Notes Stifel's Azure/OpenAI concern and the current price.
+9. **Title:** MSFT stock forecast | **URL:** https://stockanalysis.com/stocks/msft/forecast/ | **Source:** StockAnalysis | **Author:** Not listed | **Date:** 2026-12-07 | **Relevance:** Source for consensus ratings, price targets and individual analyst actions.
+10. **Title:** MSFT stock page | **URL:** https://usmarketstoday.com/stocks/msft | **Source:** US Markets Today | **Author:** Not listed | **Date:** Not shown | **Relevance:** Gives the Dec 4 close and volume, and shows volume figures differ by source.
+11. **Title:** Microsoft (MSFT) Q1 earnings report 2027 | **URL:** https://www.cnbc.com/2026/10/28/microsoft-msft-q1-earnings-report-2027.html | **Source:** CNBC | **Author:** Not listed | **Date:** 2026-10-28 | **Relevance:** Latest quarterly results. Search summary only, outside the window.
+12. **Title:** Microsoft Azure revenue surges 48% to $33.2B | **URL:** https://www.geekwire.com/2026/microsoft-azure-revenue-surges-48-to-33-2b-beating-expectations-as-cloud-and-ai-demand-grows/ | **Source:** GeekWire | **Author:** Not listed | **Date:** 2026 (exact date not shown, likely about Oct 28) | **Relevance:** Azure growth. Headline and summary only.
+13. **Title:** Microsoft revenue jumps as Azure and AI demand fuel growth | **URL:** https://redmondmag.com/articles/2026/10/30/microsoft-revenue-jumps-as-azure-and-ai-demand--fuel-growth.aspx | **Source:** Redmondmag.com | **Author:** Not listed | **Date:** 2026-10-30 | **Relevance:** Corroborates the revenue growth. Headline only.
+14. **Title:** Nadella calls outage a "perfect storm" (Yahoo Finance headline) | **URL:** https://finance.yahoo.com/markets/stocks/articles/nadella-calls-outlook-outage-perfect-122218399.html | **Source:** Yahoo Finance | **Author:** Not listed | **Date:** Not shown (after 2026-10-28) | **Relevance:** Suggests operational risk and reliance on Azure growth. Headline only.
+15. **Title:** Microsoft quarterly revenue climbs 19% | **URL:** https://wisevoter.com/world/us/2026/12/01/microsoft-quarterly-revenue-cloud-growth-aws-quick | **Source:** Wisevoter | **Author:** Not listed | **Date:** 2026-12-01 | **Relevance:** Repeats the $92.3B revenue figure. Headline only.
+16. **Title:** Microsoft antitrust lawsuit (Bryant v. Microsoft) | **URL:** https://settlementinsight.com/microsoft-antitrust-lawsuit | **Source:** settlementinsight.com | **Author:** Not listed | **Date:** Last updated 2026-11-25 | **Relevance:** Details the case status. It is a secondary source.
+17. **Title:** Microsoft Corporation (MSFT) announces acquisition of Osmos | **URL:** https://finance.yahoo.com/news/microsoft-corporation-msft-announces-acquisition-092140915.html | **Source:** Yahoo Finance | **Author:** Not listed | **Date:** 2026-01-09 | **Relevance:** Background on a material acquisition. Old.
+18. **Title:** Snowflake stock soars on solid Q3 revenue, expanded Microsoft deal | **URL:** https://finance.yahoo.com/markets/article/snowflake-stock-soars-on-solid-q3-revenue-expanded-microsoft-deal-220011428.html | **Source:** Yahoo Finance | **Author:** Not listed | **Date:** 2026-12-03 | **Relevance:** A recent partnership that supports Azure demand.
+19. **Title:** LSEG and Microsoft partnership conference call | **URL:** https://www.lseg.com/en/investor-relations/investor-events-presentations/lseg-and-microsoft-partnership-conference-call | **Source:** LSEG | **Author:** Not listed | **Date:** 2022-12-12 | **Relevance:** Background only. It is far outside the window and carries little weight.
+
+**Data limitations:** I found no SEC filing from the last 7 days, so the filings above are older context. Several earnings items rest on headlines or summaries that I could not open. Price-action commentary comes largely from smaller outlets, and the explanations for the selloff are not confirmed by primary sources.""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x0b98b2339626b77d> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/entity/0x14590d313b6576eb-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"Microsoft's fiscal Q1 2027 (quarter ended Sept. 30, 2026) revenue was $92.3 billion, up 19% year over year. Operating income was $45.9 billion, and diluted GAAP EPS was $4.92. Excluding the OpenAI investment impact, EPS was $4.89 against expectations of $4.72. (From a search summary; I couldn't open the page.)\", \"url\": \"https://www.cnbc.com/2026/10/28/microsoft-msft-q1-earnings-report-2027.html\", \"publisher\": \"CNBC\", \"published\": \"2026-10-28\"}, {\"statement\": \"Azure revenue was $33.2 billion, up 48% year over year, which beat expectations. The headline reports Azure surging 48% to $33.2B. (From the search result title and summary; I couldn't open the page.)\", \"url\": \"https://www.geekwire.com/2026/microsoft-azure-revenue-surges-48-to-33-2b-beating-expectations-as-cloud-and-ai-demand-grows/\", \"publisher\": \"GeekWire\", \"published\": \"2026 (exact date not shown; likely around 2026-10-28)\"}, {\"statement\": \"Redmondmag's headline says Microsoft revenue jumped 19% as Azure and AI demand fueled growth. (Only the title was visible; I couldn't open the page.)\", \"url\": \"https://redmondmag.com/articles/2026/10/30/microsoft-revenue-jumps-as-azure-and-ai-demand--fuel-growth.aspx\", \"publisher\": \"Redmondmag.com\", \"published\": \"2026-10-30\"}, {\"statement\": \"A Yahoo Finance headline says Nadella called an outage a \\\"perfect storm\\\" and that Microsoft's 48% Azure growth must carry January. (Only the title was visible; I couldn't open the page.)\", \"url\": \"https://finance.yahoo.com/markets/stocks/articles/nadella-calls-outlook-outage-perfect-122218399.html\", \"publisher\": \"Yahoo Finance\", \"published\": \"Not shown (after 2026-10-28)\"}, {\"statement\": \"A Wisevoter headline says Microsoft quarterly revenue climbed 19% to $92.3 billion. (Only the title was visible; I couldn't open the page.)\", \"url\": \"https://wisevoter.com/world/us/2026/12/01/microsoft-quarterly-revenue-cloud-growth-aws-quick\", \"publisher\": \"Wisevoter\", \"published\": \"2026-12-01\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x14590d313b6576eb> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/entity/0x2d122e10c8ef33f4-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"Microsoft announced its acquisition of Osmos, an agentic AI data engineering platform that simplifies complex, time-consuming data workflows. The announcement was made on January 5, 2026.\", \"url\": \"https://finance.yahoo.com/news/microsoft-corporation-msft-announces-acquisition-092140915.html\", \"publisher\": \"Yahoo Finance\", \"published\": \"2026-01-09\"}, {\"statement\": \"Snowflake and Microsoft expanded their multi-year partnership. Snowflake committed several billion dollars to Azure spending over five years. The companies also plan to integrate Snowflake with Microsoft Foundry and Copilot.\", \"url\": \"https://finance.yahoo.com/markets/article/snowflake-stock-soars-on-solid-q3-revenue-expanded-microsoft-deal-220011428.html\", \"publisher\": \"Yahoo Finance\", \"published\": \"2026-12-03\"}, {\"statement\": \"LSEG and Microsoft announced a 10-year strategic partnership covering data and analytics and cloud infrastructure. Microsoft will make an equity investment in LSEG by acquiring shares. An investor and analyst Q&A call was held on 12 December 2022.\", \"url\": \"https://www.lseg.com/en/investor-relations/investor-events-presentations/lseg-and-microsoft-partnership-conference-call\", \"publisher\": \"LSEG\", \"published\": \"2022-12-12\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x2d122e10c8ef33f4> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/entity/0x480cfff6e2768ba7-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"Microsoft filed a Form 8-K dated January 28, 2026. Under Item 2.02, it announced results for the fiscal quarter ended December 31, 2025, and furnished the press release as Exhibit 99.1. Item 9.01 lists Exhibits 99.1 and 104. The filing says the information is not deemed \\\"filed\\\" under Section 18 of the Exchange Act. Alice L. Jolla, Corporate VP and Chief Accounting Officer, signed it.\", \"url\": \"https://www.sec.gov/Archives/edgar/data/789019/000119312526027198/msft-20260128.htm\", \"publisher\": \"SEC EDGAR\", \"published\": \"2026-01-28\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x480cfff6e2768ba7> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/entity/0x5f94a6c33fec4895-result> a prov:Entity ;
+    rdfs:label "execution_analyst_agent result" ;
+    prov:value """# MSFT Execution Plan: Moderate Risk, Medium-Term (One to Three Years), Default Execution Assumptions
+
+> **Important Disclaimer: For Educational and Informational Purposes Only.**
+> The information and trading strategy outlines provided by this tool, including any analysis, commentary, or potential scenarios, are generated by an AI model and are for educational and informational purposes only. They do not constitute, and should not be interpreted as, financial advice, investment recommendations, endorsements, or offers to buy or sell any securities or other financial instruments.
+> Google and its affiliates make no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability, or availability with respect to the information provided. Any reliance you place on such information is therefore strictly at your own risk.
+> This is not an offer to buy or sell any security. Investment decisions should not be made based solely on the information provided here. Financial markets are subject to risks, and past performance is not indicative of future results. You should conduct your own thorough research and consult with a qualified independent financial advisor before making any investment decisions.
+> By using this tool and reviewing these strategies, you acknowledge that you understand this disclaimer and agree that Google and its affiliates are not liable for any losses or damages arising from your use of or reliance on this information.
+
+---
+
+## 0. Data Quality, Assumptions and Flags
+
+### 0.1 Data caveats
+
+- **Source reliability.** The price commentary comes largely from smaller outlets, and the report itself says levels should be verified on a live feed. Every trigger below (such as $450 [report] and $461.60 [report]) must be re-checked against an exchange-quality quote before an order is placed.
+- **The $461.60 [report] level** comes from Dec 8 commentary, not a confirmed close. The last confirmed close in the report is $458.57 [report] on Dec 7.
+- **Selloff drivers are unconfirmed.** OpenAI revenue concerns, the Stifel view and the NSA-related tech selloff are not confirmed by primary sources. The plan therefore treats them as risks to monitor, not facts to trade on.
+- **Missing inputs.** No option prices, implied volatility, ATR or next earnings date were available. Strategies 3 and 4 cannot be priced, so the plan gives decision rules instead of premium targets. Stops use percentages and chart levels instead of ATR.
+
+### 0.2 Assumptions I made (please verify)
+
+| # | Assumption | Value |
+|---|---|---|
+| A1 | Illustrative portfolio size (a placeholder, not inferred from you) | $250,000 [computed] |
+| A2 | Maximum MSFT exposure at full size, moderate risk (8% of the portfolio) | 8% [computed], or $20,000 [computed] |
+| A3 | Each of three tranches (one third of the full position) | $6,667 [computed] |
+| A4 | Stock commission is zero; option fee per contract per side | $0.65 [computed] |
+| A5 | Stock bid-ask spread on this very liquid name | about $0.03 [computed] per share |
+| A6 | Taxable US account, US tax resident, standard cash or Reg-T margin account | n/a |
+| A7 | Next earnings is likely late January 2027, based on MSFT's usual fiscal calendar. The report does not state it. | unverified |
+| A8 | Options approval for cash-secured puts and for covered calls plus long puts (collars) | n/a |
+| A9 | "Sharp Azure deceleration" is defined as growth below 40% [computed], which is 8 points [computed] under the last quarter's 48% [report] | n/a |
+
+The dollar amounts are scalable. If your portfolio differs, keep the percentage rules and rescale the dollar figures.
+
+### 0.3 Cost implications (applies to all strategies)
+
+- **Commissions.** Zero on stock under A4. Options cost about $0.65 [computed] per contract per side, so a put sold and bought back costs about $1.30 [computed] per contract. A rolled put adds two more legs.
+- **Spread and slippage.** On shares, the assumed spread of $0.03 [computed] on about 43 [computed] shares is about $1.29 [computed], which is negligible. The real cost is gap risk around news and earnings, not the spread. Option spreads are wider and unknown here. Use limit orders at or near the mid-price and check the quoted spread before every option order.
+- **Taxes.**
+  - Gains on shares held beyond the long-term threshold get long-term treatment. That fits your one-to-three-year horizon, so avoid unnecessary sales shortly before a lot crosses the threshold.
+  - Option premium from puts that expire or are bought back is generally short-term gain.
+  - If a put is assigned, the premium reduces the share cost basis, and the share holding period starts at assignment.
+  - Collars can interact with straddle and holding-period rules, and selling at a loss and re-buying can trigger wash-sale rules (Strategy 6 especially). Confirm treatment with a tax professional.
+  - Use specific-lot identification so tranche sales can be matched to the tax-efficient lots.
+- **Margin and assignment.**
+  - Keep short puts fully cash-secured. Margin-secured puts add margin-call risk during a slide.
+  - Short calls near an ex-dividend date can be assigned early if they are in the money.
+  - A put or call even slightly in the money at expiry is typically exercised automatically, so decide before the close on expiry day.
+
+---
+
+## I. Foundational Execution Philosophy
+
+1. **Moderate risk means staged, limit-based, thesis-aware entries.** Neither all-in buying nor waiting for certainty fits. The stock is about 19% [report] below its Nov 4 record close of $555.80 [report] and has bounced about 2.6% [computed] off $450.00 [report]. That is a wounded but still analyst-favored name: consensus is Strong Buy, with 41 [report] of 58 [report] analysts at Strong Buy and 0 [report] Sell.
+2. **Medium-term horizon means the thesis matters more than daily noise.** Weekly or daily-close checks are enough, and no intraday monitoring is needed. Risk exits are thesis-based (Azure, margins, OpenAI relationship) with price levels as tripwires.
+3. **No stated execution preferences means defaults.** Use limit orders, day orders for tactical entries and good-till-cancelled orders for resting accumulation bids. Avoid market orders, especially near the open, the close and news.
+4. **Count all exposure together.** Shares, short-put notional and any assignable position count against the same 8% [computed] cap. Sizing each strategy independently would silently multiply exposure.
+5. **Data limits cap precision.** Without IV or earnings dates, option strategies are secondary tools here. Shares are the primary vehicle.
+6. **Strategies overlap.**
+   - Strategy 5 is essentially Strategy 1 with an earnings-centered third tranche, so I merge them.
+   - Strategy 6 is the risk-off branch of Strategies 1 and 2.
+   - Strategy 4 only applies if you already own shares.
+
+### Recommended combination for a no-shares moderate investor
+
+- **Core:** Strategy 1 (merged with Strategy 5) for the share position.
+- **Optional entry enhancer:** Strategy 3, only if one contract's cash requirement fits the cap (see Section IV).
+- **Confirmation overlay:** Strategy 2 as the trigger for the second tranche.
+- **Risk-off branch:** Strategy 6 when the $450 [report] break condition triggers.
+- **Existing holders:** Strategy 4, then Strategy 6 as needed.
+
+---
+
+## II. Entry Execution Strategy
+
+### A. Strategy 1 (merged with 5): Staged Core Accumulation
+
+**Sizing under A1–A3:**
+- Full position: $20,000 [computed].
+- Tranche 1: $6,667 [computed], about 14 [computed] shares at $456 [computed].
+- Tranche 2: $6,667 [computed].
+- Tranche 3: $6,667 [computed].
+
+**Tranche 1 (now, in the $450–$462 [report] zone):**
+- Use two resting limit buys: half at $458 [computed] and half at $452 [computed]. Both sit in the zone, which has shown a Dec 7 range of $450.52–$460.17 [report].
+- Do not chase above $462 [report]. If the stock runs away, wait for Strategy 2 confirmation instead.
+- Order: day or good-till-cancelled limit, regular hours, and not in the opening minutes. Dec 7 volume was 21.7M [report] against a 24.5M [report] average, about 11% [computed] lighter. Quiet tape can mean thin liquidity at the extremes.
+
+**Tranche 2 (confirmed hold):**
+- Define "several sessions" as at least three [computed] consecutive closes above $450 [report] with a higher low. This is my assumption.
+- Alternatively, buy a pullback that holds $450 [report]. Place a limit at about $452 [computed], just above the level, so you are not buying into a break.
+
+**Tranche 3 (fundamental reassurance):**
+- Buy after Azure commentary or earnings confirms the thesis. Compare against the last quarter: revenue $92.3B [report] up 19% [report], and Azure $33.2B [report] up 48% [report].
+- The price may be higher by then. This tranche buys information, not a better price.
+- Place a limit order the session after the report, not into the first volatile minutes.
+
+**Pause rule:** Stop buying after a decisive close below $450 [report] on volume above 24.5M [report]. Hand control to Strategy 6.
+
+### B. Strategy 2: Technical Confirmation Entry
+
+**Trigger (all required):**
+1. A daily close above $461.60 [report]. This is the higher of the two quoted range-top levels, and $460.17 [report] was the Dec 7 high.
+2. Volume above 24.5M [report].
+3. The broader tech sector is no longer making new lows. Use a sector ETF or index chart as the check.
+
+**Order placement:**
+- Buy the next session with a limit at or just above the prior close, capped at about $464 [computed]. Avoid market orders on the breakout gap.
+- The alternative entry is a retest of $450 [report] that holds on lighter volume. Use a limit at $451–$453 [computed] only after a held close.
+
+**Illustrative sizing:**
+- Entry about $462 [computed] with a protective level at $450 [report] is a $12 [computed] per-share risk, or 2.6% [computed].
+- A 0.5% [computed] account-risk budget ($1,250 [computed]) would allow 104 [computed] shares, about $48,048 [computed] of exposure. That is well above the cap.
+- The 8% [computed] cap therefore binds: 43 [computed] shares, about $19,866 [computed].
+- Loss to the $450 [report] level on that size is about $516 [computed], or 0.21% [computed] of the portfolio.
+- If the stock gaps to $440 [report-low-target-level] overnight, loss is about $946 [computed], or 0.38% [computed]. This is the realistic risk, not the stop distance.
+
+**Stop mechanics:** The strategy's exit is a close back below $450 [report], not an intraday touch. Use a price alert at $450 [report] and review at the close, then exit next session with a limit slightly below the bid. A resting stop-market order would trigger on intraday noise and fill at the gap price. A stop-limit order risks not filling in a gap.
+
+### C. Strategy 3: Cash-Secured Put (the capital-requirement problem)
+
+- Strike candidates: $440 [report-low-target-level] or lower. $440 is 4.7% [computed] below $461.60 [report] and 2.2% [computed] below $450 [report].
+- One contract at a $440 strike requires $44,000 [computed] of cash. That is 2.2 [computed] times the full planned position in A2, and 17.6% [computed] of the illustrative portfolio.
+- To keep a single contract inside an 8% [computed] cap, the portfolio would need to be at least $550,000 [computed].
+- **Rule:** Use Strategy 3 only if one contract's notional fits the cap. Otherwise skip it. Do not sell margin-secured puts to get around the cap.
+- **Expiration:** Prefer a monthly expiry before the next earnings date (A7). The January 2027 monthly is a candidate, but verify the earnings date first.
+- **Pricing:** Not possible without quotes. Require a premium that compensates for assignment and compares favorably with holding cash. Sell with a limit at or above the mid-price. If the bid is wide, do not sell at the bid.
+- **Management:**
+  - Buy back after about 75% [computed] of the premium has decayed (my assumption for "most of the premium").
+  - Roll down and out only for a net credit or a very small debit, and no more than two [computed] consecutive rolls.
+  - If assigned, switch to the Strategy 1 hold framework and count the assigned shares as a filled tranche.
+- **Risks:** Assignment during a continued slide, capped upside, and early assignment (rare for puts unless deep in the money).
+
+---
+
+## III. Holding and In-Trade Management
+
+**Monitoring cadence (medium-term):**
+- Check price alerts daily.
+- Review the position weekly.
+- Do a full thesis review each quarter and at each earnings report.
+
+**KPIs to track:**
+- Azure growth against 48% [report].
+- Revenue growth against 19% [report].
+- Margin trend.
+- Any primary-source disclosure about the OpenAI relationship. The OpenAI revenue concern is currently unconfirmed, so upgrade it to a fact or discard it based on filings and company statements.
+- Daily-close behavior at $450 [report] on volume versus 24.5M [report].
+- Sector behavior.
+- Analyst target drift. The current range is a low of $440 [report], a median of $630 [report], an average of $636.18 [report] and a high of $870 [report].
+
+**Stop and review levels:**
+- *Strategy 1 review level:* about 10% [report] below average cost. If the average is $456 [computed], that is $410.40 [computed]. The strategy cites about $405 [report] if the first tranche was bought at $450 [report]. Recompute after each tranche.
+- A 10% [computed] drawdown on a $20,000 [computed] full position is $2,000 [computed], or 0.8% [computed] of the portfolio.
+- At the review level, do not auto-sell. If the pillars are intact, hold and halt adds. If any pillar is impaired, cut by about half and reassess.
+- *Strategy 2 stop:* a close below $450 [report] after entry, as in Section II.
+
+**Volatility and drawdowns:**
+- The recent drop was 8.7% [report] in one week, and the peak-to-trough was about 19% [report]. Expect more volatility of this size and size the position so it can be survived.
+- Do not add to a position that is below the pause level. The strategy's own risk list names averaging down into a falling stock.
+- Avoid reacting to unconfirmed headlines. Wait for the close and for primary-source confirmation.
+
+---
+
+## IV. Accumulation (Scaling-In)
+
+**Conditions for adding:**
+- Tranche 2 after a confirmed hold above $450 [report].
+- Tranche 3 after fundamental reassurance.
+- Any add requires that the pause rule is not active and the position remains within the 8% [computed] cap.
+
+**Tactics:**
+- Equal-sized tranches here, not pyramiding with increasing size. Equal or declining size avoids loading up at higher prices.
+- Use limit orders and good-till-cancelled bids only after the condition is met.
+- Each add changes the average cost, so recompute the review level (10% [report] below the new average) every time.
+
+**Combined risk:**
+- With all three tranches the full position is $20,000 [computed], and the 10% [report] review level implies about $2,000 [computed] of loss.
+- If a short put is also open, add its notional to exposure. A $44,000 [computed] put on top of existing shares breaks the cap.
+
+---
+
+## V. Partial Sells (Profit-Taking)
+
+**Triggers:**
+- *Strategy 1:* trim near the median target of $630 [report]. The average target of $636.18 [report] is only about 1.0% [computed] higher, so treat $630–$636 [report] as one trim zone.
+- From the current $461.60 [report], the median is +36.5% [computed] and the average is +37.8% [computed]. Against an assumed $456 [computed] average cost, $630 [report] is +38.2% [computed].
+- *Strategy 5:* partial profits near $636.18 [report]. This falls in the same zone.
+- *Strategy 2:* scale out toward prior resistance. The report does not give interim resistance levels. The nearest quoted ceilings are the record close of $555.80 [report] (+20.4% [computed] from $461.60 [report]) and the 52-week high of $559.15 [report]. Mark interim levels on a live chart before acting.
+
+**Execution:**
+- Use resting limit sell orders at the target, placed the day before or at the open of a calm session.
+- Sell about one third of the position per trim. That is a moderate pace and keeps a core for the medium-term thesis.
+- Pick the lots with specific-lot identification. Prefer lots past the long-term threshold, or the highest-cost lots if a lot is still short-term.
+
+**Remaining position:**
+- After the first trim, trail the remainder using thesis checks and a wide trailing level.
+- The recent drawdown was about 19% [report], so a trail tighter than that would have stopped you out of this very dip. A trail of about 25% [computed] below the highest close is a reasonable medium-term choice. For example, from $555.80 [report] that is $416.85 [computed].
+- Treat analyst targets with caution because the strategy names anchoring as a risk. The high target of $870 [report] and low of $440 [report] show how wide the range is.
+
+---
+
+## VI. Full Exit
+
+**Profitable exit:**
+- Azure growth, margins and the OpenAI relationship have run their course or the stock reaches a valuation you consider full.
+- A final target is reached, or a credible counter-signal appears, such as a failed breakout with a decisive close back under the breakout level on high volume.
+
+**Exit at a loss or thesis break:**
+- *Strategy 1:* any pillar deteriorates (for example Azure growth below 40% [computed], weaker guidance, or material OpenAI-related impact).
+- *Strategy 2:* a close back below $450 [report] after entry.
+- *Strategy 5:* a sharp Azure deceleration, weaker guidance or material OpenAI impact.
+- *Strategy 6:* a confirmed break below $450 [report], especially on volume above 24.5M [report], means reduce or avoid.
+
+**Strategy 6 re-entry:**
+- Wait for a base to form (a series of higher lows), fading selling volume (below the 24.5M [report] average) and fundamentals still intact.
+- Re-enter in stages using the Strategy 1 or 2 framework.
+- Watch the wash-sale window if you sell at a loss and want to re-buy. Take tax advice first.
+- The cost of this strategy is selling a low and missing an early recovery. Moderate risk accepts that trade-off only when a break is decisive, not on a single intraday dip.
+
+**Order types and slippage:**
+- Use limit orders set slightly through the bid for exits. In a fast market, use marketable limits (a limit price a few cents through the bid) instead of market orders.
+- MSFT is highly liquid, so market impact is minimal for retail size. Gap risk at the open and on earnings is the main slippage source.
+- Do not place exit orders in the opening minutes or immediately after a news release, when spreads widen.
+
+---
+
+## VII. Strategy 4: Protective Collar (Existing Holders Only)
+
+- Requires at least a hundred shares, about $46,160 [computed] at $461.60 [report].
+- **Put strike:** Near or below your thesis-breaking level. For example, $405 [report] is 12.3% [computed] below $461.60 [report].
+- **Call strike:** Above the price at which you would be happy to sell. For example, $630 [report] is 36.5% [computed] above $461.60 [report].
+- **Pricing:** Without option quotes, the cost cannot be known. Enter as one multi-leg order with a net limit (debit or credit), not as separate legs, so you do not get filled on one side only.
+- **Expiry:** Match your medium-term horizon with longer-dated options, and reassess at each expiry.
+- **Risks:** Upside is capped at the call strike. Early assignment is possible on the short call near an ex-dividend date. Tax and holding-period rules may be affected, so check before opening. Remove or loosen the collar when price stabilizes by buying back the call first if the stock is rallying, and only then selling the put if desired.
+- If the call is assigned and you are satisfied with the price, that is a planned exit. Check the tax cost first.
+
+---
+
+## VIII. Contingency Handling
+
+| Scenario | Response |
+|---|---|
+| Stock gaps below $450 [report] before tranche orders fill | Cancel unfilled buys. Switch to Strategy 6 and wait for a base. |
+| Breakout above $461.60 [report] fails on low volume | Do not enter. If already in, apply the close-below-$450 [report] rule. |
+| Live-feed levels differ from the report | Rebase all levels to the verified quote. Keep the percentage relationships. |
+| Short put is assigned | Count it as a filled tranche. Resume Strategy 1 with the review level 10% [report] below the assigned cost basis. |
+| Short put is deep in the money before expiry | Decide to roll (for a credit) or accept assignment. Do not let it pin to expiry unplanned. |
+| Short call is in the money near an ex-dividend date | Roll or close it beforehand to avoid early assignment. |
+| Earnings gap against you | The gap price, not your stop, sets the loss. Size accordingly (Section II.B) and do not add until the new facts are digested. |
+| Headline claims OpenAI impact | Wait for primary-source confirmation before cutting. Tighten the review, not necessarily exit. |
+| Broker margin or options restriction | Fall back to share-only execution. Do not use margin to meet put collateral. |
+| Trading halt or data outage | Do not place market orders on reopening. Use limits after the first prints. |
+
+---
+
+## IX. Summary Action Sequence
+
+1. Verify the live quote and the earnings date (A7).
+2. Place Tranche 1 limits ($458 [computed] and $452 [computed]) within the $450–$462 [report] zone.
+3. Set alerts at $450 [report] and $461.60 [report].
+4. Add Tranche 2 on a confirmed hold or a confirmed breakout on volume above 24.5M [report].
+5. Add Tranche 3 only after earnings or Azure commentary supports the thesis.
+6. Trim about one third near $630–$636.18 [report]. Trail the rest.
+7. Switch to Strategy 6 on a decisive close below $450 [report] on above-average volume.
+8. Use Strategy 3 only if a contract fits the cap, and Strategy 4 only if you already own shares.
+
+> **Reminder:** This plan is educational and informational only, not financial advice. Verify all levels on a live feed, and consult a qualified independent financial and tax adviser before acting.""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x5f94a6c33fec4895> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/entity/0x6386a45342aafaf1-result> a prov:Entity ;
+    rdfs:label "trading_analyst_agent result" ;
+    prov:value """# MSFT Trading Strategy Outlines (Moderate Risk, Medium-Term Horizon)
+
+**Inputs used:** user risk attitude is *moderate*, investment period is *medium-term* (roughly one to three years). The `market_data_analysis_output` dated 2026-12-08 was present and used as the sole factual basis. I have no tool access in this turn, so all figures come from that report or my own arithmetic.
+
+Based on the market analysis and your preferences, I have formulated six [computed] potential trading strategy outlines for your consideration.
+
+---
+
+## Snapshot of the Analysis
+
+| Item | Value |
+|---|---|
+| Close on Dec 4 | $450.00 [report] |
+| Record close (Nov 4) | $555.80 [report] |
+| Drawdown from record | about 19% [report] |
+| Weekly drop, week ended Dec 4 | 8.7% [report] |
+| Close on Dec 7 | $458.57 [report] |
+| Dec 8 commentary level | about $461.60 [report] |
+| 52-week range | $349.20–$559.15 [report] |
+| Dec 7 day range | $450.52–$460.17 [report] |
+| Dec 7 volume vs. average | 21.7M [report] vs. about 24.5M [report] |
+| Analyst consensus | Strong Buy, 58 [report] analysts (41 [report] Strong Buy, 14 [report] Buy, 3 [report] Hold, 0 [report] Sell) |
+| Price targets | average $636.18 [report], median $630 [report], high $870 [report], low $440 [report] |
+| Implied upside to average target | about 38.7% [report] |
+| Latest quarter | revenue $92.3B [report], up 19% [report]; Azure $33.2B [report], up 48% [report]; operating income $45.9B [report] |
+| Latest EPS | $4.89 [report] excluding the OpenAI investment impact vs. $4.72 [report] expected, a beat of $0.17 [computed] (about 3.6% [computed]) |
+
+**Key interpretive points**
+- **Strong fundamentals, weak price action.** The Azure and EPS figures are solid, but the price has fallen sharply. The reported causes (OpenAI revenue concerns, Stifel's drag-on-Azure view, an NSA-warning-linked tech selloff) are **not confirmed by primary sources**.
+- **Technical risk below $450.** Commentary warns of a deeper slide if $450 [report] fails, and the sell-off was heavy by recent standards.
+- **Analyst targets are sentiment, not a forecast.** The low target of $440 [report] sits about 2.2% [computed] below the Dec 4 close, so not every analyst sees large upside. Targets also tend to lag price moves.
+- **Data quality caveat.** Price commentary comes largely from smaller outlets, and several earnings and operational items were seen only as headlines or snippets. Verify all levels against a live data feed before acting.
+- **Option and entry levels are illustrative.** The report contains no option prices, implied volatility or moving-average data, so any strike or level below is a placeholder for you to check.
+
+---
+
+## Strategy 1: Staged Core Accumulation on Weakness
+
+**strategy_name:** Staged Core Accumulation on Weakness
+
+**description_rationale:** The fundamental picture (Azure growth of 48% [report], an EPS beat, a new multi-year Snowflake commitment to Azure of several billion dollars [report]) is intact, while the price is about 19% [report] below its record. Because the cause of the drop is unconfirmed and momentum is weak, the strategy builds a position in stages. This avoids committing everything at a potentially premature low and avoids waiting for certainty that may arrive only after a rebound.
+
+**alignment_with_user_profile:**
+- *Moderate risk:* staging reduces timing risk, and the position stays within a size you can tolerate being down meaningfully.
+- *Medium-term:* the thesis relies on the stock moving back toward analyst valuations over one to three years, not weeks.
+
+**key_market_indicators_to_watch:**
+- Whether the $450 [report] area holds on a closing basis.
+- Volume on up days versus down days, compared with the average of about 24.5M [report].
+- Any primary-source confirmation or refutation of the OpenAI and Azure concerns.
+- Analyst actions (no downgrades seen so far).
+
+**potential_entry_conditions:**
+- Initial tranche (about a third [computed] of the intended position) in the current $450–$462 [report] zone.
+- Second tranche after a confirmed hold above $450 [report] over several sessions, or on a pullback that holds that level.
+- Final tranche after fundamental reassurance, such as stable Azure commentary or a solid next earnings report.
+
+**potential_exit_conditions_or_targets:**
+- Pause further buying if price closes decisively below $450 [report] on rising volume.
+- Reassess the thesis if price falls about 10% [computed] below the average cost, or near $405 [computed] if the first tranche was bought at $450.
+- Trim partially as price approaches the median analyst target of $630 [report], and re-evaluate whether the thesis still holds.
+- Exit if the fundamental pillars (Azure growth, margins, OpenAI relationship) deteriorate.
+
+**primary_risks_specific_to_this_strategy:**
+- Averaging into a falling stock can enlarge losses if the decline continues.
+- OpenAI-related revenue risk could hit Azure growth directly.
+- Anchoring on analyst targets can encourage holding past a broken thesis.
+
+---
+
+## Strategy 2: Technical Confirmation Entry (Reclaim and Hold)
+
+**strategy_name:** Technical Confirmation Entry
+
+**description_rationale:** The report flags technical risk below $450 [report] and weak momentum. This strategy waits for evidence that selling pressure is exhausted before buying. You give up some of the early rebound in exchange for avoiding a falling-knife entry.
+
+**alignment_with_user_profile:**
+- *Moderate risk:* it prioritizes confirmation over speed, reducing the chance of buying into a breakdown.
+- *Medium-term:* once confirmed, the position is held for the recovery phase over one to three years, not traded as a swing.
+
+**key_market_indicators_to_watch:**
+- A close above the Dec 7 high of $460.17 [report], then above the Dec 8 level of about $461.60 [report].
+- Volume above the average of about 24.5M [report] on the breakout day (Dec 7 volume was lower, at 21.7M [report]).
+- Broader tech-sector stabilization after the selloff.
+
+**potential_entry_conditions:**
+- Buy after a close above the recent range top on above-average volume, with the broader sector no longer making new lows.
+- Alternatively, buy a successful retest of $450 [report] that holds on lower volume.
+
+**potential_exit_conditions_or_targets:**
+- Protective exit if price closes back below $450 [report] after entry (the breakout failed).
+- Scale out toward prior resistance levels, and hold the remainder as the medium-term core while fundamentals remain supportive.
+
+**primary_risks_specific_to_this_strategy:**
+- False breakouts and whipsaws, which are common after sharp selloffs.
+- A confirmed entry will be at a higher price than a bottom-fishing entry.
+- Support and resistance levels here come from smaller-outlet commentary, so they may not match other data sources.
+
+---
+
+## Strategy 3: Cash-Secured Put Income While Waiting
+
+**strategy_name:** Cash-Secured Put Entry Strategy
+
+**description_rationale:** Elevated volatility after a sharp selloff usually makes option premiums richer. Selling puts at strikes below the current price pays you to wait for a lower entry. If assigned, you own MSFT at a net cost below today's price, in line with a stock you already want to own.
+
+**alignment_with_user_profile:**
+- *Moderate risk:* the downside is the same as owning the stock from the strike price, reduced by the premium collected, so only use strikes where you are comfortable owning shares.
+- *Medium-term:* use rolling expirations while building toward a medium-term holding. Assignment starts the long holding period.
+
+**key_market_indicators_to_watch:**
+- Implied volatility level and put premiums (not in the report, so check live).
+- The $450 [report] support area and the 52-week low of $349.20 [report].
+- Earnings dates, since the report does not give the next one.
+
+**potential_entry_conditions:**
+- Sell puts at strikes at or below the recent support zone, with enough cash set aside to buy the shares.
+- Prefer expirations that do not span an earnings announcement unless you accept the added event risk.
+
+**potential_exit_conditions_or_targets:**
+- Buy back the put once most of the premium has decayed, or roll down and out if the thesis holds.
+- Accept assignment if it happens, then switch to the Strategy 1 hold-and-review framework.
+- Close the position if fundamentals deteriorate, instead of rolling indefinitely.
+
+**primary_risks_specific_to_this_strategy:**
+- Assignment during a continued slide means holding a losing position, with only the premium as cushion.
+- Upside is capped at the premium if the stock rebounds quickly.
+- Options carry assignment, liquidity and margin requirements that vary by broker.
+
+---
+
+## Strategy 4: Protective Collar on an Existing Position
+
+**strategy_name:** Protective Collar for Existing Holders
+
+**description_rationale:** If you already own MSFT, a collar (buying a put and selling a call) limits the drawdown during a period when the cause of the drop is unverified and technical risk is high. The call premium offsets part or all of the put cost, in exchange for capping upside.
+
+**alignment_with_user_profile:**
+- *Moderate risk:* it defines a worst-case loss, which suits investors who want exposure but not an open-ended drawdown.
+- *Medium-term:* roll the collar at expiry across the holding period, or remove it once the technical picture improves.
+
+**key_market_indicators_to_watch:**
+- Price relative to $450 [report] and the 52-week low of $349.20 [report].
+- Option skew and cost of protection (check live).
+- Changes in the OpenAI narrative or sector sentiment.
+
+**potential_entry_conditions:**
+- Establish the collar if you hold a meaningful position and want protection while the selloff is unresolved.
+- Choose a put strike near or below a level you consider thesis-breaking and a call strike above where you would be willing to sell.
+
+**potential_exit_conditions_or_targets:**
+- Remove or loosen the collar once price stabilizes and momentum recovers.
+- Let the call be assigned if price reaches the strike and you are satisfied with that sale price.
+- Reassess at each expiry.
+
+**primary_risks_specific_to_this_strategy:**
+- Capped upside could cause you to miss a sharp rebound toward the analyst targets.
+- Transaction costs and tax treatment can erode benefits.
+- Imperfect timing of the roll can lock in unfavorable terms.
+
+---
+
+## Strategy 5: Earnings-Catalyst Fundamentals Hold
+
+**strategy_name:** Azure Growth Catalyst Hold
+
+**description_rationale:** The price decline appears driven by narrative (OpenAI concerns, sector selloff) while reported results were strong. The next earnings report is the main opportunity to see whether the numbers support the bullish thesis or the concerns. The strategy takes a moderate position, holds through the next report, and then decides whether to add or cut based on specific data.
+
+**alignment_with_user_profile:**
+- *Moderate risk:* the position is sized moderately, with predefined thesis checks.
+- *Medium-term:* holding across multiple quarterly reports gives the thesis time to play out.
+
+**key_market_indicators_to_watch:**
+- Azure revenue growth versus the latest 48% [report], and the absolute Azure figure versus $33.2B [report].
+- Total revenue growth versus 19% [report], and operating income versus $45.9B [report].
+- Any disclosure about OpenAI exposure and its effect on results.
+- Commentary on the Snowflake commitment and other large cloud contracts.
+
+**potential_entry_conditions:**
+- Build a moderate starter position now or on stabilization, and plan to add after the report if Azure growth and margins hold.
+
+**potential_exit_conditions_or_targets:**
+- Add if Azure growth stays near recent levels and the OpenAI concerns prove limited.
+- Cut or exit if Azure growth decelerates sharply, guidance weakens, or OpenAI-related impacts are material.
+- Take partial profits as price approaches the average target of $636.18 [report] and reassess.
+
+**primary_risks_specific_to_this_strategy:**
+- Earnings-day gaps can be large in either direction.
+- Several earnings details in the report rest on headlines only, so confirm them against the company's filings first.
+- A good report may not stop the price falling if sector sentiment stays negative.
+
+---
+
+## Strategy 6: Capital Preservation Contingency (Bearish or Range-Bound Scenario)
+
+**strategy_name:** Defensive Stand-Aside and Re-Entry Plan
+
+**description_rationale:** The report warns of a possible deeper slide below $450 [report]. This strategy covers the case where that happens. Rather than defending a position, you reduce or avoid exposure and define in advance the conditions for re-entry, so decisions are not made emotionally during a decline.
+
+**alignment_with_user_profile:**
+- *Moderate risk:* it protects capital when the technical picture breaks, while keeping a plan to return.
+- *Medium-term:* it treats a deeper drawdown as a possible entry opportunity later in the one-to-three-year window, not a reason to abandon the stock permanently.
+
+**key_market_indicators_to_watch:**
+- A decisive close below $450 [report], especially on volume above the average of about 24.5M [report].
+- Whether sector weakness broadens or stabilizes.
+- Any analyst downgrades (none seen so far) and any confirmed negative news on OpenAI or Azure.
+- Legal developments in Bryant v. Microsoft (appeal docketed Oct 14, 2026), although no class certification so far.
+
+**potential_entry_conditions:**
+- Re-enter in stages after the price base-builds, selling pressure fades, and fundamentals remain intact.
+- Consider deeper levels (toward the lower part of the 52-week range of $349.20–$559.15 [report]) only if the thesis is unchanged and the cause is confirmed to be temporary.
+
+**potential_exit_conditions_or_targets:**
+- Reduce exposure on a confirmed break below $450 [report].
+- Resume the Strategy 1 or Strategy 2 framework once the re-entry criteria are met.
+
+**primary_risks_specific_to_this_strategy:**
+- Selling a low can lock in losses if the price rebounds quickly.
+- Waiting for confirmation can mean missing the early part of a recovery.
+- Cash held aside earns less than equity returns if the thesis proves right.
+
+---
+
+## How the Strategies Fit Together
+
+| Situation | Most relevant strategies |
+|---|---|
+| You hold no shares and want a measured start | 1, 2, 3 |
+| You already hold shares and want protection | 4, 6 |
+| You want to decide around the next earnings report | 5 |
+| Price breaks below $450 [report] | 6, then 1 or 2 on stabilization |
+
+These can be combined. For example, Strategy 1 for the core holding and Strategy 3 for part of the entry.
+
+---
+
+## Key Caveats
+
+- The causes of the selloff are **unconfirmed** and come mainly from smaller outlets.
+- Several earnings and operational items (including the outage described as a perfect storm) were seen as headlines only.
+- The analyst consensus is positive, but average targets can lag a falling price. The upside figure of about 38.7% [report] used the Dec 7 close of $458.57 [report] as its reference. Measured against the Dec 8 level of about $461.60 [report], the median target of $630 [report] implies about 36.5% [computed].
+- No filings were seen in the last 7 [report] days, and the September Form 4 was a gift of 14,000 [report] shares, not an open-market sale, so there is no insider-selling signal in the data.
+
+**Storage note:** this collection is structured for storage under the state key `proposed_trading_strategies`. I cannot write to state from this turn, so the orchestrator should persist it.
+
+---
+
+## Important Disclaimer: For Educational and Informational Purposes Only.
+
+The information and trading strategy outlines provided by this tool, including any analysis, commentary, or potential scenarios, are generated by an AI model and are for educational and informational purposes only. They do not constitute, and should not be interpreted as, financial advice, investment recommendations, endorsements, or offers to buy or sell any securities or other financial instruments.
+
+Google and its affiliates make no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability, or availability with respect to the information provided. Any reliance you place on such information is therefore strictly at your own risk.
+
+This is not an offer to buy or sell any security. Investment decisions should not be made based solely on the information provided here. Financial markets are subject to risks, and past performance is not indicative of future results. You should conduct your own thorough research and consult with a qualified independent financial advisor before making any investment decisions.
+
+By using this tool and reviewing these strategies, you acknowledge that you understand this disclaimer and agree that Google and its affiliates are not liable for any losses or damages arising from your use of or reliance on this information.""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x6386a45342aafaf1> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/entity/0x766d1b8d37dbc7a9-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"58 analysts (S&P Global) give MSFT a consensus of Strong Buy. The December breakdown is 41 Strong Buy, 14 Buy and 3 Hold, with no Sell ratings.\", \"url\": \"https://stockanalysis.com/stocks/msft/forecast/\", \"published\": \"2026-12-07\", \"publisher\": \"StockAnalysis\"}, {\"statement\": \"The average MSFT price target is $636.18, which is 38.73% above the $458.57 close on Dec 7, 2026. The median is $630, the high is $870 and the low is $440.\", \"url\": \"https://stockanalysis.com/stocks/msft/forecast/\", \"published\": \"2026-12-07\", \"publisher\": \"StockAnalysis\"}, {\"statement\": \"Wells Fargo's Michael Turrin reiterated Buy on MSFT with a $750 target on Dec 7, 2026.\", \"url\": \"https://stockanalysis.com/stocks/msft/forecast/\", \"published\": \"2026-12-07\", \"publisher\": \"StockAnalysis\"}, {\"statement\": \"Stifel's Brad Reback maintained Buy with a $650 target on Dec 7, 2026. Evercore ISI's Kirk Materne maintained Buy with a $635 target on Dec 2, 2026.\", \"url\": \"https://stockanalysis.com/stocks/msft/forecast/\", \"published\": \"2026-12-07\", \"publisher\": \"StockAnalysis\"}, {\"statement\": \"Citi's Tyler Radke reiterated Buy on MSFT with a $680 target on Nov 24, 2026. DZ Bank maintained Buy on the same day, with no target listed.\", \"url\": \"https://stockanalysis.com/stocks/msft/forecast/\", \"published\": \"2026-12-07\", \"publisher\": \"StockAnalysis\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x766d1b8d37dbc7a9> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/entity/0x8567028db419dabe-result> a prov:Entity ;
+    rdfs:label "risk_analyst_agent result" ;
+    prov:value """# Risk Analysis Report: MSFT Staged Accumulation Plan
+
+> **Important Disclaimer: For Educational and Informational Purposes Only.**
+> The information and trading strategy outlines provided by this tool, including any analysis, commentary, or potential scenarios, are generated by an AI model and are for educational and informational purposes only. They do not constitute, and should not be interpreted as, financial advice, investment recommendations, endorsements, or offers to buy or sell any securities or other financial instruments.
+> Google and its affiliates make no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability, or availability with respect to the information provided. Any reliance you place on such information is therefore strictly at your own risk.
+> This is not an offer to buy or sell any security. Investment decisions should not be made based solely on the information provided here. Financial markets are subject to risks, and past performance is not indicative of future results. You should conduct your own thorough research and consult with a qualified independent financial advisor before making any investment decisions.
+> By using this tool and reviewing these strategies, you acknowledge that you understand this disclaimer and agree that Google and its affiliates are not liable for any losses or damages arising from your use of or reliance on this information.
+
+**Scope notes.** All dollar and percentage figures use the execution analyst's illustrative $250,000 [report] portfolio. Your real portfolio is not known, so scale them accordingly. I ran no tools and verified no market data independently. Every figure marked [report] comes from the inputs you supplied. The execution plan was truncated in its collar section, so Strategy 4 is only partly assessable.
+
+---
+
+## 1. Executive Summary of Risks
+
+**Overall qualitative risk: MEDIUM.** The sizing is conservative for a moderate profile, but the plan's coherence and data reliability are weaker than its size suggests.
+
+| Dimension | Rating | Why |
+|---|---|---|
+| Capital at risk (as sized) | Low to Medium | The full position is capped at $20,000 [report], 8% [report] of the portfolio. A plausible stress loss is under 2% [computed] of the portfolio. |
+| Data and thesis reliability | Medium to High | Price levels come from smaller outlets, and the selloff drivers and several earnings items are headline-only. |
+| Plan coherence | Medium to High | The $450 [report] level is given three different meanings, and there are several internal mismatches (section 9). |
+| Options components | Strategy 3: unusable as written. Strategy 4: unassessable | The put needs $44,000 [report] of cash against a $20,000 [report] cap. The collar text is truncated. |
+| Horizon fit | Medium | The core thesis suits one to three years [report]. The trigger rules are tactical. |
+
+**Most critical findings**
+1. **Single-name, single-narrative concentration.** Every active strategy is long MSFT and shares one risk factor. That factor is the OpenAI/Azure narrative, which is also the unconfirmed driver of the selloff. The six strategies add the appearance of diversification but no real diversification.
+2. **Strategy 3 does not fit the cap.** The collateral is 2.2 times [report] the full planned position and 17.6% [report] of the portfolio. The plan correctly says to skip it, which leaves Strategies 1, 2 and 6 as the real plan.
+3. **The $450 line is overloaded.** Tranche 1 buys sit at $452 [report] and $458 [report], within 0.4% [computed] and 1.8% [computed] of the level that triggers pause, exit or stand-aside in other strategies.
+4. **The data is thin where the plan is precise.** Triggers such as a close above $461.60 [report] rest on commentary-level prices.
+5. **Earnings timing is assumed.** Late January 2027 is unverified, yet it decides when Tranche 3 and the Strategy 5 add happen.
+
+---
+
+## 2. Market Risks
+
+### 2.1 Directional and drawdown risk
+- MSFT closed at $450.00 [report], 19% [report] below the $555.80 [report] record close. It fell 8.7% [report] in one week. The 52-week range of $349.20–$559.15 [report] spans about 60% [computed] low to high.
+- A retest of the 52-week low from $450 [report] would be a decline of 22.4% [computed]. The plan's own worst-case stop does not reach that far.
+
+**Position-level sensitivity** (full $20,000 [report] position at the plan's $456 [report] average cost):
+
+| Scenario | Price | Move vs cost | P&L | % of portfolio |
+|---|---|---|---|---|
+| Lowest analyst target | $440 [report] | -3.5% [computed] | -$702 [computed] | -0.28% [computed] |
+| Strategy 1 review level | about $410 [report] | -10% [report] | -$2,000 [report] | -0.8% [report] |
+| 52-week low retest | $349.20 [report] | -23.4% [computed] | -$4,684 [computed] | -1.9% [computed] |
+| Median target | $630 [report] | +38.2% [computed] | +$7,632 [computed] | +3.1% [computed] |
+
+**Assessment.** Even the severe scenario costs under 2% [computed] of the portfolio, which suits a moderate attitude. The flip side is that a good outcome adds only about 3% [computed] to the portfolio. Six strategies, options and tax lots are a lot of machinery for that payoff. The complexity risk (errors, rule conflicts) may exceed the market risk it manages.
+
+### 2.2 Single-stock concentration and OpenAI/Azure dependence
+- The thesis pillars are Azure growth, margins and the OpenAI relationship. The reported selloff drivers are OpenAI's revenue outlook and a view of OpenAI as an Azure drag. The pillar and the selloff cause are the same thing. If that driver is real, the plan's exit criteria and its market risk are perfectly correlated.
+- "Material OpenAI impact" is an exit trigger but has no measurable definition. It can't be applied consistently.
+- GAAP EPS of $4.92 [report] versus $4.89 [report] excluding the OpenAI investment impact implies a small positive OpenAI contribution of $0.03 [computed]. Several earnings items rest on headlines only, so the sign and size of this item should be checked in the filing. OpenAI-related accounting can add earnings volatility unrelated to operations.
+- The $20,000 [report] cap counts only new MSFT exposure. If you already hold index funds, other mega-cap tech or AI-linked names, your true look-through exposure is higher and correlated. If you are an existing holder considering the collar, the 100-share minimum of $46,160 [report] is already 2.3 times [computed] the new-money cap.
+
+### 2.3 Gap, event and macro risk
+- A repeat of the recent weekly move of 8.7% [report] on the full position would cost about $1,740 [computed] (0.7% [computed] of the portfolio). That is tolerable.
+- Gap risk matters most because the plan avoids stop-market orders. A close below $450 [report] is reviewed at the close and exited next session with a limit, so a gap through the level can leave the position unsold.
+- The reported tech-wide selloff after an NSA warning is unconfirmed. Treat it as a possible systemic or cyber-related shock, not as a verified fact.
+- Antitrust (Bryant v. Microsoft) looks financially minor on the facts given (no class certification). Its main role is headline risk.
+- The next earnings date is unverified. If it falls in late January, it is roughly seven weeks [computed] away. Tranches 1 and 2 (about two-thirds [computed], or $13,334 [computed]) could be held into the print. The plan buys Tranche 3 only after the report, which is sensible.
+- The Azure cut-off of 40% [report] sits only 8 points [computed] below the last reported 48% [report]. It is an execution-analyst assumption, not a data point. It needs a precise definition (reported or constant currency, which quarter).
+
+### 2.4 Mitigations
+- Cap on a look-through basis (including funds and correlated AI/cloud holdings), not only direct MSFT.
+- Define the cap at cost or at market value. Today it is ambiguous. At $630 [report], 43 [report] shares would be worth about $27,090 [computed], or 10.8% [computed] of a static $250,000 [report] portfolio, so the cap drifts upward as the position wins.
+- Replace "material OpenAI impact" with measurable, filing-based tests: disclosed OpenAI-related commitments, Azure growth disclosures, and guidance language.
+- Before Tranche 2 is bought, pre-define the earnings-gap loss you will accept. Consider delaying Tranche 2 until after earnings if you want to avoid event risk entirely.
+
+---
+
+## 3. Data Reliability Risk (Focus 3)
+
+**Identification**
+- Price levels (including $461.60 [report]) come largely from smaller outlets. Dec 8 is "near" a level, so the figure is probably intraday, not a close.
+- Selloff drivers are not confirmed by primary sources. Parts of the earnings data and the outage story are headline-only. No SEC filings were published in the last 7 days.
+
+**Assessment**
+- Dec 7 closed at $458.57 [report], up 1.9% [report] from $450.00 [report]. These are internally consistent, which is mildly reassuring.
+- Dec 7 volume was 21.7M [report] against an average of about 24.5M [report], roughly 11% [computed] below average. The rebound lacked volume confirmation, and the plan's own Strategy 2 test (volume above 24.5M [report]) has not been met.
+- Consensus is lopsided: 55 of 58 [computed] analysts (94.8% [computed]) are Buy or Strong Buy, with none rated Sell. The average target of $636.18 [report] is 41.4% [computed] above the price. A one-sided consensus is a weak edge. It can be a crowding signal, not independent confirmation. The low target of $440 [report] is below the current price.
+
+**Mitigation**
+- Before any order, verify the closing price and volume on your broker's own quote and the exchange consolidated tape.
+- Confirm earnings numbers and the OpenAI line item in the 10-Q or 8-K (via SEC EDGAR) and Microsoft's investor relations page. Verify the earnings date there as well.
+- Check the litigation on the court docket, and confirm the cause of any selloff against at least one primary or tier-one source.
+- Change the Strategy 2 trigger from an intraday commentary number to a closing price and volume on your own data feed.
+
+---
+
+## 4. Liquidity Risks
+
+- MSFT is highly liquid. The full position of 43 [report] shares is about 0.0002% [computed] of a 21.7M [report] share day, and the stated spread is about $0.03 [report]. Crossing the full spread on 43 [report] shares costs about $1.29 [computed].
+- Stress-period risk is gap risk, not thin liquidity. Resting limit sells may not fill in a fast drop.
+- Options liquidity is not evaluated. The inputs contain no option chain, implied volatility or spread data. Option spreads (not the $0.65 [report] per contract fee) are the real cost.
+
+**Mitigation:** keep limit-only discipline for entries. For urgent exits, use a marketable limit (set through the bid by a fixed small amount) after a predefined non-fill period. This keeps price control without risking a no-fill. Avoid the first and last minutes of the session for non-urgent orders.
+
+---
+
+## 5. Counterparty and Platform Risks
+
+- No broker is named, and no execution preferences were stated. The plan assumes zero stock commission and options approval, and both are unverified.
+- Risks include broker insolvency, outages during volatile sessions, option approval-level limits (short puts and collars need specific levels), wrong or stale data, and account compromise.
+- The inputs describe no automated or API execution. Exposure is mostly manual or semi-manual.
+
+**Mitigation:** use a regulated broker with SIPC coverage (US). Confirm your options approval level before relying on Strategies 3 or 4. Turn on two-factor authentication and trade alerts. Keep a second broker login or a phone-trading option for exits. Check the status page before event days.
+
+---
+
+## 6. Operational and Technological Risks
+
+- **Resting GTC limit orders** at $458 [report] and $452 [report] can fill unattended during a sharp drop. Check how long your broker keeps GTC orders alive and cancel stale ones, especially before earnings.
+- **Double-fill risk.** The same dollars are targeted by Tranche 1 limits, a Tranche 2 limit near $452 [report] and the Strategy 2 trigger. A master order log with one cap tracker prevents accidental overshoot. The cap check should include any option notional.
+- **Rounding and drift.** The plan's example prices 43 [report] shares at $462 (the $19,866 [report] figure). A fill at the $464 [report] limit cap is $19,952 [computed], still under the cap. A 44th share would be $20,416 [computed], over it.
+- **Daily-close review** assumes you check at the close every day. A missed review at a break below $450 [report] turns into a delayed exit. Set price alerts.
+- **Truncated plan.** Acting on a plan you have only partly seen is itself an operational risk. Get the complete collar section before any Strategy 4 order.
+
+**Mitigation:** an order checklist (price, size, cap check, strategy tag), written rules with pre-agreed responses, and a weekly log review against the plan.
+
+---
+
+## 7. Strategy-Specific and Model Risks
+
+### 7.1 Overlap of correlated strategies (Focus 1)
+Strategies 1, 2, 3, 4 and 5 are all long MSFT. Strategy 6 is the only risk-off branch. They share one cap, which is correct, but their losses arrive together. Strategy 5 is merged into Strategy 1, yet its logic ("starter, then add after earnings") differs from Strategy 1's, which can place up to about two-thirds [computed] of the position before earnings.
+
+### 7.2 The $450 level and whipsaw design (Focus 6)
+- The same level means different things in different strategies. Strategy 1 pauses buying only on a decisive close below $450 [report] on rising volume. Strategy 2 exits on any close below $450 [report]. Strategy 6 reduces on a confirmed break. Strategy 1's review is at about $410 [report].
+- Tranche 1 fills at $452–$458 [report], so fills land right on the line. A close just under it triggers conflicting instructions on the same shares.
+- The exit is only 2.6% [computed] to 3.0% [computed] below a $462–$464 [report] entry. The stock recently moved 1.9% [report] in a day and 8.7% [report] in a week. Normal noise can trigger a whipsaw: sold below $450, then re-bought higher, with wash-sale and cost drag.
+- The 25% [report] trailing stop is the opposite problem. The recent 19% [report] drawdown would not have triggered it, so it only protects against a much larger decline. At a $630 [report] peak the stop would be about $472.50 [computed], above the $456 [report] average cost.
+- Trimming at the median analyst target ($630 [report]) anchors the exit on consensus numbers whose reliability is uncertain.
+
+**Mitigation:** define one hierarchy. For example, a $450 break triggers Strategy 6 pause and no new buys for the whole position, with a separate and wider reduction level. Add a buffer or time filter (two closes below, or a close below by a set margin) to reduce whipsaw. Document which lots each rule applies to.
+
+### 7.3 Options risks (Focus 5)
+- **Strategy 3 capital mismatch.** One $440 [report] strike put requires $44,000 [report] cash, which is 2.2 times [report] the full position and 17.6% [report] of the portfolio. The minimum portfolio to fit the cap is $550,000 [report]. Skipping it is right. Margin-secured puts should stay off the table.
+- **Even if affordable,** assignment would deliver 100 [computed] shares at once. That bypasses the three-tranche staging. The $440 [report] strike is 2.2% [computed] below the current price and equals the lowest analyst target. It is not a deep-margin-of-safety strike.
+- **Premium, implied volatility and expiries** are not provided. The risk cannot be priced without them. The 75% [report] decay buy-back rule and the limit of two [report] rolls would need to be tested against actual quotes. Rolls in a falling market can lock in losses or extend risk.
+- **Strategy 4 (truncated).** The example put $405 [report] is 12.3% [computed] below $461.60 [report], and the call at $630 [report] is 36.5% [computed] above. The call caps the upside at about the median target, which is the core of the thesis. Expiry, net premium, rolling and assignment handling are missing. Early assignment near ex-dividend dates is a risk. Collars may also trigger straddle rules that can suspend holding-period treatment, which conflicts with the plan's long-term tax assumption.
+- **Cannot hedge the new position.** The new position of 43 [report] shares is under one contract (100 [report] shares), so the collar is possible only for existing holders.
+
+### 7.4 Model risks
+- The strategies rely on discretionary technical levels and confirmation language ("decisive," "base forms," "sector stabilizes"). These can't be back-tested as written and invite subjective calls.
+- Fundamentals rest on one or two quarters of data. Azure growth of 48% [report] is strong, but one datapoint does not establish a trend.
+
+---
+
+## 8. Tax and Cost Risks (Focus 8)
+
+- Costs are small: $1.30 [report] per contract round trip and about $0.03 [report] per share spread. Tax and rule conflicts matter more than commissions.
+- **Taxable account.** Long-term treatment fits the medium-term horizon [report] only if lots are held beyond the long-term threshold. The tactical exits (a close below $450 [report]) may realize short-term gains or losses.
+- **Wash sales.** Strategy 6 (sell, then re-enter) and the Tranche 1/2 limit buys can trigger wash-sale disallowance if you sell at a loss and re-buy within the window. Use specific-lot identification as planned and keep a lot ledger.
+- **Options.** Put premiums are typically taxed differently from stock gains, and assignment resets the holding period of the shares. Collars may invoke straddle rules.
+- **Mitigation:** consult a tax professional before using options or Strategy 6, and track every lot with its tax status.
+
+---
+
+## 9. Alignment of Data, Strategies and Execution Plan (Focus 9)
+
+| # | Issue | Evidence | Impact |
+|---|---|---|---|
+| 1 | Strategy 3 cannot fit the cap | $44,000 [report] vs $20,000 [report] | Effectively removed. The plan menu is Strategies 1, 2 and 6. |
+| 2 | Collar vs cap | $46,160 [report] is 2.3 times [computed] the cap | Only for existing holders, whose concentration is already higher. |
+| 3 | $450 level is overloaded | Pause, exit and stand-aside all hinge on it | Conflicting instructions and whipsaw. |
+| 4 | Tranche 1 fills hug the line | $452 [report] fill is 0.4% [computed] above $450 | Early losses if the level breaks. |
+| 5 | Strategy 2 trigger source | $461.60 [report] is a commentary-level price, not a verified range top | Trigger is unreliable. |
+| 6 | Tranche 2 "or" condition | A limit near $452 [report] replaces the confirmation test | Weakens the "confirmed hold" logic. |
+| 7 | Strategy 5 merge | Starter-then-add after earnings vs up to about two-thirds [computed] before it | Pre-earnings exposure higher than Strategy 5 intends. |
+| 8 | Earnings date and Azure threshold | Late January and 40% [report] are assumptions | Triggers rest on unverified inputs. |
+| 9 | Sizing example price | $462 used vs a $461.60 [report] trigger and a $464 [report] cap | Minor, but cap math should be anchored to the limit price. |
+| 10 | Horizon vs rules | One to three years [report] vs daily-close rules | Tactical trading on a strategic thesis. |
+
+---
+
+## 10. Psychological Risks
+
+- **Averaging down** feels like discipline in a staged plan but can compound losses if the thesis breaks. The pause rule is the guard.
+- **Anchoring** on the $555.80 [report] record high or the $630 [report] target, and **confirmation bias** from a Strong Buy consensus.
+- **Whipsaw frustration** after being stopped near $450 [report], leading to chasing re-entries or abandoning rules (revenge trading, FOMO on the breakout).
+- **Narrative sensitivity.** Headline-driven selloffs with unverified drivers push toward panic or complacency.
+- **Overcomplication.** Six strategies on a small position invite plan drift.
+
+**Mitigation:** write the final rule set once and don't change it intraday. Keep a journal with emotional state. Use a cooling-off period before discretionary overrides. Set a maximum loss for the position (the 10% [report] review is a start). Use a monthly, not daily, thesis review for the strategic leg.
+
+---
+
+## 11. Overall Alignment and Concluding Remarks
+
+**Fit with the profile.** The size (8% [report] cap, under 2% [computed] stress loss) fits a moderate risk attitude. The core staged accumulation (Strategy 1 with 5) fits the medium-term horizon [report]. Strategy 2 and the daily-close exit rules are short-term in nature. Strategy 3 as written does not fit capital or the cap. Strategy 4 cannot be judged without the full text. No execution preferences were stated, so defaults (limit orders, cost-aware) were assumed, which the plan follows.
+
+**Recommended changes, in priority order**
+1. Resolve the $450 [report] hierarchy into a single written rule set, with a buffer or time filter to reduce whipsaw.
+2. Verify the data (closing price, earnings and OpenAI line, earnings date) from primary sources before the first fill.
+3. Drop Strategy 3 (as the plan itself suggests) and defer Strategy 4 until the complete text is available.
+4. Define "material OpenAI impact" and the Azure test in measurable terms.
+5. Decide how much exposure you accept into earnings, and consider delaying Tranche 2.
+6. Define the cap on a look-through basis and at market value.
+7. Add a marketable-limit fallback for urgent exits.
+8. Get tax advice before using options or Strategy 6.
+
+**Residual risks and trade-offs you accept if you proceed**
+- You accept concentrated exposure to one company and one narrative (OpenAI/Azure) with a small position and limited upside (about 3.1% [computed] of the portfolio at the median target).
+- You accept gap risk because you avoid stop-market orders, and whipsaw risk around $450 [report].
+- You accept incomplete information: partial plan text, unverified drivers and an assumed earnings date.
+- A collar, if used, gives up the upside near the thesis target in exchange for downside protection.""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x8567028db419dabe> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/entity/0x9ca3e4d92b8c69b4-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"Microsoft Vice Chair and President Bradford L. Smith reported a bona fide gift of 14,000 MSFT shares (price $0) on Sept 9, 2026. He directly holds 444,716.2944 shares afterward. The filing was accepted by SEC EDGAR on Sept 10, 2026 and reports no Rule 10b5-1 plan for this transaction.\", \"url\": \"https://www.stocktitan.net/sec-filings/MSFT/form-4-microsoft-corp-insider-trading-activity-1acb9928d915.html\", \"publisher\": \"Stock Titan\", \"published\": \"2026-09-10\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x9ca3e4d92b8c69b4> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/entity/0xa352365ea919e513-result> a prov:Entity ;
+    rdfs:label "data_analyst_agent result" ;
+    prov:value """**Market Analysis Report for: MSFT: not produced, no data collected**
+
+**Report Date:** 2026-12-08
+
+I can't give you an analysis of MSFT. My google_search calls failed with the error "No such tool available: google_search." They covered SEC filings (8-K), Form 4 insider trades, recent news, analyst ratings, Azure/OpenAI developments, regulatory and capex risks, and earnings expectations.
+
+The search results were the only permitted source for this report. I got none, so I have no sources, filings, stock data or analyst commentary. Writing the report from memory would break the rule against using outside knowledge. My knowledge also stops at June 2026, so it would be stale for a 7-day freshness window ending 2026-12-08.
+
+**Status of each report section:**
+1. Executive Summary: not available.
+2. Recent SEC Filings: not available. I could not check, so I can't say whether any filings exist.
+3. News, Stock Performance and Sentiment: not available.
+4. Analyst Commentary: not available.
+5. Key Risks and Opportunities: not available.
+6. Key Reference Articles: 0 sources consulted, against a target of 10.
+
+**To get the report:**
+- Check that the google_search tool is enabled and reachable in this environment, then re-run the request. I can run the full set of searches again once it works.
+- If you have articles, filings or data for MSFT, send them. I can then build the report from only that material.""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0xa352365ea919e513> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/entity/0xc697a822ba69a8a0-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"Microsoft (MSFT) fell 8.7% in the week ended Dec. 4, closing at $450.00. That was its worst week since March 2020 and left the stock about 19% below its Nov. 4 record close of $555.80.\", \"url\": \"https://247wallst.com/investing/2026/12/05/microsoft-stock-just-had-its-worst-week-since-march-2020/\", \"published\": \"2026-12-05\", \"publisher\": \"24/7 Wall St.\"}, {\"statement\": \"The selloff wiped out about $320 billion of Microsoft's market value in a week, more than Nvidia lost.\", \"url\": \"https://www.fool.com/investing/2026/12/05/microsoft-stock-just-lost-usd320-billion-in-a-week-more-than-nvidia-here-s-what-investors-should-do/\", \"published\": \"2026-12-05\", \"publisher\": \"The Motley Fool\"}, {\"statement\": \"MSFT fell 3.66% on Friday, Dec. 4, and was down 16% over the past month.\", \"url\": \"https://journalarta.com/en/2026/12/07/microsoft-msft-stock-latest-slides-3-66-on-friday-down-16-in-a-month/\", \"published\": \"2026-12-07\", \"publisher\": \"JournalArta\"}, {\"statement\": \"MSFT rebounded 1.9% to $458.57 on Dec. 7, while the S&P 500 slipped about 1%.\", \"url\": \"https://journalarta.com/en/2026/12/08/msft-stock-at-risk-of-a-deeper-slide-below-450-after-a-1-9-rebound/\", \"published\": \"2026-12-08\", \"publisher\": \"JournalArta\"}, {\"statement\": \"Microsoft stock fell 2.0% on Dec. 3 as tech sold off after an NSA warning.\", \"url\": \"https://www.heygotrade.com/en/news/microsoft-msft-stock-news-december-4-2026/\", \"published\": \"2026-12-04\", \"publisher\": \"HeyGoTrade\"}, {\"statement\": \"Stifel flagged OpenAI as a drag on Azure, and MSFT traded around $461.60 in a fragile rebound.\", \"url\": \"https://blockchain.news/news/20261208-price-prediction-msft-46160-tests-a-fragile-rebound-as\", \"published\": \"2026-12-08\", \"publisher\": \"Blockchain.News\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0xc697a822ba69a8a0> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/entity/0xf788e37b44eb79ea-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"MSFT closed Dec 7 at $458.57, up $8.57 (+1.90%) from a prior close of $450.00. The day's range was $450.52\\u2013$460.17. After-hours price was $458.85. Volume was 21,706,517 against an average of about 24.5M.\", \"url\": \"https://journalarta.com/en/2026/12/08/msft-stock-at-risk-of-a-deeper-slide-below-450-after-a-1-9-rebound/\", \"published\": \"2026-12-08\", \"publisher\": \"JournalArta\"}, {\"statement\": \"MSFT closed at $450.00 on Dec 4, down 3.66%, on volume of 23,559,886 shares. Yahoo lists 28,213,238 for the same day, so volume figures differ by source.\", \"url\": \"https://usmarketstoday.com/stocks/msft\"}, {\"statement\": \"The search summary ties the Dec 4 drop to concerns about OpenAI's revenue outlook weighing on AI-related shares. It also says MSFT is 17.49% below its Nov 4 peak and the 52-week range is $349.20 to $559.15. I read this in search results only and did not open the pages.\", \"url\": \"https://journalarta.com/en/2026/12/08/msft-stock-at-risk-of-a-deeper-slide-below-450-after-a-1-9-rebound/\", \"published\": \"2026-12-08\", \"publisher\": \"JournalArta\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0xf788e37b44eb79ea> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/entity/0xf8478b21327bb1e7-result> a prov:Entity ;
+    rdfs:label "google_search result" ;
+    prov:value "{\"findings\": [{\"statement\": \"Bryant et al. v. Microsoft Corporation (N.D. Cal., No. 5:25-cv-08733-PCP) was filed Oct 13, 2025 by 11 consumers. They allege Microsoft's exclusive cloud deal with OpenAI restricted computing power for ChatGPT and raised subscription prices. OpenAI is not a defendant.\", \"url\": \"https://settlementinsight.com/microsoft-antitrust-lawsuit\", \"published\": \"Last updated 2026-11-25 (no original publication date given)\", \"publisher\": \"settlementinsight.com\"}, {\"statement\": \"On Sept 28, 2026 the judge in Bryant v. Microsoft denied Microsoft's motion to compel arbitration. The Sherman Act claim was dismissed with leave to amend, and two California claims proceed. A notice of appeal to the Ninth Circuit was docketed Oct 14, 2026. As of Nov 25, 2026 there was no class certification and no settlement.\", \"url\": \"https://settlementinsight.com/microsoft-antitrust-lawsuit\", \"published\": \"Last updated 2026-11-25 (no original publication date given)\", \"publisher\": \"settlementinsight.com\"}]}" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0xf8478b21327bb1e7> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x05f312060d8c73c1> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:04:28.943323+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:04:20.006721+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 4842 ;
+    provvoc:outputTokens 496 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0xe432baa2e6c67cf9> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x1db526f3fc7e5aa1> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:10:04.784135+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:08:49.472903+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/trading_analyst_agent> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 4210 ;
+    provvoc:outputTokens 7670 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x21fe81840c99e1ad> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x246c54bf9273eb16> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:08:41.163217+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:07:34.697982+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 24575 ;
+    provvoc:outputTokens 2438 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x706131abdf85ff09> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x3638a9e22022cfba> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:10:28.302019+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:10:04.795702+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 19381 ;
+    provvoc:outputTokens 2241 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x6aee2d1716241168> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x6681932338a54a9b> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:07:34.688116+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:06:25.750084+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/data_analyst_agent> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 23406 ;
+    provvoc:outputTokens 12339 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x0469fef172e9d747> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x70e841ee33de7c58> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:08:49.464574+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:08:41.190861+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 11989 ;
+    provvoc:outputTokens 1114 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x6aee2d1716241168> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x90829acb72755758> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:04:19.993622+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:04:02.466722+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/data_analyst_agent> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 13490 ;
+    provvoc:outputTokens 1665 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x36a165c26086d813> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0xa9abdada6dcf6d74> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:16:29.926379+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:13:40.992913+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/risk_analyst_agent> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 7268 ;
+    provvoc:outputTokens 20367 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x201b400ceb5b0ee1> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0xabc0f6c806af44e8> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:03:58.915797+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:03:53.711586+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 3608 ;
+    provvoc:outputTokens 691 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x60944bb1671c0802> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0xba9595901f7b70fa> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:04:37.365885+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:04:28.958679+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 5295 ;
+    provvoc:outputTokens 347 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x706131abdf85ff09> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0xc73c8c5d8e141ccc> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:04:02.454894+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:03:58.925998+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 4245 ;
+    provvoc:outputTokens 137 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0xe432baa2e6c67cf9> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0xc945e1d4d65df8bd> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:12:56.771305+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:10:28.318350+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/execution_analyst_agent> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 5918 ;
+    provvoc:outputTokens 17126 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x6c534e01180c3ca4> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0xe21a0e766cf172dc> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:17:03.977258+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:16:29.935440+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 39177 ;
+    provvoc:outputTokens 2951 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x6aee2d1716241168> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0xe8f89c6e518bc64f> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:04:48.958153+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:04:37.382343+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/data_analyst_agent> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 3754 ;
+    provvoc:outputTokens 369 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x0469fef172e9d747> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0xef1a6246de88e450> a provvoc:ModelCall ;
+    rdfs:label "generate_content" ;
+    prov:endedAtTime "2026-12-08T14:13:40.983445+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:12:56.777864+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/financial_coordinator> ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 60675 ;
+    provvoc:outputTokens 6028 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x6aee2d1716241168> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/model/gcp.vertex_ai%2Fsonnet> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/requester-lab> a prov:Person ;
+    rdfs:label "lab" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/entity/0x0b98b2339626b77d-arguments> a prov:Entity ;
+    rdfs:label "data_analyst_agent arguments" ;
+    prov:value "{\"request\": \"Please provide a comprehensive market data analysis for the ticker MSFT (Microsoft Corporation). This is a retry of the earlier request, which failed because the google_search tool was unavailable. If search is still unavailable, please say so clearly and do not write the report from memory.\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/entity/0x14590d313b6576eb-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"Microsoft earnings revenue Azure growth latest quarter\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/entity/0x2d122e10c8ef33f4-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"Microsoft partnership acquisition announcement\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/entity/0x480cfff6e2768ba7-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"Microsoft MSFT SEC filing 8-K\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/entity/0x5f94a6c33fec4895-arguments> a prov:Entity ;
+    rdfs:label "execution_analyst_agent arguments" ;
+    prov:value "{\"request\": \"Please generate a detailed execution plan, in extended markdown form, for the proposed MSFT (Microsoft Corporation) trading strategies below. User risk attitude: moderate. User investment period: medium-term (roughly one to three years). User execution preferences: none stated. The user asked to use default assumptions, so assume a standard retail brokerage account, US-listed shares, and options access only where a strategy needs it. Please cover order types, timing, position staging, cost implications (commissions, spreads, slippage, taxes, option assignment and margin considerations) and contingency handling. Please flag any assumption you make.\\n\\nMARKET CONTEXT (market_data_analysis_output, report date 2026-12-08): MSFT fell 8.7% in the week ended Dec 4 and closed at $450.00, about 19% below the Nov 4 record close of $555.80. It rebounded to $458.57 on Dec 7 and was near $461.60 on Dec 8 commentary, which warns of a deeper slide below $450. 52-week range is $349.20-$559.15. Dec 7 day range was $450.52-$460.17. Dec 7 volume was 21.7M against an average of about 24.5M. Selloff drivers (OpenAI revenue concerns, Stifel's view of OpenAI as a drag on Azure, tech-wide selloff after an NSA warning) are not confirmed by primary sources. Analyst consensus is Strong Buy (58 analysts: 41 Strong Buy, 14 Buy, 3 Hold, 0 Sell). Targets: average $636.18, median $630, high $870, low $440. Last quarter: revenue $92.3B up 19%, Azure $33.2B up 48%. Price commentary comes largely from smaller outlets, and levels should be verified on a live feed. No option prices, implied volatility or next earnings date were available.\\n\\nPROPOSED TRADING STRATEGIES (proposed_trading_strategies_output):\\n\\nStrategy 1, Staged Core Accumulation on Weakness: Build the position in stages. Initial tranche of about one third of the intended position in the $450-$462 zone. Second tranche after a confirmed hold above $450 over several sessions, or on a pullback that holds that level. Final tranche after fundamental reassurance such as stable Azure commentary or a solid next earnings report. Pause buying on a decisive close below $450 on rising volume. Reassess the thesis if price falls about 10% below average cost (near $405 if the first tranche was bought at $450). Trim partially near the median analyst target of $630. Exit if the pillars (Azure growth, margins, OpenAI relationship) deteriorate. Risks: averaging down into a falling stock, OpenAI-related revenue risk, anchoring on analyst targets.\\n\\nStrategy 2, Technical Confirmation Entry: Buy after a close above the recent range top (Dec 7 high of $460.17, then about $461.60) on above-average volume (above about 24.5M) with the broader sector no longer making new lows. Alternatively buy a successful retest of $450 that holds on lower volume. Protective exit if price closes back below $450 after entry. Scale out toward prior resistance and hold the remainder as the medium-term core. Risks: false breakouts and whipsaws, a higher entry price, and support and resistance levels from smaller-outlet commentary.\\n\\nStrategy 3, Cash-Secured Put Entry: Sell puts at strikes at or below the recent support zone, with enough cash set aside to buy the shares. Prefer expirations that do not span an earnings announcement. Buy back the put once most of the premium has decayed, or roll down and out if the thesis holds. Accept assignment if it happens and then switch to the Strategy 1 hold-and-review framework. Close if fundamentals deteriorate. Risks: assignment during a continued slide, upside capped at the premium, and assignment, liquidity and margin requirements that vary by broker.\\n\\nStrategy 4, Protective Collar for Existing Holders: If the user already owns MSFT, buy a put and sell a call. Choose a put strike near or below a thesis-breaking level and a call strike above where the user would be willing to sell. Remove or loosen the collar once price stabilizes. Let the call be assigned if the user is satisfied with the price. Reassess at each expiry. Risks: capped upside, transaction costs and tax treatment, and imperfect roll timing.\\n\\nStrategy 5, Azure Growth Catalyst Hold: Build a moderate starter position now or on stabilization and plan to add after the next earnings report if Azure growth and margins hold. Add if Azure growth stays near recent levels and OpenAI concerns prove limited. Cut or exit if Azure growth decelerates sharply, guidance weakens or OpenAI-related impacts are material. Take partial profits near the average target of $636.18. Risks: earnings-day gaps, earnings details resting on headlines only, and sector sentiment.\\n\\nStrategy 6, Defensive Stand-Aside and Re-Entry Plan: Reduce or avoid exposure on a confirmed break below $450, especially on volume above average. Re-enter in stages once the price builds a base, selling pressure fades and fundamentals remain intact. Resume the Strategy 1 or Strategy 2 framework when the re-entry criteria are met. Risks: selling a low, missing the early recovery, and cash drag.\\n\\nThe strategies can be combined, for example Strategy 1 for the core holding with Strategy 3 for part of the entry. Strategy 4 and 6 apply to existing holders, and Strategy 1, 2 and 3 apply to someone with no shares.\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/entity/0x6386a45342aafaf1-arguments> a prov:Entity ;
+    rdfs:label "trading_analyst_agent arguments" ;
+    prov:value "{\"request\": \"Please develop one or more trading strategies for MSFT (Microsoft Corporation) based on the market data analysis below. User risk attitude: moderate. User investment period: medium-term. Provide the extended detailed version suitable for markdown display.\\n\\nMARKET DATA ANALYSIS (market_data_analysis_output), report date 2026-12-08:\\n- MSFT fell 8.7% in the week ended Dec 4 (worst week since March 2020) and closed at $450.00, about 19% below the Nov 4 record close of $555.80. Rebounded 1.9% to $458.57 on Dec 7; Dec 8 commentary has it near $461.60 and warns of a deeper slide below $450. 52-week range is $349.20-$559.15. Day range on Dec 7: $450.52-$460.17. Volume on Dec 7 was 21.7M versus an average of about 24.5M.\\n- Reported drivers: concerns about OpenAI's revenue outlook, Stifel's view of OpenAI as a drag on Azure, and a tech-wide selloff after an NSA warning. These explanations are not confirmed by primary sources.\\n- Analyst consensus: Strong Buy from 58 analysts (41 Strong Buy, 14 Buy, 3 Hold, 0 Sell). Price targets: average $636.18, median $630, high $870, low $440. Recent actions: Wells Fargo Buy $750 (Dec 7), Stifel Buy $650 (Dec 7), Evercore ISI Buy $635 (Dec 2), Citi Buy $680 (Nov 24). No downgrades seen.\\n- Fundamentals (fiscal Q1 2027, announced Oct 28): revenue $92.3B, up 19%; Azure revenue $33.2B, up 48%; operating income $45.9B; diluted GAAP EPS $4.92; EPS excluding OpenAI investment impact $4.89 versus $4.72 expected. Several earnings items rest on headlines only.\\n- Filings: no SEC filings in the last 7 days. Sept 2026 Form 4 was a gift of 14,000 shares by Bradford Smith, not an open-market sale.\\n- Legal: Bryant v. Microsoft antitrust suit is ongoing. Arbitration was denied Sept 28, 2026; two California claims proceed; appeal docketed Oct 14, 2026; no class certification.\\n- Partnerships: Snowflake committed several billion dollars to Azure over five years (Dec 3).\\n- Key risks: OpenAI dependence, weak momentum and technical risk below $450, macro and sector selloff, antitrust litigation, operational risk (outage described as a perfect storm, headline only).\\n- Key opportunities: strong Azure and AI demand, last quarter's EPS beat, large partnerships, and average analyst target implying about 38.7% upside.\\n- Data limitations: price commentary comes largely from smaller outlets; several items were seen only as headlines or snippets.\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/entity/0x766d1b8d37dbc7a9-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"MSFT analyst price target rating\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/entity/0x8567028db419dabe-arguments> a prov:Entity ;
+    rdfs:label "risk_analyst_agent arguments" ;
+    prov:value "{\"request\": \"Please provide a comprehensive evaluation of the overall risk of the proposed MSFT (Microsoft Corporation) financial plan, in extended markdown form. Cover the market data, the trading strategies and the execution plan together. Check consistency with the user's stated risk attitude and investment period, and point out any misalignments or concentrated risks.\\n\\nUSER PROFILE: risk attitude moderate. Investment period medium-term (roughly one to three years). No execution preferences stated; defaults assumed.\\n\\nMARKET DATA ANALYSIS (market_data_analysis_output, report date 2026-12-08): MSFT fell 8.7% in the week ended Dec 4 (worst week since March 2020) and closed at $450.00, about 19% below the Nov 4 record close of $555.80. It rebounded 1.9% to $458.57 on Dec 7. Dec 8 commentary has it near $461.60 and warns of a deeper slide below $450. 52-week range is $349.20-$559.15. Dec 7 volume was 21.7M against an average of about 24.5M. Reported drivers are concerns about OpenAI's revenue outlook, Stifel's view of OpenAI as a drag on Azure, and a tech-wide selloff after an NSA warning. These drivers are not confirmed by primary sources. Analyst consensus is Strong Buy (58 analysts: 41 Strong Buy, 14 Buy, 3 Hold, 0 Sell). Targets: average $636.18, median $630, high $870, low $440. Fiscal Q1 2027 (announced Oct 28): revenue $92.3B up 19%, Azure $33.2B up 48%, operating income $45.9B, diluted GAAP EPS $4.92, EPS excluding OpenAI investment impact $4.89 versus $4.72 expected. Several earnings items rest on headlines only. No SEC filings in the last 7 days. The Sept 2026 Form 4 was a gift of 14,000 shares, not an open-market sale. Legal: Bryant v. Microsoft antitrust suit is ongoing (arbitration denied Sept 28, 2026; two California claims proceed; appeal docketed Oct 14, 2026; no class certification). Snowflake committed several billion dollars to Azure over five years (Dec 3). Key risks: OpenAI dependence, weak momentum and technical risk below $450, macro and sector selloff, antitrust litigation, operational risk (an outage called a perfect storm, headline only). Data limits: price commentary comes largely from smaller outlets, and several items were seen only as headlines or snippets.\\n\\nPROPOSED TRADING STRATEGIES (proposed_trading_strategies_output):\\nStrategy 1, Staged Core Accumulation on Weakness: three tranches. Tranche 1 is about one third in the $450-$462 zone. Tranche 2 comes after a confirmed hold above $450 or a pullback that holds it. Tranche 3 comes after fundamental reassurance. Pause buying on a decisive close below $450 on rising volume. Reassess the thesis about 10% below average cost. Trim near the median target of $630. Exit if the pillars (Azure growth, margins, OpenAI relationship) deteriorate.\\nStrategy 2, Technical Confirmation Entry: buy after a close above the recent range top on above-average volume with the sector stabilizing, or on a held retest of $450. Exit on a close back below $450. Scale out toward resistance.\\nStrategy 3, Cash-Secured Put Entry: sell puts at or below the support zone, fully cash-secured, avoiding earnings. Buy back after most of the premium decays, or roll. Switch to the Strategy 1 framework if assigned.\\nStrategy 4, Protective Collar for existing holders: buy a put and sell a call. Capped upside.\\nStrategy 5, Azure Growth Catalyst Hold: moderate starter position, add after the next earnings report if Azure growth and margins hold. Cut if Azure decelerates sharply.\\nStrategy 6, Defensive Stand-Aside and Re-Entry Plan: reduce or avoid exposure on a confirmed break below $450. Re-enter in stages after a base forms.\\n\\nEXECUTION PLAN (execution_plan_output; the plan text I received was cut off partway through its collar section, so treat the plan as partly truncated):\\n- Assumptions flagged by the execution analyst: illustrative portfolio of $250,000; maximum MSFT exposure at full size is 8% of the portfolio, or $20,000; three tranches of about $6,667 each; zero stock commission; option fee of $0.65 per contract per side; stock spread about $0.03; taxable US account; next earnings assumed to be late January 2027 (unverified); options approval assumed; a sharp Azure deceleration is defined as growth below 40%.\\n- Philosophy: staged, limit-based, thesis-aware entries. Avoid market orders. Weekly or daily-close monitoring. All exposure (shares, short-put notional, assignable position) counts against the same 8% cap. Strategy 5 is merged into Strategy 1. Strategy 6 is the risk-off branch. Recommended core is Strategy 1 (with 5), Strategy 2 as the trigger for tranche 2, Strategy 3 optional only if one contract fits the cap, and Strategy 4 for existing holders only.\\n- Entries: Tranche 1 uses two resting limit buys, half at $458 and half at $452, and does not chase above $462. Tranche 2 needs at least three consecutive closes above $450 with a higher low, or a limit near $452. Tranche 3 is bought the session after a confirming report. Strategy 2 trigger needs a daily close above $461.60, volume above 24.5M and sector stabilization, with a limit capped at about $464. Sized at the cap, that is 43 shares, about $19,866. The loss to $450 is about $516 (0.21% of the portfolio), and a gap to $440 would lose about $946 (0.38%).\\n- Strategy 3 problem: one contract at a $440 strike needs $44,000 cash, which is 2.2 times the full planned position and 17.6% of the illustrative portfolio. The portfolio would need to be at least $550,000 to fit the cap. The plan says to skip it otherwise and never use margin-secured puts. Buy back at about 75% premium decay, and allow at most two rolls.\\n- Stops: the Strategy 2 exit is a daily close below $450, reviewed at the close and exited next session with a limit. No resting stop-market orders. The Strategy 1 review level is about 10% below average cost (about $410 on a $456 average), where the plan halts adds if pillars are intact, and cuts about half if any pillar is impaired. A 10% drawdown on the full position is about $2,000, or 0.8% of the portfolio.\\n- Profit-taking: trim about one third per step near $630-$636. Trail the remainder about 25% below the highest close. Specific-lot identification for taxes.\\n- Full exit triggers: Azure growth below 40%, weaker guidance, material OpenAI impact, or a close below $450 after a Strategy 2 entry. Strategy 6 re-entry needs a base, fading volume and intact fundamentals, with wash-sale caution.\\n- Costs: option round trip about $1.30 per contract. Taxes: long-term treatment fits the horizon. Collars may trigger straddle rules and wash-sale rules matter for Strategy 6. Early assignment risk on short calls near ex-dividend dates.\\n- Strategy 4 collar (existing holders only): needs at least 100 shares, about $46,160. Example put strike $405 and call strike $630. Use a single multi-leg order with a net limit. Upside is capped at the call strike.\\n\\nPlease evaluate in particular: (1) single-stock and concentration risk, including OpenAI/Azure dependence and the overlap of correlated strategies; (2) whether the 8% cap and sizing fit a moderate risk attitude; (3) the reliability of the data, since levels come from smaller outlets and the selloff drivers are unconfirmed; (4) gap, event and earnings risk, including the unverified earnings date; (5) the options-related risks and the capital-requirement mismatch in Strategy 3; (6) the stop and exit design, including whipsaw risk around $450; (7) alignment with the medium-term horizon; (8) tax and cost risks; (9) any misalignments between the data, strategies and execution plan.\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/entity/0x9ca3e4d92b8c69b4-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"Microsoft MSFT Form 4 insider transaction\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/entity/0xa352365ea919e513-arguments> a prov:Entity ;
+    rdfs:label "data_analyst_agent arguments" ;
+    prov:value "{\"request\": \"Please provide a comprehensive market data analysis for the ticker MSFT (Microsoft Corporation).\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/entity/0xc697a822ba69a8a0-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"Microsoft stock news this week\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/entity/0xf788e37b44eb79ea-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"MSFT stock price movement volume\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/entity/0xf8478b21327bb1e7-arguments> a prov:Entity ;
+    rdfs:label "google_search arguments" ;
+    prov:value "{\"query\": \"Microsoft risks regulatory antitrust lawsuit\"}" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/session/adk-adk-20261208T140353-msft> a provvoc:Session ;
+    rdfs:label "adk-adk-20261208T140353-msft" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x14590d313b6576eb> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T14:06:01.557389+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:04:49.002723+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/entity/0x14590d313b6576eb-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x0469fef172e9d747> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x1f85ea8c356a65d7> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T14:03:58.919919+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:03:53.653736+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/run> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x201b400ceb5b0ee1> a provvoc:AgentInvocation ;
+    rdfs:label "risk_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T14:16:29.930849+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:13:40.991919+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/risk_analyst_agent> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x27d0c6e6f2c362b8> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x21fe81840c99e1ad> a provvoc:AgentInvocation ;
+    rdfs:label "trading_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T14:10:04.786681+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:08:49.470912+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/trading_analyst_agent> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0xd46b7f4afd8ca5f5> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x27d0c6e6f2c362b8> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T14:16:29.932065+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:13:40.985939+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x8567028db419dabe> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x2d122e10c8ef33f4> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T14:06:25.742287+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:04:49.024866+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/entity/0x2d122e10c8ef33f4-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x0469fef172e9d747> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x36a165c26086d813> a provvoc:AgentInvocation ;
+    rdfs:label "data_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T14:04:19.995152+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:04:02.460899+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/data_analyst_agent> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x4845b2066b269875> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x36cab6837995c8c2> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T14:07:34.690338+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:04:37.370110+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x0b98b2339626b77d> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x3c5f7b4f9800501b> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T14:12:56.774043+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:10:28.305607+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x5f94a6c33fec4895> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x480cfff6e2768ba7> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T14:05:16.170218+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:04:48.962606+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/entity/0x480cfff6e2768ba7-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x0469fef172e9d747> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x4845b2066b269875> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T14:04:20.000098+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:04:02.458128+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0xa352365ea919e513> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x4cfd57521810aefb> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T14:17:03.979553+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:08:41.167655+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/run> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x54ffd642b528810d> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T14:04:28.947228+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:03:58.920796+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/run> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x60944bb1671c0802> a provvoc:AgentInvocation,
+        provvoc:Routing ;
+    rdfs:label "financial_coordinator" ;
+    prov:endedAtTime "2026-12-08T14:03:58.919126+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:03:53.662830+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/financial_coordinator> ;
+    provvoc:candidate <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/data_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/execution_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/risk_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/trading_analyst_agent> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x1f85ea8c356a65d7> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x6c534e01180c3ca4> a provvoc:AgentInvocation ;
+    rdfs:label "execution_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T14:12:56.773449+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:10:28.315395+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/execution_analyst_agent> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x3c5f7b4f9800501b> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x766d1b8d37dbc7a9> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T14:05:51.151116+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:04:48.993061+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/entity/0x766d1b8d37dbc7a9-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x0469fef172e9d747> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x81d3566c644c4706> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T14:08:41.166195+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:04:28.949303+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/run> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x9ca3e4d92b8c69b4> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T14:05:49.045949+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:04:48.974956+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/entity/0x9ca3e4d92b8c69b4-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x0469fef172e9d747> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0xc697a822ba69a8a0> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T14:05:37.097518+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:04:48.983773+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/entity/0xc697a822ba69a8a0-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x0469fef172e9d747> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0xd46b7f4afd8ca5f5> a provvoc:Step ;
+    rdfs:label "invocation" ;
+    prov:endedAtTime "2026-12-08T14:10:04.788394+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:08:49.467294+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x6386a45342aafaf1> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0xf788e37b44eb79ea> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T14:06:09.315145+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:04:49.038432+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/entity/0xf788e37b44eb79ea-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x0469fef172e9d747> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0xf8478b21327bb1e7> a provvoc:ToolCall ;
+    rdfs:label "google_search" ;
+    prov:endedAtTime "2026-12-08T14:06:12.169981+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:04:49.013184+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/entity/0xf8478b21327bb1e7-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/data_analyst_agent> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x0469fef172e9d747> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/tool/google_search> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/tool/execution_analyst_agent> a provvoc:Tool ;
+    rdfs:label "execution_analyst_agent" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/tool/risk_analyst_agent> a provvoc:Tool ;
+    rdfs:label "risk_analyst_agent" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/tool/trading_analyst_agent> a provvoc:Tool ;
+    rdfs:label "trading_analyst_agent" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/user> a prov:Person ;
+    rdfs:label "user" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x0b98b2339626b77d> a provvoc:ToolCall ;
+    rdfs:label "data_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T14:07:34.695572+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:04:37.369422+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/entity/0x0b98b2339626b77d-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/financial_coordinator> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x706131abdf85ff09> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/tool/data_analyst_agent> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x5f94a6c33fec4895> a provvoc:ToolCall ;
+    rdfs:label "execution_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T14:12:56.774768+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:10:28.304559+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/entity/0x5f94a6c33fec4895-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/financial_coordinator> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x6aee2d1716241168> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/tool/execution_analyst_agent> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x6386a45342aafaf1> a provvoc:ToolCall ;
+    rdfs:label "trading_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T14:10:04.789868+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:08:49.466483+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/entity/0x6386a45342aafaf1-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/financial_coordinator> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x6aee2d1716241168> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/tool/trading_analyst_agent> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x8567028db419dabe> a provvoc:ToolCall ;
+    rdfs:label "risk_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T14:16:29.932940+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:13:40.985091+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/entity/0x8567028db419dabe-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/financial_coordinator> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x6aee2d1716241168> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/tool/risk_analyst_agent> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0xa352365ea919e513> a provvoc:ToolCall ;
+    rdfs:label "data_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T14:04:20.003862+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:04:02.457212+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/entity/0xa352365ea919e513-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/financial_coordinator> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0xe432baa2e6c67cf9> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/tool/data_analyst_agent> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/tool/data_analyst_agent> a provvoc:Tool ;
+    rdfs:label "data_analyst_agent" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x706131abdf85ff09> a provvoc:AgentInvocation,
+        provvoc:Routing ;
+    rdfs:label "financial_coordinator" ;
+    prov:endedAtTime "2026-12-08T14:08:41.165565+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:04:28.951921+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/financial_coordinator> ;
+    provvoc:candidate <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/data_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/execution_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/risk_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/trading_analyst_agent> ;
+    provvoc:iteration 3 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x81d3566c644c4706> ;
+    provvoc:selected <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/data_analyst_agent> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0xe432baa2e6c67cf9> a provvoc:AgentInvocation,
+        provvoc:Routing ;
+    rdfs:label "financial_coordinator" ;
+    prov:endedAtTime "2026-12-08T14:04:28.946601+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:03:58.923677+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/financial_coordinator> ;
+    provvoc:candidate <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/data_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/execution_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/risk_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/trading_analyst_agent> ;
+    provvoc:iteration 2 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x54ffd642b528810d> ;
+    provvoc:selected <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/data_analyst_agent> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/run> a provvoc:Run ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/user> ;
+    provvoc:contentCaptured true ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/session/adk-adk-20261208T140353-msft> ;
+    provvoc:source "google-adk 2.13.0 with litellm none" ;
+    ns1:requestedBy <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/requester-lab> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/execution_analyst_agent> a provvoc:Agent ;
+    rdfs:label "execution_analyst_agent" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/financial_coordinator> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/risk_analyst_agent> a provvoc:Agent ;
+    rdfs:label "risk_analyst_agent" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/financial_coordinator> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/trading_analyst_agent> a provvoc:Agent ;
+    rdfs:label "trading_analyst_agent" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/financial_coordinator> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x6aee2d1716241168> a provvoc:AgentInvocation,
+        provvoc:Routing ;
+    rdfs:label "financial_coordinator" ;
+    prov:endedAtTime "2026-12-08T14:17:03.978888+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:08:41.170196+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/financial_coordinator> ;
+    provvoc:candidate <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/data_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/execution_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/risk_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/trading_analyst_agent> ;
+    provvoc:iteration 4 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x4cfd57521810aefb> ;
+    provvoc:selected <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/execution_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/risk_analyst_agent>,
+        <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/trading_analyst_agent> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/tool/google_search> a provvoc:Tool ;
+    rdfs:label "google_search" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x0469fef172e9d747> a provvoc:AgentInvocation ;
+    rdfs:label "data_analyst_agent" ;
+    prov:endedAtTime "2026-12-08T14:07:34.689810+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T14:04:37.378740+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/data_analyst_agent> ;
+    provvoc:iteration 2 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/step/0x36cab6837995c8c2> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/model/gcp.vertex_ai%2Fsonnet> a provvoc:Model ;
+    rdfs:label "sonnet" ;
+    provvoc:provider "gcp.vertex_ai" .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/data_analyst_agent> a provvoc:Agent ;
+    rdfs:label "data_analyst_agent" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/financial_coordinator> .
+
+<https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/financial_coordinator> a provvoc:Agent ;
+    rdfs:label "financial_coordinator" ;
+    prov:actedOnBehalfOf <https://w3id.org/prov-voc/run/google-adk/adk-adk-20261208T140353-msft/agent/user> .
+

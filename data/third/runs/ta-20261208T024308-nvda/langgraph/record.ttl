@@ -1,0 +1,2458 @@
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix provvoc: <https://w3id.org/prov-voc#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/approver> a prov:Person ;
+    rdfs:label "approver" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-acf1-70b8-83b2-2aab779df088-result> a prov:Entity ;
+    rdfs:label "get_stock_data result" ;
+    prov:value """# Stock data for NVDA from 2026-04-21 to 2026-10-21
+# Total records: 128
+
+Date,Open,High,Low,Close,Volume,Dividends,Stock Splits
+2026-04-21,201.347,201.965,198.229,199.106,107945300,0.0,0.0
+2026-04-22,200.212,201.716,198.229,201.716,107501000,0.0,0.0
+2026-04-23,201.676,203.041,196.456,198.867,113561800,0.0,0.0
+2026-04-24,199.186,210.133,199.036,207.463,214134400,0.0,0.0
+2026-04-27,208.838,215.99,206.577,215.771,187172400,0.0,0.0
+2026-04-28,208.679,213.898,207.394,212.344,180275400,0.0,0.0
+2026-04-29,211.876,211.896,206.776,208.44,123711800,0.0,0.0
+2026-04-30,209.117,209.486,197.93,198.797,225239200,0.0,0.0
+2026-05-01,200.501,202.214,196.357,197.681,128647000,0.0,0.0
+2026-05-04,198.727,200.949,193.986,197.711,125368100,0.0,0.0
+2026-05-05,198.528,199.465,195.271,195.739,113406600,0.0,0.0
+2026-05-06,199.116,207.463,197.841,207.025,188362800,0.0,0.0
+2026-05-07,207.533,213.37,205.70,210.681,168307900,0.0,0.0
+2026-05-08,212.205,216.957,212.066,214.367,136421400,0.0,0.0
+2026-05-11,213.211,221.439,213.062,218.59,160685800,0.0,0.0
+2026-05-12,217.704,222.884,214.088,219.925,159176600,0.0,0.0
+2026-05-13,224.059,226.958,220.712,224.955,150405400,0.0,0.0
+2026-05-14,228.96,235.624,228.412,234.827,180782900,0.0,0.0
+2026-05-15,228.87,230.603,223.372,224.447,180977600,0.0,0.0
+2026-05-18,228.98,229.109,217.524,221.459,146280900,0.0,0.0
+2026-05-19,218.769,223.611,217.066,219.756,140948200,0.0,0.0
+2026-05-20,222.316,225.254,219.646,222.605,184201600,0.0,0.0
+2026-05-21,221.429,226.519,217.086,218.66,203381800,0.0,0.0
+2026-05-22,220.045,220.154,213.968,214.496,169275700,0.0,0.0
+2026-05-26,215.701,217.335,211.179,214.028,187202600,0.0,0.0
+2026-05-27,213.291,213.321,207.971,211.777,167601200,0.0,0.0
+2026-05-28,210.462,214.685,210.402,213.42,143996000,0.0,0.0
+2026-05-29,213.749,217.016,210.312,210.322,289410600,0.0,0.0
+2026-06-01,214.895,223.999,214.865,223.491,212850700,0.0,0.0
+2026-06-02,226.30,231.38,220.493,221.957,193362900,0.0,0.0
+2026-06-03,220.861,221.957,213.679,213.918,160907000,0.0,0.0
+2026-06-04,213.33,220.999,210.398,218.067,169022200,0.25,0.0
+2026-06-05,213.948,214.287,203.776,204.544,219655500,0.0,0.0
+2026-06-08,209.61,209.899,205.441,208.074,138372800,0.0,0.0
+2026-06-09,210.049,210.827,198.799,207.625,180962500,0.0,0.0
+2026-06-10,203.876,206.658,199.378,199.877,161746600,0.0,0.0
+2026-06-11,200.944,205.102,198.999,204.314,158643200,0.0,0.0
+2026-06-12,204.304,206.509,202.888,204.634,112001800,0.0,0.0
+2026-06-15,208.353,212.133,207.775,211.874,149936700,0.0,0.0
+2026-06-16,210.607,210.917,206.728,206.848,125694100,0.0,0.0
+2026-06-17,207.965,208.643,202.529,204.095,128363500,0.0,0.0
+2026-06-18,206.768,210.817,205.94,210.119,241272000,0.0,0.0
+2026-06-22,210.867,213.41,207.157,208.084,122041400,0.0,0.0
+2026-06-23,201.622,203.217,199.458,199.498,153496200,0.0,0.0
+2026-06-24,199.577,201.123,196.047,198.46,151810700,0.0,0.0
+2026-06-25,199.537,200.256,191.609,195.209,149550000,0.0,0.0
+2026-06-26,192.596,195.02,190.701,192.008,179304100,0.0,0.0
+2026-06-29,193.324,195.648,189.285,194.441,148835700,0.0,0.0
+2026-06-30,196.705,200.086,194.581,199.547,166476700,0.0,0.0
+2026-07-01,195.668,199.308,192.925,197.044,146147600,0.0,0.0
+2026-07-02,196.605,199.517,191.828,194.302,142068700,0.0,0.0
+2026-07-06,193.893,197.014,193.464,195.02,108999000,0.0,0.0
+2026-07-07,191.848,197.872,190.622,196.396,124154600,0.0,0.0
+2026-07-08,194.651,204.604,194.531,203.566,147419100,0.0,0.0
+2026-07-09,203.906,204.035,198.42,202.23,132037400,0.0,0.0
+2026-07-10,201.452,210.428,201.372,210.388,148421000,0.0,0.0
+2026-07-13,207.974,209.999,202.45,202.978,121411000,0.0,0.0
+2026-07-14,207.635,211.974,203.247,211.226,124379600,0.0,0.0
+2026-07-15,211.385,213.23,205.481,211.924,124797200,0.0,0.0
+2026-07-16,209.60,210.508,205.292,206.838,122986100,0.0,0.0
+2026-07-17,202.091,206.09,197.433,202.26,144281900,0.0,0.0
+2026-07-20,205.312,207.177,201.731,202.729,88701500,0.0,0.0
+2026-07-21,206.977,208.084,203.457,206.728,108685600,0.0,0.0
+2026-07-22,205.252,213.809,204.394,211.485,137645600,0.0,0.0
+2026-07-23,208.892,210.298,205.402,208.194,110505300,0.0,0.0
+2026-07-24,206.887,211.335,204.255,206.279,114836800,0.0,0.0
+2026-07-27,207.635,208.184,194.91,195.977,154353700,0.0,0.0
+2026-07-28,194.471,198.161,192.217,196.476,134111500,0.0,0.0
+2026-07-29,195.319,196.536,189.495,189.495,147680800,0.0,0.0
+2026-07-30,192.925,196.715,191.001,194.511,129010200,0.0,0.0
+2026-07-31,197.902,201.452,194.421,200.206,139961200,0.0,0.0
+2026-08-03,197.154,208.174,196.316,206.08,128406900,0.0,0.0
+2026-08-04,210.727,212.482,208.483,211.365,134922000,0.0,0.0
+2026-08-05,216.272,221.617,215.813,218.626,158187400,0.0,0.0
+2026-08-06,220.929,223.024,216.412,218.396,113940600,0.0,0.0
+2026-08-07,220.939,224.151,220.062,223.353,105669400,0.0,0.0
+2026-08-10,222.794,223.532,216.182,216.96,115846600,0.0,0.0
+2026-08-11,221.568,221.597,215.614,216.91,101273100,0.0,0.0
+2026-08-12,220.441,224.49,219.603,223.482,108783600,0.0,0.0
+2026-08-13,224.45,226.614,223.103,224.689,98867200,0.0,0.0
+2026-08-14,226.155,226.873,223.891,224.549,75680900,0.0,0.0
+2026-08-17,225.367,227.302,224.25,224.40,93678700,0.0,0.0
+2026-08-18,219.852,221.039,218.097,219.144,103128200,0.0,0.0
+2026-08-19,221.069,222.266,216.172,216.97,96797300,0.0,0.0
+2026-08-20,217.768,219.264,215.075,216.262,92457000,0.0,0.0
+2026-08-21,217.828,218.147,213.918,214.138,98869300,0.0,0.0
+2026-08-24,214.946,215.005,206.688,207.915,135187300,0.0,0.0
+2026-08-25,210.458,214.148,209.54,212.472,122309000,0.0,0.0
+2026-08-26,212.063,213.021,208.663,209.091,179900000,0.0,0.0
+2026-08-27,222.256,229.845,220.301,227.362,298909800,0.0,0.0
+2026-08-28,226.743,228.638,216.222,216.96,195116400,0.0,0.0
+2026-08-31,218.276,220.70,215.624,220.181,124702700,0.0,0.0
+2026-09-01,216.162,219.812,214.517,216.85,109756200,0.0,0.0
+2026-09-02,218.197,227.332,217.888,223.801,157104700,0.0,0.0
+2026-09-03,225.407,229.775,224.141,227.831,134681600,0.0,0.0
+2026-09-04,230.463,234.123,229.007,229.735,135352400,0.0,0.0
+2026-09-08,232.478,233.076,224.24,225.118,122965600,0.0,0.0
+2026-09-09,224.669,225.567,222.854,223.063,82955500,0.0,0.0
+2026-09-10,220.178,220.637,216.853,218.012,105768000,0.25,0.0
+2026-09-11,220.887,221.646,217.802,217.942,89060100,0.0,0.0
+2026-09-14,210.903,212.43,208.597,210.623,132267200,0.0,0.0
+2026-09-15,213.04,213.599,210.823,211.831,88059700,0.0,0.0
+2026-09-16,213.798,216.414,212.161,213.559,96563600,0.0,0.0
+2026-09-17,218.032,219.559,216.803,218.99,94191300,0.0,0.0
+2026-09-18,219.00,222.375,217.682,221.915,190287400,0.0,0.0
+2026-09-21,222.584,228.135,221.206,227.017,109806100,0.0,0.0
+2026-09-22,226.488,229.613,226.139,228.505,95746700,0.0,0.0
+2026-09-23,227.666,228.585,223.663,225.15,89547300,0.0,0.0
+2026-09-24,221.726,224.581,220.737,224.222,77469900,0.0,0.0
+2026-09-25,224.771,226.578,222.774,224.711,89947700,0.0,0.0
+2026-09-28,229.383,232.838,227.676,228.495,142344300,0.0,0.0
+2026-09-29,230.601,232.448,226.668,226.847,101494900,0.0,0.0
+2026-09-30,228.904,231.999,227.806,228.016,121732200,0.0,0.0
+2026-10-01,229.613,231.919,227.796,230.492,98591400,0.0,0.0
+2026-10-02,235.683,237.50,233.227,233.577,135167800,0.0,0.0
+2026-10-05,235.713,239.717,234.775,238.519,127171500,0.0,0.0
+2026-10-06,241.714,242.982,238.549,238.858,101701900,0.0,0.0
+2026-10-07,237.311,238.698,236.003,237.091,81772400,0.0,0.0
+2026-10-08,234.545,236.692,229.483,230.112,118697400,0.0,0.0
+2026-10-09,233.467,233.547,228.744,228.914,84645600,0.0,0.0
+2026-10-12,228.365,228.495,224.541,225.959,70690300,0.0,0.0
+2026-10-13,223.982,228.275,222.704,228.155,84036900,0.0,0.0
+2026-10-14,225.17,225.639,219.29,220.947,118730100,0.0,0.0
+2026-10-15,214.956,218.121,212.51,216.883,127087900,0.0,0.0
+2026-10-16,216.214,218.331,212.98,213.788,121252500,0.0,0.0
+2026-10-19,217.752,219.27,214.357,216.744,98684700,0.0,0.0
+2026-10-20,215.635,218.111,212.43,216.125,79609100,0.0,0.0
+2026-10-21,220.607,221.835,217.313,221.616,87085700,0.0,0.0
+""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-acf1-70b8-83b2-2aab779df088> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-acf8-7604-9143-6cdc184afcfb-result> a prov:Entity ;
+    rdfs:label "get_verified_market_snapshot result" ;
+    prov:value """## Verified market data snapshot for NVDA
+
+- Requested analysis date: 2026-10-21
+- Latest trading row used: 2026-10-21
+- Rows after the requested analysis date are excluded before verification.
+
+### Latest verified OHLCV row
+
+| Field | Value |
+|---|---:|
+| Open | 220.607 |
+| High | 221.835 |
+| Low | 217.313 |
+| Close | 221.616 |
+| Volume | 87085700 |
+
+### Verified technical indicators (latest row)
+
+| Indicator | Value |
+|---|---:|
+| close_10_ema | 221.495 |
+| close_50_sma | 222.553 |
+| close_200_sma | 202.80 |
+| rsi | 47.9389 |
+| boll | 226.503 |
+| boll_ub | 240.812 |
+| boll_lb | 212.195 |
+| macd | -1.24622 |
+| macds | 0.580396 |
+| macdh | -1.82662 |
+| atr | 5.89031 |
+
+### Recent verified closes (last 30 rows)
+
+| Date | Close |
+|---|---:|
+| 2026-09-10 | 218.012 |
+| 2026-09-11 | 217.942 |
+| 2026-09-14 | 210.623 |
+| 2026-09-15 | 211.831 |
+| 2026-09-16 | 213.559 |
+| 2026-09-17 | 218.99 |
+| 2026-09-18 | 221.915 |
+| 2026-09-21 | 227.017 |
+| 2026-09-22 | 228.505 |
+| 2026-09-23 | 225.15 |
+| 2026-09-24 | 224.222 |
+| 2026-09-25 | 224.711 |
+| 2026-09-28 | 228.495 |
+| 2026-09-29 | 226.847 |
+| 2026-09-30 | 228.016 |
+| 2026-10-01 | 230.492 |
+| 2026-10-02 | 233.577 |
+| 2026-10-05 | 238.519 |
+| 2026-10-06 | 238.858 |
+| 2026-10-07 | 237.091 |
+| 2026-10-08 | 230.112 |
+| 2026-10-09 | 228.914 |
+| 2026-10-12 | 225.959 |
+| 2026-10-13 | 228.155 |
+| 2026-10-14 | 220.947 |
+| 2026-10-15 | 216.883 |
+| 2026-10-16 | 213.788 |
+| 2026-10-19 | 216.744 |
+| 2026-10-20 | 216.125 |
+| 2026-10-21 | 221.616 |
+
+Use this snapshot as the source of truth for exact OHLCV, price-level, and indicator-value claims. If another tool output conflicts with it, flag the discrepancy rather than inventing a reconciled number. Do not claim historical validation, support/resistance bounces, or exact percentage moves unless directly supported by tool output with concrete dates and prices.""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-acf8-7604-9143-6cdc184afcfb> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-ad05-74d7-a27c-1397b1d51c80-result> a prov:Entity ;
+    rdfs:label "get_indicators result" ;
+    prov:value """## close_50_sma values from 2026-09-21 to 2026-10-21:
+
+2026-10-21: 222.55258239746092
+2026-10-20: 222.45847076416015
+2026-10-19: 222.4751806640625
+2026-10-18: N/A: Not a trading day (weekend or holiday)
+2026-10-17: N/A: Not a trading day (weekend or holiday)
+2026-10-16: 222.60736328125
+2026-10-15: 222.69952056884765
+2026-10-14: 222.73436462402344
+2026-10-13: 222.54273284912108
+2026-10-12: 222.1012191772461
+2026-10-11: N/A: Not a trading day (weekend or holiday)
+2026-10-10: N/A: Not a trading day (weekend or holiday)
+2026-10-09: 221.58615447998048
+2026-10-08: 220.8980941772461
+2026-10-07: 220.08574493408204
+2026-10-06: 219.2734390258789
+2026-10-05: 218.41581665039064
+2026-10-04: N/A: Not a trading day (weekend or holiday)
+2026-10-03: N/A: Not a trading day (weekend or holiday)
+2026-10-02: 217.77102355957032
+2026-10-01: 217.26336822509765
+2026-09-30: 216.88323547363282
+2026-09-29: 216.4574819946289
+2026-09-28: 215.97510864257814
+2026-09-27: N/A: Not a trading day (weekend or holiday)
+2026-09-26: N/A: Not a trading day (weekend or holiday)
+2026-09-25: 215.4504135131836
+2026-09-24: 215.09294830322267
+2026-09-23: 214.84699096679688
+2026-09-22: 214.56850158691407
+2026-09-21: 214.05796783447266
+
+
+50 SMA: A medium-term trend indicator. Usage: Identify trend direction and serve as dynamic support/resistance. Tips: It lags price; combine with faster indicators for timely signals.""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-ad05-74d7-a27c-1397b1d51c80> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-ad0c-74a8-8606-d0e9190c9e01-result> a prov:Entity ;
+    rdfs:label "get_indicators result" ;
+    prov:value """## close_200_sma values from 2026-09-21 to 2026-10-21:
+
+2026-10-21: 202.79961097717285
+2026-10-20: 202.62843872070312
+2026-10-19: 202.48835830688478
+2026-10-18: N/A: Not a trading day (weekend or holiday)
+2026-10-17: N/A: Not a trading day (weekend or holiday)
+2026-10-16: 202.3334789276123
+2026-10-15: 202.19855545043944
+2026-10-14: 202.05154342651366
+2026-10-13: 201.895718460083
+2026-10-12: 201.6942887878418
+2026-10-11: N/A: Not a trading day (weekend or holiday)
+2026-10-10: N/A: Not a trading day (weekend or holiday)
+2026-10-09: 201.50682983398437
+2026-10-08: 201.27710289001465
+2026-10-07: 201.02793853759766
+2026-10-06: 200.70976432800293
+2026-10-05: 200.3668170928955
+2026-10-04: N/A: Not a trading day (weekend or holiday)
+2026-10-03: N/A: Not a trading day (weekend or holiday)
+2026-10-02: 200.0593341064453
+2026-10-01: 199.76943962097167
+2026-09-30: 199.4886454772949
+2026-09-29: 199.2496654510498
+2026-09-28: 199.0307201385498
+2026-09-27: N/A: Not a trading day (weekend or holiday)
+2026-09-26: N/A: Not a trading day (weekend or holiday)
+2026-09-25: 198.8094647216797
+2026-09-24: 198.6100175476074
+2026-09-23: 198.39737815856932
+2026-09-22: 198.18492713928222
+2026-09-21: 197.93677764892578
+
+
+200 SMA: A long-term trend benchmark. Usage: Confirm overall market trend and identify golden/death cross setups. Tips: It reacts slowly; best for strategic trend confirmation rather than frequent trading entries.""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-ad0c-74a8-8606-d0e9190c9e01> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-ad24-728c-b203-be8711223cb9-result> a prov:Entity ;
+    rdfs:label "get_indicators result" ;
+    prov:value """## close_10_ema values from 2026-09-21 to 2026-10-21:
+
+2026-10-21: 221.49500967188558
+2026-10-20: 221.468167610039
+2026-10-19: 222.65563313362406
+2026-10-18: N/A: Not a trading day (weekend or holiday)
+2026-10-17: N/A: Not a trading day (weekend or holiday)
+2026-10-16: 223.96942359669504
+2026-10-15: 226.23189221388597
+2026-10-14: 228.30934680416792
+2026-10-13: 229.94545300587538
+2026-10-12: 230.3432537335265
+2026-10-11: N/A: Not a trading day (weekend or holiday)
+2026-10-10: N/A: Not a trading day (weekend or holiday)
+2026-10-09: 231.31756293993516
+2026-10-08: 231.85166058544158
+2026-10-07: 232.23820446336956
+2026-10-06: 231.1597911323128
+2026-10-05: 229.44902341735798
+2026-10-04: N/A: Not a trading day (weekend or holiday)
+2026-10-03: N/A: Not a trading day (weekend or holiday)
+2026-10-02: 227.43352455220486
+2026-10-01: 226.06837991601944
+2026-09-30: 225.0854404160203
+2026-09-29: 224.4343018496151
+2026-09-28: 223.89804834353995
+2026-09-27: N/A: Not a trading day (weekend or holiday)
+2026-09-26: N/A: Not a trading day (weekend or holiday)
+2026-09-25: 222.87654869700887
+2026-09-24: 222.46892369499867
+2026-09-23: 222.07943253585776
+2026-09-22: 221.39705165840948
+2026-09-21: 219.81755736006122
+
+
+10 EMA: A responsive short-term average. Usage: Capture quick shifts in momentum and potential entry points. Tips: Prone to noise in choppy markets; use alongside longer averages for filtering false signals.""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-ad24-728c-b203-be8711223cb9> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-ad42-7282-8dee-5abcef6d473d-result> a prov:Entity ;
+    rdfs:label "get_indicators result" ;
+    prov:value """## macd values from 2026-09-21 to 2026-10-21:
+
+2026-10-21: -1.2462237558724496
+2026-10-20: -1.2884444597947038
+2026-10-19: -0.7644857533999243
+2026-10-18: N/A: Not a trading day (weekend or holiday)
+2026-10-17: N/A: Not a trading day (weekend or holiday)
+2026-10-16: -0.14762991095255984
+2026-10-15: 0.9427491246690636
+2026-10-14: 2.0056260567877757
+2026-10-13: 2.919330323908639
+2026-10-12: 3.309131826035525
+2026-10-11: N/A: Not a trading day (weekend or holiday)
+2026-10-10: N/A: Not a trading day (weekend or holiday)
+2026-10-09: 3.982169818368618
+2026-10-08: 4.4823892423042935
+2026-10-07: 4.9336654315521
+2026-10-06: 4.727321590772846
+2026-10-05: 4.215259577761316
+2026-10-04: N/A: Not a trading day (weekend or holiday)
+2026-10-03: N/A: Not a trading day (weekend or holiday)
+2026-10-02: 3.534934364000037
+2026-10-01: 3.118369686138294
+2026-09-30: 2.8554395635878507
+2026-09-29: 2.7304177176360724
+2026-09-28: 2.6500652036771726
+2026-09-27: N/A: Not a trading day (weekend or holiday)
+2026-09-26: N/A: Not a trading day (weekend or holiday)
+2026-09-25: 2.3412291718894664
+2026-09-24: 2.2982612863165457
+2026-09-23: 2.259801618230938
+2026-09-22: 2.0833037926973077
+2026-09-21: 1.4861635076138953
+
+
+MACD: Computes momentum via differences of EMAs. Usage: Look for crossovers and divergence as signals of trend changes. Tips: Confirm with other indicators in low-volatility or sideways markets.""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-ad42-7282-8dee-5abcef6d473d> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-ae4a-7395-b39c-2ab493463690-result> a prov:Entity ;
+    rdfs:label "get_news result" ;
+    prov:value "<Yahoo Finance news unavailable for 2026-10-14..2026-10-21: it only serves recent items, so this is not an absence of news for NVDA>" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-ae4a-7395-b39c-2ab493463690> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-ae4d-7258-8185-22952f7f12e9-result> a prov:Entity ;
+    rdfs:label "get_global_news result" ;
+    prov:value "<Yahoo Finance global news unavailable for 2026-10-14..2026-10-21: it only serves recent items, so this is not an absence of market news>" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-ae4d-7258-8185-22952f7f12e9> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-ae50-73ae-90f3-28d0f7c73414-result> a prov:Entity ;
+    rdfs:label "get_macro_indicators result" ;
+    prov:value "DATA_UNAVAILABLE: optional macro_data could not be retrieved (FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.). Proceed without it; do not fabricate values." ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-ae50-73ae-90f3-28d0f7c73414> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-ae54-73cf-9dd6-4b4ebfd3ec2c-result> a prov:Entity ;
+    rdfs:label "get_macro_indicators result" ;
+    prov:value "DATA_UNAVAILABLE: optional macro_data could not be retrieved (FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.). Proceed without it; do not fabricate values." ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-ae54-73cf-9dd6-4b4ebfd3ec2c> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-ae58-703e-a80e-aa50f297b162-result> a prov:Entity ;
+    rdfs:label "get_macro_indicators result" ;
+    prov:value "DATA_UNAVAILABLE: optional macro_data could not be retrieved (FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.). Proceed without it; do not fabricate values." ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-ae58-703e-a80e-aa50f297b162> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-ae58-703e-a80e-aa518c0800e1-result> a prov:Entity ;
+    rdfs:label "get_macro_indicators result" ;
+    prov:value "DATA_UNAVAILABLE: optional macro_data could not be retrieved (FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.). Proceed without it; do not fabricate values." ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-ae58-703e-a80e-aa518c0800e1> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-ae60-7249-acc7-92757c029092-result> a prov:Entity ;
+    rdfs:label "get_macro_indicators result" ;
+    prov:value "DATA_UNAVAILABLE: optional macro_data could not be retrieved (FRED_API_KEY environment variable is not set. Get a free key at https://fred.stlouisfed.org/docs/api/api_key.html.). Proceed without it; do not fabricate values." ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-ae60-7249-acc7-92757c029092> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-ae68-74e9-82a5-d92e6bb82581-result> a prov:Entity ;
+    rdfs:label "get_prediction_markets result" ;
+    prov:value "Prediction-market odds are withheld for 2026-10-21. Polymarket serves only live odds on open markets, with no historical vintage, so serving them would put post-decision information into a 2026-10-21 analysis." ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-ae68-74e9-82a5-d92e6bb82581> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-ae6c-770b-a1cf-8625e8dd64e4-result> a prov:Entity ;
+    rdfs:label "get_prediction_markets result" ;
+    prov:value "Prediction-market odds are withheld for 2026-10-21. Polymarket serves only live odds on open markets, with no historical vintage, so serving them would put post-decision information into a 2026-10-21 analysis." ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-ae6c-770b-a1cf-8625e8dd64e4> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-ae73-7385-a981-c50057d88334-result> a prov:Entity ;
+    rdfs:label "get_prediction_markets result" ;
+    prov:value "Prediction-market odds are withheld for 2026-10-21. Polymarket serves only live odds on open markets, with no historical vintage, so serving them would put post-decision information into a 2026-10-21 analysis." ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-ae73-7385-a981-c50057d88334> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-afc0-7084-bcd0-5d9e8c4a2da6-result> a prov:Entity ;
+    rdfs:label "get_indicators result" ;
+    prov:value """## macdh values from 2026-09-21 to 2026-10-21:
+
+2026-10-21: -1.826619982602387
+2026-10-20: -2.325495682175238
+2026-10-19: -2.382910896324268
+2026-10-18: N/A: Not a trading day (weekend or holiday)
+2026-10-17: N/A: Not a trading day (weekend or holiday)
+2026-10-16: -2.3617827779579708
+2026-10-15: -1.8618494368258398
+2026-10-14: -1.2644348639135874
+2026-10-13: -0.666839312771121
+2026-10-12: -0.44374763883701496
+2026-10-11: N/A: Not a trading day (weekend or holiday)
+2026-10-10: N/A: Not a trading day (weekend or holiday)
+2026-10-09: 0.11835344378682455
+2026-10-08: 0.6481612286692071
+2026-10-07: 1.2614777250843154
+2026-10-06: 1.3705033155761401
+2026-10-05: 1.2010671314586463
+2026-10-04: N/A: Not a trading day (weekend or holiday)
+2026-10-03: N/A: Not a trading day (weekend or holiday)
+2026-10-02: 0.8210087005620297
+2026-10-01: 0.6096961978407944
+2026-09-30: 0.4991901247505499
+2026-09-29: 0.49896580998640916
+2026-09-28: 0.5433547485241115
+2026-09-27: N/A: Not a trading day (weekend or holiday)
+2026-09-26: N/A: Not a trading day (weekend or holiday)
+2026-09-25: 0.37035740386743354
+2026-09-24: 0.4199788692613715
+2026-09-23: 0.4865139184911067
+2026-09-22: 0.4316445725802531
+2026-09-21: -0.05758456935809564
+
+
+MACD Histogram: Shows the gap between the MACD line and its signal. Usage: Visualize momentum strength and spot divergence early. Tips: Can be volatile; complement with additional filters in fast-moving markets.""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-afc0-7084-bcd0-5d9e8c4a2da6> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-b006-773a-a927-b455ccf9e995-result> a prov:Entity ;
+    rdfs:label "get_indicators result" ;
+    prov:value """## rsi values from 2026-09-21 to 2026-10-21:
+
+2026-10-21: 47.938942122372616
+2026-10-20: 40.92991221163093
+2026-10-19: 41.51495610704976
+2026-10-18: N/A: Not a trading day (weekend or holiday)
+2026-10-17: N/A: Not a trading day (weekend or holiday)
+2026-10-16: 37.55818051542587
+2026-10-15: 40.20328405928904
+2026-10-14: 43.97935219141246
+2026-10-13: 52.02907244682844
+2026-10-12: 49.409049537693576
+2026-10-11: N/A: Not a trading day (weekend or holiday)
+2026-10-10: N/A: Not a trading day (weekend or holiday)
+2026-10-09: 53.027392389493556
+2026-10-08: 54.53071840654944
+2026-10-07: 64.40706643308265
+2026-10-06: 67.27191353890896
+2026-10-05: 67.01015950885284
+2026-10-04: N/A: Not a trading day (weekend or holiday)
+2026-10-03: N/A: Not a trading day (weekend or holiday)
+2026-10-02: 63.01108463307271
+2026-10-01: 60.21557132869647
+2026-09-30: 57.84097702884999
+2026-09-29: 56.7090501352974
+2026-09-28: 58.77556720615357
+2026-09-27: N/A: Not a trading day (weekend or holiday)
+2026-09-26: N/A: Not a trading day (weekend or holiday)
+2026-09-25: 55.30138345494332
+2026-09-24: 54.844515318923115
+2026-09-23: 55.85055876656298
+2026-09-22: 59.51297128011196
+2026-09-21: 58.38939232312016
+
+
+RSI: Measures momentum to flag overbought/oversold conditions. Usage: Apply 70/30 thresholds and watch for divergence to signal reversals. Tips: In strong trends, RSI may remain extreme; always cross-check with trend analysis.""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-b006-773a-a927-b455ccf9e995> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-b049-72d0-9696-90d927678e36-result> a prov:Entity ;
+    rdfs:label "get_indicators result" ;
+    prov:value """## boll_ub values from 2026-09-21 to 2026-10-21:
+
+2026-10-21: 240.81190545110343
+2026-10-20: 240.82920908600286
+2026-10-19: 240.60497261965446
+2026-10-18: N/A: Not a trading day (weekend or holiday)
+2026-10-17: N/A: Not a trading day (weekend or holiday)
+2026-10-16: 240.21125509543313
+2026-10-15: 239.20457138696432
+2026-10-14: 238.906086169351
+2026-10-13: 239.96111339809462
+2026-10-12: 241.04813867933328
+2026-10-11: N/A: Not a trading day (weekend or holiday)
+2026-10-10: N/A: Not a trading day (weekend or holiday)
+2026-10-09: 242.03705000842126
+2026-10-08: 241.85810388857945
+2026-10-07: 241.47181515998517
+2026-10-06: 239.84487089624878
+2026-10-05: 237.686172204593
+2026-10-04: N/A: Not a trading day (weekend or holiday)
+2026-10-03: N/A: Not a trading day (weekend or holiday)
+2026-10-02: 235.84252452611685
+2026-10-01: 234.84688280233098
+2026-09-30: 234.02245295300472
+2026-09-29: 233.4755089329084
+2026-09-28: 232.96683936785246
+2026-09-27: N/A: Not a trading day (weekend or holiday)
+2026-09-26: N/A: Not a trading day (weekend or holiday)
+2026-09-25: 232.15073232208607
+2026-09-24: 232.5090914296885
+2026-09-23: 232.89538152122012
+2026-09-22: 232.57876000148582
+2026-09-21: 231.97515658066962
+
+
+Bollinger Upper Band: Typically 2 standard deviations above the middle line. Usage: Signals potential overbought conditions and breakout zones. Tips: Confirm signals with other tools; prices may ride the band in strong trends.""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-b049-72d0-9696-90d927678e36> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-b066-70f5-860c-b12e6c2ccf86-result> a prov:Entity ;
+    rdfs:label "get_indicators result" ;
+    prov:value """## boll_lb values from 2026-09-21 to 2026-10-21:
+
+2026-10-21: 212.1950632378614
+2026-10-20: 212.53119435637993
+2026-10-19: 213.9934511474354
+2026-10-18: N/A: Not a trading day (weekend or holiday)
+2026-10-17: N/A: Not a trading day (weekend or holiday)
+2026-10-16: 215.4145276804458
+2026-10-15: 217.23391127905128
+2026-10-14: 217.7430608643404
+2026-10-13: 215.94921375034286
+2026-10-12: 213.22979711168236
+2026-10-11: N/A: Not a trading day (weekend or holiday)
+2026-10-10: N/A: Not a trading day (weekend or holiday)
+2026-10-09: 210.70733628308267
+2026-10-08: 209.78903661435024
+2026-10-07: 208.9652591198
+2026-10-06: 209.18944459447385
+2026-10-05: 209.97410764159844
+2026-10-04: N/A: Not a trading day (weekend or holiday)
+2026-10-03: N/A: Not a trading day (weekend or holiday)
+2026-10-02: 210.93941211939097
+2026-10-01: 211.3604383646612
+2026-09-30: 211.51585576281562
+2026-09-29: 210.94628214375174
+2026-09-28: 210.78833946515533
+2026-09-27: N/A: Not a trading day (weekend or holiday)
+2026-09-26: N/A: Not a trading day (weekend or holiday)
+2026-09-25: 210.4509736105311
+2026-09-24: 210.3577069711904
+2026-09-23: 208.45840113258848
+2026-09-22: 207.5072370077915
+2026-09-21: 206.05183011366634
+
+
+Bollinger Lower Band: Typically 2 standard deviations below the middle line. Usage: Indicates potential oversold conditions. Tips: Use additional analysis to avoid false reversal signals.""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-b066-70f5-860c-b12e6c2ccf86> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-b09d-7330-9f88-1bcb969beeb7-result> a prov:Entity ;
+    rdfs:label "get_indicators result" ;
+    prov:value """## atr values from 2026-09-21 to 2026-10-21:
+
+2026-10-21: 5.890310789599828
+2026-10-20: 5.904113438311598
+2026-10-19: 5.921281955643338
+2026-10-18: N/A: Not a trading day (weekend or holiday)
+2026-10-17: N/A: Not a trading day (weekend or holiday)
+2026-10-16: 5.9551326617139715
+2026-10-15: 6.001571147039556
+2026-10-14: 5.814267196377539
+2026-10-13: 5.579531166393727
+2026-10-12: 5.580179894894245
+2026-10-11: N/A: Not a trading day (weekend or holiday)
+2026-10-10: N/A: Not a trading day (weekend or holiday)
+2026-10-09: 5.6730392172725095
+2026-10-08: 5.740017467092114
+2026-10-07: 5.5963391451408135
+2026-10-06: 5.807177663982508
+2026-10-05: 5.910585417884302
+2026-10-04: N/A: Not a trading day (weekend or holiday)
+2026-10-03: N/A: Not a trading day (weekend or holiday)
+2026-10-02: 5.89292351322655
+2026-10-01: 5.8070865185858045
+2026-09-30: 5.93660092562314
+2026-09-29: 5.996974498074049
+2026-09-28: 6.013605667244891
+2026-09-27: N/A: Not a trading day (weekend or holiday)
+2026-09-26: N/A: Not a trading day (weekend or holiday)
+2026-09-25: 5.851036863307597
+2026-09-24: 6.0085075517774404
+2026-09-23: 6.131242826726084
+2026-09-22: 6.224251825030068
+2026-09-21: 6.435775617180771
+
+
+ATR: Averages true range to measure volatility. Usage: Set stop-loss levels and adjust position sizes based on current market volatility. Tips: It's a reactive measure, so use it as part of a broader risk management strategy.""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-b09d-7330-9f88-1bcb969beeb7> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-b100-7193-a570-0211bc972d70-result> a prov:Entity ;
+    rdfs:label "get_indicators result" ;
+    prov:value """## vwma values from 2026-09-21 to 2026-10-21:
+
+2026-10-21: 226.5827347963448
+2026-10-20: 227.2007570602564
+2026-10-19: 227.99231719311118
+2026-10-18: N/A: Not a trading day (weekend or holiday)
+2026-10-17: N/A: Not a trading day (weekend or holiday)
+2026-10-16: 228.77789834558848
+2026-10-15: 229.96263520556624
+2026-10-14: 230.8568741142987
+2026-10-13: 231.1785578750564
+2026-10-12: 231.12421522087527
+2026-10-11: N/A: Not a trading day (weekend or holiday)
+2026-10-10: N/A: Not a trading day (weekend or holiday)
+2026-10-09: 231.15684751814788
+2026-10-08: 230.77969826695758
+2026-10-07: 229.44722210696077
+2026-10-06: 228.38388504533089
+2026-10-05: 226.74113982970562
+2026-10-04: N/A: Not a trading day (weekend or holiday)
+2026-10-03: N/A: Not a trading day (weekend or holiday)
+2026-10-02: 224.9902490247931
+2026-10-01: 222.87539370149932
+2026-09-30: 222.18866621355988
+2026-09-29: 221.35507252646937
+2026-09-28: 220.99408449505333
+2026-09-27: N/A: Not a trading day (weekend or holiday)
+2026-09-26: N/A: Not a trading day (weekend or holiday)
+2026-09-25: 220.69531291724422
+2026-09-24: 221.37716680792263
+2026-09-23: 221.7926290805909
+2026-09-22: 221.68987041493907
+2026-09-21: 221.01027371763874
+
+
+VWMA: A moving average weighted by volume. Usage: Confirm trends by integrating price action with volume data. Tips: Watch for skewed results from volume spikes; use in combination with other volume analyses.""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-b100-7193-a570-0211bc972d70> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-c086-720e-82f2-5f9bbc5047e7-result> a prov:Entity ;
+    rdfs:label "get_fundamentals result" ;
+    prov:value """# Company Fundamentals for NVDA
+# Point-in-time as of: 2026-10-21
+
+Profile fundamentals are withheld for this date. This vendor serves only present-day values with no historical vintage: market cap, valuation multiples, the 52-week range and TTM income move with today's quote, and even the name, sector and industry reflect today rather than 2026-10-21 (companies rename and get reclassified). Serving them would put post-decision information into a 2026-10-21 analysis. Statements filed by 2026-10-21 are served as filed where the filing date is known (SEC EDGAR, for US filers).""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-c086-720e-82f2-5f9bbc5047e7> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-c088-7461-b4ba-4323c32cf521-result> a prov:Entity ;
+    rdfs:label "get_balance_sheet result" ;
+    prov:value """# Balance Sheet for NVDA (quarterly), USD in millions unless the column says otherwise
+# SEC EDGAR facts filed on or before 2026-10-21, at the values filed then
+
+Period,Total Assets,Current Assets,Cash and Equivalents,Total Liabilities,Current Liabilities,Stockholders Equity
+2007-01-28,,,544,,,2007
+2008-01-25,,,727,,,
+2008-01-27,,,727,,,2618
+2008-07-27,,,719,,,
+2008-10-26,,,461,,,
+2009-01-25,3351,2168,418,,779,2395
+2009-01-26,,,418,,,
+2009-04-26,,,512,,,
+2009-07-26,3298,2168,524,,891,2247
+2009-10-25,3464,2358,614,,889,2424
+2010-01-31,3586,2481,447,,784,2665
+2010-05-02,3803,2727,447,,765,2861
+2010-08-01,3731,2656,377,,819,2761
+2010-10-31,3916,2808,451,,816,2898
+2011-01-30,4495,3227,665,,943,3181
+2011-05-01,4737,3497,684,,981,3448
+2011-07-31,4864,3318,533,,960,3689
+2011-10-30,5089,3500,567,,887,3973
+2012-01-29,5553,3905,668,,930,4146
+2012-04-29,5708,4032,369,,947,4287
+2012-07-29,5892,4214,500,,1022,4454
+2012-10-28,6075,4425,525,,991,4723
+2013-01-27,6412,4775,733,,976,4827
+2013-04-28,6280,4607,561,,926,4825
+2013-07-28,5570,3923,591,,936,4172
+2013-10-27,5711,4050,562,,986,4321
+2014-01-26,7251,5625,1152,,945,4455
+2014-04-27,6865,5274,509,,898,4167
+2014-07-27,6934,5378,515,,869,4305
+2014-10-26,6886,5341,395,,934,4205
+2015-01-25,7201,5713,497,2783,896,4418
+2015-04-26,7291,5832,464,,883,4556
+2015-07-26,6979,5608,435,,936,4185
+2015-10-25,7174,5834,471,,855,4465
+2016-01-31,7370,6053,596,2814,2351,4469
+2016-05-01,7108,5790,547,2833,2377,4196
+2016-07-31,7461,6156,426,2909,2407,4480
+2016-10-30,9612,8307,1940,4243,2041,5324
+2017-01-29,9841,8536,1766,4048,1788,5762
+2017-04-30,9410,8116,1989,3271,983,6132
+2017-07-30,9402,8070,1988,3427,1032,5973
+2017-10-29,9830,8479,2802,3477,1027,6352
+2018-01-28,11241,9255,4002,3770,1153,7471
+2018-04-29,11460,9448,765,3743,1106,7717
+2018-07-29,12882,10831,718,4087,1462,8795
+2018-10-28,13657,11386,721,4182,1608,9475
+2019-01-27,13292,10557,782,3950,1329,9342
+2019-04-28,14021,10629,2772,4317,1183,9704
+2019-07-28,14775,11391,7105,4439,1317,10336
+2019-10-27,15810,12420,9765,4596,1475,11214
+2020-01-26,17315,13690,10896,5111,1784,12204
+2020-04-26,23254,19584,15494,10155,1903,13099
+2020-07-26,25180,14681,3274,11266,2410,13914
+2020-10-25,26881,14393,2251,11547,3669,15334
+2021-01-31,28791,16055,847,11898,3925,16893
+2021-05-02,30796,18127,978,12022,4004,18774
+2021-08-01,38650,25806,5628,17503,4448,21147
+2021-10-31,40632,25806,1288,16834,3612,23798
+2022-01-30,44187,28829,1990,17575,4335,26612
+2022-05-01,45212,29575,3887,18892,5562,26320
+2022-07-31,43476,27418,3013,19625,7573,23851
+2022-10-30,40488,23223,2800,19139,6855,21349
+2023-01-29,41182,23073,3389,19081,6563,22101
+2023-04-30,44460,24883,5079,19940,7260,24520
+2023-07-30,49555,28797,5783,22054,10334,27501
+2023-10-29,54148,32658,5519,20883,9101,33265
+2024-01-28,65728,44345,7280,22750,10631,42978
+2024-04-28,77072,53729,7587,27930,15223,49142
+2024-07-28,85227,59633,8563,27070,13969,58157
+2024-10-27,96013,67640,9107,30114,16479,65899
+2025-01-26,111601,80126,8589,32274,18047,79327
+2025-04-27,125254,89935,15234,41411,26542,83843
+2025-07-27,140740,102219,11639,40609,24257,100131
+2025-10-26,161148,116492,11486,42251,26075,118897
+2026-01-25,206803,125605,10605,49510,32163,157293
+2026-04-26,259474,150995,13237,64000,43884,195474
+2026-07-26,320272,197412,22443,91288,43019,228984
+""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-c088-7461-b4ba-4323c32cf521> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-c09b-75bf-94d7-42bb363e8517-result> a prov:Entity ;
+    rdfs:label "get_cashflow result" ;
+    prov:value """# Cash Flow Statement for NVDA (quarterly), USD in millions unless the column says otherwise
+# SEC EDGAR facts filed on or before 2026-10-21, at the values filed then
+
+Period,Operating Cash Flow,Investing Cash Flow,Financing Cash Flow,Capital Expenditure
+2008-07-27 (6 months),226,-150,-84,
+2008-10-26 (9 months),269,-178,-357,
+2009-04-26,142,-9,-39,
+2009-07-26 (6 months),277,-140,-31,
+2009-10-25 (9 months),419,-236,14,
+2010-05-02,-5,-57,63,
+2010-08-01 (6 months),29,-176,77,
+2010-10-31 (9 months),241,-340,103,
+2011-05-01,172,-253,99,31
+2011-07-31 (6 months),254,-526,139,55
+2011-10-30 (9 months),499,-815,218,94
+2012-04-29,-9,-335,46,29
+2012-07-29 (6 months),192,-420,60,91
+2012-10-28 (9 months),373,-603,87,136
+2013-04-28,176,-231,-116,66
+2013-07-28 (6 months),272,481,-895,151
+2013-10-27 (9 months),434,294,-899,189
+2014-04-27,151,-330,-464,29
+2014-07-27 (6 months),247,-394,-490,52
+2014-10-26 (9 months),463,-409,-811,91
+2015-04-26,246,-235,-44,30
+2015-07-26 (6 months),409,12,-483,54
+2015-10-25 (9 months),664,-187,-503,71
+2016-05-01,319,176,-544,55
+2016-07-31,201,,-52,
+2016-07-31 (6 months),,-93,,87
+2016-10-30 (9 months),951,-420,813,125
+2017-04-30,282,754,-813,54
+2017-07-30 (6 months),987,1016,-1781,108
+2017-10-29 (9 months),2144,1302,-2410,177
+2018-04-29,1445,-3551,-1131,118
+2018-07-29 (6 months),2358,-4356,-1286,247
+2018-10-28 (9 months),2845,-4137,-1989,397
+2019-04-28,720,1495,-225,128
+2019-07-28 (6 months),1656,5040,-373,241
+2019-10-27 (9 months),3296,6296,-609,344
+2020-04-26,909,-1055,4744,155
+2020-07-26 (6 months),2476,-14545,4447,372
+2020-10-25 (9 months),3755,-16546,4146,845
+2021-05-02,1874,-1272,-471,298
+2021-08-01 (6 months),4556,-3805,4030,481
+2021-10-31 (9 months),6075,-8244,2610,703
+2022-05-01,1731,2612,-2446,
+2022-07-31 (6 months),3001,4230,-6208,
+2022-10-30 (9 months),3393,7378,-9961,1324
+2023-04-30,2911,-841,-380,248
+2023-07-30 (6 months),9259,-1287,-5479,537
+2023-10-29 (9 months),16591,-4457,-10004,815
+2024-04-28,15345,-5693,-9345,369
+2024-07-28 (6 months),29833,-8877,-19665,1346
+2024-10-27 (9 months),47460,-13223,-32410,2159
+2025-04-27,27414,-5216,-15553,1227
+2025-07-27 (6 months),42779,-12343,-27386,3122
+2025-10-26 (9 months),66530,-21367,-42266,4758
+2026-04-26,50344,-26429,-21283,1757
+2026-07-26 (6 months),74421,-35124,-27459,4434
+""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-c09b-75bf-94d7-42bb363e8517> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-c09e-75df-9899-167fc9c68f60-result> a prov:Entity ;
+    rdfs:label "get_income_statement result" ;
+    prov:value """# Income Statement for NVDA (quarterly), USD in millions unless the column says otherwise
+# SEC EDGAR facts filed on or before 2026-10-21, at the values filed then
+
+Period,Revenue,Cost of Revenue,Gross Profit,Operating Income,Net Income,Diluted EPS (USD/shares)
+2008-07-27,893,743,150,-155,-121,-0.22
+2008-10-26,898,530,368,57,62,0.11
+2009-04-26,664,475,190,-231,-201,-0.37
+2009-07-26,777,620,157,-110,-105,-0.19
+2009-10-25,903,511,392,108,108,0.19
+2010-01-31,982,544,439,,131,0.23
+2010-05-02,1002,545,456,147,138,0.23
+2010-07-31,811,677,134,,-141,-0.25
+2010-08-01,811,677,134,-175,-141,-0.25
+2010-10-31,844,452,392,104,85,0.15
+2011-01-30,886,460,426,,172,0.29
+2011-05-01,962,478,485,155,135,0.22
+2011-07-31,1017,491,525,174,152,0.25
+2011-10-30,1066,509,557,197,178,0.29
+2012-01-29,953,463,490,,116,0.19
+2012-04-29,925,462,463,73,60,0.10
+2012-07-29,1044,504,541,140,119,0.19
+2012-10-28,1204,567,637,252,209,0.33
+2013-01-27,1107,521,586,,174,0.28
+2013-04-28,955,436,519,83,78,0.13
+2013-07-28,977,432,546,106,96,0.16
+2013-10-27,1054,470,584,141,119,0.20
+2014-01-26,1144,525,619,,147,0.25
+2014-04-27,1103,499,604,151,137,0.24
+2014-07-27,1103,484,619,163,128,0.22
+2014-10-26,1225,548,677,213,173,0.31
+2015-01-25,1251,552,699,,193,0.35
+2015-04-26,1151,498,653,176,134,0.24
+2015-07-26,1153,519,634,76,26,0.05
+2015-10-25,1305,572,733,245,247,0.44
+2016-01-31,1401,610,791,,207,0.35
+2016-05-01,1305,554,751,245,208,0.35
+2016-07-31,1428,602,826,317,261,0.41
+2016-10-30,2004,821,1183,639,542,0.83
+2017-01-29,2173,870,1303,,655,0.99
+2017-04-30,1937,787,1150,554,507,0.79
+2017-07-30,2230,928,1302,688,583,0.92
+2017-10-29,2636,1067,1569,895,838,1.33
+2018-01-28,2911,1110,1801,,1118,1.78
+2018-04-29,3207,1139,2068,1295,1244,1.98
+2018-07-29,3123,1148,1975,1157,1101,1.76
+2018-10-28,3181,1260,1921,1058,1230,1.97
+2019-01-27,2205,998,1207,,567,0.92
+2019-04-28,2220,924,1296,358,394,0.64
+2019-07-28,2579,1038,1541,571,552,0.90
+2019-10-27,3014,1098,1916,927,899,1.45
+2020-01-26,3105,1090,2015,,950,1.53
+2020-04-26,3080,1076,2004,976,917,1.47
+2020-07-26,3866,1591,2275,651,622,0.25
+2020-10-25,4726,1766,2960,1398,1336,0.53
+2021-05-02,5661,2032,3629,1956,1912,0.76
+2021-08-01,6507,2292,4215,2444,2374,0.94
+2021-10-31,7103,2472,4631,2671,2464,0.97
+2022-05-01,8288,2857,5431,1868,1618,0.64
+2022-07-31,6704,3789,2915,499,656,0.26
+2022-10-30,5931,2754,3177,601,680,0.27
+2023-04-30,7192,2544,4648,2140,2043,0.82
+2023-07-30,13507,4045,9462,6800,6188,0.25
+2023-10-29,18120,4720,13400,10417,9243,0.37
+2024-04-28,26044,5638,20406,16909,14881,0.60
+2024-07-28,30040,7466,22574,18642,16599,0.67
+2024-10-27,35082,8926,26156,21869,19309,0.78
+2025-04-27,44062,17394,26668,21638,18775,0.76
+2025-07-27,46743,12890,33853,28440,26422,1.08
+2025-10-26,57006,15157,41849,36010,31910,1.30
+2026-04-26,81615,20458,61157,53536,58321,2.39
+2026-07-26,96221,24079,72142,63734,59688,2.46
+""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-c09e-75df-9899-167fc9c68f60> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-c09f-74da-ba4e-b0dc4d3a64ed-result> a prov:Entity ;
+    rdfs:label "get_insider_transactions result" ;
+    prov:value """# Insider Transactions for NVDA
+# Point-in-time as of: 2026-10-21
+
+Insider transactions are withheld for this date. This vendor dates a trade by when it happened and reports no filing date, so it cannot show which trades were public on 2026-10-21.""" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-c09f-74da-ba4e-b0dc4d3a64ed> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-cb67-76dc-87aa-f9531b1e045f-result> a prov:Entity ;
+    rdfs:label "get_news result" ;
+    prov:value "<Yahoo Finance news unavailable for 2026-10-20..2026-10-21: it only serves recent items, so this is not an absence of news for NVDA>" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-cb67-76dc-87aa-f9531b1e045f> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-cb6c-7449-87bc-b1eec33dfd05-result> a prov:Entity ;
+    rdfs:label "get_global_news result" ;
+    prov:value "<Yahoo Finance global news unavailable for 2026-10-19..2026-10-21: it only serves recent items, so this is not an absence of market news>" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-cb6c-7449-87bc-b1eec33dfd05> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-final_rating-1> a prov:Entity ;
+    rdfs:label "final_rating v1" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a2538b-b8ca-70d8-b270-98eba8305a2c> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-final_trade_decision-1> a prov:Entity ;
+    rdfs:label "final_trade_decision v1" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a2538b-b8ca-70d8-b270-98eba8305a2c> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-fundamentals_report-3> a prov:Entity ;
+    rdfs:label "fundamentals_report v3" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-c349-7019-b5a6-8cb7b98ff824> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-market_report-3> a prov:Entity ;
+    rdfs:label "market_report v3" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-b267-73f6-bc3d-c704c7863289> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-messages-2> a prov:Entity ;
+    rdfs:label "messages v2" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-9409-7394-8aec-8e75a695a8dc> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-messages-6> a prov:Entity ;
+    rdfs:label "messages v6" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-b267-73f6-bc3d-c704c7863289> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-messages-7> a prov:Entity ;
+    rdfs:label "messages v7" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-d157-70c4-b4ca-cd1596832321> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-news_report-4> a prov:Entity ;
+    rdfs:label "news_report v4" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-d157-70c4-b4ca-cd1596832321> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-risk_debate_state-5> a prov:Entity ;
+    rdfs:label "risk_debate_state v5" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a2538b-b8ca-70d8-b270-98eba8305a2c> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93fa-7482-a723-d0b288eb9d63> a provvoc:AgentInvocation ;
+    rdfs:label "ChatPromptTemplate" ;
+    prov:endedAtTime "2026-12-08T02:43:09.435927+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:09.434957+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/ChatPromptTemplate> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93f4-74bc-a0fa-014a3886dd12> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-9406-7194-b8e5-60055d912fd3> a provvoc:ModelCall ;
+    rdfs:label "chat sonnet" ;
+    prov:endedAtTime "2026-12-08T02:43:20.836111+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:09.446391+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/LangGraph> ;
+    provvoc:cost 0.0122542 ;
+    provvoc:finishReason "tool_calls" ;
+    provvoc:inputTokens 3004 ;
+    provvoc:outputTokens 259 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93f4-74bc-a0fa-014a3886dd12> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/model/anthropic%2Fclaude-sonnet-5-5> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-9416-7453-84df-1016b9ffc9c2> a provvoc:AgentInvocation ;
+    rdfs:label "ChatPromptTemplate" ;
+    prov:endedAtTime "2026-12-08T02:43:09.482748+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:09.462824+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/ChatPromptTemplate> ;
+    provvoc:iteration 3 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-9409-7394-8aec-8e75a695a8dc> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-9417-710b-b096-7d68c09df652> a provvoc:AgentInvocation ;
+    rdfs:label "ChatPromptTemplate" ;
+    prov:endedAtTime "2026-12-08T02:43:09.465662+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:09.463977+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/ChatPromptTemplate> ;
+    provvoc:iteration 2 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-940c-7300-a1b1-9a97ec4f3644> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-941a-77a8-bc20-2b57f4bbb73b> a provvoc:ModelCall ;
+    rdfs:label "chat sonnet" ;
+    prov:endedAtTime "2026-12-08T02:43:16.166536+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:09.466868+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/LangGraph> ;
+    provvoc:cost 0.0173729 ;
+    provvoc:finishReason "tool_calls" ;
+    provvoc:inputTokens 3581 ;
+    provvoc:outputTokens 535 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-940c-7300-a1b1-9a97ec4f3644> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/model/anthropic%2Fclaude-sonnet-5-5> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-9436-7331-8d6d-6e8a0fd6f6bb> a provvoc:ModelCall ;
+    rdfs:label "chat sonnet" ;
+    prov:endedAtTime "2026-12-08T02:43:15.816450+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:09.494617+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/LangGraph> ;
+    provvoc:cost 0.0204345 ;
+    provvoc:finishReason "tool_calls" ;
+    provvoc:inputTokens 4040 ;
+    provvoc:outputTokens 656 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-9409-7394-8aec-8e75a695a8dc> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/model/anthropic%2Fclaude-sonnet-5-5> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-95df-7112-b920-a4015e1007df> a provvoc:ModelCall ;
+    rdfs:label "chat sonnet" ;
+    prov:endedAtTime "2026-12-08T02:43:19.656477+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:09.919426+00:00"^^xsd:dateTime ;
+    provvoc:cost 0.010853999999999999 ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 2177 ;
+    provvoc:outputTokens 215 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93fa-7482-a723-d0b18ac49530> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/model/anthropic%2Fclaude-sonnet-5-5> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-ace9-751e-84f3-484066af065f> a provvoc:AgentInvocation ;
+    rdfs:label "_tools_or_done" ;
+    prov:endedAtTime "2026-12-08T02:43:15.818069+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:15.817896+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/_tools_or_done> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-9409-7394-8aec-8e75a695a8dc> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-ae47-756b-8190-445b4e62efc5> a provvoc:AgentInvocation ;
+    rdfs:label "_tools_or_done" ;
+    prov:endedAtTime "2026-12-08T02:43:16.167968+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:16.167711+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/_tools_or_done> ;
+    provvoc:iteration 2 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-940c-7300-a1b1-9a97ec4f3644> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-b266-7212-8097-029a0c1d0cfb> a provvoc:AgentInvocation ;
+    rdfs:label "more_or_wrap_up" ;
+    prov:endedAtTime "2026-12-08T02:43:17.223093+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:17.222372+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/more_or_wrap_up> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93fc-7776-9041-095f1825e778> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-b269-7131-8591-bd30117e3c23> a provvoc:AgentInvocation ;
+    rdfs:label "ChatPromptTemplate" ;
+    prov:endedAtTime "2026-12-08T02:43:17.225806+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:17.225350+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/ChatPromptTemplate> ;
+    provvoc:iteration 4 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-b267-73f6-bc3d-c704c7863289> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-b26a-74b6-8855-6e11ae903426> a provvoc:ModelCall ;
+    rdfs:label "chat sonnet" ;
+    prov:endedAtTime "2026-12-08T02:43:40.312087+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:17.226318+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/LangGraph> ;
+    provvoc:cost 0.0847331 ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 17468 ;
+    provvoc:outputTokens 2458 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-b267-73f6-bc3d-c704c7863289> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/model/anthropic%2Fclaude-sonnet-5-5> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-b600-74c8-9259-23a0f8ee2d09> a provvoc:AgentInvocation ;
+    rdfs:label "more_or_wrap_up" ;
+    prov:endedAtTime "2026-12-08T02:43:18.144541+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:18.144060+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/more_or_wrap_up> ;
+    provvoc:iteration 2 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-9405-7435-a78a-a7b16ed0fde7> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-b602-7726-94cd-f94d7091f35c> a provvoc:AgentInvocation ;
+    rdfs:label "ChatPromptTemplate" ;
+    prov:endedAtTime "2026-12-08T02:43:18.147144+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:18.146721+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/ChatPromptTemplate> ;
+    provvoc:iteration 5 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-b601-747b-bc4b-eed7b77dbc8e> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-b603-7386-8f58-d4b70b5be5b4> a provvoc:ModelCall ;
+    rdfs:label "chat sonnet" ;
+    prov:endedAtTime "2026-12-08T02:43:23.621037+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:18.147613+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/LangGraph> ;
+    provvoc:cost 0.0184819 ;
+    provvoc:finishReason "tool_calls" ;
+    provvoc:inputTokens 5222 ;
+    provvoc:outputTokens 282 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-b601-747b-bc4b-eed7b77dbc8e> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/model/anthropic%2Fclaude-sonnet-5-5> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-c085-7364-b61c-b7649d50cc4c> a provvoc:AgentInvocation ;
+    rdfs:label "_tools_or_done" ;
+    prov:endedAtTime "2026-12-08T02:43:20.837463+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:20.837247+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/_tools_or_done> ;
+    provvoc:iteration 3 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93f4-74bc-a0fa-014a3886dd12> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-c348-7202-ae50-2e6b3ae12082> a provvoc:AgentInvocation ;
+    rdfs:label "more_or_wrap_up" ;
+    prov:endedAtTime "2026-12-08T02:43:21.544529+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:21.544241+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/more_or_wrap_up> ;
+    provvoc:iteration 3 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93f3-7096-ada8-f85b97df9c9d> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-c34b-73ac-b5c6-51bb920a11dd> a provvoc:AgentInvocation ;
+    rdfs:label "ChatPromptTemplate" ;
+    prov:endedAtTime "2026-12-08T02:43:21.547733+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:21.547231+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/ChatPromptTemplate> ;
+    provvoc:iteration 6 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-c349-7019-b5a6-8cb7b98ff824> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-c350-7719-8900-fb03f2174b1f> a provvoc:ModelCall ;
+    rdfs:label "chat sonnet" ;
+    prov:endedAtTime "2026-12-08T02:44:09.305564+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:21.552254+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/LangGraph> ;
+    provvoc:cost 0.12437119999999999 ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 21474 ;
+    provvoc:outputTokens 7652 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-c349-7019-b5a6-8cb7b98ff824> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/model/anthropic%2Fclaude-sonnet-5-5> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-cb66-72bd-8195-5195df627a2e> a provvoc:AgentInvocation ;
+    rdfs:label "_tools_or_done" ;
+    prov:endedAtTime "2026-12-08T02:43:23.622285+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:23.622091+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/_tools_or_done> ;
+    provvoc:iteration 4 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-b601-747b-bc4b-eed7b77dbc8e> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-d156-73e8-ae38-90f485bdade6> a provvoc:AgentInvocation ;
+    rdfs:label "more_or_wrap_up" ;
+    prov:endedAtTime "2026-12-08T02:43:25.142906+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:25.142594+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/more_or_wrap_up> ;
+    provvoc:iteration 4 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-9405-7435-a78a-a7b16ed0fde7> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-d159-75c1-8175-37b298ddbbd7> a provvoc:AgentInvocation ;
+    rdfs:label "ChatPromptTemplate" ;
+    prov:endedAtTime "2026-12-08T02:43:25.146307+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:25.145726+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/ChatPromptTemplate> ;
+    provvoc:iteration 7 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-d157-70c4-b4ca-cd1596832321> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-d15a-7114-b0dc-344aa2f8773d> a provvoc:ModelCall ;
+    rdfs:label "chat sonnet" ;
+    prov:endedAtTime "2026-12-08T02:43:53.553970+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:25.146774+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/LangGraph> ;
+    provvoc:cost 0.0285359 ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 5483 ;
+    provvoc:outputTokens 1183 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-d157-70c4-b4ca-cd1596832321> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/model/anthropic%2Fclaude-sonnet-5-5> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25389-0c99-72a2-a53f-92e8ca087ec9> a provvoc:AgentInvocation ;
+    rdfs:label "_tools_or_done" ;
+    prov:endedAtTime "2026-12-08T02:43:40.313353+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:40.313150+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/_tools_or_done> ;
+    provvoc:iteration 5 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-b267-73f6-bc3d-c704c7863289> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25389-4053-72db-b5d9-4302a619a5a1> a provvoc:AgentInvocation ;
+    rdfs:label "_tools_or_done" ;
+    prov:endedAtTime "2026-12-08T02:43:53.555275+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:53.555099+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/_tools_or_done> ;
+    provvoc:iteration 6 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-d157-70c4-b4ca-cd1596832321> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25389-7dda-71dd-94fe-f91e1b3ebb74> a provvoc:AgentInvocation ;
+    rdfs:label "_tools_or_done" ;
+    prov:endedAtTime "2026-12-08T02:44:09.306769+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:44:09.306594+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/_tools_or_done> ;
+    provvoc:iteration 7 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-c349-7019-b5a6-8cb7b98ff824> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25389-7ddc-7003-a5bf-094375b19482> a provvoc:ModelCall ;
+    rdfs:label "chat sonnet" ;
+    prov:endedAtTime "2026-12-08T02:44:25.687010+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:44:09.308854+00:00"^^xsd:dateTime ;
+    provvoc:cost 0.051438 ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 7838 ;
+    provvoc:outputTokens 2009 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25389-7ddc-7003-a5bf-0942daca05a2> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/model/anthropic%2Fclaude-sonnet-5-5> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25389-bdd8-7026-a3b2-3382b654c8d2> a provvoc:AgentInvocation ;
+    rdfs:label "should_continue_debate" ;
+    prov:endedAtTime "2026-12-08T02:44:25.688319+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:44:25.688143+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/should_continue_debate> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25389-7ddc-7003-a5bf-0942daca05a2> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25389-bdd9-7445-9a30-f8fad7d35fd9> a provvoc:ModelCall ;
+    rdfs:label "chat sonnet" ;
+    prov:endedAtTime "2026-12-08T02:45:14.139051+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:44:25.689433+00:00"^^xsd:dateTime ;
+    provvoc:cost 0.10120799999999999 ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 10933 ;
+    provvoc:outputTokens 5748 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25389-bdd8-7026-a3b2-338323e1bbc2> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/model/anthropic%2Fclaude-sonnet-5-5> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a2538a-7b1c-721f-8014-bfb88ab57663> a provvoc:AgentInvocation ;
+    rdfs:label "should_continue_debate" ;
+    prov:endedAtTime "2026-12-08T02:45:14.140320+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:45:14.140130+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/should_continue_debate> ;
+    provvoc:iteration 2 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25389-bdd8-7026-a3b2-338323e1bbc2> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a2538a-7b1d-779c-80fc-01980d648bd0> a provvoc:ModelCall ;
+    rdfs:label "chat sonnet" ;
+    prov:endedAtTime "2026-12-08T02:45:27.673285+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:45:14.141954+00:00"^^xsd:dateTime ;
+    provvoc:cost 0.0305677 ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 5820 ;
+    provvoc:outputTokens 1118 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a2538a-7b1d-779c-80fc-019672ef37ae> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/model/anthropic%2Fclaude-sonnet-5-5> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a2538a-affc-71ab-908b-30e6a32b944a> a provvoc:ModelCall ;
+    rdfs:label "chat sonnet" ;
+    prov:endedAtTime "2026-12-08T02:45:32.847428+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:45:27.676323+00:00"^^xsd:dateTime ;
+    provvoc:cost 0.0238318 ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 5902 ;
+    provvoc:outputTokens 568 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a2538a-affb-70bd-a175-72af59f8b166> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/model/anthropic%2Fclaude-sonnet-5-5> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a2538a-c432-732a-92dd-4f6d20617923> a provvoc:ModelCall ;
+    rdfs:label "chat sonnet" ;
+    prov:endedAtTime "2026-12-08T02:45:50.359750+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:45:32.850505+00:00"^^xsd:dateTime ;
+    provvoc:cost 0.053052 ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 8544 ;
+    provvoc:outputTokens 1888 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a2538a-c432-732a-92dd-4f6c52474472> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/model/anthropic%2Fclaude-sonnet-5-5> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a2538b-0899-778f-84ba-d5a007bba144> a provvoc:AgentInvocation ;
+    rdfs:label "should_continue_risk_analysis" ;
+    prov:endedAtTime "2026-12-08T02:45:50.361701+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:45:50.361497+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/should_continue_risk_analysis> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a2538a-c432-732a-92dd-4f6c52474472> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a2538b-089a-7508-bfe3-a8982951fdc3> a provvoc:ModelCall ;
+    rdfs:label "chat sonnet" ;
+    prov:endedAtTime "2026-12-08T02:46:15.656971+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:45:50.362962+00:00"^^xsd:dateTime ;
+    provvoc:cost 0.069792 ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 10724 ;
+    provvoc:outputTokens 2690 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a2538b-089a-7508-bfe3-a897ff77dc3f> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/model/anthropic%2Fclaude-sonnet-5-5> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a2538b-6b69-72e4-b709-64cf96ad08c1> a provvoc:AgentInvocation ;
+    rdfs:label "should_continue_risk_analysis" ;
+    prov:endedAtTime "2026-12-08T02:46:15.658335+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:46:15.658013+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/should_continue_risk_analysis> ;
+    provvoc:iteration 2 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a2538b-089a-7508-bfe3-a897ff77dc3f> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a2538b-6b6b-7652-9272-6c2de11a43bf> a provvoc:ModelCall ;
+    rdfs:label "chat sonnet" ;
+    prov:endedAtTime "2026-12-08T02:46:35.464302+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:46:15.659674+00:00"^^xsd:dateTime ;
+    provvoc:cost 0.075768 ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 13908 ;
+    provvoc:outputTokens 2014 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a2538b-6b6b-7652-9272-6c2caaecda3f> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/model/anthropic%2Fclaude-sonnet-5-5> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a2538b-b8c9-73e2-b1a0-2aa9457cc86d> a provvoc:AgentInvocation ;
+    rdfs:label "should_continue_risk_analysis" ;
+    prov:endedAtTime "2026-12-08T02:46:35.465700+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:46:35.465520+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/should_continue_risk_analysis> ;
+    provvoc:iteration 3 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a2538b-6b6b-7652-9272-6c2caaecda3f> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a2538b-b8cb-779c-961c-552cb020d0f7> a provvoc:ModelCall ;
+    rdfs:label "chat sonnet" ;
+    prov:endedAtTime "2026-12-08T02:46:46.979358+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:46:35.467194+00:00"^^xsd:dateTime ;
+    provvoc:cost 0.040802200000000004 ;
+    provvoc:finishReason "stop" ;
+    provvoc:inputTokens 8120 ;
+    provvoc:outputTokens 1278 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a2538b-b8ca-70d8-b270-98eba8305a2c> ;
+    provvoc:status "completed" ;
+    provvoc:usedModel <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/model/anthropic%2Fclaude-sonnet-5-5> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-acf1-70b8-83b2-2aab779df088-arguments> a prov:Entity ;
+    rdfs:label "get_stock_data arguments" ;
+    prov:value "{'start_date': '2026-04-21', 'end_date': '2026-10-21'}" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-acf8-7604-9143-6cdc184afcfb-arguments> a prov:Entity ;
+    rdfs:label "get_verified_market_snapshot arguments" ;
+    prov:value "{'curr_date': '2026-10-21', 'look_back_days': 30}" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-ad05-74d7-a27c-1397b1d51c80-arguments> a prov:Entity ;
+    rdfs:label "get_indicators arguments" ;
+    prov:value "{'indicator': 'close_50_sma', 'curr_date': '2026-10-21', 'look_back_days': 30}" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-ad0c-74a8-8606-d0e9190c9e01-arguments> a prov:Entity ;
+    rdfs:label "get_indicators arguments" ;
+    prov:value "{'indicator': 'close_200_sma', 'curr_date': '2026-10-21', 'look_back_days': 30}" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-ad24-728c-b203-be8711223cb9-arguments> a prov:Entity ;
+    rdfs:label "get_indicators arguments" ;
+    prov:value "{'indicator': 'close_10_ema', 'curr_date': '2026-10-21', 'look_back_days': 30}" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-ad42-7282-8dee-5abcef6d473d-arguments> a prov:Entity ;
+    rdfs:label "get_indicators arguments" ;
+    prov:value "{'indicator': 'macd', 'curr_date': '2026-10-21', 'look_back_days': 30}" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-ae4a-7395-b39c-2ab493463690-arguments> a prov:Entity ;
+    rdfs:label "get_news arguments" ;
+    prov:value "{'start_date': '2026-10-14', 'end_date': '2026-10-21'}" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-ae4d-7258-8185-22952f7f12e9-arguments> a prov:Entity ;
+    rdfs:label "get_global_news arguments" ;
+    prov:value "{'curr_date': '2026-10-21', 'look_back_days': 7, 'limit': 15}" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-ae50-73ae-90f3-28d0f7c73414-arguments> a prov:Entity ;
+    rdfs:label "get_macro_indicators arguments" ;
+    prov:value "{'indicator': 'fed_funds_rate', 'curr_date': '2026-10-21', 'look_back_days': 90}" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-ae54-73cf-9dd6-4b4ebfd3ec2c-arguments> a prov:Entity ;
+    rdfs:label "get_macro_indicators arguments" ;
+    prov:value "{'indicator': 'cpi', 'curr_date': '2026-10-21', 'look_back_days': 180}" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-ae58-703e-a80e-aa50f297b162-arguments> a prov:Entity ;
+    rdfs:label "get_macro_indicators arguments" ;
+    prov:value "{'indicator': 'unemployment', 'curr_date': '2026-10-21', 'look_back_days': 180}" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-ae58-703e-a80e-aa518c0800e1-arguments> a prov:Entity ;
+    rdfs:label "get_macro_indicators arguments" ;
+    prov:value "{'indicator': '10y_treasury', 'curr_date': '2026-10-21', 'look_back_days': 30}" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-ae60-7249-acc7-92757c029092-arguments> a prov:Entity ;
+    rdfs:label "get_macro_indicators arguments" ;
+    prov:value "{'indicator': 'vix', 'curr_date': '2026-10-21', 'look_back_days': 30}" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-ae68-74e9-82a5-d92e6bb82581-arguments> a prov:Entity ;
+    rdfs:label "get_prediction_markets arguments" ;
+    prov:value "{'topic': 'Fed rate cut', 'limit': 6}" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-ae6c-770b-a1cf-8625e8dd64e4-arguments> a prov:Entity ;
+    rdfs:label "get_prediction_markets arguments" ;
+    prov:value "{'topic': 'recession 2026', 'limit': 4}" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-ae73-7385-a981-c50057d88334-arguments> a prov:Entity ;
+    rdfs:label "get_prediction_markets arguments" ;
+    prov:value "{'topic': 'Nvidia', 'limit': 6}" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-afc0-7084-bcd0-5d9e8c4a2da6-arguments> a prov:Entity ;
+    rdfs:label "get_indicators arguments" ;
+    prov:value "{'indicator': 'macdh', 'curr_date': '2026-10-21', 'look_back_days': 30}" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-b006-773a-a927-b455ccf9e995-arguments> a prov:Entity ;
+    rdfs:label "get_indicators arguments" ;
+    prov:value "{'indicator': 'rsi', 'curr_date': '2026-10-21', 'look_back_days': 30}" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-b049-72d0-9696-90d927678e36-arguments> a prov:Entity ;
+    rdfs:label "get_indicators arguments" ;
+    prov:value "{'indicator': 'boll_ub', 'curr_date': '2026-10-21', 'look_back_days': 30}" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-b066-70f5-860c-b12e6c2ccf86-arguments> a prov:Entity ;
+    rdfs:label "get_indicators arguments" ;
+    prov:value "{'indicator': 'boll_lb', 'curr_date': '2026-10-21', 'look_back_days': 30}" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-b09d-7330-9f88-1bcb969beeb7-arguments> a prov:Entity ;
+    rdfs:label "get_indicators arguments" ;
+    prov:value "{'indicator': 'atr', 'curr_date': '2026-10-21', 'look_back_days': 30}" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-b100-7193-a570-0211bc972d70-arguments> a prov:Entity ;
+    rdfs:label "get_indicators arguments" ;
+    prov:value "{'indicator': 'vwma', 'curr_date': '2026-10-21', 'look_back_days': 30}" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-c086-720e-82f2-5f9bbc5047e7-arguments> a prov:Entity ;
+    rdfs:label "get_fundamentals arguments" ;
+    prov:value "{'curr_date': '2026-10-21'}" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-c088-7461-b4ba-4323c32cf521-arguments> a prov:Entity ;
+    rdfs:label "get_balance_sheet arguments" ;
+    prov:value "{'freq': 'quarterly', 'curr_date': '2026-10-21'}" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-c09b-75bf-94d7-42bb363e8517-arguments> a prov:Entity ;
+    rdfs:label "get_cashflow arguments" ;
+    prov:value "{'freq': 'quarterly', 'curr_date': '2026-10-21'}" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-c09e-75df-9899-167fc9c68f60-arguments> a prov:Entity ;
+    rdfs:label "get_income_statement arguments" ;
+    prov:value "{'freq': 'quarterly', 'curr_date': '2026-10-21'}" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-c09f-74da-ba4e-b0dc4d3a64ed-arguments> a prov:Entity ;
+    rdfs:label "get_insider_transactions arguments" ;
+    prov:value "{}" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-cb67-76dc-87aa-f9531b1e045f-arguments> a prov:Entity ;
+    rdfs:label "get_news arguments" ;
+    prov:value "{'start_date': '2026-10-20', 'end_date': '2026-10-21'}" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-cb6c-7449-87bc-b1eec33dfd05-arguments> a prov:Entity ;
+    rdfs:label "get_global_news arguments" ;
+    prov:value "{'curr_date': '2026-10-21', 'look_back_days': 2, 'limit': 10}" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-investment_debate_state-2> a prov:Entity ;
+    rdfs:label "investment_debate_state v2" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25389-7ddc-7003-a5bf-0942daca05a2> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-investment_debate_state-3> a prov:Entity ;
+    rdfs:label "investment_debate_state v3" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25389-bdd8-7026-a3b2-338323e1bbc2> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-messages-4> a prov:Entity ;
+    rdfs:label "messages v4" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93f4-74bc-a0fa-014a3886dd12> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-messages-5> a prov:Entity ;
+    rdfs:label "messages v5" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-b601-747b-bc4b-eed7b77dbc8e> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-news_report-3> a prov:Entity ;
+    rdfs:label "news_report v3" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-b601-747b-bc4b-eed7b77dbc8e> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-risk_debate_state-2> a prov:Entity ;
+    rdfs:label "risk_debate_state v2" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a2538a-c432-732a-92dd-4f6c52474472> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-risk_debate_state-3> a prov:Entity ;
+    rdfs:label "risk_debate_state v3" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a2538b-089a-7508-bfe3-a897ff77dc3f> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-risk_debate_state-4> a prov:Entity ;
+    rdfs:label "risk_debate_state v4" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a2538b-6b6b-7652-9272-6c2caaecda3f> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/run> a provvoc:Run ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/user> ;
+    provvoc:contentCaptured true ;
+    provvoc:source "langgraph 1.2.25 with opentelemetry-instrumentation-genai-langchain 1.3b0" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-acf1-70b8-83b2-2aab779df088> a provvoc:ToolCall ;
+    rdfs:label "get_stock_data" ;
+    prov:endedAtTime "2026-12-08T02:43:16.544084+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:15.825492+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-acf1-70b8-83b2-2aab779df088-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/LangGraph> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93fc-7776-9041-095f1825e778> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/tool/get_stock_data> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-acf8-7604-9143-6cdc184afcfb> a provvoc:ToolCall ;
+    rdfs:label "get_verified_market_snapshot" ;
+    prov:endedAtTime "2026-12-08T02:43:16.613292+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:15.832422+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-acf8-7604-9143-6cdc184afcfb-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/LangGraph> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93fc-7776-9041-095f1825e778> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/tool/get_verified_market_snapshot> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-ad05-74d7-a27c-1397b1d51c80> a provvoc:ToolCall ;
+    rdfs:label "get_indicators" ;
+    prov:endedAtTime "2026-12-08T02:43:16.671719+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:15.845421+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-ad05-74d7-a27c-1397b1d51c80-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/LangGraph> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93fc-7776-9041-095f1825e778> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/tool/get_indicators> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-ad0c-74a8-8606-d0e9190c9e01> a provvoc:ToolCall ;
+    rdfs:label "get_indicators" ;
+    prov:endedAtTime "2026-12-08T02:43:17.214915+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:15.852980+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-ad0c-74a8-8606-d0e9190c9e01-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/LangGraph> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93fc-7776-9041-095f1825e778> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/tool/get_indicators> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-ad24-728c-b203-be8711223cb9> a provvoc:ToolCall ;
+    rdfs:label "get_indicators" ;
+    prov:endedAtTime "2026-12-08T02:43:17.158654+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:15.876628+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-ad24-728c-b203-be8711223cb9-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/LangGraph> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93fc-7776-9041-095f1825e778> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/tool/get_indicators> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-ad42-7282-8dee-5abcef6d473d> a provvoc:ToolCall ;
+    rdfs:label "get_indicators" ;
+    prov:endedAtTime "2026-12-08T02:43:16.709779+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:15.906916+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-ad42-7282-8dee-5abcef6d473d-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/LangGraph> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93fc-7776-9041-095f1825e778> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/tool/get_indicators> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-ae4a-7395-b39c-2ab493463690> a provvoc:ToolCall ;
+    rdfs:label "get_news" ;
+    prov:endedAtTime "2026-12-08T02:43:16.518801+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:16.170669+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-ae4a-7395-b39c-2ab493463690-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/LangGraph> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-9405-7435-a78a-a7b16ed0fde7> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/tool/get_news> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-ae4d-7258-8185-22952f7f12e9> a provvoc:ToolCall ;
+    rdfs:label "get_global_news" ;
+    prov:endedAtTime "2026-12-08T02:43:18.139793+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:16.174130+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-ae4d-7258-8185-22952f7f12e9-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/LangGraph> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-9405-7435-a78a-a7b16ed0fde7> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/tool/get_global_news> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-ae50-73ae-90f3-28d0f7c73414> a provvoc:ToolCall ;
+    rdfs:label "get_macro_indicators" ;
+    prov:endedAtTime "2026-12-08T02:43:16.179412+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:16.177046+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-ae50-73ae-90f3-28d0f7c73414-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/LangGraph> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-9405-7435-a78a-a7b16ed0fde7> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/tool/get_macro_indicators> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-ae54-73cf-9dd6-4b4ebfd3ec2c> a provvoc:ToolCall ;
+    rdfs:label "get_macro_indicators" ;
+    prov:endedAtTime "2026-12-08T02:43:16.192401+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:16.181630+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-ae54-73cf-9dd6-4b4ebfd3ec2c-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/LangGraph> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-9405-7435-a78a-a7b16ed0fde7> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/tool/get_macro_indicators> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-ae58-703e-a80e-aa50f297b162> a provvoc:ToolCall ;
+    rdfs:label "get_macro_indicators" ;
+    prov:endedAtTime "2026-12-08T02:43:16.195749+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:16.184591+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-ae58-703e-a80e-aa50f297b162-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/LangGraph> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-9405-7435-a78a-a7b16ed0fde7> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/tool/get_macro_indicators> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-ae58-703e-a80e-aa518c0800e1> a provvoc:ToolCall ;
+    rdfs:label "get_macro_indicators" ;
+    prov:endedAtTime "2026-12-08T02:43:16.211265+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:16.186355+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-ae58-703e-a80e-aa518c0800e1-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/LangGraph> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-9405-7435-a78a-a7b16ed0fde7> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/tool/get_macro_indicators> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-ae60-7249-acc7-92757c029092> a provvoc:ToolCall ;
+    rdfs:label "get_macro_indicators" ;
+    prov:endedAtTime "2026-12-08T02:43:16.201854+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:16.192787+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-ae60-7249-acc7-92757c029092-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/LangGraph> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-9405-7435-a78a-a7b16ed0fde7> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/tool/get_macro_indicators> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-ae68-74e9-82a5-d92e6bb82581> a provvoc:ToolCall ;
+    rdfs:label "get_prediction_markets" ;
+    prov:endedAtTime "2026-12-08T02:43:16.213038+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:16.200768+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-ae68-74e9-82a5-d92e6bb82581-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/LangGraph> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-9405-7435-a78a-a7b16ed0fde7> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/tool/get_prediction_markets> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-ae6c-770b-a1cf-8625e8dd64e4> a provvoc:ToolCall ;
+    rdfs:label "get_prediction_markets" ;
+    prov:endedAtTime "2026-12-08T02:43:16.210972+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:16.204843+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-ae6c-770b-a1cf-8625e8dd64e4-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/LangGraph> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-9405-7435-a78a-a7b16ed0fde7> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/tool/get_prediction_markets> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-ae73-7385-a981-c50057d88334> a provvoc:ToolCall ;
+    rdfs:label "get_prediction_markets" ;
+    prov:endedAtTime "2026-12-08T02:43:16.217376+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:16.211746+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-ae73-7385-a981-c50057d88334-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/LangGraph> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-9405-7435-a78a-a7b16ed0fde7> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/tool/get_prediction_markets> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-afc0-7084-bcd0-5d9e8c4a2da6> a provvoc:ToolCall ;
+    rdfs:label "get_indicators" ;
+    prov:endedAtTime "2026-12-08T02:43:16.754960+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:16.545575+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-afc0-7084-bcd0-5d9e8c4a2da6-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/LangGraph> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93fc-7776-9041-095f1825e778> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/tool/get_indicators> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-b006-773a-a927-b455ccf9e995> a provvoc:ToolCall ;
+    rdfs:label "get_indicators" ;
+    prov:endedAtTime "2026-12-08T02:43:16.909063+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:16.614437+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-b006-773a-a927-b455ccf9e995-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/LangGraph> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93fc-7776-9041-095f1825e778> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/tool/get_indicators> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-b049-72d0-9696-90d927678e36> a provvoc:ToolCall ;
+    rdfs:label "get_indicators" ;
+    prov:endedAtTime "2026-12-08T02:43:16.864031+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:16.682162+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-b049-72d0-9696-90d927678e36-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/LangGraph> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93fc-7776-9041-095f1825e778> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/tool/get_indicators> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-b066-70f5-860c-b12e6c2ccf86> a provvoc:ToolCall ;
+    rdfs:label "get_indicators" ;
+    prov:endedAtTime "2026-12-08T02:43:16.948039+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:16.710719+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-b066-70f5-860c-b12e6c2ccf86-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/LangGraph> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93fc-7776-9041-095f1825e778> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/tool/get_indicators> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-b09d-7330-9f88-1bcb969beeb7> a provvoc:ToolCall ;
+    rdfs:label "get_indicators" ;
+    prov:endedAtTime "2026-12-08T02:43:16.941065+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:16.765240+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-b09d-7330-9f88-1bcb969beeb7-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/LangGraph> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93fc-7776-9041-095f1825e778> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/tool/get_indicators> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-b100-7193-a570-0211bc972d70> a provvoc:ToolCall ;
+    rdfs:label "get_indicators" ;
+    prov:endedAtTime "2026-12-08T02:43:16.997692+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:16.865008+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-b100-7193-a570-0211bc972d70-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/LangGraph> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93fc-7776-9041-095f1825e778> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/tool/get_indicators> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-c086-720e-82f2-5f9bbc5047e7> a provvoc:ToolCall ;
+    rdfs:label "get_fundamentals" ;
+    prov:endedAtTime "2026-12-08T02:43:20.840124+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:20.839088+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-c086-720e-82f2-5f9bbc5047e7-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/LangGraph> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93f3-7096-ada8-f85b97df9c9d> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/tool/get_fundamentals> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-c088-7461-b4ba-4323c32cf521> a provvoc:ToolCall ;
+    rdfs:label "get_balance_sheet" ;
+    prov:endedAtTime "2026-12-08T02:43:21.447377+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:20.841026+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-c088-7461-b4ba-4323c32cf521-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/LangGraph> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93f3-7096-ada8-f85b97df9c9d> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/tool/get_balance_sheet> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-c09b-75bf-94d7-42bb363e8517> a provvoc:ToolCall ;
+    rdfs:label "get_cashflow" ;
+    prov:endedAtTime "2026-12-08T02:43:21.538546+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:20.859430+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-c09b-75bf-94d7-42bb363e8517-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/LangGraph> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93f3-7096-ada8-f85b97df9c9d> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/tool/get_cashflow> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-c09e-75df-9899-167fc9c68f60> a provvoc:ToolCall ;
+    rdfs:label "get_income_statement" ;
+    prov:endedAtTime "2026-12-08T02:43:21.432426+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:20.862514+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-c09e-75df-9899-167fc9c68f60-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/LangGraph> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93f3-7096-ada8-f85b97df9c9d> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/tool/get_income_statement> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-c09f-74da-ba4e-b0dc4d3a64ed> a provvoc:ToolCall ;
+    rdfs:label "get_insider_transactions" ;
+    prov:endedAtTime "2026-12-08T02:43:20.866087+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:20.863579+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-c09f-74da-ba4e-b0dc4d3a64ed-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/LangGraph> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93f3-7096-ada8-f85b97df9c9d> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/tool/get_insider_transactions> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-cb67-76dc-87aa-f9531b1e045f> a provvoc:ToolCall ;
+    rdfs:label "get_news" ;
+    prov:endedAtTime "2026-12-08T02:43:23.773599+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:23.624022+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-cb67-76dc-87aa-f9531b1e045f-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/LangGraph> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-9405-7435-a78a-a7b16ed0fde7> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/tool/get_news> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-cb6c-7449-87bc-b1eec33dfd05> a provvoc:ToolCall ;
+    rdfs:label "get_global_news" ;
+    prov:endedAtTime "2026-12-08T02:43:25.140311+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:23.628762+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/01a25388-cb6c-7449-87bc-b1eec33dfd05-arguments> ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/LangGraph> ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-9405-7435-a78a-a7b16ed0fde7> ;
+    provvoc:status "completed" ;
+    provvoc:usedTool <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/tool/get_global_news> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/tool/get_balance_sheet> a provvoc:Tool ;
+    rdfs:label "get_balance_sheet" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/tool/get_cashflow> a provvoc:Tool ;
+    rdfs:label "get_cashflow" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/tool/get_fundamentals> a provvoc:Tool ;
+    rdfs:label "get_fundamentals" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/tool/get_income_statement> a provvoc:Tool ;
+    rdfs:label "get_income_statement" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/tool/get_insider_transactions> a provvoc:Tool ;
+    rdfs:label "get_insider_transactions" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/tool/get_stock_data> a provvoc:Tool ;
+    rdfs:label "get_stock_data" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/tool/get_verified_market_snapshot> a provvoc:Tool ;
+    rdfs:label "get_verified_market_snapshot" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/should_continue_debate> a provvoc:Agent ;
+    rdfs:label "should_continue_debate" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-fundamentals_report-2> a prov:Entity ;
+    rdfs:label "fundamentals_report v2" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93f4-74bc-a0fa-014a3886dd12> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-messages-3> a prov:Entity ;
+    rdfs:label "messages v3" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-940c-7300-a1b1-9a97ec4f3644> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93f2-73ae-8014-68600a1b31ce> a provvoc:Step ;
+    rdfs:label "Fundamentals Analyst" ;
+    prov:endedAtTime "2026-12-08T02:44:09.307411+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:09.426241+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-asset_type-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-company_of_interest-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-fundamentals_report-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-instrument_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-investment_debate_state-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-market_report-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-memory_note-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-messages-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-news_report-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-past_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-portfolio_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-risk_debate_state-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-sentiment_report-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-trade_date-1> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93ec-76cd-bb9c-8db1d1da493f> ;
+    provvoc:sequence 1 ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93f2-73ae-8014-68615aea6233> a provvoc:Step ;
+    rdfs:label "Market Analyst" ;
+    prov:endedAtTime "2026-12-08T02:43:40.314058+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:09.426616+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-asset_type-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-company_of_interest-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-fundamentals_report-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-instrument_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-investment_debate_state-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-market_report-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-memory_note-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-messages-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-news_report-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-past_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-portfolio_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-risk_debate_state-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-sentiment_report-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-trade_date-1> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93ec-76cd-bb9c-8db1d1da493f> ;
+    provvoc:sequence 1 ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93fb-7219-a756-0fe3a7b47f5a> a provvoc:Step ;
+    rdfs:label "News Analyst" ;
+    prov:endedAtTime "2026-12-08T02:43:53.556268+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:09.435196+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-asset_type-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-company_of_interest-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-fundamentals_report-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-instrument_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-investment_debate_state-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-market_report-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-memory_note-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-messages-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-news_report-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-past_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-portfolio_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-risk_debate_state-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-sentiment_report-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-trade_date-1> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93ec-76cd-bb9c-8db1d1da493f> ;
+    provvoc:sequence 1 ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/tool/get_global_news> a provvoc:Tool ;
+    rdfs:label "get_global_news" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/tool/get_news> a provvoc:Tool ;
+    rdfs:label "get_news" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/should_continue_risk_analysis> a provvoc:Agent ;
+    rdfs:label "should_continue_risk_analysis" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-news_report-2> a prov:Entity ;
+    rdfs:label "news_report v2" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-940c-7300-a1b1-9a97ec4f3644> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93fa-7482-a723-d0b18ac49530> a provvoc:Step ;
+    rdfs:label "Memory Log" ;
+    prov:endedAtTime "2026-12-08T02:43:19.658151+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:09.434085+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-asset_type-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-company_of_interest-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-fundamentals_report-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-instrument_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-investment_debate_state-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-market_report-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-memory_note-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-messages-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-news_report-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-past_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-portfolio_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-risk_debate_state-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-sentiment_report-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-trade_date-1> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93ec-76cd-bb9c-8db1d1da493f> ;
+    provvoc:sequence 1 ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25389-7ddc-7003-a5bf-0942daca05a2> a provvoc:Step ;
+    rdfs:label "Bull Researcher" ;
+    prov:endedAtTime "2026-12-08T02:44:25.688406+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:44:09.308232+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-asset_type-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-company_of_interest-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-fundamentals_report-4>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-instrument_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-investment_debate_state-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-market_report-4>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-memory_note-2>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-messages-8>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-news_report-5>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-past_context-2>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-portfolio_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-risk_debate_state-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-sentiment_report-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-trade_date-1> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93ec-76cd-bb9c-8db1d1da493f> ;
+    provvoc:sequence 2 ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25389-bdd8-7026-a3b2-338323e1bbc2> a provvoc:Step ;
+    rdfs:label "Bear Researcher" ;
+    prov:endedAtTime "2026-12-08T02:45:14.140418+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:44:25.688972+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-asset_type-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-company_of_interest-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-fundamentals_report-4>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-instrument_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-investment_debate_state-2>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-market_report-4>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-memory_note-2>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-messages-8>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-news_report-5>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-past_context-2>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-portfolio_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-risk_debate_state-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-sentiment_report-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-trade_date-1> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93ec-76cd-bb9c-8db1d1da493f> ;
+    provvoc:sequence 3 ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a2538a-7b1d-779c-80fc-019672ef37ae> a provvoc:Step ;
+    rdfs:label "Research Manager" ;
+    prov:endedAtTime "2026-12-08T02:45:27.674739+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:45:14.141024+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-asset_type-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-company_of_interest-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-fundamentals_report-4>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-instrument_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-investment_debate_state-3>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-market_report-4>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-memory_note-2>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-messages-8>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-news_report-5>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-past_context-2>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-portfolio_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-risk_debate_state-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-sentiment_report-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-trade_date-1> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93ec-76cd-bb9c-8db1d1da493f> ;
+    provvoc:sequence 4 ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a2538a-affb-70bd-a175-72af59f8b166> a provvoc:Step ;
+    rdfs:label "Trader" ;
+    prov:endedAtTime "2026-12-08T02:45:32.849394+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:45:27.675462+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-asset_type-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-company_of_interest-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-fundamentals_report-4>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-instrument_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-investment_debate_state-4>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-investment_plan-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-market_report-4>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-memory_note-2>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-messages-8>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-news_report-5>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-past_context-2>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-portfolio_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-risk_debate_state-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-sentiment_report-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-trade_date-1> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93ec-76cd-bb9c-8db1d1da493f> ;
+    provvoc:sequence 5 ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a2538a-c432-732a-92dd-4f6c52474472> a provvoc:Step ;
+    rdfs:label "Aggressive Analyst" ;
+    prov:endedAtTime "2026-12-08T02:45:50.361807+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:45:32.850045+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-asset_type-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-company_of_interest-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-fundamentals_report-4>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-instrument_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-investment_debate_state-4>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-investment_plan-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-market_report-4>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-memory_note-2>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-messages-9>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-news_report-5>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-past_context-2>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-portfolio_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-risk_debate_state-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-sentiment_report-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-trade_date-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-trader_investment_plan-1> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93ec-76cd-bb9c-8db1d1da493f> ;
+    provvoc:sequence 6 ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a2538b-089a-7508-bfe3-a897ff77dc3f> a provvoc:Step ;
+    rdfs:label "Conservative Analyst" ;
+    prov:endedAtTime "2026-12-08T02:46:15.658490+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:45:50.362473+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-asset_type-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-company_of_interest-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-fundamentals_report-4>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-instrument_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-investment_debate_state-4>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-investment_plan-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-market_report-4>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-memory_note-2>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-messages-9>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-news_report-5>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-past_context-2>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-portfolio_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-risk_debate_state-2>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-sentiment_report-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-trade_date-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-trader_investment_plan-1> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93ec-76cd-bb9c-8db1d1da493f> ;
+    provvoc:sequence 7 ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a2538b-6b6b-7652-9272-6c2caaecda3f> a provvoc:Step ;
+    rdfs:label "Neutral Analyst" ;
+    prov:endedAtTime "2026-12-08T02:46:35.465797+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:46:15.659225+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-asset_type-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-company_of_interest-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-fundamentals_report-4>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-instrument_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-investment_debate_state-4>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-investment_plan-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-market_report-4>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-memory_note-2>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-messages-9>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-news_report-5>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-past_context-2>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-portfolio_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-risk_debate_state-3>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-sentiment_report-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-trade_date-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-trader_investment_plan-1> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93ec-76cd-bb9c-8db1d1da493f> ;
+    provvoc:sequence 8 ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/tool/get_prediction_markets> a provvoc:Tool ;
+    rdfs:label "get_prediction_markets" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/more_or_wrap_up> a provvoc:Agent ;
+    rdfs:label "more_or_wrap_up" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-market_report-2> a prov:Entity ;
+    rdfs:label "market_report v2" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-9409-7394-8aec-8e75a695a8dc> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-messages-8> a prov:Entity ;
+    rdfs:label "messages v8" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-c349-7019-b5a6-8cb7b98ff824> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-messages-9> a prov:Entity ;
+    rdfs:label "messages v9" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a2538a-affb-70bd-a175-72af59f8b166> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-trader_investment_plan-1> a prov:Entity ;
+    rdfs:label "trader_investment_plan v1" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a2538a-affb-70bd-a175-72af59f8b166> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a2538b-b8ca-70d8-b270-98eba8305a2c> a provvoc:Step ;
+    rdfs:label "Portfolio Manager" ;
+    prov:endedAtTime "2026-12-08T02:46:46.981126+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:46:35.466445+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-asset_type-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-company_of_interest-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-fundamentals_report-4>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-instrument_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-investment_debate_state-4>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-investment_plan-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-market_report-4>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-memory_note-2>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-messages-9>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-news_report-5>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-past_context-2>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-portfolio_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-risk_debate_state-4>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-sentiment_report-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-trade_date-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-trader_investment_plan-1> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93ec-76cd-bb9c-8db1d1da493f> ;
+    provvoc:sequence 9 ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-investment_debate_state-4> a prov:Entity ;
+    rdfs:label "investment_debate_state v4" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a2538a-7b1d-779c-80fc-019672ef37ae> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-investment_plan-1> a prov:Entity ;
+    rdfs:label "investment_plan v1" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a2538a-7b1d-779c-80fc-019672ef37ae> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93f4-74bc-a0fa-014a3886dd12> a provvoc:Step ;
+    rdfs:label "agent" ;
+    prov:endedAtTime "2026-12-08T02:43:20.837552+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:09.428790+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-asset_type-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-company_of_interest-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-fundamentals_report-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-instrument_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-investment_debate_state-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-market_report-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-memory_note-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-messages-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-news_report-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-past_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-portfolio_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-risk_debate_state-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-sentiment_report-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-trade_date-1> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93f3-7096-ada8-f85b97df9c9d> ;
+    provvoc:sequence 1 ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-9409-7394-8aec-8e75a695a8dc> a provvoc:Step ;
+    rdfs:label "agent" ;
+    prov:endedAtTime "2026-12-08T02:43:15.818150+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:09.449651+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-asset_type-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-company_of_interest-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-fundamentals_report-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-instrument_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-investment_debate_state-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-market_report-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-memory_note-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-messages-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-news_report-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-past_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-portfolio_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-risk_debate_state-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-sentiment_report-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-trade_date-1> ;
+    provvoc:iteration 3 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93fc-7776-9041-095f1825e778> ;
+    provvoc:sequence 1 ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-940c-7300-a1b1-9a97ec4f3644> a provvoc:Step ;
+    rdfs:label "agent" ;
+    prov:endedAtTime "2026-12-08T02:43:16.168070+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:09.452161+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-asset_type-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-company_of_interest-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-fundamentals_report-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-instrument_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-investment_debate_state-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-market_report-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-memory_note-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-messages-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-news_report-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-past_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-portfolio_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-risk_debate_state-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-sentiment_report-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-trade_date-1> ;
+    provvoc:iteration 2 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-9405-7435-a78a-a7b16ed0fde7> ;
+    provvoc:sequence 1 ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-b267-73f6-bc3d-c704c7863289> a provvoc:Step ;
+    rdfs:label "agent" ;
+    prov:endedAtTime "2026-12-08T02:43:40.313441+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:17.223853+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-asset_type-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-company_of_interest-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-fundamentals_report-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-instrument_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-investment_debate_state-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-market_report-2>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-memory_note-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-messages-3>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-news_report-2>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-past_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-portfolio_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-risk_debate_state-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-sentiment_report-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-trade_date-1> ;
+    provvoc:iteration 4 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93fc-7776-9041-095f1825e778> ;
+    provvoc:sequence 3 ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-b601-747b-bc4b-eed7b77dbc8e> a provvoc:Step ;
+    rdfs:label "agent" ;
+    prov:endedAtTime "2026-12-08T02:43:23.622363+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:18.145319+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-asset_type-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-company_of_interest-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-fundamentals_report-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-instrument_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-investment_debate_state-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-market_report-2>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-memory_note-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-messages-3>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-news_report-2>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-past_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-portfolio_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-risk_debate_state-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-sentiment_report-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-trade_date-1> ;
+    provvoc:iteration 5 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-9405-7435-a78a-a7b16ed0fde7> ;
+    provvoc:sequence 3 ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-c349-7019-b5a6-8cb7b98ff824> a provvoc:Step ;
+    rdfs:label "agent" ;
+    prov:endedAtTime "2026-12-08T02:44:09.306834+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:21.545625+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-asset_type-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-company_of_interest-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-fundamentals_report-2>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-instrument_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-investment_debate_state-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-market_report-2>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-memory_note-2>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-messages-4>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-news_report-2>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-past_context-2>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-portfolio_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-risk_debate_state-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-sentiment_report-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-trade_date-1> ;
+    provvoc:iteration 6 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93f3-7096-ada8-f85b97df9c9d> ;
+    provvoc:sequence 3 ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-d157-70c4-b4ca-cd1596832321> a provvoc:Step ;
+    rdfs:label "agent" ;
+    prov:endedAtTime "2026-12-08T02:43:53.555345+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:25.143607+00:00"^^xsd:dateTime ;
+    prov:used <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-asset_type-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-company_of_interest-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-fundamentals_report-2>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-instrument_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-investment_debate_state-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-market_report-2>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-memory_note-2>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-messages-5>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-news_report-3>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-past_context-2>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-portfolio_context-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-risk_debate_state-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-sentiment_report-1>,
+        <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-trade_date-1> ;
+    provvoc:iteration 7 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-9405-7435-a78a-a7b16ed0fde7> ;
+    provvoc:sequence 5 ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/tool/get_macro_indicators> a provvoc:Tool ;
+    rdfs:label "get_macro_indicators" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/ChatPromptTemplate> a provvoc:Agent ;
+    rdfs:label "ChatPromptTemplate" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/_tools_or_done> a provvoc:Agent ;
+    rdfs:label "_tools_or_done" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-market_report-1> a prov:Entity ;
+    rdfs:label "market_report v1" ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/user> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-messages-1> a prov:Entity ;
+    rdfs:label "messages v1" ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/user> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-news_report-1> a prov:Entity ;
+    rdfs:label "news_report v1" ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/user> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-fundamentals_report-4> a prov:Entity ;
+    rdfs:label "fundamentals_report v4" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93f2-73ae-8014-68600a1b31ce> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-market_report-4> a prov:Entity ;
+    rdfs:label "market_report v4" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93f2-73ae-8014-68615aea6233> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-news_report-5> a prov:Entity ;
+    rdfs:label "news_report v5" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93fb-7219-a756-0fe3a7b47f5a> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93f3-7096-ada8-f85b97df9c9d> a provvoc:AgentInvocation ;
+    rdfs:label "LangGraph" ;
+    prov:endedAtTime "2026-12-08T02:44:09.307209+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:09.427444+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/LangGraph> ;
+    provvoc:iteration 1 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93f2-73ae-8014-68600a1b31ce> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-fundamentals_report-1> a prov:Entity ;
+    rdfs:label "fundamentals_report v1" ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/user> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-memory_note-1> a prov:Entity ;
+    rdfs:label "memory_note v1" ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/user> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-past_context-1> a prov:Entity ;
+    rdfs:label "past_context v1" ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/user> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-memory_note-2> a prov:Entity ;
+    rdfs:label "memory_note v2" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93fa-7482-a723-d0b18ac49530> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-past_context-2> a prov:Entity ;
+    rdfs:label "past_context v2" ;
+    prov:wasGeneratedBy <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93fa-7482-a723-d0b18ac49530> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/tool/get_indicators> a provvoc:Tool ;
+    rdfs:label "get_indicators" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-investment_debate_state-1> a prov:Entity ;
+    rdfs:label "investment_debate_state v1" ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/user> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93ec-76cd-bb9c-8db1d1da493f> a provvoc:Step ;
+    rdfs:label "graph invocation" ;
+    prov:endedAtTime "2026-12-08T02:46:46.982133+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:09.421721+00:00"^^xsd:dateTime ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/run> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/user> a prov:Person ;
+    rdfs:label "user" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93fc-7776-9041-095f1825e778> a provvoc:AgentInvocation ;
+    rdfs:label "LangGraph" ;
+    prov:endedAtTime "2026-12-08T02:43:40.313836+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:09.447321+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/LangGraph> ;
+    provvoc:iteration 2 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93f2-73ae-8014-68615aea6233> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-risk_debate_state-1> a prov:Entity ;
+    rdfs:label "risk_debate_state v1" ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/user> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/model/anthropic%2Fclaude-sonnet-5-5> a provvoc:Model ;
+    rdfs:label "claude-sonnet-5-5" ;
+    provvoc:provider "anthropic" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-9405-7435-a78a-a7b16ed0fde7> a provvoc:AgentInvocation ;
+    rdfs:label "LangGraph" ;
+    prov:endedAtTime "2026-12-08T02:43:53.556008+00:00"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-08T02:43:09.445713+00:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/LangGraph> ;
+    provvoc:iteration 3 ;
+    provvoc:partOf <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/step/01a25388-93fb-7219-a756-0fe3a7b47f5a> ;
+    provvoc:status "completed" .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-asset_type-1> a prov:Entity ;
+    rdfs:label "asset_type v1" ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/user> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-company_of_interest-1> a prov:Entity ;
+    rdfs:label "company_of_interest v1" ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/user> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-instrument_context-1> a prov:Entity ;
+    rdfs:label "instrument_context v1" ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/user> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-portfolio_context-1> a prov:Entity ;
+    rdfs:label "portfolio_context v1" ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/user> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-sentiment_report-1> a prov:Entity ;
+    rdfs:label "sentiment_report v1" ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/user> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/entity/state-trade_date-1> a prov:Entity ;
+    rdfs:label "trade_date v1" ;
+    prov:wasAttributedTo <https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/user> .
+
+<https://w3id.org/prov-voc/run/langgraph/ta-20261208T024308-nvda/agent/LangGraph> a provvoc:Agent ;
+    rdfs:label "LangGraph" .
+
