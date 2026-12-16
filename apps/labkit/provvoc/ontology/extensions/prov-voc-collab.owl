@@ -1,0 +1,368 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:vann="http://purl.org/vocab/vann/"
+>
+  <rdf:Description rdf:nodeID="N95b74ed701b74274872804e410f6d949">
+    <rdf:first rdf:resource="http://www.w3.org/ns/prov#wasAssociatedWith"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/prov-voc-collab#reviewedIn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">reviewed in</rdfs:label>
+    <rdfs:comment xml:lang="en">A review that evaluated the entity.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+    <rdfs:range rdf:resource="https://w3id.org/prov-voc-collab#Review"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/prov-voc-collab#reviewed"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/prov-voc-collab#approver">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">approver</rdfs:label>
+    <rdfs:comment xml:lang="en">A person or agent associated with an approval of the entity or of the revision it belongs to.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+    <rdfs:range rdf:resource="http://www.w3.org/ns/prov#Agent"/>
+    <owl:propertyChainAxiom rdf:nodeID="N2d405799b7bb4e878a583a0323311eaf"/>
+    <owl:propertyChainAxiom rdf:nodeID="N57c6e55e018d4b8383dd1a010f22a1d8"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/prov-voc-collab#requester">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">requester</rdfs:label>
+    <rdfs:comment xml:lang="en">A person or agent who asked for the activity that generated the entity.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+    <rdfs:range rdf:resource="http://www.w3.org/ns/prov#Agent"/>
+    <owl:propertyChainAxiom rdf:nodeID="Nfe5eada5b52d4ba18ce7cae3ae8b24ff"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/prov-voc-collab#approved">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">approved</rdfs:label>
+    <rdfs:comment xml:lang="en">The change an approval accepted.</rdfs:comment>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/prov-voc-collab#reviewed"/>
+    <rdfs:domain rdf:resource="https://w3id.org/prov-voc-collab#Approval"/>
+    <rdfs:range rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/prov-voc-collab#authorizedIn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">authorized in</rdfs:label>
+    <rdfs:comment xml:lang="en">An authorization that allowed or denied the activity.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.w3.org/ns/prov#Activity"/>
+    <rdfs:range rdf:resource="https://w3id.org/prov-voc-collab#Authorization"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/prov-voc-collab#authorized"/>
+    <owl:propertyChainAxiom rdf:nodeID="N785d79c2379a4d8bbd9792c481d45e60"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/prov-voc-collab#timeZone">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">time zone</rdfs:label>
+    <rdfs:comment xml:lang="en">The time zone a person or agent works in.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.w3.org/ns/prov#Agent"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/prov-voc-collab">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:label xml:lang="en">PROV-VOC-Collab</rdfs:label>
+    <dcterms:title xml:lang="en">PROV-VOC-Collab: PROV for Collaboration of People and AI Agents in Software Teams</dcterms:title>
+    <dcterms:description xml:lang="en">An extension of PROV-VOC with the software process of PROV-SwProcess, repository and review events, and code-level attribution, so that a team of people and AI agents can ask who did what, where, when, how, and why, and who requested, authorized, executed, reviewed, and approved each change, under which account.</dcterms:description>
+    <dcterms:created>2026-10-11</dcterms:created>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <vann:preferredNamespacePrefix>collab</vann:preferredNamespacePrefix>
+    <vann:preferredNamespaceUri>https://w3id.org/prov-voc-collab#</vann:preferredNamespaceUri>
+    <owl:versionInfo>0.1</owl:versionInfo>
+    <owl:imports rdf:resource="https://w3id.org/prov-voc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/prov-voc-collab#Cooperation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">cooperation</rdfs:label>
+    <rdfs:comment xml:lang="en">An event that changes a shared artifact: an edit, a commit, or a merge.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Activity"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N785d79c2379a4d8bbd9792c481d45e60">
+    <rdf:first rdf:resource="https://w3id.org/prov-voc#partOf"/>
+    <rdf:rest rdf:nodeID="Nc68b9628c6644623bb66785a6a1359c9"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/prov-voc-collab#reviewed">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">reviewed</rdfs:label>
+    <rdfs:comment xml:lang="en">The change a review evaluated.</rdfs:comment>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/prov-voc#checked"/>
+    <rdfs:domain rdf:resource="https://w3id.org/prov-voc-collab#Review"/>
+    <rdfs:range rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfda2363f0b53435f9204feac5aeeb08f">
+    <rdf:first rdf:resource="http://www.w3.org/ns/prov#wasAssociatedWith"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/prov-voc-collab#reviewer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">reviewer</rdfs:label>
+    <rdfs:comment xml:lang="en">A person or agent associated with a review of the entity or of the revision it belongs to.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+    <rdfs:range rdf:resource="http://www.w3.org/ns/prov#Agent"/>
+    <owl:propertyChainAxiom rdf:nodeID="Nc794a40c59264d34b2940f914d7615f7"/>
+    <owl:propertyChainAxiom rdf:nodeID="N09b92d303d064cfd96664ed16227749f"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/prov-voc-collab#Communication">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">communication</rdfs:label>
+    <rdfs:comment xml:lang="en">An event in which a participant sends a message: a comment, a chat message, an issue, or a request to an agent.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Activity"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc68b9628c6644623bb66785a6a1359c9">
+    <rdf:first rdf:resource="https://w3id.org/prov-voc-collab#authorizedIn"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/prov-voc-collab#account">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">account</rdfs:label>
+    <rdfs:comment xml:lang="en">The account whose credentials an activity ran with, such as the repository account an agent used.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.w3.org/ns/prov#Activity"/>
+    <rdfs:range rdf:resource="http://www.w3.org/ns/prov#Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/prov-voc-collab#ChangeRequest">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">change request</rdfs:label>
+    <rdfs:comment xml:lang="en">A pull request or merge request, of which commits, reviews, and the merge are part.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Activity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/prov-voc-collab#Authorization">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">authorization</rdfs:label>
+    <rdfs:comment xml:lang="en">A decision that allows or denies an action of an agent: a permission rule, a classifier, or a person answering a prompt.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/prov-voc#Check"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/prov-voc-collab#memberOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">member of</rdfs:label>
+    <rdfs:comment xml:lang="en">A team that a person or agent stakeholder takes part in.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://purl.org/provswprocess#Stakeholder"/>
+    <rdfs:range rdf:resource="http://purl.org/provswprocess#Team_Stakeholder"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/prov-voc-collab#contributor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">contributor</rdfs:label>
+    <rdfs:comment xml:lang="en">The kind of contributor of a code range: human, ai, mixed, or unknown.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://w3id.org/prov-voc-collab#CodeRange"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/prov-voc-collab#accountHolder">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">account holder</rdfs:label>
+    <rdfs:comment xml:lang="en">The account whose credentials the activity that generated the entity ran with.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+    <rdfs:range rdf:resource="http://www.w3.org/ns/prov#Agent"/>
+    <owl:propertyChainAxiom rdf:nodeID="Nfb8d3ce62c5c4fe58e7e4beec299420e"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/prov-voc-collab#revision">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">revision</rdfs:label>
+    <rdfs:comment xml:lang="en">The identifier of a revision in a version control system, such as a commit hash.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/prov-voc-collab#approvedIn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">approved in</rdfs:label>
+    <rdfs:comment xml:lang="en">An approval that accepted the entity.</rdfs:comment>
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/prov-voc-collab#reviewedIn"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+    <rdfs:range rdf:resource="https://w3id.org/prov-voc-collab#Approval"/>
+    <owl:inverseOf rdf:resource="https://w3id.org/prov-voc-collab#approved"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfe5eada5b52d4ba18ce7cae3ae8b24ff">
+    <rdf:first rdf:resource="http://www.w3.org/ns/prov#wasGeneratedBy"/>
+    <rdf:rest rdf:nodeID="Nd54026ab10b842ff9caf3618dcf9a861"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/prov-voc-collab#executor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">executor</rdfs:label>
+    <rdfs:comment xml:lang="en">A person or agent associated with the activity that generated the entity.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+    <rdfs:range rdf:resource="http://www.w3.org/ns/prov#Agent"/>
+    <owl:propertyChainAxiom rdf:nodeID="Ncdb7c0531e27438cb96b28968642cc99"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/prov-voc-collab#asStakeholder">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">as stakeholder</rdfs:label>
+    <rdfs:comment xml:lang="en">The stakeholder of the team that an agent of a run is.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://w3id.org/prov-voc#Agent"/>
+    <rdfs:range rdf:resource="http://purl.org/provswprocess#Stakeholder"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/prov-voc-collab#CodeRange">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">code range</rdfs:label>
+    <rdfs:comment xml:lang="en">A range of lines of one file in one revision, with the kind of contributor that wrote it.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N57c6e55e018d4b8383dd1a010f22a1d8">
+    <rdf:first rdf:resource="https://w3id.org/prov-voc-collab#within"/>
+    <rdf:rest rdf:nodeID="Ncb26471fa1e642cfa7600d3b4eafe406"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/prov-voc#Handoff">
+    <rdfs:subClassOf rdf:resource="https://w3id.org/prov-voc-collab#Coordination"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc794a40c59264d34b2940f914d7615f7">
+    <rdf:first rdf:resource="https://w3id.org/prov-voc-collab#reviewedIn"/>
+    <rdf:rest rdf:nodeID="Nfda2363f0b53435f9204feac5aeeb08f"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/prov-voc#Routing">
+    <rdfs:subClassOf rdf:resource="https://w3id.org/prov-voc-collab#Coordination"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd54026ab10b842ff9caf3618dcf9a861">
+    <rdf:first rdf:resource="https://w3id.org/prov-voc-collab#requestedBy"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/prov-voc-collab#Review">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">review</rdfs:label>
+    <rdfs:comment xml:lang="en">A check of a change by a person or an agent.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/prov-voc#Check"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/prov-voc-collab#Coordination"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/prov-voc-collab#requestedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">requested by</rdfs:label>
+    <rdfs:comment xml:lang="en">The person or agent who asked for an activity: the author of the issue, message, or prompt that started it.</rdfs:comment>
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/ns/prov#wasInfluencedBy"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/ns/prov#Activity"/>
+    <rdfs:range rdf:resource="http://www.w3.org/ns/prov#Agent"/>
+    <owl:propertyChainAxiom rdf:nodeID="N7bf7fc4d1f994e66806e30c88e309a23"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/prov-voc-collab#AgentStakeholder">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">agent stakeholder</rdfs:label>
+    <rdfs:comment xml:lang="en">An AI agent that takes part in the software process of a team, beside persons, teams, and organizations.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://purl.org/provswprocess#Stakeholder"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#SoftwareAgent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4aba45164b774a92853be4f395bba6cb">
+    <rdf:first rdf:resource="http://www.w3.org/ns/prov#wasAssociatedWith"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/prov-voc-collab#decisionSource">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">decision source</rdfs:label>
+    <rdfs:comment xml:lang="en">Where an authorization came from as its source records it, such as a permission rule, a classifier, or a person.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://w3id.org/prov-voc-collab#Authorization"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/prov-voc-collab#within">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+    <rdfs:label xml:lang="en">within</rdfs:label>
+    <rdfs:comment xml:lang="en">The file version or revision that a code range or file version belongs to.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+    <rdfs:range rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/prov-voc-collab#Coordination">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">coordination</rdfs:label>
+    <rdfs:comment xml:lang="en">An event that assigns, routes, hands off, accepts, or rejects work.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Activity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/prov-voc-collab#file">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">file</rdfs:label>
+    <rdfs:comment xml:lang="en">The path of the file a code range belongs to.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://w3id.org/prov-voc-collab#CodeRange"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/prov-voc-collab#endLine">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">end line</rdfs:label>
+    <rdfs:comment xml:lang="en">The last line of a code range.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://w3id.org/prov-voc-collab#CodeRange"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6c0b56859d034274a717505db6b29831">
+    <rdf:first rdf:resource="http://www.w3.org/ns/prov#wasGeneratedBy"/>
+    <rdf:rest rdf:nodeID="Nd39b053e62c9443e976d7b6aa36d0043"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7bf7fc4d1f994e66806e30c88e309a23">
+    <rdf:first rdf:resource="https://w3id.org/prov-voc#partOf"/>
+    <rdf:rest rdf:nodeID="N4f7b42df1c084a82b3244f9192fa7fc8"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/prov-voc-collab#startLine">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">start line</rdfs:label>
+    <rdfs:comment xml:lang="en">The first line of a code range.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://w3id.org/prov-voc-collab#CodeRange"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfb8d3ce62c5c4fe58e7e4beec299420e">
+    <rdf:first rdf:resource="http://www.w3.org/ns/prov#wasGeneratedBy"/>
+    <rdf:rest rdf:nodeID="Nd0b3e8494476415bba9c12d22e898730"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4defae0073d94ea487ac76632a2f6735">
+    <rdf:first rdf:resource="https://w3id.org/prov-voc-collab#reviewer"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/prov-voc-collab#authorizer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">authorizer</rdfs:label>
+    <rdfs:comment xml:lang="en">A person or agent associated with an authorization of the activity that generated the entity.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+    <rdfs:range rdf:resource="http://www.w3.org/ns/prov#Agent"/>
+    <owl:propertyChainAxiom rdf:nodeID="N6c0b56859d034274a717505db6b29831"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/prov-voc-collab#space">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label xml:lang="en">space</rdfs:label>
+    <rdfs:comment xml:lang="en">The shared space where an event took place: a repository, a channel, an issue, or a document.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.w3.org/ns/prov#Activity"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd0b3e8494476415bba9c12d22e898730">
+    <rdf:first rdf:resource="https://w3id.org/prov-voc-collab#account"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncb26471fa1e642cfa7600d3b4eafe406">
+    <rdf:first rdf:resource="https://w3id.org/prov-voc-collab#approver"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2d405799b7bb4e878a583a0323311eaf">
+    <rdf:first rdf:resource="https://w3id.org/prov-voc-collab#approvedIn"/>
+    <rdf:rest rdf:nodeID="N4aba45164b774a92853be4f395bba6cb"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/prov-voc-collab#Commit">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">commit</rdfs:label>
+    <rdfs:comment xml:lang="en">A commit that generated a revision of a repository.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/prov-voc-collab#Cooperation"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd39b053e62c9443e976d7b6aa36d0043">
+    <rdf:first rdf:resource="https://w3id.org/prov-voc-collab#authorizedIn"/>
+    <rdf:rest rdf:nodeID="N95b74ed701b74274872804e410f6d949"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/prov-voc-collab#authorized">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label xml:lang="en">authorized</rdfs:label>
+    <rdfs:comment xml:lang="en">The action that an authorization allowed or denied.</rdfs:comment>
+    <rdfs:domain rdf:resource="https://w3id.org/prov-voc-collab#Authorization"/>
+    <rdfs:range rdf:resource="http://www.w3.org/ns/prov#Activity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/prov-voc-collab#Approval">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label xml:lang="en">approval</rdfs:label>
+    <rdfs:comment xml:lang="en">A review that accepts a change, or the decision to merge it.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/prov-voc-collab#Review"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5efa7e055e8741fd97efa69bf3572687">
+    <rdf:first rdf:resource="http://www.w3.org/ns/prov#wasAssociatedWith"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N09b92d303d064cfd96664ed16227749f">
+    <rdf:first rdf:resource="https://w3id.org/prov-voc-collab#within"/>
+    <rdf:rest rdf:nodeID="N4defae0073d94ea487ac76632a2f6735"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4f7b42df1c084a82b3244f9192fa7fc8">
+    <rdf:first rdf:resource="https://w3id.org/prov-voc-collab#requestedBy"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncdb7c0531e27438cb96b28968642cc99">
+    <rdf:first rdf:resource="http://www.w3.org/ns/prov#wasGeneratedBy"/>
+    <rdf:rest rdf:nodeID="N5efa7e055e8741fd97efa69bf3572687"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/provswprocess#participates">
+    <rdfs:subPropertyOf rdf:resource="https://w3id.org/prov-voc-collab#memberOf"/>
+  </rdf:Description>
+</rdf:RDF>

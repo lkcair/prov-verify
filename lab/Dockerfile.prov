@@ -1,0 +1,10 @@
+FROM python:3.13-slim
+ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
+WORKDIR /app
+COPY provdist/requirements.txt /app/requirements.txt
+RUN pip install --no-cache-dir -r requirements.txt
+COPY common /app/common
+COPY provvoc /app/provvoc
+COPY shared/__init__.py shared/lineage.py shared/provenance.py shared/sealing.py /app/shared/
+COPY provdist /app/provdist
+CMD ["uvicorn", "provdist.service:api", "--host", "0.0.0.0", "--port", "8003"]

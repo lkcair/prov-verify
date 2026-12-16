@@ -1,0 +1,55 @@
+# lab lab: HTTP bridge to the host's logged-in Claude Code CLI.
+# Install: lab/bridge/install.sh (copies bridge.py to /opt/lab-bridge and this unit to /etc/systemd/system).
+#
+# Runs as root because the logged-in CLI is root's. /root is replaced by an empty read-only tmpfs and only
+# the CLI's own files are bound back, so the process never sees the rest of the home directory.
+
+[Unit]
+Description=lab lab - Claude Code CLI bridge
+After=network-online.target docker.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+EnvironmentFile=/opt/lab-bridge/bridge.env
+WorkingDirectory=/opt/lab-bridge/workspace
+ExecStart=/usr/bin/python3 /opt/lab-bridge/bridge.py
+Restart=on-failure
+RestartSec=5
+
+TemporaryFileSystem=/root:ro
+BindPaths=<path> <path>
+BindReadOnlyPaths=<path> <path>
+
+NoNewPrivileges=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectSystem=strict
+ReadWritePaths=/opt/lab-bridge
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=yes
+ProtectClock=yes
+ProtectHostname=yes
+RestrictSUIDSGID=yes
+RestrictRealtime=yes
+RestrictNamespaces=yes
+LockPersonality=yes
+CapabilityBoundingSet=
+AmbientCapabilities=
+SystemCallArchitectures=native
+# node, the CLI's runtime, needs writable and executable memory for its JIT
+MemoryDenyWriteExecute=no
+
+MemoryMax=900M
+TasksMax=128
+CPUQuota=60%
+Nice=5
+
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=lab-bridge
+
+[Install]
+WantedBy=multi-user.target

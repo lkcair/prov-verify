@@ -1,0 +1,15 @@
+google-adk[a2a,db]==2.13.0
+# google-adk 2.13 allows litellm below 1.106.3 and opentelemetry 1.44 at most
+litellm>=1.84,<1.106.3
+opentelemetry-sdk==1.44.0
+aiosqlite
+fastapi
+uvicorn==0.54.0
+httpx>=0.28,<1
+yfinance==1.8.0
+rdflib==7.6.0
+owlrl==7.6.2
+pyshacl==0.40.2
+redis==8.1.0
+# litellm 1.106 imports mcp on the OpenRouter path (run lab-20261113T200533-283874 failed without it)
+mcp>=1.10,<2

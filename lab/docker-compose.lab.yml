@@ -1,0 +1,107 @@
+# Report Lab: a Google ADK 2.x Workflow orchestrates every framework; the LangGraph filings desk is a plugin
+# reached over A2A. Joins the main lab compose network, so the Next.js app reaches the lab by name and both services
+# reach the host's Claude CLI bridge at the network gateway (172.19.0.1:4025).
+#   cd lab && docker compose -f docker-compose.lab.yml up -d --build
+# Secrets live in /opt/lab-lab/lab.env (lab/setup-env.sh), never in the repo.
+
+services:
+  labterminal-lab:
+    container_name: labterminal-lab
+    image: lab-lab-adk:latest
+    build:
+      context: .
+      dockerfile: Dockerfile.adk
+    env_file: /opt/lab-lab/lab.env
+    environment:
+      provvoc_RUNS: /data/runs
+      LAB_STATE: /data/state
+      LAB_DESK_URL: http://labterminal-lab-desk:8002
+    ports:
+      - "127.0.0.1:4026:8000"
+    volumes:
+      - lab_lab_runs:/data/runs
+      - lab_lab_state:/data/state
+    networks: [lab]
+    depends_on: [labterminal-lab-desk]
+    mem_limit: 1000m
+    cpus: 0.9
+    restart: unless-stopped
+
+  labterminal-lab-desk:
+    container_name: labterminal-lab-desk
+    image: lab-lab-desk:latest
+    build:
+      context: .
+      dockerfile: Dockerfile.desk
+    env_file: /opt/lab-lab/lab.env
+    environment:
+      provvoc_RUNS: /data/runs
+      LAB_STATE: /data/state
+    volumes:
+      - lab_lab_runs:/data/runs
+      - lab_lab_state:/data/state
+    networks: [lab]
+    mem_limit: 700m
+    cpus: 0.6
+    restart: unless-stopped
+
+  # PROV-DIST capture plane: the provenance stream (labterminal-redis, db 3) into bronze and silver (Delta Lake in
+  # the lake volume) and gold (one PostgreSQL database per site, Neo4j beside it). Credentials: provdist/setup-env.sh.
+  labterminal-lab-prov:
+    container_name: labterminal-lab-prov
+    image: lab-lab-prov:latest
+    build:
+      context: .
+      dockerfile: Dockerfile.prov
+    env_file: /opt/lab-lab/provdist.env
+    environment:
+      provvoc_RUNS: /data/runs
+      PROVDIST_LAKE: /data/lake
+      PROVDIST_SITES: "2"
+    volumes:
+      - lab_lab_runs:/data/runs
+      - lab_lab_lake:/data/lake
+    networks: [lab]
+    depends_on: [labterminal-lab-pg, labterminal-lab-neo4j]
+    mem_limit: 700m
+    cpus: 0.6
+    restart: unless-stopped
+
+  labterminal-lab-pg:
+    container_name: labterminal-lab-pg
+    image: postgres:16-alpine
+    env_file: /opt/lab-lab/provdist.env
+    command: ["postgres", "-c", "shared_buffers=64MB", "-c", "work_mem=16MB", "-c", "max_connections=20"]
+    volumes:
+      - lab_lab_pg:/var/lib/postgresql/data
+    networks: [lab]
+    mem_limit: 256m
+    cpus: 0.4
+    restart: unless-stopped
+
+  labterminal-lab-neo4j:
+    container_name: labterminal-lab-neo4j
+    image: neo4j:5.26.0-community
+    env_file: /opt/lab-lab/provdist.env
+    environment:
+      NEO4J_server_memory_heap_initial__size: 128m
+      NEO4J_server_memory_heap_max__size: 256m
+      NEO4J_server_memory_pagecache_size: 96m
+    volumes:
+      - lab_lab_neo4j:/data
+    networks: [lab]
+    mem_limit: 700m
+    cpus: 0.4
+    restart: unless-stopped
+
+networks:
+  lab:
+    external: true
+    name: report-lab
+
+volumes:
+  lab_lab_runs:
+  lab_lab_state:
+  lab_lab_lake:
+  lab_lab_pg:
+  lab_lab_neo4j:

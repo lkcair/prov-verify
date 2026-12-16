@@ -319,6 +319,11 @@ def third(m):
         m[f"TpOwn{key}Supported"] = o.get("supported", 0)
         m[f"TpOwn{key}Contra"], m[f"TpOwn{key}Unsup"] = o.get("contradicted", 0), o.get("unsupported", 0)
         m[f"TpOwn{key}FlagRuns"] = len({f["run"] for f in o["flagged"]})
+    human = load("third-own-human")["labels"]
+    assert len(human) == sum(len(own[s]["flagged"]) for s in ("tradingagents", "adk"))
+    m["TpOwnHumanN"] = len(human)
+    m["TpOwnHumanAgree"] = sum(h["agree"] for h in human)
+    m["TpOwnHumanMiss"] = len(human) - m["TpOwnHumanAgree"]
 
 
 def main():

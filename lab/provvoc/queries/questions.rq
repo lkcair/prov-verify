@@ -1,0 +1,201 @@
+# CQ1 What did a step call, with which arguments, and what came back or failed?
+# needs: ?tool ?arguments ?outcome
+SELECT ?run ?call ?tool ?arguments ?outcome WHERE {
+  ?run a provvoc:Run .
+  ?call a provvoc:ToolCall ; provvoc:partOf ?run ; provvoc:usedTool ?tool ; prov:used ?arguments .
+  FILTER NOT EXISTS { ?arguments a provvoc:Message }
+  FILTER NOT EXISTS { ?arguments a provvoc:Tool }
+  FILTER NOT EXISTS { ?arguments a provvoc:Model }
+  { ?outcome prov:wasGeneratedBy ?call } UNION { ?call provvoc:status "failed" BIND("failed" AS ?outcome) }
+}
+
+# CQ2 Which agent and step failed, how, and what did the failure reach?
+# needs: ?step ?agent ?error
+SELECT ?run ?step ?agent ?error ?reached WHERE {
+  ?run a provvoc:Run .
+  ?step provvoc:partOf ?run ; provvoc:status "failed" .
+  OPTIONAL { ?step provvoc:errorType ?error }
+  OPTIONAL { ?step prov:wasAssociatedWith ?agent }
+  OPTIONAL { ?out prov:wasGeneratedBy ?step . ?reached provvoc:dependsOn ?out }
+}
+
+# CQ3 Who passed which task to whom, and who is accountable for an output, back to the person who started the run?
+# needs: ?from ?to ?person
+SELECT ?run ?from ?to ?output ?person WHERE {
+  ?run a provvoc:Run .
+  { ?h a provvoc:Handoff ; provvoc:partOf ?run ; provvoc:fromAgent ?from ; provvoc:toAgent ?to }
+  UNION
+  { ?output a provvoc:Effect ; prov:wasGeneratedBy/provvoc:partOf ?run ; provvoc:accountableAgent ?person . ?person a prov:Person }
+}
+
+# CQ4 Who routed work, to whom, among which candidates, and why?
+# needs: ?router ?candidate ?selected
+SELECT ?run ?router ?candidate ?selected ?reason WHERE {
+  ?run a provvoc:Run .
+  ?r a provvoc:Routing ; provvoc:partOf ?run ; provvoc:selected ?selected .
+  OPTIONAL { ?r prov:wasAssociatedWith ?router }
+  OPTIONAL { ?r provvoc:candidate ?candidate }
+  OPTIONAL { ?r provvoc:reason ?reason }
+}
+
+# CQ5 Which memory records did a step read or write, who wrote them, and were they superseded?
+# needs: ?record ?writer ?reader
+SELECT ?run ?memory ?record ?writer ?reader ?newer WHERE {
+  ?run a provvoc:Run .
+  ?memory a provvoc:Memory ; prov:hadMember ?record .
+  ?record prov:wasGeneratedBy ?write . ?write provvoc:partOf ?run .
+  OPTIONAL { ?write prov:wasAssociatedWith ?writer }
+  OPTIONAL { ?read a provvoc:MemoryAccess ; prov:used ?record ; prov:wasAssociatedWith ?reader }
+  OPTIONAL { ?newer prov:wasRevisionOf ?record }
+}
+
+# CQ6 Which checks and approvals stood between an output and its effect, with which outcome, by whom?
+# needs: ?check ?outcome ?by
+SELECT ?run ?effect ?check ?outcome ?by WHERE {
+  ?run a provvoc:Run .
+  ?effect a provvoc:Effect ; prov:wasGeneratedBy ?send . ?send provvoc:partOf ?run .
+  ?check a provvoc:Check ; provvoc:partOf ?run ; provvoc:outcome ?outcome ; prov:wasAssociatedWith ?by .
+  { ?check provvoc:checked ?x . ?effect provvoc:dependsOn ?x } UNION { ?send provvoc:informedBy ?check }
+}
+
+# CQ7 What did an output rely on: which model calls and tool calls produced what it depends on?
+# needs: ?source ?producer
+SELECT ?run ?effect ?source ?producer ?kind ?tool WHERE {
+  ?run a provvoc:Run .
+  ?effect a provvoc:Effect ; prov:wasGeneratedBy/provvoc:partOf ?run ; provvoc:dependsOn ?source .
+  ?source prov:wasGeneratedBy ?producer . ?producer a ?kind .
+  FILTER(?kind IN (provvoc:ToolCall, provvoc:ModelCall))
+  OPTIONAL { ?producer provvoc:usedTool ?tool }
+}
+
+# CQ8 How many iterations did a loop run, which steps were retries, and what ended it?
+# needs: ?retry ?iteration ?outcome
+SELECT ?run ?retry ?failed ?attempt ?check ?iteration ?outcome WHERE {
+  ?run a provvoc:Run .
+  { ?retry provvoc:retryOf ?failed ; provvoc:partOf ?run . OPTIONAL { ?retry provvoc:attempt ?attempt } }
+  UNION
+  { ?check a provvoc:Check ; provvoc:partOf ?run ; provvoc:iteration ?iteration ; provvoc:outcome ?outcome }
+}
+
+# CQ9 Which agents ran in parallel?
+# needs: ?a ?b
+SELECT DISTINCT ?run ?a ?b WHERE {
+  ?run a provvoc:Run .
+  { SELECT ?run ?x ?a ?s1 ?e1 WHERE { ?x provvoc:partOf ?run ; a provvoc:AgentInvocation ; prov:wasAssociatedWith ?a ;
+      prov:startedAtTime ?s1 ; prov:endedAtTime ?e1 } }
+  { SELECT ?run ?y ?b ?s2 ?e2 WHERE { ?y provvoc:partOf ?run ; a provvoc:AgentInvocation ; prov:wasAssociatedWith ?b ;
+      prov:startedAtTime ?s2 ; prov:endedAtTime ?e2 } }
+  FILTER(STR(?a) < STR(?b) && ?s1 < ?e2 && ?s2 < ?e1)
+  FILTER NOT EXISTS { ?x provvoc:partOf ?y }
+  FILTER NOT EXISTS { ?y provvoc:partOf ?x }
+}
+
+# CQ10 In what order did the agents act, and which writes to shared memory conflicted?
+# needs: ?agent ?start
+SELECT ?run ?agent ?start ?conflict WHERE {
+  ?run a provvoc:Run .
+  ?step a provvoc:AgentInvocation ; provvoc:partOf ?run ; prov:wasAssociatedWith ?agent ; prov:startedAtTime ?start .
+  OPTIONAL { ?conflict a provvoc:MemoryRecord . ?r1 prov:wasRevisionOf ?conflict . ?r2 prov:wasRevisionOf ?conflict .
+             ?r1 prov:wasGeneratedBy/provvoc:partOf ?run . FILTER(?r1 != ?r2) }
+}
+ORDER BY ?run ?start
+
+# CQ11 How many tokens, how much cost, and how much time did each agent's model calls take?
+# needs: ?agent ?inputTokens ?first
+SELECT ?run ?agent (COUNT(?m) AS ?calls) (SUM(?in) AS ?inputTokens) (SUM(?out) AS ?outputTokens)
+       (COUNT(?c) AS ?costed) (SUM(?c) AS ?cost) (MIN(?s) AS ?first) (MAX(?e) AS ?last) WHERE {
+  ?run a provvoc:Run .
+  ?m a provvoc:ModelCall ; provvoc:partOf ?run ; prov:wasAssociatedWith ?agent ;
+     prov:startedAtTime ?s ; prov:endedAtTime ?e .
+  OPTIONAL { ?m provvoc:inputTokens ?in }
+  OPTIONAL { ?m provvoc:outputTokens ?out }
+  OPTIONAL { ?m provvoc:cost ?c }
+}
+GROUP BY ?run ?agent
+
+# CQ12 Was content captured, and which models, settings, and inputs can replay the run?
+# needs: ?model ?input ?captured
+SELECT ?run ?source ?captured ?model ?temperature ?input WHERE {
+  ?run a provvoc:Run ; provvoc:source ?source ; provvoc:contentCaptured ?captured .
+  FILTER(?captured = true)
+  OPTIONAL { ?m provvoc:partOf ?run ; provvoc:usedModel ?model .
+             OPTIONAL { ?m provvoc:temperature ?temperature }
+             OPTIONAL { ?m prov:used ?input . ?input a provvoc:Message } }
+}
+
+# CQ13 Which natural persons verified an output before its effect, and how many distinct persons verified it?
+# needs: ?effect ?people
+SELECT ?run ?effect (COUNT(?person) AS ?persons) (GROUP_CONCAT(STR(?person)) AS ?people) WHERE {
+  { SELECT DISTINCT ?run ?effect ?person WHERE {
+      ?run a provvoc:Run .
+      ?effect a provvoc:Effect ; prov:wasGeneratedBy ?send . ?send provvoc:partOf ?run .
+      ?check a provvoc:Check ; provvoc:partOf ?run ; prov:wasAssociatedWith ?person .
+      { ?check provvoc:checked ?x . ?effect provvoc:dependsOn ?x } UNION { ?send provvoc:informedBy ?check }
+  } }
+  FILTER EXISTS { ?person a prov:Person }
+}
+GROUP BY ?run ?effect
+
+# CQ14 With which other AI systems did the run interact, from which provider or in which version, and which effects depend on them?
+# needs: ?system ?effect
+SELECT DISTINCT ?run ?system ?provider ?version ?effect WHERE {
+  ?run a provvoc:Run .
+  { ?call provvoc:partOf ?run ; provvoc:usedModel ?system . OPTIONAL { ?system provvoc:provider ?provider } }
+  UNION
+  { ?h a provvoc:Handoff ; provvoc:partOf ?run ; provvoc:toAgent ?system . ?system provvoc:version ?version .
+    ?call provvoc:partOf ?run ; prov:wasAssociatedWith ?system }
+  OPTIONAL { ?out prov:wasGeneratedBy ?call . ?effect a provvoc:Effect ; provvoc:dependsOn ?out }
+}
+
+# CQ15 How much did each input weigh in an output, by which method and value function?
+# needs: ?output ?input ?score
+SELECT ?run ?output ?input ?score ?method ?value WHERE {
+  ?a a provvoc:Attribution ; provvoc:attributedOutput ?output ; provvoc:attributedInput ?input ;
+     provvoc:score ?score ; provvoc:method ?method ; provvoc:valueFunction ?value .
+  ?output prov:wasGeneratedBy ?call . ?call provvoc:partOf ?run .
+}
+
+# CQ16 What changes in an output when one of its inputs is removed, over how many replays, and with which p-value?
+# needs: ?output ?removed ?repeats ?p
+SELECT ?run ?output ?removed ?effect ?repeats ?p WHERE {
+  ?cf a provvoc:Counterfactual ; provvoc:replayOf ?call ; provvoc:removed ?removed .
+  ?est a provvoc:CausalEstimate ; prov:wasGeneratedBy ?cf ; provvoc:attributedOutput ?output ;
+       provvoc:effect ?effect ; provvoc:repeats ?repeats ; provvoc:pValue ?p .
+  ?call provvoc:partOf ?run .
+}
+
+# CQ17 Which earlier run does each run's record follow in its chain of digests?
+# needs: ?run ?earlier
+SELECT ?run ?earlier WHERE {
+  ?run a provvoc:Run ; provvoc:previousDigest ?d .
+  ?earlier a provvoc:Run ; provvoc:digest ?d .
+}
+
+# CQ18 Why did a candidate agent, a checked output, or a recorded result not reach an effect, and which step left it out for what reason?
+# needs: ?missing ?step
+SELECT DISTINCT ?run ?effect ?missing ?step ?outcome ?reason WHERE {
+  ?run a provvoc:Run .
+  ?effect a provvoc:Effect ; prov:wasGeneratedBy/provvoc:partOf ?run .
+  {
+    ?step a provvoc:Routing ; provvoc:partOf ?run ; provvoc:candidate ?missing .
+    FILTER NOT EXISTS { ?step provvoc:selected ?missing }
+    FILTER NOT EXISTS { ?effect provvoc:accountableAgent ?missing }
+    OPTIONAL { ?step provvoc:reason ?reason }
+  }
+  UNION
+  {
+    ?step a provvoc:Check ; provvoc:partOf ?run ; provvoc:checked ?missing ; provvoc:outcome ?outcome .
+    FILTER(?outcome IN ("fail", "reject", "block", "edit"))
+    FILTER NOT EXISTS { ?effect provvoc:dependsOn ?missing }
+    OPTIONAL { ?step provvoc:reason ?reason }
+  }
+  UNION
+  {
+    ?step a provvoc:ToolCall ; provvoc:partOf ?run ; provvoc:status "failed" .
+    ?retry provvoc:retryOf ?step .
+    FILTER NOT EXISTS { ?effect provvoc:dependsOn ?out . ?out prov:wasGeneratedBy ?step }
+    BIND(?step AS ?missing)
+    OPTIONAL { ?step provvoc:errorType ?reason }
+    BIND("failed" AS ?outcome)
+  }
+}

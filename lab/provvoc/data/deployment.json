@@ -1,0 +1,9 @@
+{
+ "provider": "report-lab",
+ "deployer": "report-lab",
+ "overseers": ["approver"],
+ "data_subjects": ["user"],
+ "personal_data": "the ticker the requester asked about and the report written for them",
+ "purpose": {"class": "RequestedServiceProvision", "label": "write the equity report the requester asked for"},
+ "retention": "P6M"
+}
