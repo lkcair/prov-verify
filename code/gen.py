@@ -291,6 +291,20 @@ def third(m):
     ctrl = [f for f in tflags if f["category"] == "control"]
     m["TpTrCtrlMc"] = ptext(mcnemar(sum(f["provenance"] and not f["text"] for f in ctrl),
                                     sum(f["text"] and not f["provenance"] for f in ctrl)))
+    if all(f.get("prov_verify") is not None and f.get("minicheck") is not None for f in tflags):
+        out_e = [f for f in errs if f["outputs_before"]]
+        for name, group in (("Err", errs), ("Ctrl", ctrl), ("ErrOut", out_e),
+                            ("ErrNoOutput", [f for f in errs if not f["outputs_before"]]),
+                            ("CtrlOut", [f for f in ctrl if f["outputs_before"]])):
+            m[f"TpTr{name}Count"] = len(group)
+            for key, label in (("text", "Task"), ("provenance", "AllOut"), ("origin", "Origin"), ("code", "Code"),
+                               ("prov_verify", "PV"), ("nli", "Nli"), ("hhem", "Hhem"), ("minicheck", "Mini")):
+                m[f"TpTr{name}{label}"] = sum(bool(f[key]) for f in group)
+        m["TpTrCodeAlone"] = sum(f["code"] and not f["origin"] for f in errs)
+        for name, group in (("Err", errs), ("Ctrl", ctrl)):
+            for a, label in (("origin", "Origin"), ("prov_verify", "PV")):
+                m[f"TpTr{name}Mc{label}"] = ptext(mcnemar(sum(f[a] and not f["text"] for f in group),
+                                                          sum(f["text"] and not f[a] for f in group)))
     both = [load(f"third-{n}-matrix")["all"] for n in ("tradingagents", "adk")]
     m["TpBothN"] = num(sum(c["n"] for c in both))
     m["TpBothPV"] = num(sum(c["prov_verify"] for c in both))
