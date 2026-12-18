@@ -305,6 +305,31 @@ def third(m):
             for a, label in (("origin", "Origin"), ("prov_verify", "PV")):
                 m[f"TpTr{name}Mc{label}"] = ptext(mcnemar(sum(f[a] and not f["text"] for f in group),
                                                           sum(f["text"] and not f[a] for f in group)))
+    pflags_path = DATA / "third-trail-prov-flags.json"
+    pflags = json.loads(pflags_path.read_text()) if pflags_path.exists() else []
+    if pflags and all(f["llm_text"] is not None and f["llm_origin"] is not None for f in pflags):
+        perr = [f for f in pflags if f["category"] != "control"]
+        pctl = [f for f in pflags if f["category"] == "control"]
+        cols = (("prov_verify", "PV"), ("checks", "Checks"), ("llm_origin", "Origin"), ("llm_text", "Text"),
+                ("span_search", "Search"), ("presence", "Presence"), ("nli", "Nli"), ("hhem", "Hhem"),
+                ("minicheck", "Mini"), ("lineage", "Lineage"), ("spans", "Spans"), ("figure", "Figure"),
+                ("claimed_source", "Claimed"), ("handoff", "Handoff"))
+        groups = (("Err", perr), ("Ctrl", pctl), ("ErrOut", [f for f in perr if f["outputs_before"]]),
+                  ("ErrNoOut", [f for f in perr if not f["outputs_before"]]),
+                  ("CtrlOut", [f for f in pctl if f["outputs_before"]]))
+        for name, group in groups:
+            m[f"TpTrp{name}N"] = len(group)
+            for key, label in cols:
+                m[f"TpTrp{name}{label}"] = sum(bool(f[key]) for f in group)
+        for name, group in (("Err", perr), ("Ctrl", pctl)):
+            for a, label in (("prov_verify", "PV"), ("llm_origin", "Origin")):
+                m[f"TpTrp{name}Mc{label}"] = ptext(mcnemar(sum(f[a] and not f["llm_text"] for f in group),
+                                                           sum(f["llm_text"] and not f[a] for f in group)))
+        rows = json.loads((DATA / "third-trail-prov-checks.json").read_text())
+        m["TpTrpLinkedSteps"] = sum(r["linked"] > 0 for r in rows)
+        rec = load("third-trail-prov-records")
+        m["TpTrpRecords"], m["TpTrpToolCalls"], m["TpTrpModelCalls"] = rec["records"], num(rec["tool"]), num(rec["model"])
+        m["TpTrpFailedCalls"], m["TpTrpInferred"] = rec["failed"], rec["inferred"]
     both = [load(f"third-{n}-matrix")["all"] for n in ("tradingagents", "adk")]
     m["TpBothN"] = num(sum(c["n"] for c in both))
     m["TpBothPV"] = num(sum(c["prov_verify"] for c in both))
