@@ -240,6 +240,22 @@ def build():
     print(dict(stats), len(rows), "steps")
 
 
+def record_all():
+    """The PROV record of every TRAIL trace, written by the converter of the Report Lab, for the injected errors."""
+    base = ROOT / "data" / "third" / "trail" / "benchmarking"
+    runs = ROOT / "data" / "third-trail-runs"
+    for name, folder in T.SETS:
+        for path in sorted((base / folder).glob("*.json")):
+            spans = []
+            for r in T.load(base / "data" / name / path.name)["spans"]:
+                T.walk(r, spans)
+            run = runs / path.stem
+            run.mkdir(parents=True, exist_ok=True)
+            (run / "spans.jsonl").write_text("\n".join(json.dumps(r) for r in export(spans)) + "\n")
+            (run / "record.ttl").write_text(otel_genai.convert(run).turtle())
+    print(len(list(runs.glob("*/record.ttl"))), "records")
+
+
 def evaluate():
     rows = json.loads((ROOT / "data" / "third-trail-prov-checks.json").read_text())
     detect = {(r["trace"], r["id"]): r for r in json.loads((ROOT / "data" / "third-trail-code.json").read_text())}
@@ -288,4 +304,4 @@ def evaluate():
 
 
 if __name__ == "__main__":
-    {"build": build, "evaluate": evaluate}[sys.argv[1]]()
+    {"build": build, "evaluate": evaluate, "records": record_all}[sys.argv[1]]()

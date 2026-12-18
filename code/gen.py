@@ -241,6 +241,8 @@ def setup(m):
 
 def third(m):
     names = {"tradingagents": "Ta", "tradingagents-declared": "TaDec", "adk": "Adk", "adk-declared": "AdkDec"}
+    if (DATA / "third-trail-injected-flags.json").exists():
+        names["trail-injected"] = "Tri"
     methods = {"PV": "prov_verify", "Text": "llm_text", "Search": "span_search", "Presence": "presence", "Nli": "nli",
                "Hhem": "hhem", "Mini": "minicheck", "Checks": "checks", "Origin": "llm_origin", "Spans": "spans",
                "Lineage": "lineage"}
@@ -249,15 +251,17 @@ def third(m):
         flags = load(f"third-{name}-flags")
         m[f"Tp{key}Runs"], m[f"Tp{key}NumSent"] = tally["runs"], num(tally["numeric_sentences"])
         m[f"Tp{key}Bound"] = num(tally["bound_sentences"])
+        m[f"Tp{key}RunsWithCases"] = sum(1 for v in load(f"third-{name}/cases").values() if v)
         m[f"Tp{key}BoundPct"] = pct(tally["bound_sentences"], tally["numeric_sentences"])
         for cell, label in (("all", "Err"), ("control", "Ctrl")):
             m[f"Tp{key}{label}N"] = num(cells[cell]["n"])
             for short, column in methods.items():
                 m[f"Tp{key}{label}{short}"] = num(cells[cell].get(column, 0))
         for row, label in (("writer_number", "WNum"), ("analyst_number", "ANum"), ("analyst_direction", "ADir")):
-            m[f"Tp{key}{label}N"] = cells[row]["n"]
-            m[f"Tp{key}{label}PV"], m[f"Tp{key}{label}Text"] = cells[row]["prov_verify"], cells[row]["llm_text"]
-            m[f"Tp{key}{label}Origin"], m[f"Tp{key}{label}Mini"] = cells[row]["llm_origin"], cells[row]["minicheck"]
+            cell = cells.get(row, {})
+            m[f"Tp{key}{label}N"] = cell.get("n", 0)
+            m[f"Tp{key}{label}PV"], m[f"Tp{key}{label}Text"] = cell.get("prov_verify", 0), cell.get("llm_text", 0)
+            m[f"Tp{key}{label}Origin"], m[f"Tp{key}{label}Mini"] = cell.get("llm_origin", 0), cell.get("minicheck", 0)
         direction = [cells[r] for r in ("writer_direction", "analyst_direction") if r in cells]
         m[f"Tp{key}DirN"] = sum(c["n"] for c in direction)
         m[f"Tp{key}DirPV"] = sum(c["prov_verify"] for c in direction)
@@ -331,6 +335,10 @@ def third(m):
         m["TpTrpRecords"], m["TpTrpToolCalls"], m["TpTrpModelCalls"] = rec["records"], num(rec["tool"]), num(rec["model"])
         m["TpTrpFailedCalls"], m["TpTrpInferred"] = rec["failed"], rec["inferred"]
     both = [load(f"third-{n}-matrix")["all"] for n in ("tradingagents", "adk")]
+    if (DATA / "third-trail-injected-matrix.json").exists():
+        three = both + [load("third-trail-injected-matrix")["all"]]
+        m["TpThreeN"], m["TpThreePV"] = num(sum(c["n"] for c in three)), num(sum(c["prov_verify"] for c in three))
+        m["TpThreeText"] = num(sum(c["llm_text"] for c in three))
     m["TpBothN"] = num(sum(c["n"] for c in both))
     m["TpBothPV"] = num(sum(c["prov_verify"] for c in both))
     m["TpBothText"] = num(sum(c["llm_text"] for c in both))

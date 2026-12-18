@@ -42,7 +42,12 @@ def units(text):
 LABEL = re.compile(r"(?:Section|Form|Rule|Article|Item|Part|No\.|#)\s*$", re.I)
 
 
+URL = re.compile(r"(?:https?://|www\.)\S+")
+
+
 def quantities(text):
+    """The figures that a text states; a web address is blanked, since its digits identify a page."""
+    text = URL.sub(lambda m: " " * len(m.group(0)), text or "")
     out, at = [], 0
     for said, p in links.figures(text):
         start = text.find(said, at)
@@ -205,8 +210,8 @@ def build(system, only=(), declared=False):
     out = ROOT / "data" / (f"third-{system}-declared" if declared else f"third-{system}")
     out.mkdir(parents=True, exist_ok=True)
     rnd, saved, tally = random.Random(20261208), {}, Counter()
-    for run_dir in sorted((ROOT / "data" / "third" / "runs").glob(systems.PREFIX[system] + "*")):
-        if not (run_dir / "state.json").exists() or (only and run_dir.name not in only):
+    for run_dir in sorted(systems.RUNS[system].glob(systems.PREFIX[system] + "*")):
+        if not (run_dir / systems.MARKER[system]).exists() or (only and run_dir.name not in only):
             continue
         if (run_dir / "declared").exists() != declared:
             continue

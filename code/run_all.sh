@@ -25,8 +25,14 @@ if [ "$1" = "third" ]; then
   done
   $P code/third_party/own_errors.py evaluate
   $P code/third_party/later_numbers.py
+  $P code/third_party/trail_prov.py records
+  $P code/third_party/cases.py trail-injected
+  EVAL_THREADS=1 $P code/third_party/evaluate.py trail-injected
   $P -I code/third_party/trail.py build
+  EVAL_THREADS=1 $P -I code/third_party/trail.py code
   $P -I code/third_party/trail.py evaluate
+  $P code/third_party/trail_prov.py build
+  $P code/third_party/trail_prov.py evaluate
   $P code/third_party/agreement.py
   $P code/third_party/cost.py
   python3 code/gen.py

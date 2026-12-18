@@ -7,7 +7,7 @@ ROOT = HERE.parent.parent
 sys.path.insert(0, str(HERE.parent))
 from judge import FLAGGED
 
-SETS = ("tradingagents", "tradingagents-declared", "adk", "adk-declared")
+SETS = ("tradingagents", "tradingagents-declared", "adk", "adk-declared", "trail-injected")
 
 
 def verdicts(folder):

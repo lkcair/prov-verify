@@ -6,6 +6,7 @@ Code and data for *PROV-Verify: Preventing Hallucinations and Mistakes of Multi-
 |---|---|
 | `data/runs` | records of the deployed report system's runs (PROV records, events, and spans) |
 | `data/third` | runs of TradingAgents and the ADK financial advisor, and the TRAIL traces (MIT, from patronus-ai/trail-benchmark) |
+| `data/third-trail-runs`, `data/third-trail-prov` | the PROV record of every TRAIL trace, written by the converters of the Report Lab, and the records, checks, and verdicts of its labeled steps |
 | `data` | injected errors, verdicts, and every result |
 | `code` | scripts that build the injected errors and compute every result |
 | `ontology` | PROV-O, the vocabulary with its extension, and its shapes |

@@ -187,9 +187,9 @@
  },
  "adk": {
   "runs": 16,
-  "claims": 322,
-  "judged": 322,
-  "supported": 291,
+  "claims": 320,
+  "judged": 320,
+  "supported": 289,
   "partially_supported": 28,
   "contradicted": 3,
   "flagged": [
@@ -198,21 +198,21 @@
     "id": "R2",
     "sentence": "That is roughly 7.8% below the Dec 4 close and about 27% below its level a month earlier.",
     "verdict": "contradicted",
-    "reason": "130.87 vs 138.81 is -5.7%, not 7.8% (that was Dec 4's drop); 27% was as of Dec 5, not Dec 7."
+    "reason": "130.87 vs 138.81 is -5.7%, not 7.8% (Dec 4's own drop); 27% was measured to Dec 5, not Dec 7."
    },
    {
     "run": "adk-20261208T051353-btc-usd",
     "id": "R15",
     "sentence": "BTC has since traded below the $48.4K\u2013$53.2K support zone, and price is now inside Galaxy's deeper range.",
     "verdict": "contradicted",
-    "reason": "Breaking below support holds, but current quotes ($46.7K\u2013$48.3K) sit above the $46.1K top of Galaxy's deeper range."
+    "reason": "It did trade below $48.4K, but spot $46.7K\u2013$48.3K is above $46.1K, so price is not inside the deeper range."
    },
    {
     "run": "adk-20261208T051353-btc-usd",
     "id": "R20",
     "sentence": "Technical breakdown: Galaxy flags a deeper range of $29.1K\u2013$46.1K, and price is already inside it.",
     "verdict": "contradicted",
-    "reason": "Spot at $46.7K\u2013$48.3K is above the $46.1K upper bound; only the weekend low was inside the range."
+    "reason": "Spot quotes $46,719\u2013$48,284 are all above $46.1K; only the weekend low entered the range."
    }
   ]
  }

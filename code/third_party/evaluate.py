@@ -94,18 +94,38 @@ def main(system, declared=False):
     saved = json.loads((folder / "cases.json").read_text())
     rows, run_failed = [], {}
     for name, cases in saved.items():
-        run = systems.LOAD[system](ROOT / "data" / "third" / "runs" / name)
+        run = systems.LOAD[system](systems.RUNS[system] / name)
         run_failed[name] = run["failed"]
         text, origin = verdicts(folder, name, "text"), verdicts(folder, name, "provenance")
         for case in cases:
             rows.append({"run": name, "id": case["id"], "row": ROWS[(case["place"], case["kind"])], **local(case, run),
                          "claim": case["sentence"], "llm_text": text.get(case["id"]), "llm_origin": origin.get(case["id"])})
-    pairs = [(doc, r["claim"]) for r in rows for doc in r["doc"]]
-    flat, scores, at = detectors(pairs), {"nli": [], "hhem": [], "minicheck": []}, 0
-    for r in rows:
-        for k in scores:
-            scores[k].append(max(flat[k][at:at + len(r["doc"])]))
+    # the detectors are deterministic: a case whose sentence and cited text are unchanged keeps its earlier flags
+    earlier = {}
+    if os.environ.get("REUSE_CASES") and os.environ.get("REUSE_FLAGS"):
+        old_cases = json.loads(Path(os.environ["REUSE_CASES"]).read_text())
+        old_flags = {(f["run"], f["id"]): f for f in json.loads(Path(os.environ["REUSE_FLAGS"]).read_text())}
+        for name, cases in old_cases.items():
+            for case in cases:
+                f = old_flags.get((name, case["id"]))
+                if f is not None:
+                    earlier[(case["sentence"], "\n".join(C.passages(case["evidence"])))] = f
+    reused = [earlier.get((r["claim"], r["doc"][0])) for r in rows]
+    todo = [r for r, f in zip(rows, reused) if f is None]
+    print(len(rows) - len(todo), "cases reuse their detector flags,", len(todo), "scored", flush=True)
+    pairs = [(doc, r["claim"]) for r in todo for doc in r["doc"]]
+    flat, scores, at = detectors(pairs) if pairs else {"nli": [], "hhem": [], "minicheck": []}, {"nli": [], "hhem": [], "minicheck": []}, 0
+    fresh = {}
+    for r in todo:
+        fresh[id(r)] = {k: max(flat[k][at:at + len(r["doc"])]) for k in scores}
         at += len(r["doc"])
+    for r, f in zip(rows, reused):
+        for k in scores:
+            if f is None:
+                scores[k].append(fresh[id(r)][k])
+            else:
+                below = {"nli": 0.5, "hhem": 0.5, "minicheck": MINICHECK_THRESHOLD}[k]
+                scores[k].append(below - 1 if f[k] else below + 1)
     cells, flat_rows = {}, []
     for i, r in enumerate(rows):
         flags = {"spans": run_failed[r["run"]] > 0, "span_search": r["span_search"], "closure": False, "lineage": False,
